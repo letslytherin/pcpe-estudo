@@ -26,6 +26,15 @@ def feed_json():
         else:raise ValueError(l)
         out.append(o)
     return json.dumps(out,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
+def cards_json():
+    import json
+    o={}
+    for l in rd('cards_erros.txt').splitlines():
+        l=l.strip()
+        if not l or l.startswith('#'):continue
+        k,f,v=l.split('|',2);assert k.isdigit() and f and v,l
+        o[k]=[f,v]
+    return json.dumps(o,ensure_ascii=False).replace('</','<\\/')
 def red_json():
     import json
     out=[]
@@ -84,7 +93,7 @@ acss+='''
 .tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .links button{font:600 13px var(--f-body);color:var(--accent);background:var(--accent-soft);border:0;border-radius:999px;padding:6px 11px;cursor:pointer}
 [hidden]{display:none!important}
-'''+rd('abas_extra.css')+rd('redacao.css')+rd('erros.css')+rd('feed.css')+rd('questoes.css')
+'''+rd('abas_extra.css')+rd('redacao.css')+rd('erros.css')+rd('feed.css')+rd('questoes.css')+rd('revisao.css')
 
 # ---------- JS: motor + cenas de cada disciplina ----------
 js=re.search(r'<script>(.*?)</script>',base,re.S).group(1)
@@ -195,6 +204,10 @@ window.__red='''+red_json()+''';
 </script>
 <script>
 '''+rd('erros.js')+'''
+</script>
+<script>
+window.__cards='''+cards_json()+''';
+'''+rd('revisao.js')+'''
 </script>
 <script>
 window.__feed='''+feed_json()+''';

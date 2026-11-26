@@ -44,19 +44,39 @@ const GRAN2=[['3175835',RL,'2.','Regra de três: mutirão de agentes (prova PC-P
 ['1741044',PT,'2.','"Apesar de" = "não obstante"'],['435396',RL,'13.','Juros simples: montante'],['3599833',PT,'1.','Interpretação: tom categórico']
 ].map(g=>({id:'g'+g[0],q:g[0],disc:g[1],ch:g[2],a:g[3],o:'Questões erradas no Gran (26/11)',url:''}));
 G.push(...GRAN2);
+const GRAN3=[['4380830',DC,'1.','Federação: união de Estados, Municípios e DF'],['4598797',DC,'1.','Pluralismo político, não pluripartidarismo'],
+['4855068',DC,'1.','Fundamentos x objetivos x relações internacionais'],['4383573',DC,'1.','Prevalência dos direitos humanos (art. 4º)'],
+['1881929',DC,'2.','Aplicação imediata dos direitos fundamentais'],['4371171',DC,'5.','Racismo imprescritível; tortura prescreve'],
+['4428847',DC,'4.','STF e racismo estrutural'],['4576452',DC,'4.','Associação: suspensão x dissolução'],
+['3615873',DA,'1.','Administração não tem soberania'],['3777520',DA,'1.','Administração em sentido amplo x estrito'],
+['3858203',DA,'1.','Sentido formal x material'],['4427121',DA,'1.','Critério objetivo = atividade'],
+['2070387',DA,'6.','Requisitos de ingresso: lei pode exigir outros'],['4177893',DP,'1.','Insignificância x crimes contra a Administração'],
+['4775384',DP,'1.','Insignificância: tributo e descaminho até R$ 20 mil'],['4380778',DP,'1.','Insignificância no contrabando de cigarros'],
+['4333674',DP,'1.','Individualização da pena'],['4775385',DP,'2.','Navio mercante em alto-mar'],
+['4380921',DP,'2.','Súmula 711: crime continuado e permanente'],['3796111',DP,'2.','Tempo do crime no crime permanente'],
+['2653213',DP,'13.','ECA: garantias do adolescente apreendido'],['2719265',DP,'13.','MP e ação de alimentos (Súmula 594)'],
+['1954163',DP,'13.','ECA: prevenção ao uso de drogas'],['3717579',PT,'6.','"Muita": pronome indefinido'],
+['4769844',PT,'6.','"Muito bem": advérbio de intensidade'],['4712732',PT,'7.','Oração final reduzida'],
+['4810060',PT,'7.','Oração objetiva direta'],['4810067',PT,'7.','Voz passiva e sujeito paciente'],
+['4712742',PT,'8.','Adjetiva restritiva x explicativa'],['4810066',PT,'2.','"Apesar de" = "a despeito de"'],
+['4810070',PT,'14.','"Apesar de os": sem contração'],['1881668',PT,'1.','Palavras absolutas na interpretação'],
+['538155',PT,'3.','Sentido de "benesses"']
+].map(g=>({id:'g'+g[0],q:g[0],disc:g[1],ch:g[2],a:g[3],o:'Questões erradas no Gran (26/11, 2º lote)',url:''}));
+G.push(...GRAN3);
 const DISCS=[DC,DA,DP,PP,LE,PT,IN,RL,CT,ES];
 const MOT=['','Não sabia o conteúdo','Confundi conceitos','Interpretei errado','Desatenção','Chutei'];
 let own={},stt={},filtro='prontas',fdisc='';
 const sdoc=ST.docStore('progresso/erros',v=>{stt=v||{};render();});
 const sown=ST.store('erros',v=>{own=v||{};render();});
 window.__errAdd=o=>sown.add(o);
+window.__errApi={list:()=>all(),st:id=>stt[id]||{},set:(id,p)=>set(id,p)};
 function chapter(e){
   const C=window.__crono;if(!C||!e.ch)return null;
   for(const wk of C.weeks)for(const it of wk.items)if(it.kind==='cap'&&it.d===e.disc&&String(it.c).startsWith(e.ch+' '))return{w:wk.w,id:it.id,c:it.c,feito:!!C.done[it.id],s:wk.s};
   return null;
 }
 function all(){
-  const o=Object.entries(own).map(([id,v])=>({id:'u'+id,uid:id,q:v.q||'',disc:v.disc,ch:v.ch||'',a:v.a,o:v.o||'Registro seu',url:''}));
+  const o=Object.entries(own).map(([id,v])=>({id:'u'+id,uid:id,q:v.q||'',disc:v.disc,ch:v.ch||'',a:v.a,f:v.f||'',o:v.o||'Registro seu',url:''}));
   return G.concat(o).map(e=>{const s=stt[e.id]||{};const ch=chapter(e);
     return{...e,s,chap:ch,ok:!!s.ok,pronta:!s.ok&&(!ch||ch.feito)};});
 }
@@ -89,6 +109,7 @@ function render(){
   document.querySelectorAll('#err-filt [data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===filtro?'true':'false'));
   const h=$('h-err');
   if(h)h.innerHTML=prontas.length?`<p class="xsmall" style="margin-top:12px">Caderno de erros: <b>${prontas.length}</b> ${prontas.length===1?'questão pronta':'questões prontas'} para refazer. <button type="button" class="xbtn2" id="h-err-go">Abrir</button></p>`:'';
+  window.__revRender&&window.__revRender();
   const go=$('h-err-go');if(go)go.addEventListener('click',()=>{window.__tab&&window.__tab('notas');setTimeout(()=>$('err-card').scrollIntoView({block:'start'}),50);});
 }
 $('err-filt').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;filtro=b.dataset.f;render();});
@@ -106,7 +127,7 @@ $('err-list').addEventListener('click',e=>{const t=e.target;
 });
 $('f-err').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);
   const a=String(f.get('a')||'').trim();if(!a)return;
-  sown.add({d:new Date().toISOString().slice(0,10),disc:f.get('disc'),ch:String(f.get('ch')||'').trim().replace(/\.?$/,'.').replace(/^\.$/,''),a,q:String(f.get('q')||'').replace(/\D/g,''),o:String(f.get('o')||'').trim()});
+  sown.add({d:new Date().toISOString().slice(0,10),disc:f.get('disc'),ch:String(f.get('ch')||'').trim().replace(/\.?$/,'.').replace(/^\.$/,''),a,f:String(f.get('f')||'').trim(),q:String(f.get('q')||'').replace(/\D/g,''),o:String(f.get('o')||'').trim()});
   e.target.reset();});
 const prev=window.__hoje;window.__hoje=()=>{prev&&prev();render();};
 render();
