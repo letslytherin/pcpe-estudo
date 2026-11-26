@@ -29,6 +29,21 @@ const G=[
 ['3139162',ES,'9.','Probabilidade'],['3139164',ES,'9.','Probabilidade'],
 ['3139169',ES,'8.','Técnicas de amostragem'],['3139175',ES,'5.','Medidas de dispersão']
 ].map(g=>({id:'g'+g[0],q:g[0],disc:g[1],ch:g[2],a:g[3],o:'1º simulado Gran (15/11)',url:SIM1}));
+const GRAN2=[['3175835',RL,'2.','Regra de três: mutirão de agentes (prova PC-PE 2024)'],['3175840',RL,'3.','Porcentagem do que restou (prova PC-PE 2024)'],
+['3175715',LE,'1a.','Reintegração do servidor (prova PC-PE 2024)'],['3175864',CT,'9.','Conteúdo da DRE (prova PC-PE 2024)'],
+['3175767',PT,'2.','Conjunção: "no entanto" = "todavia" (prova PC-PE 2024)'],['3175721',DC,'14.','Greve vedada na segurança pública (prova PC-PE 2024)'],
+['3175884',ES,'8.','Amostragem por conglomerados (prova PC-PE 2024)'],['3175781',PT,'15.','Redação oficial: impessoalidade (prova PC-PE 2024)'],
+['3175747',DP,'10.','Corrupção passiva x concussão (prova PC-PE 2024)'],['3175852',RL,'9.','Equivalência do "se... então" (prova PC-PE 2024)'],
+['3175858',CT,'4.','Lançamento com três contas devedoras (prova PC-PE 2024)'],['3175730',DA,'10.','Responsabilidade civil, dano nuclear (prova PC-PE 2024)'],
+['3175751',PP,'4.','Dados cadastrais sem ordem judicial (prova PC-PE 2024)'],['3175719',DC,'8.','Perda da nacionalidade (prova PC-PE 2024)'],
+['4452136',DC,'4.','Liberdade de pensamento e anonimato'],['3545179',DA,'1.','Administração extroversa x introversa'],
+['3235156',DP,'13.','ECA: idade do adolescente'],['2485767',DP,'13.','ECA: advertência com indícios de autoria'],
+['1881915',DA,'10.','Culpa concorrente da vítima'],['1881931',DC,'14.','Estado de sítio: conselhos não vinculam'],
+['1881928',DC,'9.','Elegibilidade do militar alistável'],['1881701',PT,'13.','Vírgula de adjunto adverbial deslocado'],
+['1881707',PT,'14.','Voz passiva analítica para sintética'],['435329',PT,'10.','Regência de "oferecer" (lhes)'],
+['1741044',PT,'2.','"Apesar de" = "não obstante"'],['435396',RL,'13.','Juros simples: montante'],['3599833',PT,'1.','Interpretação: tom categórico']
+].map(g=>({id:'g'+g[0],q:g[0],disc:g[1],ch:g[2],a:g[3],o:'Questões erradas no Gran (26/11)',url:''}));
+G.push(...GRAN2);
 const DISCS=[DC,DA,DP,PP,LE,PT,IN,RL,CT,ES];
 const MOT=['','Não sabia o conteúdo','Confundi conceitos','Interpretei errado','Desatenção','Chutei'];
 let own={},stt={},filtro='prontas',fdisc='';
@@ -63,6 +78,7 @@ function render(){
   if(!$('err-list'))return;
   const L=all();
   const pend=L.filter(e=>!e.ok),prontas=L.filter(e=>e.pronta),feitas=L.filter(e=>e.ok);
+  window.__errChaps=new Set(pend.map(e=>e.chap&&e.chap.id).filter(Boolean));
   $('err-stats').innerHTML=`<div><b>${prontas.length}</b><span>prontas para refazer</span></div><div><b>${pend.length-prontas.length}</b><span>esperando o capítulo</span></div><div><b>${feitas.length}</b><span>refeitas e acertadas</span></div>`;
   const by={};pend.forEach(e=>{by[e.disc]=(by[e.disc]||0)+1;});
   $('err-top').textContent=pend.length?'Mais erros pendentes: '+Object.entries(by).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([d,n])=>d+' ('+n+')').join(', ')+'.':'';

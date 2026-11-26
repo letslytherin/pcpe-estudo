@@ -31,14 +31,17 @@ function chMap(){
 function weight(p,M,wi){
   const c=M[p.ch];if(!c)return 0;
   let w=c.done?3:c.wi===wi?1.4:c.wi===wi+1?0.35:c.wi<wi?1:0;
+  if(p.err)w=Math.max(w,2.5)*1.6;
+  else if(window.__errChaps&&window.__errChaps.has(p.ch))w=Math.max(w,1)*1.8;
   if(!w)return 0;
   const v=st.v[p.id];if(p.k==='q'){if(v==='x')w*=2.2;else if(v==='v')w*=.35;}
   return w/(1+(seen[p.id]||0)*1.6);
 }
 function pick(n){
-  const {m,wi}=chMap();const ok=p=>view!=='q'||p.k==='q';
-  let pool=RAW.filter(p=>ok(p)&&!shown.has(p.id)),W=pool.map(p=>weight(p,m,wi));
-  if(!W.some(x=>x>0)){shown.clear();pool=RAW.filter(ok);W=pool.map(p=>weight(p,m,wi));}
+  const {m,wi}=chMap();const ok=p=>view==='q'?p.k==='q':view==='e'?!!p.err:true;
+  const wt=p=>view==='e'?1/(1+(seen[p.id]||0))*(st.v[p.id]==='v'?.4:1):weight(p,m,wi);
+  let pool=RAW.filter(p=>ok(p)&&!shown.has(p.id)),W=pool.map(wt);
+  if(!W.some(x=>x>0)){shown.clear();pool=RAW.filter(ok);W=pool.map(wt);}
   const out=[];let last='';
   for(let k=0;k<n;k++){
     let tot=0;const W2=W.map((x,i)=>{const y=pool[i].p===last?x*.25:x;tot+=y;return y;});if(tot<=0)break;
@@ -55,7 +58,7 @@ function card(p,M){
   else if(p.k==='th'){const [a,...r]=p.parts;body=`<p class="fd-x">${esc(a)}</p><button type="button" class="fd-link" data-th="${p.id}">Mostrar sequência (${r.length})</button><div class="fd-th" hidden>${r.map((x,i)=>`<p><small>${i+2}/${r.length+1}</small>${esc(x)}</p>`).join('')}</div>`;}
   else body=`<p class="fd-x">${esc(p.x)}</p><div class="fd-opts">${p.o.map((o,i)=>`<button type="button" data-q="${p.id}" data-i="${i}">${esc(o)}</button>`).join('')}</div><div class="fd-r"></div>`;
   const lk=!!st.l[p.id],sv=!!st.s[p.id];
-  return `<article class="fd-post" data-id="${p.id}"><div class="fd-av" style="background:${f[2]}" aria-hidden="true">${f[3]}</div><div><div class="fd-h"><b>${esc(f[0])}</b><span>@${f[1]}</span><span class="fd-tag">${tag(p,M)}</span></div>${body}
+  return `<article class="fd-post" data-id="${p.id}"><div class="fd-av" style="background:${f[2]}" aria-hidden="true">${f[3]}</div><div><div class="fd-h"><b>${esc(f[0])}</b><span>@${f[1]}</span><span class="fd-tag">${tag(p,M)}</span></div>${p.err?'<div class="fd-err">🔁 você errou isso no Gran</div>':''}${body}
     <div class="fd-acts"><button type="button" class="lk" data-lk="${p.id}" aria-pressed="${lk}">${lk?'♥':'♡'} Curtir</button><button type="button" class="sv" data-sv="${p.id}" aria-pressed="${sv}">${sv?'★':'☆'} Salvar</button></div></div></article>`;
 }
 function reveal(el,p,chosen){
@@ -72,7 +75,7 @@ function append(L){
 function info(){
   const {m,wi}=chMap();const done=Object.values(m).filter(c=>c.done).length;
   const n=RAW.filter(p=>m[p.ch]&&(m[p.ch].done||m[p.ch].wi<=wi+1)).length;
-  $('fd-info').textContent=view==='s'?'Os posts que você salvou, pra revisar.':
+  $('fd-info').textContent=view==='e'?'Posts feitos a partir das questões que você errou no Gran. Acertou a enquete, ela aparece menos.':view==='s'?'Os posts que você salvou, pra revisar.':
     (done?`O feed repete mais os ${done} capítulos que você já marcou como feitos. `:'Quando você marcar capítulos como feitos, o feed passa a repetir mais o que já estudou. ')+`${n} posts no ar agora.`;
 }
 function more(){

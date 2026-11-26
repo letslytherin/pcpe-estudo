@@ -1,0 +1,49 @@
+#! w2-8
+banca|q|30 agentes, 6 horas por dia, zeram os casos em 80 dias. com 40 agentes trabalhando 8 horas por dia, no mesmo ritmo, zeram em: ;; *45 dias ;; 60 dias ;; 107 dias ;; =mais agentes e mais horas = menos dias (as duas são inversas). 80 × (30/40) × (6/8) = 45. um mutirão assim caiu na prova de 2024
+futura|t|a questão do mutirão da prova de 2024 me pegou. lição: antes de multiplicar, pergunta pra cada coluna "se isso aumenta, os dias aumentam ou diminuem?". aumentou agente, diminuiu dia. inversa
+#! w2-9
+banca|q|havia 1.200 casos. em 40 dias, os agentes resolveram 300. o percentual que ainda falta é: ;; 25% ;; *75% ;; 70% ;; =restam 900. 900 ÷ 1.200 = 0,75. a pergunta era o que SOBROU, não o que foi feito
+#! w1-7
+banca|q|servidor demitido ilegalmente volta ao cargo por decisão judicial. isso é: ;; reversão ;; recondução ;; *reintegração, com ressarcimento das vantagens ;; =reintegração: volta de quem foi demitido de forma ilegal. reversão é a volta do aposentado. recondução é voltar ao cargo anterior
+delegado|t|reintegração, reversão e recondução, o macete: REINTEGRA quem foi injustiçado, REVERTE a aposentadoria, RECONDUZ pro cargo de antes
+#! w1-9
+banca|q|"no entanto" pode ser trocado, sem mudar o sentido, por: ;; portanto ;; por conseguinte ;; *todavia ;; =os dois são adversativos (oposição). portanto e por conseguinte são conclusivos
+banca|q|"apesar de" pode ser substituído, mantendo o sentido, por: ;; porque ;; *não obstante ;; logo ;; =ambos indicam concessão
+#! w11-0
+banca|q|a proibição de greve, segundo o STF, alcança: ;; só os policiais militares ;; *os policiais civis e todos os servidores que atuam diretamente na segurança pública ;; os policiais civis só durante estado de defesa ;; =decisão de 2017. caiu na prova de 2024 em formato de itens I, II e III
+banca|q|no estado de sítio, a opinião do Conselho da República e do Conselho de Defesa Nacional: ;; vincula o Presidente ;; *não vincula: eles são ouvidos, mas a decisão é do Presidente, com autorização do Congresso ;; substitui a autorização do Congresso ;; =os conselhos opinam, não decidem
+#! w9-12
+banca|q|sorteiam 5 celas de um presídio e entrevistam TODOS os presos dessas 5 celas. a amostragem é: ;; estratificada ;; sistemática ;; *por conglomerados ;; =sorteia grupos inteiros (as celas) e pega todo mundo de dentro. caiu assim na prova de 2024
+calc|th|tipos de amostragem sem confusão // aleatória simples: sorteio puro, todo mundo com a mesma chance // sistemática: sorteia o primeiro e pega de k em k (um a cada 10 da lista) // estratificada: divide em grupos parecidos (sexo, idade) e sorteia DENTRO de cada grupo // conglomerados: sorteia GRUPOS inteiros (celas, bairros, escolas) e pega todos de dentro // estratificada sorteia dentro dos grupos. conglomerado sorteia os grupos
+#! w11-8
+banca|q|redação oficial feita sempre em nome do serviço público e no interesse geral do cidadão segue o atributo da: ;; clareza ;; formalidade ;; *impessoalidade ;; =quem fala é o órgão, não a pessoa do servidor
+#! w8-4
+banca|q|policial pede dinheiro a um suspeito pra não colocar o nome dele no relatório. o crime é: ;; concussão ;; *corrupção passiva ;; prevaricação ;; =SOLICITAR vantagem = corrupção passiva. EXIGIR = concussão. caiu assim na prova de 2024
+delegado|t|solicitar, receber ou aceitar promessa: corrupção passiva. exigir: concussão. deixar de fazer por interesse ou sentimento pessoal: prevaricação. o verbo decide o crime
+#! w8-10
+banca|q|"se cometi o crime, então preciso fugir" é equivalente a: ;; "cometi o crime e não preciso fugir" ;; *"não cometi o crime ou preciso fugir" ;; "se não cometi o crime, não preciso fugir" ;; =P → Q equivale a ~P ∨ Q, e também a ~Q → ~P
+calc|th|as equivalências do "se... então" // P → Q é o mesmo que ~Q → ~P (contrapositiva: inverte e nega) // P → Q é o mesmo que ~P ∨ Q (nega o primeiro e troca por "ou") // a negação de P → Q é P ∧ ~Q (mantém o primeiro, nega o segundo, troca por "e") // NÃO são equivalentes: Q → P e ~P → ~Q
+#! w3-11
+banca|q|compra de mercadoria a prazo, com ICMS recuperável e juros prefixados embutidos na dívida. em um lançamento só, ficam: ;; *três contas devedoras (mercadorias, ICMS a recuperar, juros a transcorrer) e uma credora (fornecedores) ;; uma devedora e três credoras ;; duas devedoras e duas credoras ;; =os juros prefixados vão para uma conta redutora do passivo, de natureza devedora. lançamento de 3ª fórmula
+#! w9-1
+banca|q|a responsabilidade civil por danos nucleares: ;; depende de culpa do operador ;; *independe da existência de culpa ;; só existe se houver dolo ;; =art. 21, XXIII, d, da CF. caiu num item da prova de 2024
+banca|q|se a vítima também teve culpa pelo dano causado pelo Estado: ;; o Estado não paga nada ;; *a indenização é reduzida na proporção da culpa de cada um ;; o Estado paga tudo do mesmo jeito ;; =culpa concorrente: compensação de culpas. culpa EXCLUSIVA da vítima é que afasta a responsabilidade
+#! w3-6
+banca|q|na investigação de organização criminosa, o delegado quer o endereço e a filiação do investigado no cadastro de uma operadora. ele: ;; precisa de ordem judicial ;; *pode requisitar diretamente, sem ordem judicial ;; só o juiz pode pedir ;; =Lei 12.850/2013, art. 15: delegado e MP acessam direto os dados cadastrais (qualificação, filiação e endereço). o conteúdo das comunicações continua precisando de juiz
+#! w5-1
+banca|q|o brasileiro que faz pedido expresso de perda da nacionalidade perante a autoridade competente: ;; não perde, porque é direito fundamental ;; *perde, salvo se isso o deixar apátrida ;; perde e nunca pode recuperar ;; =EC 131/2023. e pode readquirir a nacionalidade originária depois, na forma da lei
+#! w10-3
+banca|q|pelo ECA, adolescente é quem tem: ;; de 14 a 18 anos ;; *entre 12 e 18 anos ;; de 12 a 21 anos ;; =criança: até 12 anos incompletos. adolescente: de 12 a 18
+banca|q|qual medida socioeducativa pode ser aplicada com prova da materialidade e só INDÍCIOS de autoria? ;; internação ;; semiliberdade ;; *advertência ;; =ECA, art. 114, parágrafo único. as outras exigem provas suficientes da autoria
+#! w1-2
+banca|q|fomento, poder de polícia, serviço público e intervenção são atividades da administração: ;; introversa ;; *extroversa ;; política ;; =extroversa é a que se relaciona com o cidadão. introversa é a de dentro (meios e organização interna)
+#! w8-0
+banca|q|o militar alistável é elegível? ;; não, militar nunca pode ser candidato ;; *sim, atendidas as condições do art. 14, § 8º ;; só se for oficial ;; =com menos de 10 anos de serviço, se afasta. com mais de 10, é agregado e, se eleito, passa para a inatividade
+#! w10-6
+banca|q|"Por volta dos vinte anos, ela entrou na polícia." a vírgula depois de "anos" se explica por: ;; separar sujeito do verbo ;; *isolar adjunto adverbial deslocado para o início ;; marcar aposto ;; =adjunto adverbial no começo da frase pode ser separado por vírgula
+#! w11-7
+banca|q|"o barro é pisoteado e moldado" pode ser reescrito, mantendo o sentido, como: ;; *"pisoteia-se e molda-se o barro" ;; "o barro pisoteia e molda" ;; "pisoteiam-se o barro" ;; =voz passiva analítica (ser + particípio) vira sintética (verbo + se), e o verbo concorda com "o barro", no singular
+#! w8-7
+banca|q|em "a empresa ofereceu-LHES vagas", trocar "lhes" por "os": ;; mantém a correção ;; *erra, porque oferecer algo A alguém pede objeto indireto (lhes) ;; só muda o registro ;; =quem recebe a oferta é objeto indireto. "os" seria objeto direto
+#! w11-10
+banca|q|R$ 5.000 aplicados a juros simples de 2% ao mês por 6 meses. o montante é: ;; R$ 600 ;; *R$ 5.600 ;; R$ 6.000 ;; =J = C × i × t = 5.000 × 0,02 × 6 = 600. montante = capital + juros = 5.600. R$ 600 são só os juros

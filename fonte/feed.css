@@ -1,6 +1,6 @@
 .fd-top{display:flex;flex-direction:column;gap:8px}
-.fd-seg{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--soft);border-radius:10px;padding:3px}
-.fd-seg button{font:700 14px var(--f-body);border:0;border-radius:8px;padding:8px 4px;background:transparent;color:var(--muted);cursor:pointer}
+.fd-seg{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:var(--soft);border-radius:10px;padding:3px}
+.fd-seg button{font:700 13px var(--f-body);border:0;border-radius:8px;padding:8px 4px;background:transparent;color:var(--muted);cursor:pointer}
 .fd-seg button[aria-pressed="true"]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.15)}
 .fd-start{font-size:13px;color:var(--muted);display:flex;gap:6px;align-items:center}
 .fd-list{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden;margin-top:10px}
@@ -29,3 +29,4 @@
 .fd-acts button.sv[aria-pressed="true"]{color:var(--accent)}
 .fd-more{padding:18px;text-align:center;color:var(--muted);font-size:14px}
 .fd-empty{padding:22px 16px;color:var(--muted);text-align:center;margin:0}
+.fd-err{display:inline-block;margin-top:4px;font:700 12px var(--f-body);color:#b4532a;background:rgba(208,110,58,.14);border-radius:999px;padding:2px 9px}
