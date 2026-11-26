@@ -1,0 +1,19 @@
+<section id="questoes" role="tabpanel" aria-labelledby="tb-qst" hidden>
+  <div class="card gq-top">
+    <h2>Questões por item do edital</h2>
+    <p class="muted small">Toque em <b>Resolver</b>: o Gran abre já filtrado (Cebraspe, 2019 em diante, nível superior, sem anuladas nem desatualizadas). A barra mostra quanto a Cebraspe já cobrou o item em provas da segurança pública.</p>
+    <div class="gq-seg" id="gq-seg" role="group" aria-label="Ordem">
+      <button type="button" data-o="rank" aria-pressed="true">Mais cobrados</button>
+      <button type="button" data-o="disc" aria-pressed="false">Por matéria</button>
+    </div>
+    <div class="gq-chips" id="gq-disc" aria-label="Matéria"></div>
+    <div class="gq-opts" aria-label="Filtros extras do link">
+      <label><input type="checkbox" id="gq-me"> Só múltipla escolha</label>
+      <label><input type="checkbox" id="gq-pol"> Só provas da área policial</label>
+      <label><input type="checkbox" id="gq-nr"> Só as que nunca resolvi</label>
+      <label><input type="checkbox" id="gq-hide"> Esconder itens que já fiz</label>
+    </div>
+    <p class="muted xsmall" id="gq-info"></p>
+  </div>
+  <div id="gq-list" class="gq-list"></div>
+</section>

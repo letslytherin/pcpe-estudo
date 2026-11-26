@@ -84,7 +84,7 @@ acss+='''
 .tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .links button{font:600 13px var(--f-body);color:var(--accent);background:var(--accent-soft);border:0;border-radius:999px;padding:6px 11px;cursor:pointer}
 [hidden]{display:none!important}
-'''+rd('abas_extra.css')+rd('redacao.css')+rd('erros.css')+rd('feed.css')
+'''+rd('abas_extra.css')+rd('redacao.css')+rd('erros.css')+rd('feed.css')+rd('questoes.css')
 
 # ---------- JS: motor + cenas de cada disciplina ----------
 js=re.search(r'<script>(.*?)</script>',base,re.S).group(1)
@@ -147,6 +147,7 @@ tabs='''
   <div class="tabs" role="tablist" aria-label="Seções">
     <button type="button" role="tab" id="tb-hoje" aria-selected="true" aria-controls="hoje">Hoje</button>
     <button type="button" role="tab" id="tb-feed" aria-selected="false" aria-controls="feed">Feed</button>
+    <button type="button" role="tab" id="tb-qst" aria-selected="false" aria-controls="questoes">Questões</button>
     <button type="button" role="tab" id="tb-crono" aria-selected="false" aria-controls="tab-crono">Cronograma</button>
     <button type="button" role="tab" id="tb-notas" aria-selected="false" aria-controls="notas">Notas</button>
     <button type="button" role="tab" id="tb-taf" aria-selected="false" aria-controls="taf">TAF</button>
@@ -157,7 +158,7 @@ tabs='''
 s=s[:hdr_end]+tabs+s[hdr_end:]
 foot=s.index('  <footer>')
 anim='''  </div>
-'''+rd('abas_extra.html')+rd('redacao.html')+rd('feed.html')+'''
+'''+rd('abas_extra.html')+rd('redacao.html')+rd('feed.html')+rd('questoes.html')+'''
   <div id="anim" role="tabpanel" aria-labelledby="tb-anim" hidden>
     <p class="hint">Escolha a disciplina. Cada uma tem cinco cenas curtas com palitinhos; a cena começa sozinha quando aparece na tela, e a regra fica logo abaixo.</p>
     <div class="dchips" id="anim-disc" aria-label="Disciplinas"></div>
@@ -175,7 +176,7 @@ s=s.replace('Seu progresso fica salvo nesta página.','Seu progresso fica salvo 
 tabjs='''
 <script>
 (function(){
-const T=['hoje','feed','crono','notas','taf','red','anim'],P={hoje:'hoje',feed:'feed',crono:'tab-crono',notas:'notas',taf:'taf',red:'redacao',anim:'anim'};
+const T=['hoje','feed','qst','crono','notas','taf','red','anim'],P={hoje:'hoje',feed:'feed',qst:'questoes',crono:'tab-crono',notas:'notas',taf:'taf',red:'redacao',anim:'anim'};
 function tab(w,disc){T.forEach(k=>{const on=k===w;document.getElementById('tb-'+k).setAttribute('aria-selected',on);document.getElementById(P[k]).hidden=!on;});
   try{localStorage.setItem('pcpe-aba',w)}catch(e){}
   if(w==='anim')requestAnimationFrame(()=>{window.__animShow&&window.__animShow(disc);});
@@ -198,6 +199,9 @@ window.__red='''+red_json()+''';
 <script>
 window.__feed='''+feed_json()+''';
 '''+rd('feed.js')+'''
+</script>
+<script>
+'''+rd('questoes.js')+'''
 </script>
 <script>
 '''+ajs+'''

@@ -9,7 +9,19 @@ import json as _j
 _g=_j.load(open('gran_map.json',encoding='utf-8'))
 a="const WEEKS="
 assert a in s
-s=s.replace(a,"const GRAN="+_j.dumps(_g,separators=(',',':'))+";window.__gran=GRAN;\nfunction glink(id){const u=GRAN[id];return u?`<a class=\"glink\" href=\"${u}\" target=\"_blank\" rel=\"noopener\">Questões no Gran ↗</a><span class=\"ghint\">filtre Banca: Cebraspe</span>`:'';}\nwindow.__glink=glink;\n"+a,1)
+_gq=_j.load(open('gran_filtro.json',encoding='utf-8'))
+s=s.replace(a,"const GRAN="+_j.dumps(_g,separators=(',',':'))+";window.__gran=GRAN;\nconst GQ="+_j.dumps(_gq,separators=(',',':'))+";window.__gq=GQ;\n"+r'''/* link do Gran já filtrado: Cebraspe, 2019+, nível superior, sem anuladas, desatualizadas e inéditas */
+function gqPref(){let p={};try{p=JSON.parse(localStorage.getItem('pcpe-gq-pref')||'{}')||{};}catch(e){}return{me:p.me!==false,pol:!!p.pol,nr:!!p.nr};}
+function gqUrl(id,pref){const g=GQ[id];if(!g)return GRAN[id]||'';const p=pref||gqPref(),leg=g[2]===1;
+  if(g[0][0]==='D')return GRAN[id]||'';
+  const q=['tiposProva=1'];if(!leg)q.push('banca=27');if(p.me)q.push('tipo=multipla+escolha');if(p.pol&&!leg)q.push('carreira=17%2C29%2C30%2C98%2C119%2C124');
+  q.push('nivel=1','anos=2026%2C2025%2C2024%2C2023%2C2022%2C2021%2C2020%2C2019');if(p.nr)q.push('resolucao=NAO_RESOLVI');
+  q.push('assunto='+g[0].replace(/,/g,'%2C'),'desatualizada=0','anulada=0');
+  return'https://questoes.grancursosonline.com.br/aluno/filtro/concursos?'+q.join('&');}
+window.__gqUrl=gqUrl;window.__gqPref=gqPref;
+function glink(id){const u=gqUrl(id);if(!u)return'';const f=GQ[id]&&GQ[id][0][0]!=='D';return `<a class="glink" href="${u}" target="_blank" rel="noopener">Questões no Gran ↗</a><span class="ghint">${f?'já filtrado: Cebraspe, 2019+':'filtre Banca: Cebraspe'}</span>`;}
+window.__glink=glink;
+'''+a,1)
 a="<span class=\"ttl\">${ttl}</span>${filt?`<div class=\"filt\">${filt}</div>`:''}</span></label>`;\n  });"
 assert a in s
 s=s.replace(a,"<span class=\"ttl\">${ttl}</span>${filt?`<div class=\"filt\">${filt}</div>`:''}${glink(it.id)}</span></label>`;\n  });",1)
