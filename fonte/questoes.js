@@ -25,7 +25,7 @@ function row(it,rank,max){
       <div class="gq-t">${esc(it.c.replace(/^\d+\.\s*/,''))}</div>
       ${it.a?`<div class="gq-a">${esc(it.a)}</div>`:''}
       <div class="gq-bar ${lvl}" role="img" aria-label="${esc(lab)}"><span style="width:${w}%"></span></div>
-      <div class="gq-c">${esc(lab)}</div>
+      <div class="gq-c">${esc(lab)}</div>${GQ[it.id]&&GQ[it.id][3]?`<div class="gq-c">${esc(GQ[it.id][3])}</div>`:''}
       <div class="gq-acts">${url?`<a class="gq-go" href="${esc(url)}" target="_blank" rel="noopener">Resolver no Gran ↗</a>`:''}<button type="button" class="gq-ok" data-ok="${it.id}" aria-pressed="${ok}">${ok?'✓ Fiz em '+esc(String(st.f[it.id]).slice(8,10)+'/'+String(st.f[it.id]).slice(5,7)):'Marcar que fiz'}</button></div>
     </div></article>`;
 }
