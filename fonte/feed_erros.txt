@@ -31,11 +31,13 @@ banca|q|se a vítima também teve culpa pelo dano causado pelo Estado: ;; o Esta
 #! w3-6
 banca|q|na investigação de organização criminosa, o delegado quer o endereço e a filiação do investigado no cadastro de uma operadora. ele: ;; precisa de ordem judicial ;; *pode requisitar diretamente, sem ordem judicial ;; só o juiz pode pedir ;; =Lei 12.850/2013, art. 15: delegado e MP acessam direto os dados cadastrais (qualificação, filiação e endereço). o conteúdo das comunicações continua precisando de juiz
 #! w5-1
+banca|q|governador de estado é cargo privativo de brasileiro nato? ;; sim, por ser chefe de Poder ;; *não: o rol do art. 12, § 3º é fechado e não inclui governador nem juiz de paz ;; sim, igual a presidente do Senado ;; =lei só distingue nato de naturalizado nas hipóteses que a própria CF prevê (art. 12, § 2º)
 banca|q|o brasileiro que faz pedido expresso de perda da nacionalidade perante a autoridade competente: ;; não perde, porque é direito fundamental ;; *perde, salvo se isso o deixar apátrida ;; perde e nunca pode recuperar ;; =EC 131/2023. e pode readquirir a nacionalidade originária depois, na forma da lei
 #! w10-3
 banca|q|pelo ECA, adolescente é quem tem: ;; de 14 a 18 anos ;; *entre 12 e 18 anos ;; de 12 a 21 anos ;; =criança: até 12 anos incompletos. adolescente: de 12 a 18
 banca|q|qual medida socioeducativa pode ser aplicada com prova da materialidade e só INDÍCIOS de autoria? ;; internação ;; semiliberdade ;; *advertência ;; =ECA, art. 114, parágrafo único. as outras exigem provas suficientes da autoria
 #! w1-2
+banca|q|quem tem soberania e quem apenas executa? ;; *o Estado é soberano, o governo dá a direção política e a administração executa ;; a administração é soberana por delegação ;; governo e administração são a mesma coisa ;; =estado = povo, território e governo soberano. administração = órgãos, agentes e atividades, na estrutura direta e indireta
 banca|q|fomento, poder de polícia, serviço público e intervenção são atividades da administração: ;; introversa ;; *extroversa ;; política ;; =extroversa é a que se relaciona com o cidadão. introversa é a de dentro (meios e organização interna)
 #! w8-0
 banca|q|o militar alistável é elegível? ;; não, militar nunca pode ser candidato ;; *sim, atendidas as condições do art. 14, § 8º ;; só se for oficial ;; =com menos de 10 anos de serviço, se afasta. com mais de 10, é agregado e, se eleito, passa para a inatividade
@@ -47,3 +49,11 @@ banca|q|"o barro é pisoteado e moldado" pode ser reescrito, mantendo o sentido,
 banca|q|em "a empresa ofereceu-LHES vagas", trocar "lhes" por "os": ;; mantém a correção ;; *erra, porque oferecer algo A alguém pede objeto indireto (lhes) ;; só muda o registro ;; =quem recebe a oferta é objeto indireto. "os" seria objeto direto
 #! w11-10
 banca|q|R$ 5.000 aplicados a juros simples de 2% ao mês por 6 meses. o montante é: ;; R$ 600 ;; *R$ 5.600 ;; R$ 6.000 ;; =J = C × i × t = 5.000 × 0,02 × 6 = 600. montante = capital + juros = 5.600. R$ 600 são só os juros
+#! w3-1
+banca|q|a lei admite liberdade provisória no caso. o preso pode seguir recolhido? ;; sim, se o delegado entender necessário ;; *não: ninguém é levado à prisão nem nela mantido quando a lei admite liberdade provisória ;; sim, por até 72 horas ;; =art. 5º, LXVI. e relaxar prisão ilegal é do juiz (LXV), nunca da autoridade policial
+#! w4-0
+banca|q|contribuinte quer os próprios dados de pagamento de tributos nos sistemas do fisco. o remédio é: ;; mandado de segurança ;; *habeas data ;; mandado de injunção ;; =o STF fixou essa tese. habeas data é informação a MEU respeito em banco de dados público
+#! w5-0
+banca|q|a licença-paternidade do art. 7º, XIX, depende de lei para ter duração? ;; sim, e por isso ainda não existe ;; *não: o art. 10, § 1º, do ADCT já garante 5 dias enquanto a lei não vier ;; sim, e só vale para a iniciativa privada ;; =na duração ela se aplica sozinha. e alcança o servidor público pelo art. 39, § 3º
+#! w4-5
+banca|q|em "fiz como mandaram", a palavra "como" é: ;; advérbio de modo ;; *conjunção, aqui conformativa ;; pronome relativo ;; ="como" costuma ser conjunção comparativa ou conformativa, ou preposição acidental no sentido de "na qualidade de". advérbio só quando pergunta o modo: "como você chegou?"

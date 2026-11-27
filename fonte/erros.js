@@ -63,6 +63,11 @@ const GRAN3=[['4380830',DC,'1.','Federação: união de Estados, Municípios e D
 ['538155',PT,'3.','Sentido de "benesses"']
 ].map(g=>({id:'g'+g[0],q:g[0],disc:g[1],ch:g[2],a:g[3],o:'Questões erradas no Gran (26/11, 2º lote)',url:''}));
 G.push(...GRAN3);
+const GRAN4=[['4869649',DC,'5.','Liberdade provisória e relaxamento da prisão ilegal'],['4316355',DC,'6.','Habeas data: dados de tributos do contribuinte'],
+['4316162',DC,'7.','Licença-paternidade: ADCT já garante 5 dias'],['4869646',DC,'8.','Natos x naturalizados: rol fechado do art. 12'],
+['3633205',DA,'1.','Estado, governo e administração'],['4253269',PT,'6.','"Como": conjunção, não advérbio']
+].map(g=>({id:'g'+g[0],q:g[0],disc:g[1],ch:g[2],a:g[3],o:'Questões erradas no Gran (26/11, 3º lote)',url:''}));
+G.push(...GRAN4);
 const DISCS=[DC,DA,DP,PP,LE,PT,IN,RL,CT,ES];
 const MOT=['','Não sabia o conteúdo','Confundi conceitos','Interpretei errado','Desatenção','Chutei'];
 let own={},stt={},filtro='prontas',fdisc='';
