@@ -57,3 +57,13 @@ banca|q|contribuinte quer os próprios dados de pagamento de tributos nos sistem
 banca|q|a licença-paternidade do art. 7º, XIX, depende de lei para ter duração? ;; sim, e por isso ainda não existe ;; *não: o art. 10, § 1º, do ADCT já garante 5 dias enquanto a lei não vier ;; sim, e só vale para a iniciativa privada ;; =na duração ela se aplica sozinha. e alcança o servidor público pelo art. 39, § 3º
 #! w4-5
 banca|q|em "fiz como mandaram", a palavra "como" é: ;; advérbio de modo ;; *conjunção, aqui conformativa ;; pronome relativo ;; ="como" costuma ser conjunção comparativa ou conformativa, ou preposição acidental no sentido de "na qualidade de". advérbio só quando pergunta o modo: "como você chegou?"
+#! w10-3
+banca|q|professor sabe que um aluno sofre maus-tratos e não comunica à autoridade. ele comete: ;; crime previsto no eca ;; *infração administrativa do art. 245, com pena de multa ;; nada, o dever é só do diretor ;; =o art. 245 está no capítulo das infrações administrativas, não no dos crimes. multa de 3 a 20 salários de referência, dobrada na reincidência
+#! w11-8
+banca|q|no padrão ofício, o cabeçalho aparece: ;; em todas as páginas do documento ;; *só na primeira página, centralizado ;; só quando o expediente tem anexo ;; =e os dados do órgão (endereço, telefone, e-mail e sítio oficial) podem ir no rodapé, também centralizados
+#! w4-5
+banca|q|em "quaisquer documentos" e "a própria lei", as palavras destacadas são: ;; pronome e adjetivo ;; *as duas pronomes ;; os dois adjetivos ;; ="quaisquer" é pronome indefinido e "própria" é pronome demonstrativo de reforço. "certas pessoas" também é pronome; "alegadas provas" é que traz adjetivo
+#! w4-6
+banca|q|em "o fenômeno é visto como cultura", o termo "como cultura" é: ;; objeto direto ;; *predicativo do sujeito ;; adjunto adverbial de modo ;; =com ver, considerar, nomear, designar e afins, o "como" introduz a qualidade ou classificação que se atribui ao sujeito
+#! w5-8
+banca|q|para o "que" ser pronome relativo, basta vir depois de um substantivo? ;; sim, sempre ;; *não: precisa retomar o antecedente e aceitar a troca por "o qual" ;; não, depois de substantivo ele nunca é relativo ;; =se a oração completa um verbo ou um nome e cabe trocar por "isso", o "que" é conjunção integrante

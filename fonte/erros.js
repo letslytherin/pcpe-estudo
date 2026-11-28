@@ -68,6 +68,11 @@ const GRAN4=[['4869649',DC,'5.','Liberdade provisória e relaxamento da prisão 
 ['3633205',DA,'1.','Estado, governo e administração'],['4253269',PT,'6.','"Como": conjunção, não advérbio']
 ].map(g=>({id:'g'+g[0],q:g[0],disc:g[1],ch:g[2],a:g[3],o:'Questões erradas no Gran (26/11, 3º lote)',url:''}));
 G.push(...GRAN4);
+const GRAN5=[['1954160',DP,'13.','ECA: não comunicar maus-tratos é infração administrativa'],['3175791',PT,'15.','Padrão ofício: cabeçalho e estrutura'],
+['4082472',PT,'6.','"Quaisquer" e "própria": pronomes'],['4037444',PT,'7.','"Como cultura": predicativo do sujeito'],
+['4712738',PT,'8.','"Que": relativo x conjunção integrante']
+].map(g=>({id:'g'+g[0],q:g[0],disc:g[1],ch:g[2],a:g[3],o:'Questões erradas no Gran (27/11)',url:''}));
+G.push(...GRAN5);
 const DISCS=[DC,DA,DP,PP,LE,PT,IN,RL,CT,ES];
 const MOT=['','Não sabia o conteúdo','Confundi conceitos','Interpretei errado','Desatenção','Chutei'];
 let own={},stt={},filtro='prontas',fdisc='';
