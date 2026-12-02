@@ -67,3 +67,11 @@ banca|q|em "quaisquer documentos" e "a própria lei", as palavras destacadas sã
 banca|q|em "o fenômeno é visto como cultura", o termo "como cultura" é: ;; objeto direto ;; *predicativo do sujeito ;; adjunto adverbial de modo ;; =com ver, considerar, nomear, designar e afins, o "como" introduz a qualidade ou classificação que se atribui ao sujeito
 #! w5-8
 banca|q|para o "que" ser pronome relativo, basta vir depois de um substantivo? ;; sim, sempre ;; *não: precisa retomar o antecedente e aceitar a troca por "o qual" ;; não, depois de substantivo ele nunca é relativo ;; =se a oração completa um verbo ou um nome e cabe trocar por "isso", o "que" é conjunção integrante
+#! w4-0
+banca|q|a falta de norma regulamentadora impede você de exercer um direito constitucional. o remédio é: ;; mandado de segurança individual ;; *mandado de injunção ;; habeas data ;; =injunção é contra a OMISSÃO do legislador. segurança é contra ato abusivo que fere direito líquido e certo; habeas data é para dados sobre mim em banco público
+#! w11-0
+banca|q|no estado de sítio, o parecer do conselho da república e do conselho de defesa nacional: ;; vincula o presidente ;; *é só consultivo ;; substitui a autorização do congresso ;; =os dois conselhos opinam, não decidem. o presidente ouve e, no estado de sítio, ainda precisa de autorização prévia do congresso. no estado de defesa o congresso aprova depois
+#! w8-0
+banca|q|militar alistável pode se candidatar? ;; não, militar nunca é elegível ;; *sim, atendidas as condições do art. 14, § 8º ;; só depois de pedir baixa ;; =com menos de 10 anos de serviço ele se afasta da atividade; com mais de 10 é agregado e, se eleito, vai para a inatividade na diplomação. conscrito é que não vota nem se candidata
+#! w10-3
+banca|q|pelo eca, o dever de conscientizar e prevenir o uso de drogas ilícitas é de: ;; só da instituição de ensino ;; *escola, clubes, agremiações recreativas e estabelecimentos congêneres ;; só dos pais ;; =art. 53-A: o dever alcança todo espaço que recebe criança e adolescente, não apenas a escola

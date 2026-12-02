@@ -73,6 +73,10 @@ const GRAN5=[['1954160',DP,'13.','ECA: não comunicar maus-tratos é infração 
 ['4712738',PT,'8.','"Que": relativo x conjunção integrante']
 ].map(g=>({id:'g'+g[0],q:g[0],disc:g[1],ch:g[2],a:g[3],o:'Questões erradas no Gran (27/11)',url:''}));
 G.push(...GRAN5);
+const GRAN6=[['4558956',DC,'6.','Mandado de injunção: falta de norma regulamentadora'],['1881931',DC,'14.','Estado de sítio: Conselhos só opinam'],
+['1881928',DC,'9.','Militar alistável é elegível'],['1954163',DP,'13.','ECA art. 53-A: prevenção de drogas não é só da escola']
+].map(g=>({id:'g'+g[0],q:g[0],disc:g[1],ch:g[2],a:g[3],o:'Questões erradas no Gran (01/12)',url:''}));
+G.push(...GRAN6);
 const DISCS=[DC,DA,DP,PP,LE,PT,IN,RL,CT,ES];
 const MOT=['','Não sabia o conteúdo','Confundi conceitos','Interpretei errado','Desatenção','Chutei'];
 let own={},stt={},filtro='prontas',fdisc='';
