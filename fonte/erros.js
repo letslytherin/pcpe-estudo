@@ -77,6 +77,10 @@ const GRAN6=[['4558956',DC,'6.','Mandado de injunção: falta de norma regulamen
 ['1881928',DC,'9.','Militar alistável é elegível'],['1954163',DP,'13.','ECA art. 53-A: prevenção de drogas não é só da escola']
 ].map(g=>({id:'g'+g[0],q:g[0],disc:g[1],ch:g[2],a:g[3],o:'Questões erradas no Gran (01/12)',url:''}));
 G.push(...GRAN6);
+const GRAN7=[['4910325',PT,'15.','Pronomes de tratamento: ministro de Estado'],['4910295',LE,'2.','Remoção: vedação, claro de lotação e disciplina'],
+['4558962',DA,'5.','Convalidação tem efeito retroativo']
+].map(g=>({id:'g'+g[0],q:g[0],disc:g[1],ch:g[2],a:g[3],o:'Questões erradas no Gran (04/12)',url:''}));
+G.push(...GRAN7);
 const DISCS=[DC,DA,DP,PP,LE,PT,IN,RL,CT,ES];
 const MOT=['','Não sabia o conteúdo','Confundi conceitos','Interpretei errado','Desatenção','Chutei'];
 let own={},stt={},filtro='prontas',fdisc='';
