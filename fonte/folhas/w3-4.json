@@ -1,0 +1,537 @@
+{
+ "id": "w3-4",
+ "area": "Direito Penal",
+ "conferido": "06/12/2026",
+ "titulo": "Crimes contra a vida: **homicídio, feminicídio e vicaricídio**",
+ "lead": "Arts. 121 a 128 do Código Penal, mais o art. 121-A (feminicídio) e o art. 121-B (vicaricídio), criado em abril de 2026. Capítulo que mudou cinco vezes entre 2024 e 2026: decore as penas atuais.",
+ "trilha": [
+  [
+   "Homicídio",
+   "art. 121"
+  ],
+  [
+   "Feminicídio e vicaricídio",
+   "arts. 121-A e 121-B"
+  ],
+  [
+   "Suicídio e automutilação",
+   "art. 122"
+  ],
+  [
+   "Infanticídio e aborto",
+   "arts. 123 a 128"
+  ]
+ ],
+ "nums": [
+  [
+   "6 a 20 anos",
+   "homicídio simples (art. 121, caput)"
+  ],
+  [
+   "12 a 30 anos",
+   "homicídio qualificado, hoje hediondo em todas as hipóteses do § 2º"
+  ],
+  [
+   "20 a 40 anos",
+   "feminicídio, vicaricídio e homicídio de facção (§ 2º-D)"
+  ],
+  [
+   "2 a 6 anos",
+   "infanticídio (art. 123), em detenção"
+  ]
+ ],
+ "mudou": [
+  {
+   "antes": "Era hediondo o homicídio qualificado apenas nas hipóteses listadas por inciso no art. 1º, I, da Lei 8.072/1990.",
+   "agora": "**Lei 15.159/2025** (03/07/2025): o dispositivo passou a dizer só “homicídio qualificado (art. 121, § 2º)”. **Todo** qualificado é hediondo.",
+   "cobra": "Listas de incisos como distrator: “apenas os incisos I a V tornam o crime hediondo”. Errado."
+  },
+  {
+   "antes": "O § 2º, VII, alcançava agentes dos arts. 142 e 144 da Constituição, integrantes do sistema prisional e da Força Nacional.",
+   "agora": "**Lei 15.134/2025** (06/05/2025) criou a alínea b: membro do Judiciário, do Ministério Público, da Defensoria Pública e da Advocacia Pública, e oficial de justiça, além de cônjuge, companheiro e parentes até o 3º grau.",
+   "cobra": "Se juiz, promotor e defensor entram na qualificadora. Entram, desde 2025."
+  },
+  {
+   "antes": "Não havia qualificadora para o crime cometido na escola.",
+   "agora": "**Lei 15.159/2025**: inciso X, homicídio nas dependências de instituição de ensino, com pena de 12 a 30 anos e os aumentos do § 2º-C (1/3 até a metade, ou 2/3).",
+   "cobra": "Confundir o aumento do § 2º-C com o do § 2º-B, que é do menor de 14 anos."
+  },
+  {
+   "antes": "Não havia tipo próprio para quem mata um filho ou dependente da mulher para fazê-la sofrer.",
+   "agora": "**Lei 15.384/2026** (09/04/2026): art. 121-B, **vicaricídio**, reclusão de 20 a 40 anos, hediondo (art. 1º, I-C, da Lei 8.072/1990).",
+   "cobra": "Caso concreto do enteado morto para atingir a mãe: é vicaricídio, não feminicídio."
+  },
+  {
+   "antes": "Não havia pena própria para o homicídio praticado por integrante de facção.",
+   "agora": "**Lei 15.358/2026** (24/03/2026), o marco legal do combate ao crime organizado: § 2º-D, homicídio doloso por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, reclusão de 20 a 40 anos.",
+   "cobra": "A pena de 20 a 40 anos, igual à do feminicídio e do vicaricídio."
+  }
+ ],
+ "mudou_nota": "O caput segue com 6 a 20 anos e o qualificado com 12 a 30 anos. As Leis 15.397/2026 e 15.517/2026, que elevaram penas de furto e roubo, não tocaram no art. 121.",
+ "cards": [
+  {
+   "t": "Homicídio simples",
+   "ctx": "Matar alguém, sem qualificadora.",
+   "key": "Reclusão de **6 a 20 anos**. Competência do tribunal do júri.",
+   "pts": [
+    "Só é hediondo quando praticado em atividade típica de grupo de extermínio, ainda que por um só agente.",
+    "Admite tentativa; o animus necandi é o que separa do crime de lesão.",
+    "O crime é material: consuma com a morte."
+   ],
+   "fonte": "CP, art. 121, caput; Lei 8.072/1990, art. 1º, I."
+  },
+  {
+   "t": "Homicídio privilegiado",
+   "ctx": "Motivo de relevante valor social ou moral, ou violenta emoção.",
+   "key": "O juiz **pode reduzir** a pena de **1/6 a 1/3**.",
+   "pts": [
+    "A violenta emoção precisa vir logo em seguida a injusta provocação da vítima.",
+    "É causa de diminuição, não qualificadora: pode conviver com qualificadora objetiva.",
+    "Para o STJ, o homicídio privilegiado-qualificado não é hediondo."
+   ],
+   "fonte": "CP, art. 121, § 1º."
+  },
+  {
+   "t": "Qualificadoras clássicas",
+   "ctx": "Incisos I a V do § 2º.",
+   "key": "Reclusão de **12 a 30 anos** e hediondo.",
+   "pts": [
+    "Paga ou promessa de recompensa, ou outro motivo torpe; motivo fútil.",
+    "Veneno, fogo, explosivo, asfixia, tortura, meio insidioso ou cruel, ou perigo comum.",
+    "Traição, emboscada, dissimulação ou recurso que dificulte a defesa.",
+    "Para assegurar execução, ocultação, impunidade ou vantagem de outro crime."
+   ],
+   "fonte": "CP, art. 121, § 2º, I a V."
+  },
+  {
+   "t": "Agentes públicos e arma de fogo",
+   "ctx": "Incisos VII e VIII do § 2º.",
+   "key": "Também **12 a 30 anos**: vítima do sistema de segurança ou de justiça, e arma de uso **restrito ou proibido**.",
+   "pts": [
+    "Alínea a: agentes dos arts. 142 e 144 da CF, sistema prisional e Força Nacional.",
+    "Alínea b, desde 2025: Judiciário, MP, Defensoria, Advocacia Pública e oficial de justiça.",
+    "Alcança cônjuge, companheiro e parentes até o terceiro grau, em razão da condição.",
+    "A vítima precisa estar no exercício da função ou o crime decorrer dela."
+   ],
+   "fonte": "CP, art. 121, § 2º, VII (Lei 15.134/2025) e VIII (Lei 13.964/2019).",
+   "novo": 1
+  },
+  {
+   "t": "Menor de 14 anos e escola",
+   "ctx": "Incisos IX e X, com aumentos próprios.",
+   "key": "Pena de **12 a 30 anos**, mais os aumentos dos §§ 2º-B e 2º-C.",
+   "pts": [
+    "§ 2º-B (menor de 14): 1/3 até a metade se a vítima tem deficiência ou doença que a torne mais vulnerável.",
+    "§ 2º-B: 2/3 se o autor é ascendente, padrasto, tio, irmão, tutor ou tem autoridade sobre ela.",
+    "§ 2º-B: 2/3 se o crime ocorre em instituição de educação básica.",
+    "§ 2º-C (escola): 1/3 até a metade, ou 2/3 se o autor é professor, funcionário ou tem autoridade sobre a vítima."
+   ],
+   "fonte": "CP, art. 121, § 2º, IX (Lei 14.344/2022) e X, e §§ 2º-B e 2º-C (Lei 15.159/2025).",
+   "novo": 1
+  },
+  {
+   "t": "Homicídio de facção",
+   "ctx": "Integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada.",
+   "key": "Reclusão de **20 a 40 anos**.",
+   "pts": [
+    "Exige que o crime esteja no contexto da atuação do grupo ou sirva às condutas do marco legal.",
+    "Pena igual à do feminicídio e à do vicaricídio.",
+    "Não confunda com o § 6º, que aumenta de 1/3 até a metade na milícia e no grupo de extermínio."
+   ],
+   "fonte": "CP, art. 121, § 2º-D (Lei 15.358/2026).",
+   "novo": 1
+  },
+  {
+   "t": "Homicídio culposo e perdão judicial",
+   "ctx": "Parágrafos 3º a 6º do art. 121.",
+   "key": "Detenção de **1 a 3 anos**. Aumento de **1/3** nas hipóteses do § 4º.",
+   "pts": [
+    "Aumenta 1/3: inobservância de regra técnica, omissão de socorro, não diminuir as consequências ou fugir do flagrante.",
+    "No homicídio doloso, aumenta 1/3 se a vítima é menor de 14 ou maior de 60 anos.",
+    "§ 5º: o juiz pode deixar de aplicar a pena se as consequências atingirem gravemente o próprio agente.",
+    "§ 6º: aumento de 1/3 até a metade na milícia privada e no grupo de extermínio."
+   ],
+   "fonte": "CP, art. 121, §§ 3º a 6º."
+  },
+  {
+   "t": "Feminicídio",
+   "ctx": "Tipo autônomo desde a Lei 14.994/2024.",
+   "key": "Matar mulher por razões da condição do sexo feminino: reclusão de **20 a 40 anos**. Hediondo.",
+   "pts": [
+    "Razões da condição do sexo feminino: violência doméstica e familiar, ou menosprezo e discriminação à condição de mulher.",
+    "Aumentos de 1/3 até a metade: gestação ou 3 meses após o parto, vítima menor de 14 ou maior de 60, presença de ascendente ou descendente, descumprimento de medida protetiva.",
+    "As circunstâncias pessoais elementares do § 1º comunicam-se ao coautor e ao partícipe.",
+    "Deixou de ser qualificadora do art. 121: hoje é o art. 121-A."
+   ],
+   "fonte": "CP, art. 121-A (Lei 14.994/2024); Lei 8.072/1990, art. 1º, I-B."
+  },
+  {
+   "t": "Vicaricídio",
+   "ctx": "Matar quem a mulher ama para atingi-la.",
+   "key": "Matar descendente, ascendente, dependente, enteado ou pessoa sob guarda da mulher, para causar-lhe **sofrimento, punição ou controle**: reclusão de **20 a 40 anos**.",
+   "pts": [
+    "Exige contexto de violência doméstica e familiar e esse fim específico.",
+    "Aumento de 1/3 até a metade: na presença da mulher, vítima criança, adolescente, idosa ou com deficiência, ou descumprimento de medida protetiva.",
+    "Hediondo (art. 1º, I-C, da Lei 8.072/1990).",
+    "A violência vicária também entrou no art. 7º da Lei Maria da Penha."
+   ],
+   "fonte": "CP, art. 121-B (Lei 15.384/2026).",
+   "novo": 1
+  },
+  {
+   "t": "Suicídio e automutilação",
+   "ctx": "Induzir, instigar ou auxiliar materialmente.",
+   "key": "Reclusão de **6 meses a 2 anos**. Com lesão grave ou gravíssima: **1 a 3**. Com morte ou automutilação com morte: **2 a 6**.",
+   "pts": [
+    "Pena em dobro: motivo egoístico, torpe ou fútil, ou vítima menor ou com capacidade de resistência diminuída.",
+    "Até o dobro se a conduta usa rede de computadores, rede social ou transmissão ao vivo.",
+    "Em dobro para líder ou administrador de grupo ou comunidade virtual.",
+    "Vítima menor de 14 ou sem discernimento: responde por lesão gravíssima ou por homicídio."
+   ],
+   "fonte": "CP, art. 122 (Lei 13.968/2019); Lei 8.072/1990, art. 1º, X."
+  },
+  {
+   "t": "Infanticídio",
+   "ctx": "A mãe mata o próprio filho sob estado puerperal.",
+   "key": "**Detenção** de **2 a 6 anos**. É crime próprio.",
+   "pts": [
+    "Só cabe durante o parto ou logo após.",
+    "Exige a influência do estado puerperal, que precisa ser demonstrada.",
+    "A pena é de detenção: é a exceção do capítulo.",
+    "Sem estado puerperal, a conduta é homicídio."
+   ],
+   "fonte": "CP, art. 123."
+  },
+  {
+   "t": "Aborto: as três figuras",
+   "ctx": "Arts. 124 a 126.",
+   "key": "Gestante: **detenção de 1 a 3**. Terceiro **sem** consentimento: **reclusão de 3 a 10**. Terceiro **com** consentimento: **reclusão de 1 a 4**.",
+   "pts": [
+    "O autoaborto e o consentimento da gestante estão no mesmo art. 124.",
+    "Aplica-se a pena de 3 a 10 anos se a gestante não é maior de 14 anos, é alienada ou débil mental, ou o consentimento foi obtido por fraude, grave ameaça ou violência.",
+    "Todos são crimes dolosos contra a vida: competência do júri."
+   ],
+   "fonte": "CP, arts. 124 a 126 e parágrafo único."
+  },
+  {
+   "t": "Aborto qualificado e aborto legal",
+   "ctx": "Arts. 127 e 128.",
+   "key": "Lesão grave na gestante: pena aumentada de **1/3**. Morte: pena **duplicada**.",
+   "pts": [
+    "O aumento do art. 127 vale para os arts. 125 e 126, não para o autoaborto.",
+    "Não se pune o aborto praticado por médico: para salvar a vida da gestante, ou em gravidez resultante de estupro, com consentimento.",
+    "No caso do estupro, não se exige autorização judicial nem boletim de ocorrência.",
+    "O STF, na ADPF 54, afastou a tipicidade da interrupção da gravidez de feto anencéfalo."
+   ],
+   "fonte": "CP, arts. 127 e 128; STF, ADPF 54."
+  },
+  {
+   "t": "Júri e hediondez",
+   "ctx": "Quem julga e o que agrava o cumprimento da pena.",
+   "key": "O júri julga os crimes **dolosos** contra a vida, tentados ou consumados.",
+   "pts": [
+    "Homicídio culposo não é do júri.",
+    "Hediondos: todo homicídio qualificado, o feminicídio, o vicaricídio e o homicídio de grupo de extermínio.",
+    "O art. 122 é hediondo quando praticado por rede de computadores, rede social ou transmissão ao vivo.",
+    "Latrocínio, apesar da morte, é julgado por juiz singular (Súmula 603 do STF)."
+   ],
+   "fonte": "CF, art. 5º, XXXVIII, d; Lei 8.072/1990, art. 1º; Súmula 603 do STF."
+  }
+ ],
+ "avancado": [
+  [
+   "Privilegiado-qualificado",
+   "A causa de diminuição do § 1º é subjetiva; as qualificadoras dos incisos III e IV são objetivas. Doutrina e jurisprudência admitem a convivência das duas, formando o homicídio privilegiado-qualificado. Para o STJ, essa figura não é hedionda, porque o privilégio afasta a maior reprovabilidade que justifica o rótulo."
+  ],
+  [
+   "Feminicídio x vicaricídio",
+   "No feminicídio a vítima é a mulher. No vicaricídio a vítima é outra pessoa, ligada a ela, e a mulher é o alvo do sofrimento. Se o agente mata o filho e também a mãe, há dois crimes, em concurso. Se mata o filho para atingi-la, é só vicaricídio, com 20 a 40 anos, e não homicídio qualificado por motivo torpe."
+  ],
+  [
+   "As penas de 20 a 40 anos",
+   "Desde 2026 há três portas para essa faixa: feminicídio (art. 121-A), vicaricídio (art. 121-B) e homicídio de facção (§ 2º-D). A banca gosta de trocar uma pela pena do qualificado, 12 a 30. Guarde a frase: qualificado é 12 a 30; os três tipos novos são 20 a 40."
+  ]
+ ],
+ "miolo": [
+  {
+   "tipo": "regua",
+   "t": "As penas em escada",
+   "lin": [
+    [
+     "1 a 3",
+     "homicídio culposo, em detenção"
+    ],
+    [
+     "2 a 6",
+     "infanticídio, em detenção"
+    ],
+    [
+     "6 a 20",
+     "homicídio simples"
+    ],
+    [
+     "12 a 30",
+     "homicídio qualificado"
+    ],
+    [
+     "20 a 40",
+     "feminicídio, vicaricídio e homicídio de facção"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabela",
+   "t": "Aborto: conduta e pena",
+   "cab": [
+    "Artigo",
+    "Conduta",
+    "Pena"
+   ],
+   "lin": [
+    [
+     "124",
+     "a própria gestante, ou consentir",
+     "detenção, 1 a 3"
+    ],
+    [
+     "125",
+     "terceiro, sem consentimento",
+     "reclusão, 3 a 10"
+    ],
+    [
+     "126",
+     "terceiro, com consentimento",
+     "reclusão, 1 a 4"
+    ],
+    [
+     "126, p. ú.",
+     "gestante não maior de 14, alienada ou consentimento viciado",
+     "pena do art. 125"
+    ],
+    [
+     "127",
+     "lesão grave na gestante / morte",
+     "aumento de 1/3 / em dobro"
+    ],
+    [
+     "128",
+     "por médico: risco de vida ou estupro",
+     "não se pune"
+    ]
+   ]
+  },
+  {
+   "tipo": "linha",
+   "t": "Como o capítulo chegou aqui",
+   "lin": [
+    [
+     "2015",
+     "Lei 13.104: feminicídio nasce como qualificadora do § 2º, VI"
+    ],
+    [
+     "2019",
+     "Pacote Anticrime: arma de uso restrito ou proibido (VIII)"
+    ],
+    [
+     "2022",
+     "Lei Henry Borel: vítima menor de 14 anos (IX) e § 2º-B"
+    ],
+    [
+     "2024",
+     "Lei 14.994: feminicídio vira tipo autônomo, art. 121-A, 20 a 40 anos"
+    ],
+    [
+     "2025",
+     "Leis 15.134 e 15.159: sistema de justiça, escola e todo qualificado hediondo"
+    ],
+    [
+     "2026",
+     "Leis 15.358 e 15.384: homicídio de facção (§ 2º-D) e vicaricídio (art. 121-B)"
+    ]
+   ]
+  },
+  {
+   "tipo": "macete",
+   "t": "Três perguntas que resolvem o caso",
+   "txt": "Quem é a vítima? Mulher por razão de gênero: art. 121-A. Pessoa ligada a ela, para fazê-la sofrer: art. 121-B. Qual o contexto? Facção, grupo paramilitar ou milícia: § 2º-D. Nada disso? Volte ao art. 121 e procure qualificadora no § 2º."
+  }
+ ],
+ "peg": [
+  [
+   "O homicídio simples é crime hediondo.",
+   "Só quando praticado em **atividade típica de grupo de extermínio** (Lei 8.072/1990, art. 1º, I)."
+  ],
+  [
+   "Apenas os incisos I a V do § 2º tornam o homicídio hediondo.",
+   "Desde a **Lei 15.159/2025**, todo homicídio qualificado do § 2º é hediondo."
+  ],
+  [
+   "O feminicídio é qualificadora do § 2º do art. 121.",
+   "Desde a **Lei 14.994/2024** é tipo autônomo: art. 121-A, com 20 a 40 anos."
+  ],
+  [
+   "A pena do feminicídio é de reclusão de 12 a 30 anos.",
+   "É de **20 a 40 anos**; 12 a 30 é a do homicídio qualificado."
+  ],
+  [
+   "O infanticídio é punido com reclusão de 2 a 6 anos.",
+   "A pena é de **detenção**, de 2 a 6 anos."
+  ],
+  [
+   "Provocar aborto sem o consentimento da gestante é punido com reclusão de 1 a 4 anos.",
+   "São **3 a 10 anos**; 1 a 4 é o aborto com consentimento (art. 126)."
+  ],
+  [
+   "No homicídio culposo não cabe perdão judicial.",
+   "Cabe: o § 5º permite ao juiz deixar de aplicar a pena."
+  ],
+  [
+   "Matar o enteado para fazer a mãe sofrer é feminicídio.",
+   "É **vicaricídio** (art. 121-B), com reclusão de 20 a 40 anos."
+  ]
+ ],
+ "fecho": [
+  "Simples **6 a 20**; qualificado **12 a 30**; feminicídio, vicaricídio e facção **20 a 40**.",
+  "Todo homicídio qualificado é hediondo desde julho de 2025.",
+  "Juiz, promotor, defensor e oficial de justiça entram na qualificadora do VII.",
+  "Infanticídio é **detenção** de 2 a 6 anos, e exige estado puerperal.",
+  "Aborto: gestante 1 a 3; sem consentimento 3 a 10; com consentimento 1 a 4.",
+  "Vítima mulher por gênero: 121-A. Alguém dela, para fazê-la sofrer: 121-B.",
+  "O júri julga o doloso contra a vida; o culposo não."
+ ],
+ "sim": [
+  {
+   "e": "De acordo com o Código Penal, a pena do crime de feminicídio (art. 121-A) é de reclusão de",
+   "alts": [
+    "6 a 20 anos.",
+    "12 a 30 anos.",
+    "16 a 30 anos.",
+    "20 a 40 anos.",
+    "24 a 30 anos."
+   ],
+   "g": 3,
+   "com": "A Lei 14.994/2024 transformou o feminicídio em tipo autônomo com pena de 20 a 40 anos. A opção B é a pena do homicídio qualificado, o distrator mais usado desde que o feminicídio deixou de ser qualificadora.",
+   "card": "08"
+  },
+  {
+   "e": "Quanto à classificação do homicídio como crime hediondo, após a alteração promovida pela Lei 15.159/2025 na Lei 8.072/1990, é correto afirmar que",
+   "alts": [
+    "apenas o homicídio qualificado pelos incisos I a V do § 2º do art. 121 é hediondo.",
+    "todo homicídio qualificado do § 2º do art. 121 é hediondo.",
+    "o homicídio simples nunca é considerado hediondo.",
+    "o feminicídio deixou de integrar o rol dos crimes hediondos.",
+    "somente o homicídio com resultado morte de agente público é hediondo."
+   ],
+   "g": 1,
+   "com": "A redação atual do art. 1º, I, da Lei 8.072/1990 abandonou a lista de incisos e passou a dizer apenas “homicídio qualificado (art. 121, § 2º)”. A opção C erra porque o homicídio simples é hediondo quando praticado em atividade típica de grupo de extermínio.",
+   "card": "14"
+  },
+  {
+   "e": "Em contexto de violência doméstica e familiar, Rafael mata o filho pequeno de sua companheira, com o propósito específico de fazê-la sofrer. A conduta de Rafael configura",
+   "alts": [
+    "homicídio qualificado por motivo torpe, com pena de 12 a 30 anos.",
+    "feminicídio, porque a finalidade era atingir a mulher.",
+    "homicídio simples, com pena de 6 a 20 anos.",
+    "infanticídio, por se tratar de criança no ambiente doméstico.",
+    "vicaricídio, com pena de reclusão de 20 a 40 anos."
+   ],
+   "g": 4,
+   "com": "O art. 121-B, incluído pela Lei 15.384/2026, pune com 20 a 40 anos quem mata descendente, enteado ou pessoa sob guarda da mulher para causar-lhe sofrimento, punição ou controle. Não é feminicídio, porque a vítima do homicídio não é a mulher.",
+   "card": "09"
+  },
+  {
+   "e": "A pena cominada ao crime de infanticídio é de",
+   "alts": [
+    "detenção, de 2 a 6 anos.",
+    "reclusão, de 2 a 6 anos.",
+    "detenção, de 1 a 3 anos.",
+    "reclusão, de 6 a 20 anos.",
+    "reclusão, de 12 a 30 anos."
+   ],
+   "g": 0,
+   "com": "O art. 123 prevê detenção de 2 a 6 anos. A opção B troca a espécie de pena, e é o erro mais comum: o infanticídio é o único crime doloso contra a vida do capítulo punido com detenção, ao lado do autoaborto.",
+   "card": "11"
+  },
+  {
+   "e": "Provocar aborto, sem o consentimento da gestante, é punido com",
+   "alts": [
+    "detenção, de 1 a 3 anos.",
+    "reclusão, de 1 a 4 anos.",
+    "reclusão, de 3 a 10 anos.",
+    "reclusão, de 2 a 8 anos.",
+    "detenção, de 6 meses a 2 anos."
+   ],
+   "g": 2,
+   "com": "É o art. 125. A opção B é o art. 126, aborto com o consentimento da gestante, e a A é o art. 124, praticado pela própria gestante. A mesma pena de 3 a 10 anos se aplica quando a gestante não é maior de 14 anos ou o consentimento foi viciado.",
+   "card": "12"
+  },
+  {
+   "e": "A respeito do homicídio culposo, assinale a opção correta.",
+   "alts": [
+    "A pena é de reclusão de 1 a 3 anos.",
+    "Não há causa de aumento de pena prevista em lei.",
+    "A pena é aumentada de metade se o agente deixa de prestar socorro à vítima.",
+    "A pena é aumentada de 1/3 se o agente foge para evitar prisão em flagrante, e o juiz pode deixar de aplicar a pena se as consequências atingirem gravemente o próprio agente.",
+    "O perdão judicial é expressamente vedado."
+   ],
+   "g": 3,
+   "com": "O § 4º traz o aumento de 1/3, que inclui a fuga para evitar o flagrante e a omissão de socorro, e o § 5º autoriza o perdão judicial. A opção C troca a fração: é 1/3, não metade. E a pena do § 3º é de detenção, não de reclusão.",
+   "card": "07"
+  },
+  {
+   "e": "Matar membro do Ministério Público no exercício da função configura",
+   "alts": [
+    "homicídio simples, com pena de 6 a 20 anos.",
+    "homicídio qualificado somente se comprovado motivo torpe.",
+    "homicídio qualificado pelo art. 121, § 2º, VII, b, com pena de 12 a 30 anos.",
+    "feminicídio, caso a vítima seja mulher.",
+    "homicídio qualificado, com pena de 20 a 40 anos."
+   ],
+   "g": 2,
+   "com": "A Lei 15.134/2025 incluiu a alínea b no inciso VII, alcançando membros do Judiciário, do Ministério Público, da Defensoria Pública e da Advocacia Pública, e oficiais de justiça. A pena segue a do § 2º: 12 a 30 anos. A faixa de 20 a 40 é dos arts. 121-A, 121-B e do § 2º-D.",
+   "card": "04"
+  }
+ ],
+ "conferir": [
+  "Confirme no edital a data de corte da legislação. Este capítulo mudou em 06/05/2025 (Lei 15.134), 03/07/2025 (Lei 15.159), 24/03/2026 (Lei 15.358) e 09/04/2026 (Lei 15.384).",
+  "Materiais mais antigos ainda tratam o feminicídio como qualificadora do § 2º, VI, revogada pela Lei 14.994/2024. Para a prova, vale o art. 121-A.",
+  "A ADPF 54 do STF trata da anencefalia. Guarde o conteúdo; o número costuma não ser exigido na objetiva."
+ ],
+ "fontes": [
+  [
+   "NORMA",
+   "Código Penal, arts. 121 a 128, 121-A e 121-B, texto compilado",
+   "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+  ],
+  [
+   "NORMA",
+   "Lei 15.134/2025 (qualificadora do sistema de justiça)",
+   "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15134.htm"
+  ],
+  [
+   "NORMA",
+   "Lei 15.159/2025 (instituição de ensino e hediondez do qualificado)",
+   "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15159.htm"
+  ],
+  [
+   "NORMA",
+   "Lei 15.358/2026 (marco legal do combate ao crime organizado)",
+   "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15358.htm"
+  ],
+  [
+   "NORMA",
+   "Lei 15.384/2026 (vicaricídio)",
+   "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15384.htm"
+  ],
+  [
+   "NORMA",
+   "Lei 8.072/1990 (crimes hediondos), art. 1º",
+   "https://www.planalto.gov.br/ccivil_03/leis/l8072.htm"
+  ],
+  [
+   "SÚMULA",
+   "STF 603 (latrocínio é julgado por juiz singular)",
+   ""
+  ]
+ ]
+}
