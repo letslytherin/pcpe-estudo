@@ -1,0 +1,513 @@
+{
+"id": "w10-11",
+"area": "Contabilidade Geral",
+"conferido": "06/12/2026",
+"titulo": "Critérios de avaliação: **ativo, passivo e estoques**",
+"lead": "Lei 6.404/1976, arts. 183, 184 e 184-A, com o CPC 16 (R1) para estoques e o CPC 46 para valor justo. É um item de conta na mão: quase toda questão pede um número.",
+"trilha": [
+[
+"Avaliação do ativo",
+"Lei 6.404, art. 183"
+],
+[
+"Avaliação do passivo",
+"Lei 6.404, arts. 184 e 184-A"
+],
+[
+"Estoques",
+"CPC 16 (R1), itens 9 a 39"
+],
+[
+"Valor justo",
+"CPC 46, itens 9 e 72 a 90"
+]
+],
+"nums": [
+[
+"Custo ou VRL",
+"o estoque vale o menor dos dois (CPC 16, item 9)"
+],
+[
+"2 critérios",
+"só PEPS e custo médio ponderado; UEPS não entra (CPC 16, item 25)"
+],
+[
+"3 níveis",
+"hierarquia do valor justo, do preço cotado ao dado não observável (CPC 46, item 72)"
+],
+[
+"CMV = EI + C − EF",
+"custo da mercadoria vendida no inventário periódico"
+]
+],
+"mudou": [],
+"mudou_nota": "Os arts. 183 e 184 da Lei 6.404/1976 estão com a redação dada pelas Leis 11.638/2007 e 11.941/2009, e nenhuma lei posterior os alterou. O CPC 16 (R1) está consolidado até a Revisão CPC 13, e corresponde à NBC TG 16 (R1). A Revisão NBC 33, publicada no DOU de 17/04/2026, alterou as NBC TG 03 (R3), 12 (R1), 25 (R2), 36 (R3), 37 (R5), 40 (R3) e 48 e o CTG 10, mas não alcançou a norma de estoques.",
+"cards": [
+{
+"t": "A regra de ouro do estoque",
+"ctx": "O item que resolve metade das questões.",
+"key": "O estoque é mensurado pelo **valor de custo** ou pelo **valor realizável líquido**, dos dois o **menor**.",
+"pts": [
+"CPC 16 (R1), item 9.",
+"O teste é feito a cada data de balanço.",
+"Nunca se mensura estoque acima do custo por causa de alta de preço."
+],
+"fonte": "CPC 16 (R1), item 9; NBC TG 16 (R1)."
+},
+{
+"t": "Custo de aquisição",
+"ctx": "O que soma e o que subtrai na entrada da mercadoria.",
+"key": "Preço de compra + impostos de importação e outros tributos (**exceto os recuperáveis**) + transporte, seguro e manuseio.",
+"pts": [
+"Descontos comerciais e abatimentos são deduzidos do custo.",
+"Tributo recuperável junto ao fisco, como o ICMS a recuperar, fica fora.",
+"Vale qualquer gasto diretamente atribuível à aquisição."
+],
+"mac": "Recuperável não é custo: vira crédito, não estoque.",
+"fonte": "CPC 16 (R1), item 11, alterado pela Revisão CPC 01."
+},
+{
+"t": "Custos de transformação",
+"ctx": "Quando a empresa industrializa.",
+"key": "Mão de obra direta + alocação sistemática dos **custos indiretos fixos e variáveis**.",
+"pts": [
+"Os fixos são alocados com base na capacidade normal de produção.",
+"O custo fixo unitário não pode subir por causa de baixa produção ou ociosidade.",
+"Os custos fixos não alocados viram despesa do período.",
+"Em volume anormalmente alto, o custo fixo unitário deve cair."
+],
+"fonte": "CPC 16 (R1), itens 12 e 13."
+},
+{
+"t": "O que não entra no custo",
+"ctx": "Lista fechada do item 16.",
+"key": "Desperdício **anormal**, armazenagem, despesas administrativas e de comercialização.",
+"pts": [
+"Armazenagem entra só quando é necessária ao processo produtivo entre fases.",
+"Despesa administrativa só fica fora quando não contribui para trazer o estoque ao local e à condição atuais.",
+"Juros embutidos na compra a prazo são despesa financeira do período (item 18)."
+],
+"fonte": "CPC 16 (R1), itens 16 a 18."
+},
+{
+"t": "Critérios de valoração",
+"ctx": "Como atribuir custo às saídas.",
+"key": "**PEPS** ou **custo médio ponderado**. Itens não intercambiáveis: identificação específica.",
+"pts": [
+"O mesmo critério vale para estoques de natureza e uso semelhantes.",
+"Diferença de localização geográfica ou de normas fiscais, por si só, não justifica critério diferente.",
+"A média pode ser periódica ou móvel, a cada lote recebido.",
+"O UEPS não está entre os critérios admitidos."
+],
+"fonte": "CPC 16 (R1), itens 23 a 27."
+},
+{
+"t": "Valor realizável líquido",
+"ctx": "O limite superior do estoque.",
+"key": "VRL = preço de venda estimado **menos** custos estimados de conclusão **menos** gastos estimados de venda.",
+"pts": [
+"É valor específico da entidade; o valor justo é valor de mercado (item 7).",
+"A estimativa usa as evidências mais confiáveis disponíveis.",
+"Estoque comprometido em contrato de venda usa o preço do contrato (item 31)."
+],
+"fonte": "CPC 16 (R1), itens 6, 7, 28, 30 e 31."
+},
+{
+"t": "Redução item a item",
+"ctx": "Em que nível se faz o ajuste.",
+"key": "A redução ao VRL é feita **item a item**.",
+"pts": [
+"Pode-se agrupar unidades semelhantes ou relacionadas da mesma linha de produtos.",
+"Não é apropriado reduzir por classificação, como “bens acabados”.",
+"Também não se reduz por setor ou segmento operacional inteiro."
+],
+"fonte": "CPC 16 (R1), item 29, alterado pela Revisão CPC 12."
+},
+{
+"t": "Matérias-primas e bens de consumo",
+"ctx": "Insumos que serão usados na produção.",
+"key": "**Não** se reduzem abaixo do custo se o produto acabado for vendido pelo custo ou acima.",
+"pts": [
+"Se o preço do produto acabado cair e o custo exceder o VRL, aí os insumos são reduzidos.",
+"Nesse caso, o custo de reposição pode ser a melhor medida do VRL."
+],
+"fonte": "CPC 16 (R1), item 32."
+},
+{
+"t": "Reversão da redução",
+"ctx": "O preço de venda volta a subir.",
+"key": "A redução **deve ser revertida**, limitada à quantia da redução original.",
+"pts": [
+"Nova avaliação do VRL em cada período subsequente.",
+"O novo valor registrado é o menor entre o custo e o VRL revisto.",
+"A reversão reduz a despesa do período em que ocorre (item 34)."
+],
+"fonte": "CPC 16 (R1), itens 33 e 34."
+},
+{
+"t": "Resultado e divulgação",
+"ctx": "Quando o custo vira despesa.",
+"key": "O custo do estoque vendido é despesa **no período em que a receita é reconhecida**.",
+"pts": [
+"Reduções ao VRL e perdas de estoque são despesa do período em que ocorrem.",
+"No inventário periódico, o custo da mercadoria vendida sai da equação CMV = estoque inicial + compras − estoque final.",
+"A divulgação inclui as políticas contábeis e os critérios de valoração usados.",
+"Divulga-se também o valor reconhecido como despesa, as reduções, as reversões e os motivos delas."
+],
+"fonte": "CPC 16 (R1), itens 34 a 36."
+},
+{
+"t": "Fora do alcance do CPC 16",
+"ctx": "Quem não segue a regra do menor valor.",
+"key": "Produtores agrícolas e de minerais mensurados pelo **VRL** e **broker-traders** de commodities pelo **valor justo menos custos de venda**.",
+"pts": [
+"Nos dois casos, a variação de valor vai direto ao resultado do período.",
+"Instrumentos financeiros e ativos biológicos até a colheita também estão fora.",
+"Produto agrícola colhido entra no estoque pelo valor justo menos gastos de venda na colheita (item 20)."
+],
+"fonte": "CPC 16 (R1), itens 2 a 5 e 20."
+},
+{
+"t": "Art. 183: avaliação do ativo",
+"ctx": "A Lei das S.A. em uma tela.",
+"key": "Estoques pelo **custo de aquisição ou produção**, deduzido de provisão para ajustar ao valor de mercado quando este for inferior.",
+"pts": [
+"Imobilizado: custo de aquisição menos depreciação, amortização ou exaustão.",
+"Intangível: custo incorrido na aquisição menos amortização.",
+"Operações de longo prazo: ajuste a valor presente; as demais, quando houver efeito relevante.",
+"Mercadorias fungíveis destinadas à venda podem ir a valor de mercado, se for costume mercantil aceito pela técnica contábil (§ 4º)."
+],
+"fonte": "Lei 6.404/1976, art. 183, II, V, VII, VIII e § 4º."
+},
+{
+"t": "Arts. 184 e 184-A: passivo",
+"ctx": "O outro lado do balanço.",
+"key": "Obrigações, encargos e riscos pelo **valor atualizado** até a data do balanço.",
+"pts": [
+"Obrigações em moeda estrangeira com cláusula de paridade cambial: taxa de câmbio da data do balanço.",
+"Passivo não circulante: ajuste a valor presente; os demais, se houver efeito relevante.",
+"A CVM fixa normas especiais de avaliação em aquisição de controle e participações (art. 184-A)."
+],
+"fonte": "Lei 6.404/1976, arts. 184 e 184-A."
+},
+{
+"t": "Valor justo e os três níveis",
+"ctx": "A hierarquia do CPC 46.",
+"key": "Valor justo é o **preço de saída** em transação não forçada entre participantes do mercado na data de mensuração.",
+"pts": [
+"Nível 1: preços cotados, não ajustados, em mercados ativos para ativos idênticos.",
+"Nível 2: dados observáveis, direta ou indiretamente, que não sejam os do Nível 1.",
+"Nível 3: dados não observáveis.",
+"A mensuração se classifica no nível **mais baixo** do dado significativo para o conjunto."
+],
+"fonte": "CPC 46, itens 9, 72, 73, 76, 81 e 86."
+}
+],
+"avancado": [
+[
+"VRL não é valor justo menos custos de venda",
+"O item 7 do CPC 16 separa os dois: o VRL é o que aquela entidade espera realizar; o valor justo é o preço que o mercado pagaria. Por isso o VRL pode não coincidir com o valor justo deduzido dos gastos de venda. A exceção dos broker-traders de commodities usa valor justo menos custos de venda, e justamente por isso sai do alcance de mensuração da norma."
+],
+[
+"Lei das S.A. e pronunciamento falam diferente",
+"O art. 183, II, da Lei 6.404 fala em provisão para ajustar o estoque ao valor de mercado; o CPC 16 fala em redução ao valor realizável líquido. Se o enunciado citar a Lei das S.A., responda pela lei. Se citar o CPC 16 ou a NBC TG 16, responda pelo pronunciamento."
+],
+[
+"Custo-padrão e método de varejo",
+"O item 21 admite o custo-padrão e o método de varejo por conveniência, se os resultados se aproximarem do custo. O custo-padrão tem de ser revisto à luz das condições correntes. No método de varejo, o custo sai do preço de venda reduzido pela percentagem apropriada da margem bruta."
+]
+],
+"miolo": [
+{
+"tipo": "tabela",
+"t": "Entra no custo do estoque?",
+"cab": [
+"Gasto",
+"Entra?",
+"Base"
+],
+"lin": [
+[
+"Frete e seguro na compra",
+"Sim",
+"item 11"
+],
+[
+"Imposto de importação",
+"Sim",
+"item 11"
+],
+[
+"Tributo recuperável junto ao fisco",
+"Não",
+"item 11"
+],
+[
+"Desconto comercial obtido",
+"Reduz o custo",
+"item 11"
+],
+[
+"Desperdício anormal de material",
+"Não",
+"item 16, a"
+],
+[
+"Armazenagem necessária entre fases da produção",
+"Sim",
+"item 16, b"
+],
+[
+"Armazenagem do produto acabado",
+"Não",
+"item 16, b"
+],
+[
+"Despesa de venda e entrega ao cliente",
+"Não",
+"item 16, d"
+],
+[
+"Juros da compra a prazo",
+"Não, é despesa financeira",
+"item 18"
+]
+]
+},
+{
+"tipo": "tabela",
+"t": "PEPS x custo médio ponderado, com números",
+"cab": [
+"Movimento",
+"Quantidade",
+"Valor"
+],
+"lin": [
+[
+"Estoque inicial a R$ 10,00",
+"100 un",
+"R$ 1.000,00"
+],
+[
+"Compra a R$ 12,00",
+"100 un",
+"R$ 1.200,00"
+],
+[
+"Compra a R$ 14,00",
+"100 un",
+"R$ 1.400,00"
+],
+[
+"Disponível",
+"300 un",
+"R$ 3.600,00"
+],
+[
+"Venda de 150 un, pelo PEPS",
+"CMV",
+"R$ 1.600,00 (100 × 10 + 50 × 12)"
+],
+[
+"Estoque final pelo PEPS",
+"150 un",
+"R$ 2.000,00 (50 × 12 + 100 × 14)"
+],
+[
+"Custo médio ponderado",
+"R$ 12,00/un",
+"3.600 ÷ 300"
+],
+[
+"Venda de 150 un, pela média",
+"CMV",
+"R$ 1.800,00"
+],
+[
+"Estoque final pela média",
+"150 un",
+"R$ 1.800,00"
+]
+]
+},
+{
+"tipo": "passos",
+"t": "Como aplicar o teste do menor valor",
+"lin": [
+"Apure o custo do item, com aquisição, transformação e outros gastos do item 10.",
+"Calcule o VRL: preço de venda estimado menos custos de conclusão menos gastos de venda.",
+"Compare os dois e registre o menor.",
+"Se o VRL for menor, reconheça a redução como despesa do período (item 34).",
+"Em cada período seguinte, reavalie: se o VRL subir, reverta até o limite da redução original.",
+"Para fechar o resultado no inventário periódico, apure o CMV: estoque inicial + compras − estoque final."
+]
+},
+{
+"tipo": "regua",
+"t": "Hierarquia do valor justo",
+"lin": [
+[
+"Nível 1",
+"preços cotados, não ajustados, em mercados ativos para ativos idênticos"
+],
+[
+"Nível 2",
+"outros dados observáveis, direta ou indiretamente"
+],
+[
+"Nível 3",
+"dados não observáveis"
+]
+]
+}
+],
+"peg": [
+[
+"O estoque deve ser sempre avaliado pelo custo de aquisição.",
+"É pelo custo **ou** pelo valor realizável líquido, dos dois o menor (item 9)."
+],
+[
+"O UEPS é admitido pelo CPC 16 quando os preços estão em alta.",
+"Só **PEPS** e **custo médio ponderado** (item 25)."
+],
+[
+"Os tributos recuperáveis junto ao fisco integram o custo de aquisição do estoque.",
+"Ficam **fora** do custo (item 11)."
+],
+[
+"Os gastos de armazenamento sempre integram o custo do estoque.",
+"Só quando **necessários ao processo produtivo** entre uma e outra fase (item 16, b)."
+],
+[
+"A redução do estoque ao valor realizável líquido é definitiva e não pode ser revertida.",
+"Deve ser revertida se as circunstâncias mudarem, até o limite da redução original (item 33)."
+],
+[
+"A redução ao VRL pode ser feita por classificação, como todo o estoque de produtos acabados.",
+"É feita **item a item** (item 29)."
+],
+[
+"Quando a produção cai, o custo fixo por unidade aumenta e eleva o valor do estoque.",
+"A alocação usa a **capacidade normal**; a ociosidade vira despesa do período (item 13)."
+],
+[
+"Pela Lei 6.404/1976, o imobilizado é avaliado pelo valor justo na data do balanço.",
+"É pelo **custo de aquisição deduzido da depreciação, amortização ou exaustão** (art. 183, V)."
+]
+],
+"fecho": [
+"Estoque: custo ou VRL, dos dois o menor.",
+"Custo = aquisição + transformação + o que traz ao local e à condição atuais.",
+"Tributo recuperável fica fora; desconto comercial reduz o custo.",
+"PEPS ou média ponderada. UEPS, nunca.",
+"Reduz item a item, e a reversão para no tamanho da redução original.",
+"Valor justo: três níveis, e vale o nível mais baixo do dado significativo.",
+"Na Lei das S.A., imobilizado é custo menos depreciação, e passivo é valor atualizado."
+],
+"sim": [
+{
+"e": "De acordo com o CPC 16 (R1), os estoques devem ser mensurados pelo",
+"alts": [
+"valor de custo, em qualquer hipótese.",
+"valor realizável líquido, em qualquer hipótese.",
+"valor de custo ou pelo valor realizável líquido, dos dois o menor.",
+"valor de custo ou pelo valor realizável líquido, dos dois o maior.",
+"valor justo deduzido dos custos de venda."
+],
+"g": 2,
+"com": "É o item 9 do pronunciamento. A opção E descreve a exceção dos operadores de commodities, que por isso mesmo ficam fora dos requisitos de mensuração da norma.",
+"card": "01"
+},
+{
+"e": "Uma empresa iniciou o mês com 200 unidades a R$ 15,00 cada, comprou 300 unidades a R$ 20,00 cada e vendeu 400 unidades. Utilizando o critério PEPS, o custo das mercadorias vendidas no mês foi de",
+"alts": [
+"R$ 7.000,00.",
+"R$ 7.200,00.",
+"R$ 6.000,00.",
+"R$ 8.000,00.",
+"R$ 9.000,00."
+],
+"g": 0,
+"com": "Pelo PEPS saem primeiro as 200 unidades a R$ 15,00 (R$ 3.000,00) e depois 200 das compradas a R$ 20,00 (R$ 4.000,00), somando R$ 7.000,00. A opção B é o resultado pelo custo médio ponderado: R$ 9.000,00 ÷ 500 = R$ 18,00, e 400 × R$ 18,00 = R$ 7.200,00.",
+"card": "05"
+},
+{
+"e": "Assinale a opção que apresenta gasto que, segundo o CPC 16 (R1), deve ser reconhecido como despesa do período, e não incluído no custo do estoque.",
+"alts": [
+"Frete pago na aquisição da mercadoria.",
+"Imposto de importação não recuperável.",
+"Seguro do transporte da mercadoria comprada.",
+"Armazenagem necessária ao processo produtivo entre duas fases de produção.",
+"Valor anormal de desperdício de materiais na produção."
+],
+"g": 4,
+"com": "O item 16, a, manda reconhecer como despesa o desperdício anormal. A opção D é a tentadora, porque a armazenagem em regra fica fora, mas o próprio item 16, b, excepciona a que é necessária entre fases da produção.",
+"card": "04"
+},
+{
+"e": "Um produto em elaboração tem custo acumulado de R$ 50,00 por unidade. A empresa estima preço de venda de R$ 58,00, custos de R$ 4,00 para concluí-lo e gastos de R$ 6,00 para vendê-lo. No balanço, cada unidade deve ser registrada por",
+"alts": [
+"R$ 50,00, pois o custo é inferior ao preço de venda estimado.",
+"R$ 48,00, com reconhecimento de redução de R$ 2,00 por unidade.",
+"R$ 54,00, correspondente ao preço de venda menos os gastos de venda.",
+"R$ 58,00, o preço de venda estimado.",
+"R$ 52,00, pois só os custos de conclusão são dedutíveis."
+],
+"g": 1,
+"com": "O VRL é R$ 58,00 − R$ 4,00 − R$ 6,00 = R$ 48,00. Como é menor que o custo de R$ 50,00, prevalece o VRL e há redução de R$ 2,00 por unidade. A opção C esquece os custos de conclusão.",
+"card": "06"
+},
+{
+"e": "Em 2025, uma entidade reduziu determinado item de estoque de R$ 100.000,00 para R$ 80.000,00, por queda do preço de venda. Em 2026, o preço de venda subiu e o novo valor realizável líquido do item passou a R$ 115.000,00. Conforme o CPC 16 (R1), a entidade deve",
+"alts": [
+"manter o estoque por R$ 80.000,00, pois a redução é irreversível.",
+"registrar o estoque por R$ 115.000,00, o novo valor realizável líquido.",
+"registrar o estoque por R$ 97.500,00, pela média dos dois valores.",
+"reverter a redução e registrar o estoque por R$ 100.000,00.",
+"reverter a redução e reconhecer receita de R$ 35.000,00."
+],
+"g": 3,
+"com": "A reversão é limitada à quantia da redução original e o novo valor é o menor entre o custo e o VRL revisto: volta-se a R$ 100.000,00. A opção B ignora que o estoque nunca supera o custo.",
+"card": "09"
+},
+{
+"e": "Segundo os critérios de avaliação do ativo previstos na Lei 6.404/1976,",
+"alts": [
+"os estoques são avaliados pelo valor justo na data do balanço.",
+"o imobilizado é avaliado pelo valor de reposição.",
+"os direitos classificados no imobilizado são avaliados pelo custo de aquisição, deduzido do saldo da respectiva conta de depreciação, amortização ou exaustão.",
+"o intangível é avaliado pelo custo de aquisição, sem qualquer dedução.",
+"os elementos do ativo decorrentes de operações de longo prazo não são ajustados a valor presente."
+],
+"g": 2,
+"com": "É a redação do art. 183, V. A opção E inverte o inciso VIII, que manda ajustar a valor presente justamente as operações de longo prazo, e as demais quando houver efeito relevante.",
+"card": "12"
+}
+],
+"conferir": [
+"Confirme no edital se o item de critérios de avaliação cobra também redução ao valor recuperável (CPC 01) e ativo imobilizado (CPC 27), que costumam vir junto.",
+"O CPC 16 (R1) traz itens com duas redações, a original e a alterada por Revisões CPC. Estude sempre a redação mais recente de cada item."
+],
+"fontes": [
+[
+"NORMA",
+"Lei 6.404/1976, arts. 183, 184 e 184-A, texto compilado",
+"https://www.planalto.gov.br/ccivil_03/leis/l6404compilada.htm"
+],
+[
+"NORMA",
+"CPC 16 (R1) – Estoques, consolidado até a Revisão CPC 13",
+"http://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=47"
+],
+[
+"NORMA",
+"CPC 46 – Mensuração do Valor Justo",
+"http://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=78"
+],
+[
+"NORMA",
+"NBC TG 16 (R1), aprovação do CPC 16 (R1) pelo CFC",
+"https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/"
+]
+]
+}

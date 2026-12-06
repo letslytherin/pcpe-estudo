@@ -1,0 +1,460 @@
+{
+"id": "w1-4",
+"area": "Direito Penal",
+"conferido": "06/12/2026",
+"titulo": "Penal I: **princípios, fontes e interpretação**",
+"lead": "Arts. 1º e 12 do Código Penal e arts. 5º, XXXIX, XL, XLV e XLVII, 22, I, e 62, § 1º, I, b, da Constituição. É a porta de entrada da matéria e cai em quase toda prova da Cebraspe.",
+"trilha": [
+[
+"Legalidade",
+"CP, art. 1º; CF, art. 5º, XXXIX"
+],
+[
+"Princípios limitadores",
+"insignificância, lesividade, intervenção mínima"
+],
+[
+"Fontes",
+"CF, art. 22, I; CP, art. 12"
+],
+[
+"Interpretação e analogia",
+"analogia só em favor do réu"
+]
+],
+"nums": [
+[
+"4 selos da legalidade",
+"a lei penal tem de ser anterior, escrita, estrita e certa"
+],
+[
+"4 vetores",
+"insignificância: mínima ofensividade, nenhuma periculosidade social, reduzidíssimo grau de reprovabilidade e inexpressividade da lesão"
+],
+[
+"Art. 22, I",
+"só a União legisla sobre direito penal; lei complementar pode autorizar os Estados em questões específicas"
+],
+[
+"Art. 12 do CP",
+"as regras gerais do Código valem para a lei especial que não dispuser de modo diverso"
+]
+],
+"mudou": [],
+"mudou_nota": "Os arts. 1º e 12 do Código Penal estão com a redação da Lei 7.209/1984 e nenhuma lei de 2026 os alterou. As Leis 15.358, 15.397 e 15.517, de 2026, mexeram em penas da Parte Especial, não nas regras deste item.",
+"cards": [
+{
+"t": "Legalidade",
+"ctx": "O princípio que abre o Código e repete a Constituição.",
+"key": "**Não há crime sem lei anterior que o defina. Não há pena sem prévia cominação legal.**",
+"pts": [
+"O texto do art. 1º do CP e o do art. 5º, XXXIX, da CF são praticamente iguais.",
+"Reserva legal: só lei em sentido formal cria crime e pena.",
+"Anterioridade: a lei tem de estar em vigor antes do fato."
+],
+"fonte": "CP, art. 1º (Lei 7.209/1984); CF, art. 5º, XXXIX."
+},
+{
+"t": "Os quatro selos da lei penal",
+"ctx": "Como a doutrina abre o princípio da legalidade.",
+"key": "Lei **anterior**, **escrita**, **estrita** e **certa**.",
+"pts": [
+"Anterior: nada de retroagir para prejudicar.",
+"Escrita: costume não cria crime.",
+"Estrita: não cabe analogia contra o réu.",
+"Certa: taxatividade, o tipo tem de ser claro."
+],
+"mac": "Guarde “A-E-E-C”: Anterior, Escrita, Estrita e Certa.",
+"fonte": "CP, art. 1º; CF, art. 5º, XXXIX e XL."
+},
+{
+"t": "Medida provisória não cria crime",
+"ctx": "Qual veículo normativo pode tratar de penal.",
+"key": "É **vedada** medida provisória sobre direito penal.",
+"pts": [
+"CF, art. 62, § 1º, I, b, incluído pela EC 32/2001.",
+"Vale também para processual penal e processual civil.",
+"Lei delegada sobre direitos individuais também não serve."
+],
+"fonte": "CF, art. 62, § 1º, I, b (EC 32/2001)."
+},
+{
+"t": "Quem legisla sobre penal",
+"ctx": "Competência legislativa.",
+"key": "Compete **privativamente à União** legislar sobre direito penal.",
+"pts": [
+"CF, art. 22, I.",
+"Lei complementar pode autorizar os Estados a legislar sobre questões específicas (art. 22, parágrafo único).",
+"Sem essa lei complementar, lei estadual que cria crime é inconstitucional."
+],
+"fonte": "CF, art. 22, I e parágrafo único."
+},
+{
+"t": "Intervenção mínima",
+"ctx": "O direito penal é a última trincheira.",
+"key": "Só entra quando os **outros ramos** não bastam.",
+"pts": [
+"Fragmentariedade: só os ataques mais graves aos bens mais importantes.",
+"Subsidiariedade: a pena é o último recurso.",
+"Dessa família sai a descriminalização de condutas de pouca monta."
+],
+"fonte": "Princípio construído a partir da CF, art. 5º, e da Parte Geral do CP."
+},
+{
+"t": "Lesividade",
+"ctx": "Precisa haver lesão ou perigo a bem jurídico de terceiro.",
+"key": "Não se pune **pensamento**, **autolesão** nem **estado existencial**.",
+"pts": [
+"Cogitação não é punível.",
+"Ser dependente ou viver de certo modo não é crime.",
+"Daí a crítica aos crimes de perigo abstrato."
+],
+"fonte": "Princípio extraído da CF, art. 5º, caput e XXXIX."
+},
+{
+"t": "Insignificância",
+"ctx": "A bagatela afasta a tipicidade material.",
+"key": "Exige os **quatro vetores** ao mesmo tempo.",
+"pts": [
+"Mínima ofensividade da conduta e nenhuma periculosidade social.",
+"Reduzidíssimo grau de reprovabilidade e inexpressividade da lesão.",
+"Reconhecida, a solução é absolvição por atipicidade, não falta de provas."
+],
+"fonte": "Critérios firmados pelo STF e aplicados pelo STJ; CP, art. 1º."
+},
+{
+"t": "Onde a bagatela não entra",
+"ctx": "Três súmulas do STJ fecham a porta.",
+"key": "Súmulas **589**, **599** e **606** do STJ.",
+"pts": [
+"589: crimes ou contravenções contra a mulher em relações domésticas.",
+"599: crimes contra a administração pública.",
+"606: transmissão clandestina de sinal de internet via radiofrequência (art. 183 da Lei 9.472/1997)."
+],
+"fonte": "Súmulas 589, 599 e 606 do STJ."
+},
+{
+"t": "Adequação social e costume",
+"ctx": "O que o costume pode e não pode fazer.",
+"key": "Costume **não revoga** lei penal.",
+"pts": [
+"A lei vige até que outra a modifique ou revogue (LINDB, art. 2º).",
+"Conduta tolerada socialmente continua típica até a lei mudar.",
+"O costume serve para interpretar expressões como “ato obsceno”."
+],
+"fonte": "Decreto-Lei 4.657/1942 (LINDB), art. 2º."
+},
+{
+"t": "Culpabilidade e pessoalidade",
+"ctx": "Não há pena sem culpa, e a pena não se herda.",
+"key": "**Nenhuma pena passará da pessoa do condenado.**",
+"pts": [
+"CF, art. 5º, XLV.",
+"Reparar o dano e o perdimento de bens podem alcançar os sucessores, até o limite do patrimônio transferido.",
+"Vedada a responsabilidade penal objetiva."
+],
+"fonte": "CF, art. 5º, XLV."
+},
+{
+"t": "Humanidade das penas",
+"ctx": "O que a Constituição proíbe de cara.",
+"key": "Sem pena de **morte** (salvo guerra declarada), **perpétua**, de **trabalhos forçados**, de **banimento** e **cruéis**.",
+"pts": [
+"CF, art. 5º, XLVII, alíneas a a e.",
+"A pena de morte em guerra declarada segue o art. 84, XIX.",
+"A pena é cumprida em estabelecimentos distintos (inciso XLVIII)."
+],
+"fonte": "CF, art. 5º, XLVII e XLVIII."
+},
+{
+"t": "Fontes do direito penal",
+"ctx": "De onde a norma vem e como se revela.",
+"key": "Fonte material: a **União**. Fonte formal imediata: a **lei**.",
+"pts": [
+"Fontes formais mediatas: costumes e princípios gerais do direito.",
+"Tratados e convenções entram pela via do art. 5º, §§ 2º e 3º, da CF.",
+"Jurisprudência e doutrina não criam crime.",
+"Art. 12 do CP: as regras gerais do Código valem para a lei especial que não dispuser de modo diverso."
+],
+"fonte": "CF, art. 22, I; CF, art. 5º, §§ 2º e 3º; CP, art. 12."
+},
+{
+"t": "Norma penal em branco",
+"ctx": "O tipo existe, mas o conteúdo vem de fora.",
+"key": "**Heterogênea**: o complemento vem de fonte diversa da lei penal.",
+"pts": [
+"Exemplo clássico: o que é droga depende de lista atualizada pelo Poder Executivo da União.",
+"Lei 11.343/2006, art. 1º, parágrafo único, e art. 66.",
+"Homogênea: o complemento vem de outra lei, da mesma fonte."
+],
+"fonte": "Lei 11.343/2006, art. 1º, parágrafo único, e art. 66."
+},
+{
+"t": "Interpretação e analogia",
+"ctx": "Três institutos que a banca mistura.",
+"key": "Analogia só **in bonam partem**; interpretação extensiva é **admitida**.",
+"pts": [
+"Interpretação extensiva: amplia o alcance da palavra que já está na lei.",
+"Interpretação analógica: a própria lei manda comparar, com fórmula aberta.",
+"Analogia: integra lacuna, cria regra nova, e por isso não cabe contra o réu."
+],
+"fonte": "CP, art. 1º; LINDB, art. 4º."
+}
+],
+"avancado": [
+[
+"Tipicidade formal e tipicidade material",
+"A insignificância não diz que o fato não se encaixa no tipo. Ele se encaixa na letra, mas falta lesão relevante ao bem jurídico. Por isso o resultado é absolvição por atipicidade material, e não por falta de provas ou por excludente de ilicitude. A banca gosta de trocar essas saídas."
+],
+[
+"Analogia x interpretação analógica",
+"Na interpretação analógica, a própria lei abre a porta com uma fórmula genérica depois de exemplos, e o juiz só completa o que a lei autorizou: é aplicação da lei, cabe contra o réu. Na analogia não há lei para o caso, e o juiz empresta a regra de outro caso parecido: é integração, e só vale em favor do réu."
+],
+[
+"Costume não faz abolitio criminis",
+"Conduta amplamente tolerada segue típica enquanto a lei estiver em vigor. A revogação depende de lei nova, na linha do art. 2º da LINDB. Enunciado que diga que o desuso revogou o tipo está errado."
+]
+],
+"miolo": [
+{
+"tipo": "tabela",
+"t": "Analogia, interpretação extensiva e interpretação analógica",
+"cab": [
+"Instituto",
+"O que faz",
+"Cabe contra o réu?"
+],
+"lin": [
+[
+"Analogia",
+"integra lacuna com regra de caso parecido",
+"Não"
+],
+[
+"Interpretação extensiva",
+"amplia o alcance da palavra que está na lei",
+"Sim"
+],
+[
+"Interpretação analógica",
+"completa a fórmula aberta que a lei criou",
+"Sim"
+],
+[
+"Costume",
+"ajuda a dar sentido a expressões da lei",
+"Não cria crime"
+]
+]
+},
+{
+"tipo": "fluxo",
+"t": "Cabe a insignificância?",
+"q": "Os quatro vetores estão presentes ao mesmo tempo?",
+"ramos": [
+{
+"r": "Não: o fato é típico",
+"txt": "Falta um vetor e a tipicidade material se mantém.",
+"pts": [
+"Basta faltar um para afastar a bagatela."
+]
+},
+{
+"r": "Sim: veja as súmulas",
+"ok": 1,
+"txt": "Antes de absolver, confira as três portas fechadas do STJ.",
+"pts": [
+"Mulher em relação doméstica: Súmula 589.",
+"Administração pública: Súmula 599.",
+"Sinal de internet por radiofrequência: Súmula 606."
+]
+}
+]
+},
+{
+"tipo": "tabela",
+"t": "Fontes do direito penal",
+"cab": [
+"Tipo",
+"Quem ou o que é"
+],
+"lin": [
+[
+"Material (de produção)",
+"a União, por força do art. 22, I, da CF"
+],
+[
+"Formal imediata",
+"a lei"
+],
+[
+"Formais mediatas",
+"costumes e princípios gerais do direito"
+],
+[
+"Não são fonte criadora",
+"doutrina, jurisprudência, medida provisória"
+]
+]
+},
+{
+"tipo": "macete",
+"t": "Os quatro selos da legalidade",
+"txt": "A lei penal precisa de quatro selos: **anterior** (não retroage para prejudicar), **escrita** (sem costume incriminador), **estrita** (sem analogia contra o réu) e **certa** (tipo claro, taxativo)."
+}
+],
+"peg": [
+[
+"Medida provisória pode criar crime em caso de relevância e urgência.",
+"A CF **veda** medida provisória sobre direito penal (art. 62, § 1º, I, b)."
+],
+[
+"O costume pode revogar a lei penal quando a conduta deixa de ser reprovada socialmente.",
+"Costume **não revoga** lei penal; só outra lei (LINDB, art. 2º)."
+],
+[
+"A analogia é admitida no direito penal inclusive em prejuízo do réu, quando houver lacuna.",
+"Só **in bonam partem**. Analogia contra o réu viola a legalidade estrita."
+],
+[
+"A interpretação extensiva é vedada em direito penal.",
+"É **admitida**. O que não se admite é a analogia contra o réu."
+],
+[
+"Reconhecida a insignificância, o juiz deve absolver por falta de provas.",
+"Absolve por **atipicidade material**; o fato é formalmente típico."
+],
+[
+"O princípio da insignificância é aplicável aos crimes contra a administração pública.",
+"Súmula **599** do STJ diz o contrário."
+],
+[
+"Os Estados podem legislar sobre direito penal por lei estadual, dentro da competência concorrente.",
+"É competência **privativa da União**; só lei complementar pode autorizar questões específicas."
+],
+[
+"As regras gerais do Código Penal não se aplicam às leis penais especiais.",
+"Aplicam-se, **se a lei especial não dispuser de modo diverso** (art. 12)."
+]
+],
+"fecho": [
+"Legalidade: lei anterior, escrita, estrita e certa.",
+"Medida provisória em penal: nunca.",
+"Penal é competência privativa da União; LC pode abrir questões específicas aos Estados.",
+"Insignificância: quatro vetores e atipicidade material.",
+"Portas fechadas: Súmulas 589, 599 e 606 do STJ.",
+"Analogia só em favor do réu; interpretação extensiva é livre.",
+"Art. 12: a Parte Geral socorre a lei especial silenciosa."
+],
+"sim": [
+{
+"e": "A respeito das fontes e da competência legislativa em direito penal, assinale a opção correta.",
+"alts": [
+"Medida provisória pode criar crime, desde que convertida em lei no prazo constitucional.",
+"Os Estados podem legislar sobre direito penal no exercício de competência concorrente.",
+"Compete privativamente à União legislar sobre direito penal, e lei complementar pode autorizar os Estados a legislar sobre questões específicas.",
+"O costume é fonte formal imediata e pode revogar a lei penal caída em desuso.",
+"A jurisprudência dos tribunais superiores é fonte formal imediata do direito penal."
+],
+"g": 2,
+"com": "O art. 22, I, da CF dá a competência privativa à União, e o parágrafo único admite autorização por lei complementar para questões específicas. A opção A erra porque o art. 62, § 1º, I, b, veda medida provisória em matéria penal.",
+"card": "04"
+},
+{
+"e": "Segundo súmulas do Superior Tribunal de Justiça, o princípio da insignificância é inaplicável",
+"alts": [
+"aos crimes contra a administração pública, aos praticados contra a mulher no âmbito das relações domésticas e à transmissão clandestina de sinal de internet via radiofrequência.",
+"a todos os crimes contra o patrimônio, público ou privado.",
+"somente aos crimes classificados como hediondos.",
+"a qualquer furto, ainda que de coisa de valor ínfimo.",
+"aos crimes praticados por funcionário público, mesmo fora do exercício da função."
+],
+"g": 0,
+"com": "São as Súmulas 599, 589 e 606 do STJ, nessa ordem. A opção B amplia indevidamente: no furto comum a bagatela é discutida caso a caso.",
+"card": "08"
+},
+{
+"e": "No direito penal brasileiro,",
+"alts": [
+"a analogia pode ser utilizada em prejuízo do réu, desde que exista lacuna na lei.",
+"a interpretação extensiva é vedada, por violar a taxatividade.",
+"a interpretação analógica é espécie de analogia e, por isso, é proibida.",
+"a analogia é forma de integração da lei e só se admite em benefício do réu.",
+"o costume incriminador supre a ausência de lei nos casos de maior gravidade."
+],
+"g": 3,
+"com": "A analogia cria regra para caso não previsto, e a legalidade estrita só a tolera em favor do réu. A opção C confunde institutos: na interpretação analógica é a própria lei que abre a fórmula genérica, e ela pode ser aplicada contra o réu.",
+"card": "14"
+},
+{
+"e": "Reconhecido o princípio da insignificância em favor do acusado, a consequência processual correta é",
+"alts": [
+"a redução da pena de um terço a dois terços.",
+"a absolvição por insuficiência de provas.",
+"a concessão de perdão judicial.",
+"a substituição da pena privativa de liberdade por multa.",
+"a absolvição, por atipicidade material da conduta."
+],
+"g": 4,
+"com": "A bagatela retira a tipicidade material: o fato se encaixa na letra do tipo, mas não há lesão relevante ao bem jurídico. A opção B é a mais tentadora e está errada, porque o problema não é prova, e sim ausência de crime.",
+"card": "07"
+},
+{
+"e": "Considera-se norma penal em branco heterogênea aquela cujo complemento",
+"alts": [
+"está na própria lei penal que define o crime.",
+"provém de fonte normativa diversa da que editou a norma incriminadora, como as listas de substâncias atualizadas pelo Poder Executivo da União.",
+"é dado pelo costume do lugar em que o fato ocorreu.",
+"é fixado livremente pelo juiz no caso concreto.",
+"depende de analogia com outro tipo penal semelhante."
+],
+"g": 1,
+"com": "Heterogênea é a norma cujo complemento vem de fonte diversa, como ato do Executivo. É o caso da Lei 11.343/2006, art. 1º, parágrafo único. Se o complemento vem de outra lei, a norma é homogênea.",
+"card": "13"
+},
+{
+"e": "Conforme o Código Penal, as regras gerais da sua Parte Geral",
+"alts": [
+"aplicam-se aos fatos incriminados por lei especial, se esta não dispuser de modo diverso.",
+"não se aplicam à lei penal especial em nenhuma hipótese.",
+"aplicam-se à lei especial somente quando houver remissão expressa nela.",
+"aplicam-se apenas às contravenções penais.",
+"deixaram de valer para as leis especiais editadas depois de 1984."
+],
+"g": 0,
+"com": "É o texto do art. 12 do Código Penal. A opção C inverte a regra: a aplicação é automática, e a remissão expressa é desnecessária.",
+"card": "12"
+}
+],
+"conferir": [
+"Confirme no edital a redação exata do item de princípios cobrada para Agente da PC-PE.",
+"Os quatro vetores da insignificância vêm da jurisprudência, não de texto de lei. Guarde-os pela ordem, porque a banca troca um por outro."
+],
+"fontes": [
+[
+"NORMA",
+"Código Penal, arts. 1º e 12, texto compilado",
+"https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+],
+[
+"NORMA",
+"Constituição Federal, arts. 5º, 22 e 62",
+"https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+],
+[
+"NORMA",
+"Decreto-Lei 4.657/1942 (LINDB), arts. 2º e 4º",
+"https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+],
+[
+"NORMA",
+"Lei 11.343/2006, arts. 1º e 66",
+"https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm"
+],
+[
+"SÚMULA",
+"STJ 589, 599 e 606, texto oficial dos enunciados",
+"https://scon.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf"
+]
+]
+}
