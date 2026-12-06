@@ -26,6 +26,18 @@ def feed_json():
         else:raise ValueError(l)
         out.append(o)
     return json.dumps(out,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
+def folhas_json():
+    import json,glob
+    out={}
+    for f in sorted(glob.glob('folhas/*.json')):
+        d=json.load(open(f,encoding='utf-8'))
+        for k in ('id','area','titulo','lead','conferido','trilha','nums','mudou','cards','avancado','miolo','peg','fecho','sim','fontes'):
+            assert k in d,(f,k)
+        assert len(d['nums'])==4 and len(d['trilha'])==4,f
+        for q in d['sim']:
+            assert len(q['alts'])==5 and 0<=q['g']<5,(f,q['e'][:40])
+        out[d['id']]=d
+    return json.dumps(out,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
 def cards_json():
     import json
     o={}
@@ -93,7 +105,7 @@ acss+='''
 .tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .links button{font:600 13px var(--f-body);color:var(--accent);background:var(--accent-soft);border:0;border-radius:999px;padding:6px 11px;cursor:pointer}
 [hidden]{display:none!important}
-'''+rd('abas_extra.css')+rd('redacao.css')+rd('erros.css')+rd('feed.css')+rd('questoes.css')+rd('revisao.css')
+'''+rd('abas_extra.css')+rd('redacao.css')+rd('erros.css')+rd('feed.css')+rd('questoes.css')+rd('revisao.css')+rd('folha.css')
 
 # ---------- JS: motor + cenas de cada disciplina ----------
 js=re.search(r'<script>(.*?)</script>',base,re.S).group(1)
@@ -210,6 +222,9 @@ window.__cards='''+cards_json()+''';
 '''+rd('revisao.js')+'''
 </script>
 <script>
+'''+rd('folha.js')+'''
+</script>
+<script>
 window.__feed='''+feed_json()+''';
 '''+rd('feed.js')+'''
 </script>
@@ -221,6 +236,9 @@ window.__feed='''+feed_json()+''';
 </script>
 '''
 s=s.rstrip()+'\n'+tabjs
+_fi=s.index('<script>')
+s=s[:_fi]+'<script>window.__folhas='+folhas_json()+';</script>\n'+s[_fi:]
+s=s.replace('</head>','<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">\n</head>',1)
 open('estudo-pcpe.html','w',encoding='utf-8').write(s)
 for k,m in enumerate(re.findall(r'<script>(.*?)</script>',s,re.S)):
     open(f'chk{k}.js','w',encoding='utf-8').write(m)
