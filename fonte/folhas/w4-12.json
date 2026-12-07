@@ -1,0 +1,50 @@
+{
+"id":"w4-12","area":"Estatística","conferido":"07/12/2026",
+"titulo":"Cortar os dados: **separatrizes e box plot**",
+"lead":"Quartis, decis, percentis, amplitude interquartil, valores atípicos e leitura do diagrama de caixa.",
+"trilha":[["Separatrizes","quartis, decis, percentis"],["Em classes","fórmula de interpolação"],["Box plot","caixa, mediana, hastes"],["Atípicos","cercas de 1,5 × AIQ"]],
+"nums":[["50%","dos dados centrais ficam dentro da caixa"],["Q2 = D5 = P50","todos são a mediana"],["Q3 − Q1","amplitude interquartil (AIQ)"],["1,5 × AIQ","distância das cercas que separam os valores atípicos"]],
+"mudou":[],
+"mudou_nota":"Sem norma nova. São definições da estatística descritiva; os métodos de cálculo de quartil variam entre autores.",
+"cards":[
+ {"t":"Quartis","ctx":"Três cortes que dividem o rol em 4 partes.","key":"**Q1** deixa 25% abaixo; **Q2**, 50%; **Q3**, 75%.","pts":["Q2 é a mediana.","Entre Q1 e Q3 estão 50% dos dados."],"fonte":"Definição."},
+ {"t":"Decis e percentis","ctx":"Cortes mais finos.","key":"**Decis**: 10 partes (9 cortes). **Percentis**: 100 partes (99 cortes).","pts":["P25 = Q1 e P75 = Q3.","D5 = P50 = mediana.","P90 deixa 90% abaixo e 10% acima."],"fonte":"Definição."},
+ {"t":"Quartis em dados soltos","ctx":"Método das metades, fácil para n par.","key":"**Q1** é a mediana da metade de baixo; **Q3**, da de cima.","pts":["Rol: 2, 4, 6, 8, 10, 12, 14, 40.","Mediana 9; Q1 = 5; Q3 = 13."],"fonte":"Método das metades."},
+ {"t":"Separatriz em classes","ctx":"Mesma ideia da mediana, mudando a posição.","key":"**li + h · (posição − Fant) ÷ f**.","pts":["Posição de Qk: k · n ÷ 4.","Dk: k · n ÷ 10. Pk: k · n ÷ 100.","Ache a classe pela frequência acumulada."],"fonte":"Fórmula de interpolação linear."},
+ {"t":"Amplitude interquartil","ctx":"Dispersão da parte central.","key":"**AIQ = Q3 − Q1**.","pts":["Não é afetada pelos extremos.","Desvio quartílico: AIQ ÷ 2.","É a largura da caixa."],"fonte":"Definição."},
+ {"t":"Box plot","ctx":"Resumo em cinco números.","key":"**Mínimo, Q1, mediana, Q3, máximo**.","pts":["A caixa vai de Q1 a Q3.","O traço interno é a mediana, não a média.","As hastes vão até os extremos não atípicos."],"fonte":"Análise exploratória de dados.","mac":"Caixa = miolo de 50%."},
+ {"t":"Valores atípicos","ctx":"Pontos muito afastados da caixa.","key":"Fora de **Q1 − 1,5·AIQ** ou **Q3 + 1,5·AIQ**.","pts":["Além de 3 · AIQ: atípico extremo.","São marcados como pontos isolados.","A cerca não é a ponta da haste."],"fonte":"Critério usual de Tukey."},
+ {"t":"Assimetria na caixa","ctx":"Posição da mediana e tamanho das hastes.","key":"Mediana perto de **Q1** e cauda longa para cima: **assimetria positiva**.","pts":["Mediana perto de Q3 e cauda para baixo: negativa.","Caixa e hastes equilibradas: indício de simetria."],"fonte":"Análise exploratória de dados."},
+ {"t":"Comparar caixas","ctx":"Dois grupos no mesmo eixo.","key":"Caixa **mais larga** indica maior dispersão central.","pts":["Linha central mais alta: mediana maior.","O box plot não informa quantos dados há.","Também não mostra a média nem a moda."],"fonte":"Análise exploratória de dados."}
+],
+"avancado":[
+ ["A haste para no dado, não na cerca","Com Q3 = 13 e AIQ = 8, a cerca superior é 25. Se o maior dado até 25 é 14, a haste termina em 14. O 40 vira um ponto isolado."],
+ ["Tamanho do pedaço não é quantidade","Cada um dos quatro trechos tem cerca de 25% dos dados. Trecho mais comprido significa dados mais espalhados, não mais numerosos."],
+ ["Métodos diferentes de quartil","Com n ímpar, incluir ou excluir a mediana nas metades muda Q1 e Q3. Planilhas ainda usam interpolação. Siga o método do enunciado."]
+],
+"miolo":[
+ {"tipo":"regua","t":"Box plot do rol 2, 4, 6, 8, 10, 12, 14, 40","lin":[["2","mínimo e ponta de baixo"],["5","Q1"],["9","mediana"],["13","Q3"],["14","ponta de cima"],["40","atípico extremo"]]},
+ {"tipo":"passos","t":"Achar os atípicos","lin":["AIQ = 13 − 5 = **8**.","Cerca inferior: 5 − 12 = **−7**.","Cerca superior: 13 + 12 = **25**.","O 40 está acima de 25: **atípico**.","13 + 3 × 8 = 37; como 40 passa disso, é extremo."]},
+ {"tipo":"tabela","t":"Separatrizes na tabela de 40 idades","cab":["Medida","Posição","Conta","Valor"],"lin":[["Q1","10","30 + 10 × 4 ÷ 14","32,86"],["Mediana","20","30 + 10 × 14 ÷ 14","40"],["Q3","30","40 + 10 × 10 ÷ 12","48,33"],["D9","36","50 + 10 × 4 ÷ 8","55"]]},
+ {"tipo":"tabela","t":"As classes usadas","cab":["Classe","fi","Fac"],"lin":[["20 ├── 30","6","6"],["30 ├── 40","14","20"],["40 ├── 50","12","32"],["50 ├── 60","8","40"]]}
+],
+"peg":[
+ ["O traço no interior da caixa do box plot representa a média.","Representa a **mediana**."],
+ ["A caixa do box plot contém 75% dos dados.","Contém os **50%** centrais, de Q1 a Q3."],
+ ["As hastes sempre vão até o mínimo e o máximo do conjunto.","Com atípicos, param no último dado **dentro das cercas**."],
+ ["Um trecho mais comprido do box plot tem mais observações.","Tem dados mais **dispersos**, não em maior número."],
+ ["O 3º quartil corresponde ao percentil 30.","Corresponde ao **P75**."],
+ ["A amplitude interquartil é muito sensível a valores extremos.","Ela usa só Q1 e Q3: é **resistente**."]
+],
+"fecho":["Q1 = P25, mediana = **P50**, Q3 = P75.","Caixa: de Q1 a Q3, com **50%**.","AIQ = Q3 − Q1.","Cercas: **1,5 × AIQ** além da caixa.","Traço interno é **mediana**.","Mediana perto de Q1 e cauda para cima: assimetria positiva."],
+"sim":[
+ {"e":"Para um conjunto de dados, Q1 = 20 e Q3 = 36. Pelo critério de 1,5 vez a amplitude interquartil, é atípico o valor","alts":["0.","58.","61.","−2.","50."],"g":2,"com":"AIQ = 16; 1,5 × 16 = 24. Cercas: −4 e 60. Só o 61 fica fora.","card":"07"},
+ {"e":"Em um box plot, a caixa vai de 12 a 30 e o traço interno está em 15. Com base nesses elementos, é correto afirmar que","alts":["a média é 15.","a amplitude total é 18.","75% dos dados estão entre 12 e 30.","a mediana é 15, e a parte central sugere assimetria positiva.","há mais dados entre 15 e 30 do que entre 12 e 15."],"g":3,"com":"O traço é a mediana, perto de Q1: sugere assimetria positiva no miolo. Cada metade da caixa tem cerca de 25% dos dados, o que derruba a opção E.","card":"08"},
+ {"e":"Considere o rol 2, 4, 6, 8, 10, 12, 14, 40, com quartis obtidos pelas medianas das metades. A amplitude interquartil é","alts":["8.","38.","9.","4.","13."],"g":0,"com":"Q1 = (4 + 6) ÷ 2 = 5 e Q3 = (12 + 14) ÷ 2 = 13. AIQ = 8. A opção B é a amplitude total.","card":"03"},
+ {"e":"Em uma distribuição com as classes 20 ├── 30 (6), 30 ├── 40 (14), 40 ├── 50 (12) e 50 ├── 60 (8), o nono decil é igual a","alts":["36.","50.","52,5.","54.","55."],"g":4,"com":"Posição 9 × 40 ÷ 10 = 36. A acumulada antes da última classe é 32. D9 = 50 + 10 × (36 − 32) ÷ 8 = 55. A opção A é a posição, não o valor.","card":"04"},
+ {"e":"Se o percentil 90 das notas de um concurso é 78, então","alts":["90% dos candidatos acertaram 78% da prova.","cerca de 90% das notas são iguais ou inferiores a 78.","78% dos candidatos tiraram até 90.","a mediana das notas é 78.","cerca de 90% das notas são superiores a 78."],"g":1,"com":"P90 deixa cerca de 90% dos dados até aquele valor e 10% acima. A opção E inverte.","card":"02"},
+ {"e":"Acerca do diagrama de caixa (box plot), assinale a opção correta.","alts":["Mostra a frequência de cada valor.","Informa o tamanho da amostra.","Permite visualizar mediana, quartis e valores atípicos.","Mostra a média e a moda.","Aplica-se a variáveis qualitativas nominais."],"g":2,"com":"A caixa resume posição, dispersão e atípicos. Não mostra frequências nem o número de observações.","card":"06"}
+],
+"conferir":["O edital pode não dizer qual método de quartil adotar. Se o enunciado não indicar, use a mediana das metades e confira nas alternativas."],
+"fontes":[["BASE","Definições de estatística descritiva e critério de Tukey, com cálculos refeitos",""]]
+}

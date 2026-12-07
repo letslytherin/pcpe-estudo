@@ -1,0 +1,50 @@
+{
+"id":"w3-12","area":"Estatística","conferido":"07/12/2026",
+"titulo":"O centro dos dados: **média, mediana e moda**",
+"lead":"Médias aritmética, ponderada, geométrica e harmônica; mediana e moda em dados soltos e em classes; assimetria.",
+"trilha":[["Médias","aritmética e outras"],["Mediana","o valor do meio"],["Moda","o mais frequente"],["Forma","assimetria"]],
+"nums":[["zero","soma dos desvios em relação à média"],["(n + 1) ÷ 2","posição da mediana no rol, com n ímpar"],["H ≤ G ≤ A","harmônica, geométrica e aritmética, para dados positivos"],["3Md − 2x̄","moda de Pearson, aproximação a partir da mediana e da média"]],
+"mudou":[],
+"mudou_nota":"Sem norma nova. São definições e fórmulas da estatística descritiva.",
+"cards":[
+ {"t":"Média aritmética","ctx":"Soma de tudo dividida pela quantidade.","key":"**x̄ = Σx ÷ n**.","pts":["Usa todos os valores.","É puxada por valores extremos.","A soma total é n × média."],"fonte":"Definição.","mac":"Pediu a soma? Multiplique a média por n."},
+ {"t":"Propriedades da média","ctx":"O que acontece quando todos os dados mudam.","key":"Somou **k** a todos: média soma k. Multiplicou por **k**: média multiplica.","pts":["A soma dos desvios em relação à média é zero.","A média minimiza a soma dos quadrados dos desvios."],"fonte":"Propriedades da média aritmética."},
+ {"t":"Média ponderada e de grupos","ctx":"Cada valor ou grupo tem um peso.","key":"**Σ(x · peso) ÷ Σ pesos**.","pts":["20 pessoas com média 6 e 30 com média 8.","Média geral: (120 + 240) ÷ 50 = 7,2.","Não é a média simples das médias."],"fonte":"Definição."},
+ {"t":"Média em classes","ctx":"Dados agrupados, sem os valores originais.","key":"**Σ(ponto médio · fi) ÷ n**.","pts":["Na tabela de 40 idades: 1.620 ÷ 40 = 40,5.","O resultado é uma aproximação."],"fonte":"Estatística descritiva."},
+ {"t":"Geométrica e harmônica","ctx":"Médias para taxas e razões.","key":"Geométrica: **raiz n-ésima do produto**. Harmônica: **n ÷ Σ(1/x)**.","pts":["Fatores 2 e 8: geométrica 4.","Geométrica serve para taxas de crescimento acumuladas.","Mesma distância a 60 e 40 km/h: média 48 km/h."],"fonte":"Definição."},
+ {"t":"Mediana em dados soltos","ctx":"Valor central do rol.","key":"n ímpar: o do **meio**. n par: **média dos dois centrais**.","pts":["Ordene os dados antes.","Deixa 50% de cada lado.","Pouco afetada por extremos; minimiza a soma dos desvios absolutos."],"fonte":"Definição."},
+ {"t":"Mediana em classes","ctx":"Interpolação na classe que alcança n ÷ 2.","key":"**Md = li + h · (n/2 − Fant) ÷ fmd**.","pts":["Fant: acumulada antes da classe mediana.","Na tabela: 30 + 10 × (20 − 6) ÷ 14 = 40."],"fonte":"Fórmula de interpolação linear."},
+ {"t":"Moda","ctx":"O valor de maior frequência.","key":"Pode ser **uma, várias ou nenhuma**.","pts":["Amodal, unimodal, bimodal ou multimodal.","Serve para variável qualitativa.","A moda é o valor, não a frequência dele."],"fonte":"Definição."},
+ {"t":"Moda em classes","ctx":"Parte da classe de maior frequência (classes iguais).","key":"Czuber: **Mo = li + h · Δ1 ÷ (Δ1 + Δ2)**.","pts":["Δ1: fi modal menos a anterior; Δ2: menos a posterior.","Na tabela: 30 + 10 × 8 ÷ 10 = 38.","Moda bruta: o ponto médio da classe modal."],"fonte":"Fórmula de Czuber."},
+ {"t":"Assimetria","ctx":"A ordem das três medidas mostra a forma.","key":"Positiva: **Mo < Md < x̄**. Negativa: **x̄ < Md < Mo**.","pts":["Simétrica e unimodal: as três coincidem.","A média é puxada para o lado da cauda."],"fonte":"Relação empírica em distribuições unimodais.","mac":"A média corre atrás da cauda."}
+],
+"avancado":[
+ ["Inclusão e retirada de valor","Ache a soma antiga (n × média), some ou subtraia o valor e divida pela nova quantidade. Ex.: 9 valores com média 10, entra um 20: (90 + 20) ÷ 10 = 11."],
+ ["Aumentos percentuais","Aumentar todos em 10% multiplica média, mediana e moda por 1,1. Dar 100 reais fixos a todos soma 100 às três."],
+ ["Média das médias","Só vale a média simples das médias quando os grupos têm o mesmo tamanho. Se não têm, pondere pelo número de elementos."]
+],
+"miolo":[
+ {"tipo":"tabela","t":"Tabela de 40 idades","cab":["Classe","fi","Fac","Ponto médio","x · fi"],"lin":[["20 ├── 30","6","6","25","150"],["30 ├── 40","14","20","35","490"],["40 ├── 50","12","32","45","540"],["50 ├── 60","8","40","55","440"],["Total","40","–","–","1.620"]]},
+ {"tipo":"regua","t":"As três medidas dessa tabela","lin":[["38","moda de Czuber"],["40","mediana"],["40,5","média: assimetria positiva"]]},
+ {"tipo":"tabela","t":"Qual resiste a extremos","cab":["Medida","Sensível a extremo?","Serve para categoria?"],"lin":[["Média","Sim","Não"],["Mediana","Pouco","Só se for ordinal"],["Moda","Em regra, não","Sim"]]}
+],
+"peg":[
+ ["Para achar a mediana, basta pegar o valor que está no meio da lista apresentada.","Antes é preciso **ordenar** os dados."],
+ ["A moda é a maior frequência observada.","A moda é o **valor** que tem a maior frequência."],
+ ["Somando 5 a todos os dados, a média não se altera.","A média **aumenta 5**."],
+ ["A média de duas turmas é sempre a média simples das duas médias.","Só quando as turmas têm o **mesmo tamanho**."],
+ ["Em distribuição com assimetria positiva, a média é menor que a moda.","Na positiva, **Mo < Md < média**."],
+ ["Percorrida a mesma distância a 40 e a 60 km/h, a velocidade média é 50 km/h.","É a **harmônica: 48 km/h**."]
+],
+"fecho":["Soma total = **n × média**.","Desvios em torno da média somam **zero**.","Mediana: ordene primeiro.","Moda é o valor, não a contagem.","Para positivos: **H ≤ G ≤ A**.","Positiva: moda, mediana, média, nessa ordem."],
+"sim":[
+ {"e":"Os números de ocorrências em sete dias foram 8, 3, 5, 12, 5, 7 e 9. A média, a mediana e a moda são, respectivamente,","alts":["7, 12 e 5.","7, 7 e 5.","7, 5 e 7.","8, 7 e 5.","7, 7 e 2."],"g":1,"com":"Soma 49 ÷ 7 = 7. Rol: 3, 5, 5, 7, 8, 9, 12; o 4º é 7. A moda é 5. A opção A pega o meio da lista sem ordenar.","card":"06"},
+ {"e":"A média salarial de 9 servidores é de R$ 4.000. Com a entrada de um décimo servidor, a média passou a R$ 4.200. O salário do novo servidor é","alts":["R$ 4.200.","R$ 4.400.","R$ 5.000.","R$ 6.000.","R$ 38.000."],"g":3,"com":"Soma antiga: 36.000. Soma nova: 42.000. Diferença: 6.000.","card":"01"},
+ {"e":"Uma equipe de 20 agentes teve média 6 em um teste, e outra de 30 agentes teve média 8. A média dos 50 agentes é","alts":["7,0.","6,8.","7,5.","14,0.","7,2."],"g":4,"com":"(20 × 6 + 30 × 8) ÷ 50 = 360 ÷ 50 = 7,2. A opção A é a média simples das médias.","card":"03"},
+ {"e":"Uma viatura percorre um trecho a 60 km/h e volta pelo mesmo trecho a 40 km/h. A velocidade média no percurso total é","alts":["48 km/h.","50 km/h.","49 km/h.","52 km/h.","45 km/h."],"g":0,"com":"Média harmônica: 2 ÷ (1/60 + 1/40) = 48. A opção B é a aritmética, que daria o mesmo peso aos tempos.","card":"05"},
+ {"e":"Todos os valores de um conjunto de salários receberam reajuste de 10% e, depois, um abono fixo de R$ 200. Se a média original era de R$ 3.000, a nova média é","alts":["R$ 3.200.","R$ 3.300.","R$ 3.500.","R$ 3.520.","R$ 5.000."],"g":2,"com":"3.000 × 1,1 = 3.300; mais 200 = 3.500. A opção D aplica os 10% depois do abono.","card":"02"},
+ {"e":"Em uma distribuição unimodal, observou-se moda 38, mediana 40 e média 40,5. Essa distribuição apresenta","alts":["simetria.","assimetria positiva.","assimetria negativa.","duas modas.","média menor que a mediana."],"g":1,"com":"Mo < Md < média indica cauda à direita: assimetria positiva.","card":"10"}
+],
+"conferir":["A moda de Pearson e a ordem das três medidas são relações aproximadas. Em enunciado com os dados completos, calcule em vez de deduzir.","Há outras fórmulas de moda em classes (King). Use a que a questão indicar."],
+"fontes":[["BASE","Definições e fórmulas de estatística descritiva, com cálculos refeitos",""]]
+}

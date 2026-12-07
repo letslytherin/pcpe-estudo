@@ -1,0 +1,50 @@
+{
+"id":"w1-13","area":"Estatística","conferido":"07/12/2026",
+"titulo":"Base de tudo: **variáveis e tabelas de frequência**",
+"lead":"Tipos de variável, séries estatísticas, normas de tabela do IBGE e distribuição de frequências em classes.",
+"trilha":[["Conceitos","população, amostra, variável"],["Variáveis","qualitativas e quantitativas"],["Tabelas","normas do IBGE e séries"],["Frequências","simples, relativa, acumulada, classes"]],
+"nums":[["100%","soma de todas as frequências relativas simples"],["n","a soma das frequências absolutas simples é o total de dados"],["(li + ls) ÷ 2","ponto médio da classe, que representa todos os valores dela"],["1 + 3,3 · log n","regra de Sturges: sugestão do número de classes"]],
+"mudou":[],
+"mudou_nota":"Sem norma nova. Para tabelas, vale a publicação **Normas de apresentação tabular**, do IBGE, 3ª edição (1993).",
+"cards":[
+ {"t":"População e amostra","ctx":"De quem se fala e quem foi de fato observado.","key":"**População** é o conjunto todo; **amostra** é uma parte dela.","pts":["Parâmetro: medida da população.","Estatística: medida calculada na amostra.","Censo: pesquisa com a população inteira."],"fonte":"Conceito de estatística descritiva.","mac":"Parâmetro e população começam com P."},
+ {"t":"Variável qualitativa","ctx":"A resposta é um atributo, uma categoria.","key":"**Nominal**: sem ordem. **Ordinal**: com ordem natural.","pts":["Nominal: sexo, cor do carro, tipo de crime.","Ordinal: escolaridade, patente, grau de satisfação.","Código numérico não torna a variável quantitativa."],"fonte":"Classificação clássica de variáveis."},
+ {"t":"Variável quantitativa","ctx":"A resposta é um número que mede ou conta.","key":"**Discreta**: contagem. **Contínua**: medida em um intervalo.","pts":["Discreta: filhos, ocorrências por dia, viaturas.","Contínua: altura, peso, tempo, distância.","Idade é contínua, mesmo anotada em anos completos."],"fonte":"Classificação clássica de variáveis.","mac":"Conta: discreta. Mede: contínua."},
+ {"t":"Partes obrigatórias da tabela","ctx":"O que a norma do IBGE exige em toda tabela.","key":"**Título, cabeçalho, indicadores de linha, dados e fonte**.","pts":["Título no topo: o quê, onde e quando.","Fonte no rodapé, seguida das notas.","Número é exigido quando há duas ou mais tabelas."],"fonte":"IBGE, Normas de apresentação tabular, itens 4.1 a 4.12."},
+ {"t":"Moldura","ctx":"Os traços que organizam a tabela.","key":"Pelo menos **3 traços horizontais**; **sem** traços verticais nas laterais.","pts":["Traços verticais internos são permitidos para destacar partes.","A tabela fica aberta à esquerda e à direita."],"fonte":"IBGE, Normas de apresentação tabular, item 4.3."},
+ {"t":"Sinais convencionais","ctx":"O que vai na célula quando não há número comum.","key":"**–** zero real; **..** não se aplica; **...** não disponível.","pts":["X: omitido para não identificar o informante.","0 ou 0,0: zero por arredondamento de número positivo.","–0 ou –0,0: zero por arredondamento de número negativo."],"fonte":"IBGE, Normas de apresentação tabular, item 4.8.1."},
+ {"t":"Séries estatísticas","ctx":"O nome da série vem do que varia.","key":"Varia o tempo: **temporal**. Varia o local: **geográfica**. Varia a categoria: **específica**.","pts":["Temporal também se chama cronológica ou histórica.","Conjugada: dupla entrada, duas séries juntas.","Distribuição de frequências: dados agrupados por valor ou classe."],"fonte":"Classificação clássica de séries estatísticas."},
+ {"t":"Tipos de frequência","ctx":"Contar, comparar e acumular.","key":"**fi** conta; **fri = fi ÷ n**; **Fac** soma até a classe.","pts":["Acumulada crescente: quantos estão abaixo do limite superior.","Acumulada decrescente: quantos estão do limite inferior para cima.","Rol: dados brutos já colocados em ordem."],"fonte":"Estatística descritiva."},
+ {"t":"Classes","ctx":"Intervalos para dados contínuos ou muito variados.","key":"**20 ├── 30** inclui o 20 e **exclui** o 30.","pts":["Amplitude da classe: limite superior menos o inferior.","Ponto médio de 20 ├── 30: 25.","Amplitude total: maior valor menos o menor."],"fonte":"IBGE, Normas de apresentação tabular, item 6."},
+ {"t":"Arredondamento do IBGE","ctx":"Olhe o primeiro algarismo que será abandonado.","key":"De **0 a 4** mantém; de **5 a 9** aumenta uma unidade.","pts":["9,2377 com duas casas: 9,24.","399,85 com uma casa: 399,9.","Soma que não fecha pede nota ou correção da parcela."],"fonte":"IBGE, Normas de apresentação tabular, item 7."}
+],
+"avancado":[
+ ["Qualitativa com número","CEP, número da viatura e código de bairro usam algarismos, mas só identificam. Somar ou tirar média não faz sentido. São qualitativas nominais."],
+ ["Agrupar perde informação","Depois de agrupar em classes, não se sabe mais o valor de cada dado. Média, mediana e moda calculadas na tabela são aproximações. A média usa o ponto médio de cada classe."],
+ ["Ler a acumulada de trás para a frente","A frequência simples de uma classe é a acumulada dela menos a acumulada da anterior. A banca dá só a coluna acumulada e pergunta quantos estão em uma classe."]
+],
+"miolo":[
+ {"tipo":"tabela","t":"Distribuição de 40 idades","cab":["Classe","fi","fri","Fac cresc.","Fac decr.","Ponto médio"],"lin":[["20 ├── 30","6","15%","6","40","25"],["30 ├── 40","14","35%","20","34","35"],["40 ├── 50","12","30%","32","20","45"],["50 ├── 60","8","20%","40","8","55"],["Total","40","100%","–","–","–"]]},
+ {"tipo":"fluxo","t":"Que variável é essa?","q":"A resposta é uma quantidade que se pode somar com sentido?","ramos":[{"r":"Não: qualitativa","txt":"É categoria ou atributo.","pts":["Tem ordem natural: ordinal.","Não tem ordem: nominal."]},{"r":"Sim: quantitativa","ok":1,"txt":"É número que conta ou mede.","pts":["Contagem: discreta.","Medida: contínua."]}]},
+ {"tipo":"passos","t":"Montar uma distribuição em classes","lin":["Ordene os dados (rol).","Calcule a **amplitude total**: maior menos menor.","Escolha o número de classes (Sturges ajuda).","Amplitude da classe: amplitude total ÷ número de classes, arredondando para cima.","Conte quantos dados caem em cada classe."]}
+],
+"peg":[
+ ["A escolaridade é uma variável qualitativa nominal.","Há ordem natural: é **ordinal**."],
+ ["O número de filhos é uma variável quantitativa contínua.","É contagem: **discreta**."],
+ ["Na classe 30 ├── 40, o valor 40 é contado nela.","O símbolo **exclui** o limite superior. O 40 vai para a classe seguinte."],
+ ["Segundo o IBGE, a tabela deve ser fechada com traços verticais nas laterais.","A moldura **não deve** ter traços verticais à esquerda e à direita."],
+ ["O sinal “...” indica que o dado é igual a zero.","“...” é dado **não disponível**. Zero real é o traço (–)."],
+ ["Uma série em que varia o local do fato é chamada de temporal.","Varia o local: série **geográfica**."]
+],
+"fecho":["Conta é **discreta**; mede é **contínua**.","Categoria com ordem é **ordinal**; sem ordem, **nominal**.","fri = fi ÷ n, e a soma dá **100%**.","├── inclui o de baixo e **exclui** o de cima.","Tabela do IBGE: aberta nas laterais, com **fonte**.","– é zero; .. não se aplica; ... não disponível."],
+"sim":[
+ {"e":"Em um cadastro de ocorrências, registraram-se o bairro, o número de envolvidos, o tempo de atendimento e a gravidade (baixa, média ou alta). Essas variáveis são, respectivamente,","alts":["ordinal, discreta, contínua e nominal.","nominal, contínua, discreta e ordinal.","nominal, discreta, contínua e ordinal.","nominal, discreta, contínua e nominal.","discreta, nominal, contínua e ordinal."],"g":2,"com":"Bairro não tem ordem (nominal); envolvidos são contados (discreta); tempo é medido (contínua); gravidade tem ordem (ordinal). A opção D erra a gravidade.","card":"02"},
+ {"e":"Em uma distribuição, as frequências acumuladas crescentes de quatro classes são 6, 20, 32 e 40. A frequência relativa simples da terceira classe é","alts":["30%.","80%.","32%.","12%.","20%."],"g":0,"com":"A frequência simples da terceira classe é 32 − 20 = 12. A relativa é 12 ÷ 40 = 30%. A opção B é a acumulada relativa (32 ÷ 40).","card":"08"},
+ {"e":"Uma tabela mostra o número de furtos registrados em Pernambuco em cada ano de um período, mantidos fixos o local e o tipo de crime. Trata-se de uma série","alts":["geográfica.","específica.","conjugada.","temporal.","de classes de frequência."],"g":3,"com":"Só o tempo varia: série temporal. A geográfica teria o ano fixo e vários locais.","card":"07"},
+ {"e":"De acordo com as Normas de apresentação tabular do IBGE, quando o dado numérico não está disponível, a célula deve conter","alts":["um traço (–).","três pontos (...).","dois pontos (..).","a letra X.","o algarismo 0."],"g":1,"com":"Três pontos: dado não disponível. Dois pontos (..) significam que não se aplica dado numérico, a troca mais tentadora.","card":"06"},
+ {"e":"Acerca da moldura de uma tabela, segundo as normas do IBGE, assinale a opção correta.","alts":["Deve ser fechada em todos os lados.","Não admite nenhum traço vertical.","Deve ter um único traço horizontal.","É dispensável em tabelas pequenas.","Não deve ter traços verticais que a delimitem à esquerda e à direita."],"g":4,"com":"A tabela não é fechada nas laterais. A opção B exagera: traços verticais internos são permitidos.","card":"05"},
+ {"e":"Na classe 40 ├── 50 de uma distribuição de idades,","alts":["entram as idades de 40 até menos de 50, e o ponto médio é 45.","entram as idades maiores que 40 e até 50.","entram as idades 40 e 50.","a amplitude da classe é 45.","o ponto médio é 10."],"g":0,"com":"O símbolo inclui o 40 e exclui o 50. Ponto médio: (40 + 50) ÷ 2 = 45. A amplitude é 10.","card":"09"}
+],
+"conferir":["A regra de Sturges é uma sugestão, não uma norma. Para n = 100, dá cerca de 7,6 classes; use o que o enunciado mandar.","Alguns livros usam o traço de classe de outro modo. Leia o símbolo desenhado na tabela da prova."],
+"fontes":[["NORMA","IBGE, Normas de apresentação tabular, 3ª edição, 1993","https://biblioteca.ibge.gov.br/visualizacao/livros/liv23907.pdf"],["BASE","Conceitos de estatística descritiva, com cálculos refeitos",""]]
+}

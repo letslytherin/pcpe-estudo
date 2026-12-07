@@ -1,0 +1,49 @@
+{
+"id":"w2-12","area":"Estatística","conferido":"07/12/2026",
+"titulo":"Ler o desenho: **gráficos e diagramas**",
+"lead":"Colunas, barras, setores, linhas, histograma, polígono, ogiva, ramo e folhas, dispersão e Pareto.",
+"trilha":[["Categorias","colunas, barras, setores"],["Tempo","gráfico de linhas"],["Classes","histograma, polígono, ogiva"],["Outros","ramo e folhas, dispersão, Pareto"]],
+"nums":[["360°","círculo inteiro no gráfico de setores; vale 100%"],["3,6°","ângulo que corresponde a 1% no gráfico de setores"],["fi ÷ h","densidade: altura certa no histograma de classes desiguais"],["50%","na ogiva em percentual, o ponto que mostra a mediana"]],
+"mudou":[],
+"mudou_nota":"Sem norma nova. São convenções de estatística descritiva.",
+"cards":[
+ {"t":"Colunas e barras","ctx":"Comparar categorias.","key":"**Colunas** são verticais; **barras** são horizontais.","pts":["O comprimento mostra a frequência ou o valor.","Retângulos separados indicam categorias ou valores isolados.","Barras horizontais ajudam quando os nomes são longos."],"fonte":"Convenção de representação gráfica."},
+ {"t":"Gráfico de setores","ctx":"Mostrar a parte de cada categoria no todo.","key":"Ângulo = **frequência relativa × 360°**.","pts":["15% corresponde a 54°.","Funciona mal com muitas categorias.","Não serve para mostrar evolução no tempo."],"fonte":"Convenção de representação gráfica.","mac":"Cada 1% vale 3,6°."},
+ {"t":"Gráfico de linhas","ctx":"Séries temporais.","key":"Mostra a **evolução** de uma variável ao longo do tempo.","pts":["Tempo no eixo horizontal.","A inclinação indica alta ou queda."],"fonte":"Convenção de representação gráfica."},
+ {"t":"Histograma","ctx":"Dados contínuos agrupados em classes.","key":"Retângulos **encostados**; a **área** é proporcional à frequência.","pts":["Base: amplitude da classe.","Classes iguais: a altura pode ser a própria frequência.","Classes desiguais: a altura é a densidade, fi ÷ h."],"fonte":"Convenção de representação gráfica."},
+ {"t":"Polígono de frequências","ctx":"Linha sobre as classes.","key":"Liga os **pontos médios** das classes, na altura da frequência.","pts":["Fecha no eixo, em classes fictícias de frequência zero.","Serve para comparar duas distribuições no mesmo desenho."],"fonte":"Convenção de representação gráfica."},
+ {"t":"Ogiva","ctx":"Gráfico das frequências acumuladas.","key":"Na ogiva crescente, usa o **limite superior** de cada classe.","pts":["Começa em zero no limite inferior da primeira classe.","Nunca desce.","Permite estimar mediana, quartis e percentis."],"fonte":"Convenção de representação gráfica.","mac":"Polígono: meio. Ogiva: ponta."},
+ {"t":"Ramo e folhas","ctx":"Gráfico que conserva os dados originais.","key":"O **ramo** é a parte inicial do número; a **folha**, o último algarismo.","pts":["Linha 3 | 2 5 8 representa 32, 35 e 38.","Permite achar mediana e moda exatas.","Mostra a forma da distribuição."],"fonte":"Análise exploratória de dados."},
+ {"t":"Dispersão","ctx":"Duas variáveis quantitativas.","key":"Cada ponto é um par **(x, y)**; mostra a **associação**.","pts":["Pontos subindo: associação positiva.","Pontos descendo: associação negativa.","Associação não prova causa."],"fonte":"Análise exploratória de dados."},
+ {"t":"Pareto","ctx":"Separar as causas mais importantes.","key":"Colunas em ordem **decrescente**, com linha **acumulada**.","pts":["A categoria mais frequente vem primeiro.","A linha termina em 100%."],"fonte":"Ferramenta da qualidade."}
+],
+"avancado":[
+ ["Classes de larguras diferentes","Classe 0 ├── 10 com 20 dados: densidade 2. Classe 10 ├── 30 com 30 dados: densidade 1,5. A segunda tem mais dados, mas o retângulo é mais baixo. A banca explora quem olha só a frequência."],
+ ["Eixo cortado","Quando o eixo vertical não começa em zero, uma diferença pequena parece enorme. Leia os valores do eixo antes de comparar alturas."],
+ ["Forma da distribuição","Cauda longa à direita: assimetria positiva, em geral média maior que a mediana. Cauda longa à esquerda: assimetria negativa."]
+],
+"miolo":[
+ {"tipo":"tabela","t":"Qual gráfico usar","cab":["Situação","Gráfico"],"lin":[["Categorias","Colunas ou barras"],["Partes de um todo","Setores"],["Evolução no tempo","Linhas"],["Classes contínuas","Histograma ou polígono"],["Frequência acumulada","Ogiva"],["Duas variáveis numéricas","Dispersão"],["Causas por importância","Pareto"]]},
+ {"tipo":"tabela","t":"Setores com 40 pessoas","cab":["Faixa","fi","Percentual","Ângulo"],"lin":[["20 ├── 30","6","15%","54°"],["30 ├── 40","14","35%","126°"],["40 ├── 50","12","30%","108°"],["50 ├── 60","8","20%","72°"]]},
+ {"tipo":"fluxo","t":"Retângulos encostados ou separados?","q":"A variável é contínua e está agrupada em classes?","ramos":[{"r":"Sim: histograma","ok":1,"txt":"Retângulos encostados.","pts":["Área proporcional à frequência."]},{"r":"Não: colunas ou barras","txt":"Retângulos separados.","pts":["Categorias ou valores isolados."]}]}
+],
+"peg":[
+ ["No histograma, a altura é sempre igual à frequência da classe.","Com classes desiguais, a altura é a **densidade** (fi ÷ h)."],
+ ["O polígono de frequências liga os limites superiores das classes.","Liga os **pontos médios**. Limite superior é da ogiva crescente."],
+ ["A ogiva crescente pode apresentar trechos de queda.","A acumulada crescente **nunca diminui**."],
+ ["No gráfico de setores, 25% correspondem a um ângulo de 25°.","25% de 360° são **90°**."],
+ ["O diagrama de ramo e folhas perde os valores originais dos dados.","Ele **conserva** os valores."],
+ ["O diagrama de dispersão com pontos crescentes prova que x causa y.","Mostra **associação**, não causa."]
+],
+"fecho":["1% = **3,6°**.","Histograma: encostado, e vale a **área**.","Polígono usa o **ponto médio**.","Ogiva usa o **limite** e nunca desce.","Ramo e folhas guarda os dados.","Tempo pede **linhas**; duas variáveis pedem **dispersão**."],
+"sim":[
+ {"e":"Em um gráfico de setores, uma categoria ocupa um ângulo de 108°. Se o total é de 40 observações, essa categoria tem","alts":["10 observações.","12 observações.","14 observações.","27 observações.","30 observações."],"g":1,"com":"108 ÷ 360 = 30%, e 30% de 40 = 12. A opção E confunde o percentual com a frequência.","card":"02"},
+ {"e":"Um histograma representa duas classes: 0 ├── 10, com 20 observações, e 10 ├── 30, com 30 observações. Adotando a densidade de frequência como altura, é correto afirmar que","alts":["o segundo retângulo é mais alto, pois tem mais observações.","os dois retângulos têm a mesma área.","o primeiro retângulo é mais alto que o segundo.","a altura do segundo retângulo é 3.","o segundo retângulo tem altura 30."],"g":2,"com":"Alturas: 20 ÷ 10 = 2 e 30 ÷ 20 = 1,5. O primeiro é mais alto. As áreas (20 e 30) seguem as frequências.","card":"04"},
+ {"e":"Os pontos usados para construir o polígono de frequências simples têm como abscissas","alts":["os limites inferiores das classes.","os limites superiores das classes.","as frequências acumuladas.","as amplitudes das classes.","os pontos médios das classes."],"g":4,"com":"O polígono usa os pontos médios. A opção B descreve a ogiva crescente.","card":"05"},
+ {"e":"No diagrama de ramo e folhas abaixo, em que 2 | 4 representa 24, as linhas são: 1 | 5 8; 2 | 4 4 7; 3 | 0 6. A mediana é","alts":["24.","27.","25,5.","4.","22."],"g":0,"com":"Os dados são 15, 18, 24, 24, 27, 30, 36. São 7 valores, e o 4º é 24.","card":"07"},
+ {"e":"Para mostrar a evolução mensal do número de ocorrências ao longo de um ano, o gráfico mais indicado é o","alts":["de setores.","diagrama de dispersão entre duas variáveis quaisquer.","de linhas.","histograma.","de ramo e folhas."],"g":2,"com":"Série temporal pede gráfico de linhas. Setores mostra partes de um todo, não evolução.","card":"03"},
+ {"e":"Em um gráfico de Pareto, as categorias são dispostas","alts":["em ordem alfabética.","em ordem crescente de frequência.","na ordem em que os dados foram coletados.","em ordem decrescente de frequência, com uma linha de percentuais acumulados.","em setores proporcionais."],"g":3,"com":"Pareto começa pela categoria mais frequente e traz a linha acumulada até 100%.","card":"09"}
+],
+"conferir":["Alguns textos chamam de “gráfico de barras” tanto as horizontais quanto as verticais. Olhe o desenho da prova."],
+"fontes":[["BASE","Convenções de representação gráfica da estatística descritiva, com cálculos refeitos",""]]
+}
