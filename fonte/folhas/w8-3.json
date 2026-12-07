@@ -1,0 +1,570 @@
+{
+"id": "w8-3",
+"area": "Direito Penal",
+"conferido": "07/12/2026",
+"titulo": "Dignidade sexual: **estupro e vulnerável**",
+"lead": "Arts. 213 a 234-B do Código Penal, já com as penas novas da Lei 15.280/2025 e a presunção absoluta de vulnerabilidade da Lei 15.353/2026.",
+"trilha": [
+[
+"Liberdade sexual",
+"arts. 213 a 216-B"
+],
+[
+"Vulnerável",
+"arts. 217-A a 218-C"
+],
+[
+"Ação penal e aumentos",
+"arts. 225, 226 e 234-A"
+],
+[
+"Lenocínio e disposições gerais",
+"arts. 227 a 234-B"
+]
+],
+"nums": [
+[
+"6 a 10 anos",
+"estupro simples (art. 213): essa pena não mudou"
+],
+[
+"10 a 18 anos",
+"estupro de vulnerável desde dezembro de 2025 (antes: 8 a 15)"
+],
+[
+"20 a 40 anos",
+"estupro de vulnerável com morte (antes: 12 a 30)"
+],
+[
+"14 anos",
+"a idade da vulnerabilidade; presunção absoluta desde março de 2026"
+]
+],
+"mudou": [
+{
+"antes": "Estupro de vulnerável: reclusão de 8 a 15 anos, sem multa. Lesão grave: 10 a 20 anos. Morte: 12 a 30 anos.",
+"agora": "**Lei 15.280/2025** (05/12/2025): caput de **10 a 18 anos** e multa; lesão grave de **12 a 24 anos**; morte de **20 a 40 anos**.",
+"cobra": "Pena antiga como distrator, e a multa, que antes não existia nesse tipo."
+},
+{
+"antes": "Corrupção de menores: 2 a 5 anos. Satisfação de lascívia mediante presença: 2 a 4 anos. Favorecimento da prostituição de vulnerável: 4 a 10 anos. Divulgação de cena de estupro: 1 a 5 anos.",
+"agora": "**Lei 15.280/2025**: art. 218 de **6 a 14 anos**; art. 218-A de **5 a 12 anos**; art. 218-B de **7 a 16 anos**; art. 218-C de **4 a 10 anos**. Todos com multa, e o § 1º do art. 218-B foi revogado.",
+"cobra": "Trocar as penas entre os quatro tipos, e dizer que a multa só incide com fim de lucro."
+},
+{
+"antes": "Não havia medidas protetivas no Código de Processo Penal para crimes sexuais, nem crime próprio para o descumprimento.",
+"agora": "**Lei 15.280/2025** criou o art. **338-A** do CP (descumprir medidas protetivas: reclusão de **2 a 5 anos** e multa) e, no CPP, o art. **350-A** (medidas protetivas) e o art. **300-A** (perfil genético obrigatório).",
+"cobra": "A pena do art. 338-A e o fato de que, no flagrante, só o juiz pode conceder fiança."
+},
+{
+"antes": "A jurisprudência já afastava a relativização da vulnerabilidade (Súmula 593 do STJ), mas o Código silenciava.",
+"agora": "**Lei 15.353/2026** (08/03/2026) incluiu o § **4º-A** no art. 217-A: a presunção de vulnerabilidade é **absoluta** e é **inadmissível** sua relativização. O § 5º passou a dizer que as penas se aplicam independentemente de consentimento, experiência sexual, relações anteriores ou gravidez.",
+"cobra": "“A vulnerabilidade pode ser relativizada se havia namoro.” Errado, por texto expresso de lei."
+}
+],
+"mudou_nota": "A pena do estupro do art. 213 **não** mudou: 6 a 10 anos; 8 a 12 com lesão grave ou vítima menor de 18 e maior de 14; 12 a 30 com morte. O que subiu em 2025 foram as penas dos crimes contra vulnerável.",
+"cards": [
+{
+"t": "Estupro",
+"ctx": "Constranger alguém, com violência ou grave ameaça, a ter conjunção carnal ou a praticar ou permitir que com ele se pratique outro ato libidinoso.",
+"key": "Reclusão de **6 a 10 anos**.",
+"pts": [
+"Crime comum: homem ou mulher pode ser autor e vítima.",
+"A conjunção carnal e o outro ato libidinoso estão no mesmo tipo desde 2009.",
+"Hediondo no caput e nos §§ 1º e 2º."
+],
+"fonte": "CP, art. 213 (Lei 12.015/2009); Lei 8.072/1990, art. 1º, V."
+},
+{
+"t": "Estupro com resultado",
+"ctx": "Os dois parágrafos do art. 213.",
+"key": "Lesão grave ou vítima **menor de 18 e maior de 14**: **8 a 12 anos**. Morte: **12 a 30 anos**.",
+"pts": [
+"A idade da vítima entre 14 e 17 anos qualifica, mesmo sem lesão.",
+"Vítima menor de 14 anos sai do art. 213 e vai para o art. 217-A.",
+"Os resultados são preterdolosos: não podem ser desejados."
+],
+"fonte": "CP, art. 213, §§ 1º e 2º."
+},
+{
+"t": "Violação sexual mediante fraude",
+"ctx": "Conjunção carnal ou ato libidinoso obtido por fraude ou por meio que dificulte a livre vontade.",
+"key": "Reclusão de **2 a 6 anos**.",
+"pts": [
+"Com fim de vantagem econômica, aplica-se também multa.",
+"Não há violência nem grave ameaça: o vício é na vontade.",
+"Não é crime hediondo."
+],
+"fonte": "CP, art. 215."
+},
+{
+"t": "Importunação sexual",
+"ctx": "Ato libidinoso contra alguém, sem a sua anuência, para satisfazer lascívia própria ou de terceiro.",
+"key": "Reclusão de **1 a 5 anos**, se o ato não constitui crime mais grave.",
+"pts": [
+"É o caso do ato libidinoso sem constrangimento, típico do transporte público.",
+"Subsidiariedade expressa: havendo constrangimento com violência, é estupro.",
+"Não é crime hediondo."
+],
+"fonte": "CP, art. 215-A (Lei 13.718/2018)."
+},
+{
+"t": "Assédio sexual",
+"ctx": "Constranger para obter vantagem ou favorecimento sexual, prevalecendo-se de condição de superior hierárquico ou ascendência no trabalho.",
+"key": "**Detenção** de **1 a 2 anos**.",
+"pts": [
+"Exige relação de emprego, cargo ou função: não alcança vizinho nem namorado.",
+"Aumento de até 1/3 se a vítima é menor de 18 anos.",
+"É o único tipo do capítulo punido com detenção."
+],
+"fonte": "CP, art. 216-A."
+},
+{
+"t": "Registro da intimidade sexual",
+"ctx": "Produzir, fotografar, filmar ou registrar cena de nudez ou ato sexual íntimo sem autorização dos participantes.",
+"key": "**Detenção** de **6 meses a 1 ano** e multa.",
+"pts": [
+"Na mesma pena incorre quem faz montagem para incluir alguém em cena de nudez.",
+"É o capítulo I-A, criado pela Lei 13.772/2018.",
+"Divulgar essa cena é o art. 218-C, com pena bem maior."
+],
+"fonte": "CP, art. 216-B (Lei 13.772/2018)."
+},
+{
+"t": "Estupro de vulnerável",
+"ctx": "Conjunção carnal ou outro ato libidinoso com menor de 14 anos.",
+"key": "Reclusão de **10 a 18 anos** e multa.",
+"pts": [
+"Mesma pena para quem age contra pessoa sem discernimento por enfermidade ou deficiência mental.",
+"Mesma pena contra quem, por qualquer causa, não pode oferecer resistência.",
+"Não se exige violência nem grave ameaça.",
+"Hediondo no caput e nos §§ 1º a 4º."
+],
+"fonte": "CP, art. 217-A, caput e § 1º (Lei 15.280/2025); Lei 8.072/1990, art. 1º, VI.",
+"novo": 1
+},
+{
+"t": "Vulnerabilidade absoluta",
+"ctx": "O que a Lei 15.353/2026 escreveu no Código.",
+"key": "A presunção é **absoluta** e é **inadmissível** sua relativização.",
+"pts": [
+"As penas se aplicam independentemente do consentimento da vítima.",
+"Independem de experiência sexual, de relações anteriores e de gravidez.",
+"Confirma a Súmula 593 do STJ, agora com texto de lei."
+],
+"fonte": "CP, art. 217-A, §§ 4º-A e 5º (Lei 15.353/2026); Súmula 593 do STJ.",
+"novo": 1
+},
+{
+"t": "Resultados no vulnerável",
+"ctx": "A escada de penas do art. 217-A.",
+"key": "Lesão grave: **12 a 24 anos**. Morte: **20 a 40 anos**. Sempre com multa.",
+"pts": [
+"Os dois resultados são preterdolosos: lesão grave e morte.",
+"O máximo chega a 40 anos, patamar de pouquíssimos crimes.",
+"Hediondo em todas as formas."
+],
+"fonte": "CP, art. 217-A, §§ 3º e 4º (Lei 15.280/2025).",
+"novo": 1
+},
+{
+"t": "Corrupção de menores",
+"ctx": "Induzir menor de 14 anos a satisfazer a lascívia de outrem.",
+"key": "Reclusão de **6 a 14 anos** e multa.",
+"pts": [
+"O agente não pratica o ato: ele induz a vítima a satisfazer um terceiro.",
+"Não confunda com o art. 244-B do ECA, que é corromper para ato infracional."
+],
+"fonte": "CP, art. 218 (Lei 15.280/2025).",
+"novo": 1
+},
+{
+"t": "Lascívia mediante presença",
+"ctx": "Praticar na presença de menor de 14 anos, ou induzi-lo a presenciar, conjunção carnal ou ato libidinoso.",
+"key": "Reclusão de **5 a 12 anos** e multa.",
+"pts": [
+"A vítima só assiste: não há contato físico com ela.",
+"Se houver contato, o crime é o do art. 217-A."
+],
+"fonte": "CP, art. 218-A (Lei 15.280/2025).",
+"novo": 1
+},
+{
+"t": "Favorecimento da prostituição de vulnerável",
+"ctx": "Submeter, induzir ou atrair à prostituição ou a outra exploração sexual menor de 18 anos ou pessoa sem discernimento.",
+"key": "Reclusão de **7 a 16 anos** e multa.",
+"pts": [
+"Nas mesmas penas: quem pratica o ato com menor de 18 e maior de 14 nessa situação.",
+"Nas mesmas penas: o proprietário, o gerente ou o responsável pelo local.",
+"Efeito obrigatório: cassação da licença do estabelecimento.",
+"Hediondo."
+],
+"fonte": "CP, art. 218-B (Lei 15.280/2025); Lei 8.072/1990, art. 1º, VIII.",
+"novo": 1
+},
+{
+"t": "Divulgação de cena de estupro",
+"ctx": "Oferecer, vender, publicar ou divulgar, por qualquer meio, cena de estupro, ou, sem consentimento, cena de sexo, nudez ou pornografia.",
+"key": "Reclusão de **4 a 10 anos** e multa, se o fato não constitui crime mais grave.",
+"pts": [
+"Aumento de 1/3 a 2/3 se o agente mantém ou manteve relação íntima de afeto, ou age por vingança ou humilhação.",
+"Não há crime em publicação jornalística, científica, cultural ou acadêmica que impossibilite identificar a vítima.",
+"Não é crime hediondo."
+],
+"fonte": "CP, art. 218-C (Lei 15.280/2025).",
+"novo": 1
+},
+{
+"t": "Ação penal e aumentos",
+"ctx": "As regras gerais do título.",
+"key": "Nos Capítulos I e II, ação penal pública **incondicionada**.",
+"pts": [
+"Art. 226: 1/4 com concurso de 2 ou mais; metade se ascendente, padrasto, tio, irmão, cônjuge, tutor ou empregador.",
+"Art. 226, IV: 1/3 a 2/3 no estupro coletivo e no estupro corretivo.",
+"Art. 234-A: metade a 2/3 se resulta gravidez; 1/3 a 2/3 se transmite IST, ou se a vítima é idosa ou pessoa com deficiência.",
+"Art. 234-B: processo em segredo de justiça, com nome e CPF públicos após condenação em 1ª instância nos crimes que a lei lista, e monitoração eletrônica do condenado."
+],
+"fonte": "CP, arts. 225, 226, 234-A e 234-B (Leis 13.718/2018 e 15.035/2024)."
+}
+],
+"avancado": [
+[
+"O que a lei de 2026 resolveu e o que não resolveu",
+"O § 4º-A fechou a discussão sobre consentimento, experiência sexual e namoro: nada disso relativiza a vulnerabilidade. O texto não trata do erro quanto à idade da vítima, que segue no campo do art. 20 do Código Penal, o erro sobre elemento do tipo. São coisas diferentes: consentimento da criança é irrelevante; desconhecimento escusável da idade é outro problema."
+],
+[
+"Estupro, importunação ou violação mediante fraude",
+"Houve constrangimento com violência ou grave ameaça? Estupro (art. 213). Houve ato libidinoso sem anuência, mas sem constrangimento violento? Importunação sexual (art. 215-A), com reclusão de 1 a 5 anos. A vontade foi viciada por fraude ou por meio que dificultou a manifestação? Violação sexual mediante fraude (art. 215), de 2 a 6 anos. A vítima tem menos de 14 anos ou não podia resistir? Art. 217-A, sempre."
+],
+[
+"Quais crimes sexuais são hediondos",
+"Só três grupos: estupro (art. 213, caput e §§ 1º e 2º), estupro de vulnerável (art. 217-A, caput e §§) e favorecimento da prostituição de criança, adolescente ou vulnerável (art. 218-B). Importunação sexual, assédio, violação mediante fraude, registro da intimidade e divulgação de cena de estupro não estão na Lei 8.072/1990."
+]
+],
+"miolo": [
+{
+"tipo": "tabela",
+"t": "Penas antes e depois de dezembro de 2025",
+"cab": [
+"Crime",
+"Antes",
+"Agora"
+],
+"lin": [
+[
+"Estupro (art. 213)",
+"6 a 10",
+"6 a 10 (igual)"
+],
+[
+"Estupro de vulnerável",
+"8 a 15",
+"10 a 18 e multa"
+],
+[
+"Vulnerável com lesão grave",
+"10 a 20",
+"12 a 24 e multa"
+],
+[
+"Vulnerável com morte",
+"12 a 30",
+"20 a 40 e multa"
+],
+[
+"Corrupção de menores (218)",
+"2 a 5",
+"6 a 14 e multa"
+],
+[
+"Lascívia por presença (218-A)",
+"2 a 4",
+"5 a 12 e multa"
+],
+[
+"Prostituição de vulnerável (218-B)",
+"4 a 10",
+"7 a 16 e multa"
+],
+[
+"Divulgação de cena (218-C)",
+"1 a 5",
+"4 a 10 e multa"
+]
+]
+},
+{
+"tipo": "fluxo",
+"t": "Qual tipo marcar?",
+"q": "Como a vontade da vítima foi atingida?",
+"ramos": [
+{
+"r": "Violência ou grave ameaça",
+"txt": "Estupro, art. 213: 6 a 10 anos.",
+"pts": [
+"Lesão grave ou vítima de 14 a 17 anos: 8 a 12.",
+"Morte: 12 a 30."
+]
+},
+{
+"r": "Fraude ou meio que dificulta",
+"txt": "Violação sexual mediante fraude, art. 215: 2 a 6 anos.",
+"pts": [
+"Multa se houver fim de vantagem econômica."
+]
+},
+{
+"r": "Sem anuência, sem constrangimento",
+"txt": "Importunação sexual, art. 215-A: 1 a 5 anos.",
+"pts": [
+"Só se o ato não constitui crime mais grave."
+]
+},
+{
+"r": "Vítima menor de 14 ou sem resistência",
+"ok": 1,
+"txt": "Estupro de vulnerável, art. 217-A: 10 a 18 anos e multa.",
+"pts": [
+"Consentimento é irrelevante (§ 4º-A).",
+"Presunção absoluta desde 2026."
+]
+}
+]
+},
+{
+"tipo": "regua",
+"t": "A escada do art. 217-A",
+"lin": [
+[
+"10 a 18",
+"forma simples, com multa"
+],
+[
+"12 a 24",
+"lesão corporal grave"
+],
+[
+"20 a 40",
+"morte"
+]
+]
+},
+{
+"tipo": "tabela",
+"t": "Lenocínio e ultraje ao pudor",
+"cab": [
+"Crime",
+"Pena"
+],
+"lin": [
+[
+"Mediação para servir a lascívia (227)",
+"reclusão de 1 a 3"
+],
+[
+"Favorecimento da prostituição (228)",
+"reclusão de 2 a 5 e multa"
+],
+[
+"Casa de prostituição (229)",
+"reclusão de 2 a 5 e multa"
+],
+[
+"Rufianismo (230)",
+"reclusão de 1 a 4 e multa"
+],
+[
+"Promoção de migração ilegal (232-A)",
+"reclusão de 2 a 5 e multa"
+],
+[
+"Ato obsceno (233)",
+"detenção de 3 meses a 1 ano, ou multa"
+],
+[
+"Escrito ou objeto obsceno (234)",
+"detenção de 6 meses a 2 anos, ou multa"
+]
+]
+},
+{
+"tipo": "macete",
+"t": "Os aumentos gerais",
+"txt": "Quarta parte com duas ou mais pessoas; metade para quem tem autoridade sobre a vítima; um terço a dois terços no coletivo, no corretivo e na transmissão de IST; metade a dois terços se resulta gravidez. Gravidez é o maior aumento do título."
+}
+],
+"peg": [
+[
+"A pena do estupro do art. 213 passou a ser de 10 a 18 anos.",
+"Isso é o **estupro de vulnerável**. O art. 213 segue com **6 a 10 anos**."
+],
+[
+"A vulnerabilidade do menor de 14 anos pode ser relativizada se houver namoro e consentimento.",
+"O art. 217-A, § 4º-A, diz que a presunção é **absoluta** e **inadmissível** a relativização."
+],
+[
+"A ação penal nos crimes contra a liberdade sexual é pública condicionada à representação.",
+"É **incondicionada** desde a Lei 13.718/2018 (art. 225)."
+],
+[
+"O assédio sexual é punido com reclusão de 1 a 2 anos.",
+"É **detenção** de 1 a 2 anos (art. 216-A)."
+],
+[
+"A importunação sexual é crime hediondo.",
+"**Não é.** A Lei 8.072/1990 não a inclui."
+],
+[
+"Se da conduta do art. 217-A resulta morte, a pena é de 12 a 30 anos.",
+"Desde a Lei 15.280/2025 é de **20 a 40 anos** e multa."
+],
+[
+"Divulgar cena de estupro é punido com reclusão de 1 a 5 anos.",
+"Desde a Lei 15.280/2025 é de **4 a 10 anos** e multa (art. 218-C)."
+],
+[
+"O aumento por gravidez resultante do crime é de um terço.",
+"É de **metade a 2/3** (art. 234-A, III)."
+]
+],
+"fecho": [
+"Estupro **6 a 10**; com lesão grave ou vítima de 14 a 17, **8 a 12**; morte, **12 a 30**.",
+"Vulnerável **10 a 18**; lesão grave **12 a 24**; morte **20 a 40**, sempre com multa.",
+"Menor de 14: presunção **absoluta**, sem relativização.",
+"Importunação **1 a 5**; fraude **2 a 6**; assédio, **detenção** de 1 a 2.",
+"Art. 218 **6 a 14**; 218-A **5 a 12**; 218-B **7 a 16**; 218-C **4 a 10**.",
+"Ação penal **incondicionada** nos Capítulos I e II.",
+"Hediondos: 213, 217-A e 218-B. Os outros, não."
+],
+"sim": [
+{
+"e": "Segundo o Código Penal, com a redação dada pela Lei 15.280/2025, a pena do crime de estupro de vulnerável, na forma simples, é de reclusão de",
+"alts": [
+"8 a 15 anos.",
+"10 a 18 anos, e multa.",
+"6 a 10 anos.",
+"12 a 24 anos, e multa.",
+"20 a 40 anos, e multa."
+],
+"g": 1,
+"com": "A Lei 15.280/2025 elevou o caput do art. 217-A para 10 a 18 anos e acrescentou a multa. A opção A é a pena anterior; a D é a do resultado lesão grave, e a E, a do resultado morte.",
+"card": "07"
+},
+{
+"e": "Em processo por estupro de vulnerável, a defesa sustenta que a vítima, de 13 anos, consentiu e já tinha experiência sexual anterior. À luz do Código Penal, essa tese",
+"alts": [
+"pode ser acolhida, por se tratar de presunção relativa de vulnerabilidade.",
+"pode ser acolhida se houver relação de namoro comprovada.",
+"não pode ser acolhida, porque a presunção de vulnerabilidade é absoluta e sua relativização é inadmissível.",
+"só pode ser acolhida se a vítima tiver mais de 12 anos.",
+"não pode ser acolhida, mas autoriza a redução da pena de um terço."
+],
+"g": 2,
+"com": "O art. 217-A, § 4º-A, incluído pela Lei 15.353/2026, afirma a presunção absoluta; o § 5º manda aplicar as penas independentemente de consentimento, experiência sexual, relações anteriores ou gravidez. Não há a redução da opção E.",
+"card": "08"
+},
+{
+"e": "No ônibus, um homem se encosta e pratica ato libidinoso contra uma passageira, sem o consentimento dela e sem violência ou grave ameaça. A conduta configura",
+"alts": [
+"estupro, com reclusão de 6 a 10 anos.",
+"assédio sexual, com detenção de 1 a 2 anos.",
+"ato obsceno, com detenção de 3 meses a 1 ano.",
+"violação sexual mediante fraude, com reclusão de 2 a 6 anos.",
+"importunação sexual, com reclusão de 1 a 5 anos."
+],
+"g": 4,
+"com": "Sem constrangimento por violência ou grave ameaça, o ato libidinoso sem anuência é a importunação sexual do art. 215-A. O assédio exige relação de superioridade hierárquica no trabalho.",
+"card": "04"
+},
+{
+"e": "Assinale a opção que apresenta somente crimes considerados hediondos pela Lei 8.072/1990.",
+"alts": [
+"Estupro, estupro de vulnerável e favorecimento da prostituição de criança ou adolescente.",
+"Estupro, importunação sexual e assédio sexual.",
+"Estupro de vulnerável, violação sexual mediante fraude e rufianismo.",
+"Assédio sexual, divulgação de cena de estupro e casa de prostituição.",
+"Importunação sexual, registro não autorizado da intimidade sexual e ato obsceno."
+],
+"g": 0,
+"com": "A Lei 8.072/1990 traz o estupro (art. 213), o estupro de vulnerável (art. 217-A) e o favorecimento da prostituição de criança, adolescente ou vulnerável (art. 218-B). Importunação, assédio e divulgação de cena não são hediondos.",
+"card": "14"
+},
+{
+"e": "Um professor pratica conjunção carnal, na presença de aluna de 12 anos, com outra pessoa adulta, para satisfazer sua lascívia, sem qualquer contato físico com a criança. A conduta corresponde a",
+"alts": [
+"estupro de vulnerável, com reclusão de 10 a 18 anos.",
+"corrupção de menores do art. 218, com reclusão de 6 a 14 anos.",
+"satisfação de lascívia mediante presença de criança, com reclusão de 5 a 12 anos e multa.",
+"importunação sexual, com reclusão de 1 a 5 anos.",
+"ato obsceno, com detenção de 3 meses a 1 ano."
+],
+"g": 2,
+"com": "Praticar ato libidinoso na presença de menor de 14 anos, sem contato com a vítima, é o art. 218-A: 5 a 12 anos e multa. O art. 218 pune quem induz a criança a satisfazer a lascívia de outrem.",
+"card": "11"
+},
+{
+"e": "Sobre a ação penal nos crimes contra a dignidade sexual, assinale a opção correta.",
+"alts": [
+"Procede-se mediante queixa, salvo se a vítima for vulnerável.",
+"Procede-se mediante representação, no prazo de 6 meses.",
+"Procede-se mediante ação penal pública incondicionada nos crimes dos Capítulos I e II do Título VI.",
+"Procede-se mediante ação penal pública condicionada, salvo se houver violência real.",
+"Procede-se mediante requisição do Ministro da Justiça."
+],
+"g": 2,
+"com": "O art. 225, com a redação da Lei 13.718/2018, estabelece a ação pública incondicionada. A opção D repete a Súmula 608 do STF, hoje superada pelo texto legal, que tornou todas incondicionadas.",
+"card": "14"
+},
+{
+"e": "Ex-companheiro divulga em grupo de mensagens, por vingança, vídeo de sexo gravado com o consentimento da vítima, mas divulgado sem autorização dela. Quanto ao art. 218-C do Código Penal,",
+"alts": [
+"não há crime, porque a gravação foi consentida.",
+"a pena é de reclusão de 1 a 5 anos, sem aumento.",
+"a pena é de detenção de 6 meses a 1 ano, por se tratar de registro da intimidade.",
+"a pena é de reclusão de 4 a 10 anos e multa, aumentada de 1/3 a 2/3 pela relação íntima de afeto e pelo fim de vingança.",
+"a conduta é atípica, por ausência de previsão legal."
+],
+"g": 3,
+"com": "O art. 218-C pune a divulgação sem consentimento da vítima, hoje com 4 a 10 anos e multa, e o § 1º aumenta de 1/3 a 2/3 quando há relação íntima de afeto ou fim de vingança. A opção C descreve o art. 216-B, que é a gravação, não a divulgação.",
+"card": "13"
+}
+],
+"conferir": [
+"Confirme no edital a data de corte da legislação. A Lei 15.280/2025 (05/12/2025) e a Lei 15.353/2026 (08/03/2026) mudaram este título.",
+"Materiais anteriores a dezembro de 2025 trazem o estupro de vulnerável com 8 a 15 anos e o art. 218-C com 1 a 5 anos.",
+"A Lei 8.072/1990 ainda cita “art. 218-B, caput e §§ 1º e 2º”, mas o § 1º foi revogado pela Lei 15.280/2025. A hediondez do art. 218-B permanece.",
+"Procurei súmula nova sobre erro quanto à idade da vítima no art. 217-A e não localizei enunciado. Não decore tese sobre isso."
+],
+"fontes": [
+[
+"NORMA",
+"Código Penal, arts. 213 a 234-B, texto compilado",
+"https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+],
+[
+"NORMA",
+"Lei 15.280/2025 (penas dos crimes sexuais contra vulnerável; art. 338-A do CP)",
+"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15280.htm"
+],
+[
+"NORMA",
+"Lei 15.353/2026 (presunção absoluta de vulnerabilidade)",
+"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15353.htm"
+],
+[
+"NORMA",
+"Lei 13.718/2018 (importunação sexual, ação penal e aumentos)",
+"https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/L13718.htm"
+],
+[
+"NORMA",
+"Lei 8.072/1990 (crimes hediondos), art. 1º",
+"https://www.planalto.gov.br/ccivil_03/leis/l8072.htm"
+],
+[
+"SÚMULA",
+"STJ 593; STF 608 (superada pelo art. 225)",
+""
+]
+]
+}

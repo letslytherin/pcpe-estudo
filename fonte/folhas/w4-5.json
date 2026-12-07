@@ -1,0 +1,539 @@
+{
+"id": "w4-5",
+"area": "Português",
+"conferido": "07/12/2026",
+"titulo": "Classes de palavras e **tempos e modos verbais**",
+"lead": "As dez classes da Nomenclatura Gramatical Brasileira, os três modos e seus tempos, as formas nominais e os acentos de forma verbal que o Acordo Ortográfico mantém ou dispensa.",
+"trilha": [
+[
+"As dez classes",
+"variáveis e invariáveis"
+],
+[
+"As que mais caem",
+"pronome, advérbio, preposição e conjunção"
+],
+[
+"Modos e tempos",
+"indicativo, subjuntivo e imperativo"
+],
+[
+"Acento e armadilhas",
+"pôde, têm, creem, -ear e -iar"
+]
+],
+"nums": [
+[
+"10 classes",
+"substantivo, artigo, adjetivo, numeral, pronome, verbo, advérbio, preposição, conjunção e interjeição"
+],
+[
+"3 modos e 3 formas nominais",
+"indicativo, subjuntivo e imperativo; infinitivo, gerúndio e particípio"
+],
+[
+"6 tempos no indicativo, 3 no subjuntivo",
+"o imperativo não tem tempo, só afirmativo e negativo"
+],
+[
+"pôde x pode",
+"circunflexo obrigatório na 3ª pessoa do pretérito perfeito (Base IX, 6º, a)"
+]
+],
+"mudou": [],
+"mudou_nota": "Nada mudou. Vale o Acordo Ortográfico da Língua Portuguesa, promulgado pelo Decreto 6.583/2008, obrigatório no Brasil desde 1º/1/2016 (Decreto 7.875/2012). A terminologia das classes e dos tempos vem da Nomenclatura Gramatical Brasileira, Portaria MEC 36, de 28/01/1959. A conjugação e a grafia de cada forma se conferem no VOLP, da Academia Brasileira de Letras.",
+"cards": [
+{
+"t": "As dez classes",
+"ctx": "Seis variáveis e quatro invariáveis.",
+"key": "Variáveis: substantivo, artigo, adjetivo, numeral, pronome e **verbo**.",
+"pts": [
+"Invariáveis: advérbio, preposição, conjunção e interjeição.",
+"Variável é a que flexiona em gênero, número, grau, pessoa, tempo ou modo.",
+"A classe depende da função no texto, não da forma isolada."
+],
+"fonte": "NGB, Portaria MEC 36/1959.",
+"mac": "As invariáveis são as quatro que “não mudam”: ADV, PREP, CONJ e INTERJ."
+},
+{
+"t": "Substantivo e adjetivo",
+"ctx": "A classe muda com o emprego.",
+"key": "Substantivo **nomeia**; adjetivo **caracteriza** o substantivo.",
+"pts": [
+"Adjetivo substantivado: “os humildes herdarão a terra”.",
+"Substantivo adjetivado: “homem fera”, “cor laranja”.",
+"Locução adjetiva equivale a adjetivo: de aluno = discente."
+],
+"fonte": "NGB, Portaria MEC 36/1959."
+},
+{
+"t": "Artigo e numeral",
+"ctx": "Os dois parecem iguais antes do substantivo.",
+"key": "**Um** é artigo quando indetermina; é numeral quando **conta**.",
+"pts": [
+"Artigo definido: o, a, os, as. Indefinido: um, uma, uns, umas.",
+"Numerais: cardinal, ordinal, multiplicativo e fracionário.",
+"Ambos é numeral; cada é pronome indefinido."
+],
+"fonte": "NGB, Portaria MEC 36/1959."
+},
+{
+"t": "Pronomes pessoais",
+"ctx": "A função separa o reto do oblíquo.",
+"key": "Oblíquo **o, a, os, as** faz objeto direto; **lhe, lhes** faz objeto indireto.",
+"pts": [
+"Reto: eu, tu, ele, nós, vós, eles. Fazem sujeito.",
+"Depois de preposição, usa-se o oblíquo tônico: “para mim”, não “para eu”.",
+"“Para eu fazer” existe: aí eu é sujeito do infinitivo."
+],
+"fonte": "NGB, Portaria MEC 36/1959."
+},
+{
+"t": "Pronomes relativos",
+"ctx": "Retomam um termo anterior e ligam orações.",
+"key": "**Cujo** indica posse e **nunca** vem com artigo depois.",
+"pts": [
+"Que, quem, qual, quanto, onde, cujo e suas flexões.",
+"Quem só se refere a pessoa e vem com preposição.",
+"Onde só para lugar físico; para o resto, em que."
+],
+"fonte": "NGB, Portaria MEC 36/1959."
+},
+{
+"t": "Advérbio",
+"ctx": "Modifica verbo, adjetivo ou outro advérbio.",
+"key": "É **invariável**: se concorda, não é advérbio.",
+"pts": [
+"“Ela está meio cansada”: meio é advérbio, fica invariável.",
+"“Meia dúzia”: meia é numeral e concorda.",
+"Locução adverbial: às pressas, de repente, por isso."
+],
+"fonte": "NGB, Portaria MEC 36/1959."
+},
+{
+"t": "Preposição e conjunção",
+"ctx": "As duas ligam, mas de modos diferentes.",
+"key": "Preposição liga **termos**; conjunção liga **orações** ou termos de igual função.",
+"pts": [
+"Essenciais: a, ante, após, até, com, contra, de, desde, em, entre, para, perante, por, sem, sob, sobre, trás.",
+"Acidentais: conforme, segundo, durante, exceto, mediante.",
+"Depois de preposição, verbo só no infinitivo."
+],
+"fonte": "NGB, Portaria MEC 36/1959."
+},
+{
+"t": "A palavra “que”",
+"ctx": "A campeã de questão de classe de palavra.",
+"key": "Pode ser **seis** coisas diferentes.",
+"pts": [
+"Pronome relativo: o livro que li. Conjunção integrante: disse que viria.",
+"Advérbio de intensidade: que linda! Pronome interrogativo: que horas são?",
+"Partícula expletiva, que se pode retirar: quase que caiu.",
+"Substantivo: há um que de tristeza nela."
+],
+"fonte": "NGB, Portaria MEC 36/1959."
+},
+{
+"t": "Os seis tempos do indicativo",
+"ctx": "O modo da certeza, do fato.",
+"key": "Presente, pretérito **perfeito**, **imperfeito**, **mais-que-perfeito**, futuro do presente e futuro do pretérito.",
+"pts": [
+"Perfeito: cantei, concluído. Imperfeito: cantava, durativo.",
+"Mais-que-perfeito simples: cantara, anterior a outro passado.",
+"Futuro do pretérito: cantaria, também usado como polidez ou hipótese."
+],
+"fonte": "NGB, Portaria MEC 36/1959."
+},
+{
+"t": "Os três tempos do subjuntivo",
+"ctx": "O modo da hipótese, do desejo, da dúvida.",
+"key": "Presente (**que eu cante**), pretérito imperfeito (**se eu cantasse**) e futuro (**quando eu cantar**).",
+"pts": [
+"O futuro do subjuntivo vem de quando, se, enquanto, assim que.",
+"Em verbo irregular ele se revela: se eu vier, quando eu puser, se ele quiser.",
+"Correlação: se eu tivesse estudado, teria passado."
+],
+"fonte": "NGB, Portaria MEC 36/1959."
+},
+{
+"t": "O imperativo",
+"ctx": "Ordem, pedido, conselho.",
+"key": "Afirmativo: **tu** e **vós** vêm do presente do **indicativo** sem o -s final; o resto, do subjuntivo.",
+"pts": [
+"canta tu, cantai vós; cante você, cantemos nós, cantem vocês.",
+"Negativo: todas as pessoas vêm do presente do subjuntivo.",
+"não cantes tu, não canteis vós, não cante você.",
+"Não existe imperativo na 1ª pessoa do singular."
+],
+"fonte": "NGB, Portaria MEC 36/1959."
+},
+{
+"t": "Formas nominais",
+"ctx": "Não têm modo nem pessoa definidos.",
+"key": "Infinitivo, **gerúndio** e **particípio**.",
+"pts": [
+"Infinitivo pessoal flexiona: é bom eles saírem.",
+"Verbos abundantes têm dois particípios: aceito e aceitado, pago e pagado.",
+"Com ter e haver, use a forma regular; com ser e estar, a irregular."
+],
+"fonte": "NGB, Portaria MEC 36/1959; VOLP."
+},
+{
+"t": "Acentos de forma verbal",
+"ctx": "O que o Acordo manteve e o que dispensou.",
+"key": "**pôde** x pode; **têm** e **vêm** no plural; **mantêm** x mantém.",
+"pts": [
+"Sem circunflexo: creem, deem, leem, veem, preveem, releem (Base IX, 7º).",
+"Sem circunflexo: voo, enjoo, abençoo, povoo (Base IX, 8º).",
+"Facultativo: dêmos x demos e fôrma x forma (Base IX, 6º, b).",
+"Sem acento: apazigue, arguem, argui, delinquis (Base X, 7º)."
+],
+"fonte": "Acordo Ortográfico, Bases VIII, IX e X (Decreto 6.583/2008)."
+},
+{
+"t": "Verbos em -ear e em -iar",
+"ctx": "A diferença aparece nas formas rizotônicas.",
+"key": "-ear faz **-eio**; -iar faz **-io**.",
+"pts": [
+"nomear: eu nomeio. passear: eu passeio.",
+"copiar: eu copio. premiar: eu premio.",
+"Cinco verbos em -iar fogem da regra e fazem -eio."
+],
+"fonte": "Acordo Ortográfico, nota sobre verbos em -ear e -iar; VOLP.",
+"mac": "MARIA: Mediar, Ansiar, Remediar, Intermediar e Incendiar. Eu medeio, anseio, remedeio, intermedeio e incendeio."
+}
+],
+"avancado": [
+[
+"Futuro do subjuntivo x infinitivo pessoal",
+"As duas formas são iguais nos verbos regulares, e a prova só usa irregulares. Teste trocando por “quando”: quando eu **vier** (vir, verbo vir) e quando eu **vir** (ver, verbo ver). Com preposição, infinitivo: para eu **ver**, para eu **vir**. Assim também: quando eu **puser** x para eu **pôr**; se ele **quiser** x para ele **querer**."
+],
+[
+"O “se” e suas três funções",
+"Pronome apassivador, com verbo transitivo direto e sujeito paciente: vendem-se casas, isto é, casas são vendidas. Índice de indeterminação do sujeito, com verbo intransitivo ou transitivo indireto, verbo sempre no singular: precisa-se de professores. Conjunção, quando inicia oração: se chover, não saio (condicional) e não sei se ele vem (integrante)."
+],
+[
+"Correlação de tempos que a banca testa",
+"Hipótese no passado: “se eu tivesse estudado, teria passado”, nunca “se eu teria estudado”. Hipótese no presente ou futuro: “se eu estudar, passarei”. Pedido polido: “gostaria de pedir”, futuro do pretérito. E o mais-que-perfeito composto: “eu tinha saído quando ele chegou”."
+]
+],
+"miolo": [
+{
+"tipo": "tabela",
+"t": "Os tempos com o verbo cantar",
+"cab": [
+"Tempo",
+"Forma",
+"Sentido"
+],
+"lin": [
+[
+"Presente do indicativo",
+"canto",
+"fato atual ou habitual"
+],
+[
+"Pretérito perfeito",
+"cantei",
+"concluído no passado"
+],
+[
+"Pretérito imperfeito",
+"cantava",
+"contínuo ou repetido no passado"
+],
+[
+"Mais-que-perfeito",
+"cantara",
+"passado anterior a outro passado"
+],
+[
+"Futuro do presente",
+"cantarei",
+"fato por vir"
+],
+[
+"Futuro do pretérito",
+"cantaria",
+"hipótese, condição, polidez"
+],
+[
+"Presente do subjuntivo",
+"que eu cante",
+"desejo, dúvida"
+],
+[
+"Imperfeito do subjuntivo",
+"se eu cantasse",
+"hipótese irreal"
+],
+[
+"Futuro do subjuntivo",
+"quando eu cantar",
+"fato futuro eventual"
+]
+]
+},
+{
+"tipo": "passos",
+"t": "Como montar o imperativo em prova",
+"lin": [
+"Conjugue o presente do indicativo: canto, cantas, canta, cantamos, cantais, cantam.",
+"Tome as formas cantas e cantais e corte o -s final: canta tu, cantai vós.",
+"Conjugue o presente do subjuntivo: cante, cantes, cante, cantemos, canteis, cantem.",
+"Para as demais pessoas do afirmativo, use o subjuntivo: cante você, cantemos nós, cantem vocês.",
+"No negativo, use o subjuntivo em todas as pessoas: não cantes tu, não canteis vós."
+]
+},
+{
+"tipo": "fluxo",
+"t": "Que classe é esse “que”?",
+"q": "Dá para substituir por “o qual”?",
+"ramos": [
+{
+"r": "Sim",
+"ok": 1,
+"txt": "Pronome relativo.",
+"pts": [
+"O livro que li = o livro o qual li.",
+"Tem antecedente e exerce função na oração."
+]
+},
+{
+"r": "Não, e inicia oração completa",
+"txt": "Conjunção integrante.",
+"pts": [
+"Disse que viria: a oração completa o verbo disse.",
+"Troca-se o trecho por isso: disse isso."
+]
+},
+{
+"r": "Não, e dá para retirar",
+"txt": "Partícula expletiva ou de realce.",
+"pts": [
+"Quase que caiu; nós é que sabemos."
+]
+}
+]
+},
+{
+"tipo": "tabela",
+"t": "Acento em forma verbal: tem ou não tem",
+"cab": [
+"Forma",
+"Acento",
+"Base do Acordo"
+],
+"lin": [
+[
+"pôde (pretérito) x pode (presente)",
+"circunflexo obrigatório",
+"IX, 6º, a"
+],
+[
+"têm, vêm, mantêm, detêm (plural)",
+"circunflexo",
+"VIII, 1º, c e IX, 5º"
+],
+[
+"tem, vem, mantém, detém (singular)",
+"sem acento ou agudo",
+"VIII, 1º, c"
+],
+[
+"creem, deem, leem, veem",
+"sem acento",
+"IX, 7º"
+],
+[
+"voo, enjoo, abençoo",
+"sem acento",
+"IX, 8º"
+],
+[
+"dêmos x demos; fôrma x forma",
+"facultativo",
+"IX, 6º, b"
+],
+[
+"pôr (verbo) x por (preposição)",
+"circunflexo mantido",
+"VIII, 3º"
+],
+[
+"apazigue, arguem, argui",
+"sem acento",
+"X, 7º"
+]
+]
+},
+{
+"tipo": "macete",
+"t": "Modo pela pergunta",
+"txt": "O fato é tratado como real? Indicativo. Como possível, desejado ou duvidoso? Subjuntivo. É ordem, pedido ou conselho? Imperativo. E se não tem pessoa nem tempo próprios, é forma nominal."
+}
+],
+"peg": [
+[
+"A palavra meio é sempre invariável.",
+"Como **advérbio** é invariável (meio cansada), mas como **numeral** concorda (meia dúzia)."
+],
+[
+"O imperativo afirmativo deriva inteiramente do presente do subjuntivo.",
+"**Tu** e **vós** vêm do presente do indicativo, sem o -s final: canta tu, cantai vós."
+],
+[
+"O futuro do subjuntivo do verbo ver é “quando eu ver”.",
+"É **quando eu vir**. “Quando eu vier” é do verbo **vir**."
+],
+[
+"As formas creem, deem, leem e veem levam acento circunflexo.",
+"Não levam, desde o Acordo Ortográfico (Base IX, 7º)."
+],
+[
+"O acento diferencial foi todo abolido pelo Acordo.",
+"Permanecem **pôde** x pode e **pôr** x por; dêmos e fôrma são facultativos."
+],
+[
+"Em “eu premio o vencedor”, a forma correta é “premeio”.",
+"Premiar é verbo em -iar: faz **premio**. Só MARIA faz -eio."
+],
+[
+"O numeral ambos é um pronome indefinido.",
+"**Ambos é numeral.** Cada e algum são pronomes indefinidos."
+],
+[
+"Depois do pronome relativo cujo pode vir artigo.",
+"Nunca: diz-se “o autor **cujo livro** li”, e não “cujo o livro”."
+]
+],
+"fecho": [
+"Dez classes: seis variáveis, quatro invariáveis.",
+"Indicativo tem **6** tempos; subjuntivo, **3**; imperativo, nenhum.",
+"Imperativo afirmativo: tu e vós do indicativo sem -s.",
+"pôde e pôr guardam o acento; creem, deem, leem e veem não.",
+"Futuro do subjuntivo: quando eu **vir** (ver) e quando eu **vier** (vir).",
+"-ear faz -eio; -iar faz -io, menos MARIA.",
+"Classe se decide pela função: o mesmo “que” muda de classe."
+],
+"sim": [
+{
+"e": "Assinale a opção em que a forma verbal está corretamente empregada, de acordo com a norma-padrão.",
+"alts": [
+"Quando eu ver o resultado, aviso você.",
+"Se eu ver o delegado, entrego o relatório.",
+"Quando eu vir o resultado, aviso você.",
+"Quando eu vier o resultado, aviso você.",
+"Se eu vir ao plantão amanhã, assino o livro."
+],
+"g": 2,
+"com": "Trata-se do verbo ver no futuro do subjuntivo: quando eu vir. “Quando eu vier” é do verbo vir, e a opção E troca os dois verbos de lugar.",
+"card": "10"
+},
+{
+"e": "Nas frases “Ela está meio aborrecida” e “Comprei meia dúzia de ovos”, a palavra destacada é, respectivamente,",
+"alts": [
+"numeral e advérbio.",
+"advérbio e numeral.",
+"adjetivo e numeral.",
+"advérbio e adjetivo.",
+"pronome indefinido e numeral."
+],
+"g": 1,
+"com": "Na primeira, meio modifica o adjetivo aborrecida e é advérbio, por isso invariável. Na segunda, indica quantidade e concorda com dúzia: é numeral.",
+"card": "06"
+},
+{
+"e": "Em “Nós é que resolvemos o caso”, a palavra que é",
+"alts": [
+"pronome relativo.",
+"conjunção integrante.",
+"advérbio de intensidade.",
+"pronome interrogativo.",
+"partícula expletiva, que pode ser retirada da frase."
+],
+"g": 4,
+"com": "A frase continua correta sem o que: “Nós resolvemos o caso”. Por isso é partícula expletiva ou de realce. Pronome relativo pediria antecedente e função sintática.",
+"card": "08"
+},
+{
+"e": "Assinale a opção em que a acentuação gráfica das formas verbais está inteiramente correta.",
+"alts": [
+"Eles mantêm o sigilo porque não pôde haver vazamento.",
+"Eles mantém o sigilo porque não pôde haver vazamento.",
+"Eles mantêm o sigilo e crêem na perícia.",
+"Eles mantém o sigilo e creem na perícia.",
+"Eles mantêem o sigilo e creem na perícia."
+],
+"g": 0,
+"com": "Mantêm, 3ª pessoa do plural, leva circunflexo, e pôde, pretérito perfeito, também. Crêem perdeu o circunflexo com o Acordo (Base IX, 7º), e a grafia mantêem não existe.",
+"card": "13"
+},
+{
+"e": "Assinale a opção que apresenta a forma verbal correta na 1ª pessoa do singular do presente do indicativo.",
+"alts": [
+"Eu remedio a situação.",
+"Eu passeo no parque.",
+"Eu copeio o documento.",
+"Eu remedeio a situação.",
+"Eu intermedio o acordo."
+],
+"g": 3,
+"com": "Remediar é um dos cinco verbos em -iar que se conjugam como os em -ear: eu remedeio. Copiar faz copio, e passear faz passeio.",
+"card": "14"
+},
+{
+"e": "Assinale a opção em que o imperativo está formado de acordo com a norma-padrão.",
+"alts": [
+"Não cantes tu, canta tu, cante você.",
+"Não canta tu, canta tu, cante você.",
+"Cantas tu, cante você, cantem vocês.",
+"Não cante tu, cantai vós, cantem vocês.",
+"Não cantes tu, cantas tu, cante você."
+],
+"g": 0,
+"com": "No afirmativo, tu vem do indicativo sem o -s: canta tu. No negativo, tudo vem do subjuntivo: não cantes tu. As opções B, D e E misturam as duas origens.",
+"card": "11"
+},
+{
+"e": "Em “Precisa-se de agentes experientes”, a partícula se é",
+"alts": [
+"pronome apassivador, e agentes é sujeito paciente.",
+"índice de indeterminação do sujeito, e o verbo fica no singular.",
+"conjunção condicional.",
+"conjunção integrante.",
+"pronome reflexivo, objeto direto do verbo."
+],
+"g": 1,
+"com": "Precisar de é transitivo indireto, o que impede a voz passiva sintética: o se indetermina o sujeito e o verbo permanece no singular. Em “vendem-se casas”, aí sim o se é apassivador."
+}
+],
+"conferir": [
+"A grafia e a conjugação de qualquer forma verbal se conferem no VOLP, da Academia Brasileira de Letras. Manual de curso não é fonte.",
+"Algumas gramáticas listam o imperativo como modo com tempo próprio, e outras não. A NGB o trata como modo, com afirmativo e negativo.",
+"A classificação de ambos como numeral e de cada como pronome indefinido segue a NGB; há gramáticas que divergem.",
+"O emprego de acento facultativo (dêmos, fôrma) raramente é cobrado como erro: a banca costuma cobrar o obrigatório, pôde e pôr."
+],
+"fontes": [
+[
+"NORMA",
+"Decreto 6.583/2008 — Acordo Ortográfico da Língua Portuguesa, Bases VIII, IX e X",
+"https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm"
+],
+[
+"NORMA",
+"Decreto 7.875/2012 — transição até 31/12/2015",
+"https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7875.htm"
+],
+[
+"REFERÊNCIA",
+"Vocabulário Ortográfico da Língua Portuguesa (VOLP), Academia Brasileira de Letras",
+"https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
+],
+[
+"REFERÊNCIA",
+"Nomenclatura Gramatical Brasileira (NGB), Portaria MEC 36, de 28/01/1959",
+""
+]
+]
+}

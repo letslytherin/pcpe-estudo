@@ -1,0 +1,536 @@
+{
+"id": "w5-4",
+"area": "Direito Penal",
+"conferido": "07/12/2026",
+"titulo": "Patrimônio II: **estelionato e receptação**",
+"lead": "Arts. 171 a 180-A do Código Penal, já com a Lei 15.397/2026 (que subiu a receptação e revogou a representação no estelionato) e a Lei 15.358/2026 (facções e CNPJ).",
+"trilha": [
+[
+"Estelionato",
+"arts. 171 e 171-A"
+],
+[
+"Outras fraudes",
+"arts. 172 a 179"
+],
+[
+"Receptação",
+"arts. 180 e 180-A"
+],
+[
+"Imunidades e efeitos",
+"arts. 181 a 183-A e 92, IV"
+]
+],
+"nums": [
+[
+"1 a 5 anos",
+"estelionato simples: o caput não subiu em 2026"
+],
+[
+"4 a 8 anos",
+"fraude eletrônica do art. 171, § 2º-A"
+],
+[
+"2 a 6 anos",
+"receptação simples desde abril de 2026 (antes: 1 a 4)"
+],
+[
+"3 a 8 anos",
+"receptação qualificada (§ 1º) e receptação de animal (art. 180-A)"
+]
+],
+"mudou": [
+{
+"antes": "Estelionato: só se procedia mediante representação (art. 171, § 5º, incluído pela Lei 13.964/2019), salvo vítima Administração Pública, criança, adolescente, pessoa com deficiência mental ou maior de 70 anos.",
+"agora": "**Lei 15.397/2026** (30/04/2026) **revogou o § 5º** e seus quatro incisos. O Código não exige mais representação para o estelionato.",
+"cobra": "“O estelionato só se procede mediante representação da vítima.” Hoje não há mais essa regra no art. 171."
+},
+{
+"antes": "Quem emprestava a conta bancária para dinheiro de crime respondia, no máximo, como partícipe ou por lavagem.",
+"agora": "**Lei 15.397/2026** criou a **cessão de conta laranja** (art. 171, § 2º, VII): ceder conta, de graça ou paga, para recursos de atividade criminosa. Pena do caput: **1 a 5 anos** e multa.",
+"cobra": "A pena do inciso VII é a do caput, e não a de 4 a 8 anos da fraude eletrônica."
+},
+{
+"antes": "Receptação simples: reclusão de 1 a 4 anos. Receptação de animal: 2 a 5 anos, só de semovente domesticável de produção.",
+"agora": "**Lei 15.397/2026**: receptação simples de **2 a 6 anos** e multa; receptação de animal (art. 180-A) de **3 a 8 anos**, agora também de **animal doméstico**.",
+"cobra": "Pena antiga como distrator, e a inclusão do animal doméstico no art. 180-A."
+},
+{
+"antes": "Art. 180, § 5º: na receptação culposa o juiz podia deixar de aplicar a pena ao primário; na dolosa valia o privilégio do art. 155, § 2º.",
+"agora": "**Lei 15.358/2026** (24/03/2026) **revogou o § 5º** e criou o **§ 8º**: aumento de **2/3** se o agente integra organização criminosa ultraviolenta, grupo paramilitar ou milícia. O art. 92, IV, passou a prever a **suspensão do CNPJ por 180 dias** do estabelecimento usado para receptação.",
+"cobra": "“Na receptação culposa o juiz pode deixar de aplicar a pena.” Essa regra foi revogada."
+}
+],
+"mudou_nota": "A pena do caput do art. 171 segue **1 a 5 anos** e multa: a Lei 15.397/2026 só reescreveu o texto. O § 2º-A (fraude eletrônica) continua com **4 a 8 anos**; a lei ampliou as hipóteses, incluindo a duplicação de dispositivo eletrônico ou de aplicação de internet.",
+"cards": [
+{
+"t": "Estelionato",
+"ctx": "Obter vantagem ilícita, em prejuízo alheio, induzindo ou mantendo alguém em erro por artifício, ardil ou outro meio fraudulento.",
+"key": "Reclusão de **1 a 5 anos** e multa.",
+"pts": [
+"A vítima entrega a coisa, enganada: é a fraude que vicia a vontade.",
+"Crime material: precisa da vantagem e do prejuízo.",
+"Primário e prejuízo de pequeno valor: privilégio do art. 155, § 2º."
+],
+"fonte": "CP, art. 171, caput e § 1º (Lei 15.397/2026)."
+},
+{
+"t": "Ação penal no estelionato",
+"ctx": "O § 5º exigia representação desde o Pacote Anticrime.",
+"key": "O § 5º foi **revogado** pela Lei 15.397/2026.",
+"pts": [
+"Sem regra especial, vale o art. 100 do CP: ação pública incondicionada.",
+"Decore: a exigência de representação saiu do Código em 2026."
+],
+"fonte": "CP, art. 171, § 5º (revogado pela Lei 15.397/2026); art. 100.",
+"novo": 1
+},
+{
+"t": "Fraude eletrônica",
+"ctx": "Golpe com informações dadas pela vítima ou por terceiro induzido a erro.",
+"key": "Reclusão de **4 a 8 anos** e multa.",
+"pts": [
+"Redes sociais, telefone, e-mail falso, duplicação de dispositivo ou de aplicação.",
+"Servidor mantido fora do país: aumento de 1/3 a 2/3 (§ 2º-B).",
+"Vítima idosa ou vulnerável: aumento de 1/3 ao dobro (§ 4º).",
+"Art. 171-A: fraude com ativos virtuais ou valores mobiliários, também 4 a 8 anos."
+],
+"fonte": "CP, art. 171, §§ 2º-A, 2º-B e 4º (Lei 15.397/2026), e art. 171-A (Lei 14.478/2022).",
+"novo": 1
+},
+{
+"t": "Cessão de conta laranja",
+"ctx": "Ceder conta bancária para o dinheiro do crime passar por ela.",
+"key": "Nas mesmas penas do caput: **1 a 5 anos** e multa.",
+"pts": [
+"Vale se o dinheiro financia atividade criminosa ou é fruto dela.",
+"Gratuita ou paga: tanto faz.",
+"É o inciso VII do § 2º, novo em 2026."
+],
+"fonte": "CP, art. 171, § 2º, VII (Lei 15.397/2026).",
+"novo": 1
+},
+{
+"t": "As seis fraudes do § 2º",
+"ctx": "Figuras equiparadas, todas com a pena do caput.",
+"key": "Pena de **1 a 5 anos** e multa, mais o inciso VII de 2026.",
+"pts": [
+"Disposição de coisa alheia como própria; alienação fraudulenta de coisa própria.",
+"Defraudação de penhor; fraude na entrega de coisa.",
+"Fraude para receber seguro; cheque sem fundos."
+],
+"fonte": "CP, art. 171, § 2º, I a VII.",
+"mac": "Pensa em “vender o que não é meu, vender o meu que não pode, sumir com o penhor, entregar menos, autolesão pelo seguro, cheque sem fundo e conta laranja”."
+},
+{
+"t": "Aumentos do estelionato",
+"ctx": "Dois aumentos diferentes, muito trocados em prova.",
+"key": "**1/3** se contra entidade pública; **1/3 ao dobro** se contra idoso ou vulnerável.",
+"pts": [
+"O § 3º alcança instituto de economia popular, assistência social ou beneficência.",
+"Súmula 24 do STJ: o § 3º incide quando a vítima é entidade autárquica da Previdência Social.",
+"Contra instituição financeira ou segurança privada: 1/3 até o dobro (art. 183-A)."
+],
+"fonte": "CP, art. 171, §§ 3º e 4º, e art. 183-A; Súmula 24 do STJ."
+},
+{
+"t": "Cheque sem fundos",
+"ctx": "O inciso VI do § 2º e as súmulas de sempre.",
+"key": "Pagar **antes** do recebimento da denúncia impede a ação penal.",
+"pts": [
+"Súmula 554 do STF: o pagamento depois do recebimento da denúncia não obsta a ação.",
+"Súmula 521 do STF: o foro é o do local da recusa do pagamento pelo sacado.",
+"Súmula 48 do STJ: no cheque falsificado, o foro é o do local da obtenção da vantagem."
+],
+"fonte": "CP, art. 171, § 2º, VI; Súmulas 521 e 554 do STF; Súmula 48 do STJ."
+},
+{
+"t": "Outras fraudes do capítulo",
+"ctx": "Tipos menores dos arts. 172 a 179.",
+"key": "Duplicata simulada: detenção de **2 a 4 anos** e multa.",
+"pts": [
+"Abuso de incapazes: reclusão de 2 a 6 anos. Induzimento à especulação: 1 a 3 anos.",
+"Fraude no comércio: detenção de 6 meses a 2 anos, ou multa.",
+"Outras fraudes (art. 176): detenção de 15 dias a 2 meses, só com representação.",
+"Fraude à execução (art. 179): detenção de 6 meses a 2 anos, só mediante queixa."
+],
+"fonte": "CP, arts. 172 a 179."
+},
+{
+"t": "Receptação própria e imprópria",
+"ctx": "Adquirir, receber, transportar, conduzir ou ocultar coisa que **sabe** ser produto de crime, ou influir para que terceiro de boa-fé a receba.",
+"key": "Reclusão de **2 a 6 anos** e multa.",
+"pts": [
+"O crime anterior tem de ser crime: contravenção não serve.",
+"Imprópria: o agente apenas influi para que terceiro de boa-fé adquira.",
+"Consuma com o recebimento, ou com o simples influir na forma imprópria."
+],
+"fonte": "CP, art. 180, caput (Lei 15.397/2026).",
+"novo": 1
+},
+{
+"t": "Receptação qualificada",
+"ctx": "No exercício de atividade comercial ou industrial, com coisa que **deve saber** ser produto de crime.",
+"key": "Reclusão de **3 a 8 anos** e multa.",
+"pts": [
+"Equipara-se o comércio irregular ou clandestino, inclusive em residência (§ 2º).",
+"A pena é maior mesmo com elemento subjetivo mais fraco: é o texto da lei.",
+"Efeito da condenação: suspensão do CNPJ por 180 dias (art. 92, IV)."
+],
+"fonte": "CP, art. 180, §§ 1º e 2º, e art. 92, IV (Lei 15.358/2026).",
+"novo": 1
+},
+{
+"t": "Receptação culposa",
+"ctx": "Adquirir ou receber coisa que, pela natureza, pela desproporção de preço ou pela condição de quem oferece, deve presumir-se de origem criminosa.",
+"key": "Detenção de **1 mês a 1 ano**, ou multa, **ou ambas**.",
+"pts": [
+"O perdão judicial do antigo § 5º foi revogado em 2026.",
+"É a única forma culposa do título."
+],
+"fonte": "CP, art. 180, § 3º; § 5º revogado pela Lei 15.358/2026.",
+"novo": 1
+},
+{
+"t": "Autonomia da receptação",
+"ctx": "A relação com o crime anterior.",
+"key": "É punível **ainda que desconhecido ou isento de pena** o autor do crime antecedente.",
+"pts": [
+"Basta que o fato anterior seja crime e esteja provado.",
+"Não é preciso condenação pelo crime anterior."
+],
+"fonte": "CP, art. 180, § 4º."
+},
+{
+"t": "Receptação em dobro e de animal",
+"ctx": "Qualificadoras pelo objeto e pelo dono.",
+"key": "**Dobro** para bens públicos (§ 6º) e para fios, cabos e cargas ferroviárias (§ 7º).",
+"pts": [
+"O § 6º alcança União, Estados, Municípios, autarquias, empresas públicas e concessionárias.",
+"O § 7º vale para o caput ou para o § 1º, conforme o caso.",
+"Facção, milícia ou grupo paramilitar: aumento de 2/3 (§ 8º).",
+"Receptação de animal (art. 180-A): 3 a 8 anos, inclusive de animal doméstico."
+],
+"fonte": "CP, art. 180, §§ 6º a 8º, e art. 180-A.",
+"novo": 1
+},
+{
+"t": "Imunidades também aqui",
+"ctx": "Os arts. 181 a 183 valem para todo o Título II.",
+"key": "Isento de pena contra **cônjuge** na constância do casamento, **ascendente** ou **descendente**.",
+"pts": [
+"Depende de representação: cônjuge separado, irmão, tio ou sobrinho que coabita.",
+"Não valem com violência ou grave ameaça, nem para o estranho que participa.",
+"Não valem se a vítima tem 60 anos ou mais."
+],
+"fonte": "CP, arts. 181 a 183."
+}
+],
+"avancado": [
+[
+"Fraude que engana máquina é estelionato?",
+"O estelionato pede alguém induzido ou mantido em erro. Quando a fraude serve para burlar a vigilância e o agente mesmo retira o bem, é furto mediante fraude (art. 155, § 4º, II). Quando a vítima, enganada, entrega o bem ou faz a transferência, é estelionato. No golpe por aplicativo, a chave é saber quem movimentou o dinheiro: a vítima enganada, estelionato; o agente, com a senha captada, furto por fraude eletrônica."
+],
+[
+"A revogação do § 5º e o tempo do crime",
+"A exigência de representação saiu do Código em 30/04/2026. A regra tem natureza processual com reflexo penal, e a mudança piora a situação do réu: para fatos anteriores, a discussão sobre manter a representação existe. Em prova objetiva, responda pelo texto atual: o art. 171 não traz mais o § 5º."
+],
+[
+"Receptação qualificada: pena maior, dolo menor",
+"O caput exige que o agente **saiba** da origem criminosa e pune com 2 a 6 anos. O § 1º se contenta com **deve saber** e pune com 3 a 8 anos, porque alcança quem age no comércio. A crítica doutrinária é antiga, mas a banca cobra a letra da lei: comerciante que deve saber responde pela pena maior."
+]
+],
+"miolo": [
+{
+"tipo": "tabela",
+"t": "Penas antes e depois de 2026",
+"cab": [
+"Crime",
+"Antes",
+"Agora"
+],
+"lin": [
+[
+"Estelionato (caput)",
+"1 a 5",
+"1 a 5 (igual)"
+],
+[
+"Fraude eletrônica (§ 2º-A)",
+"4 a 8",
+"4 a 8 (igual)"
+],
+[
+"Cessão de conta laranja",
+"não existia",
+"1 a 5"
+],
+[
+"Receptação simples",
+"1 a 4",
+"2 a 6"
+],
+[
+"Receptação qualificada",
+"3 a 8",
+"3 a 8 (igual)"
+],
+[
+"Receptação culposa",
+"1 mês a 1 ano",
+"1 mês a 1 ano (igual)"
+],
+[
+"Receptação de animal",
+"2 a 5",
+"3 a 8"
+]
+]
+},
+{
+"tipo": "fluxo",
+"t": "Qual receptação?",
+"q": "O que o agente sabia e onde ele agia?",
+"ramos": [
+{
+"r": "Sabia da origem",
+"txt": "Receptação própria ou imprópria: 2 a 6 anos e multa.",
+"pts": [
+"Adquirir, receber, transportar, conduzir, ocultar ou influir."
+]
+},
+{
+"r": "Deve saber, no comércio",
+"ok": 1,
+"txt": "Receptação qualificada: 3 a 8 anos e multa.",
+"pts": [
+"Vale o comércio irregular, inclusive em casa.",
+"Efeito: CNPJ suspenso por 180 dias."
+]
+},
+{
+"r": "Deve presumir, fora do comércio",
+"txt": "Receptação culposa: detenção de 1 mês a 1 ano, ou multa, ou ambas.",
+"pts": [
+"Preço fora da realidade ou vendedor suspeito.",
+"Sem perdão judicial desde 2026."
+]
+}
+]
+},
+{
+"tipo": "tabela",
+"t": "Ação penal no capítulo das fraudes",
+"cab": [
+"Crime",
+"Ação penal"
+],
+"lin": [
+[
+"Estelionato (art. 171)",
+"pública incondicionada: o § 5º foi revogado"
+],
+[
+"Outras fraudes (art. 176)",
+"pública condicionada à representação"
+],
+[
+"Fraude à execução (art. 179)",
+"privada, só mediante queixa"
+],
+[
+"Receptação (art. 180)",
+"pública incondicionada"
+],
+[
+"Contra ascendente ou descendente",
+"isenção de pena (art. 181)"
+],
+[
+"Contra irmão ou tio que coabita",
+"condicionada à representação (art. 182)"
+]
+]
+},
+{
+"tipo": "macete",
+"t": "Furto, estelionato ou receptação",
+"txt": "Quem tira é furto. Quem engana para a vítima entregar é estelionato. Quem fica com a coisa depois é receptação. O receptador nunca participa do crime anterior: se participou, responde por ele."
+}
+],
+"peg": [
+[
+"O estelionato só se procede mediante representação da vítima.",
+"O **§ 5º do art. 171 foi revogado** pela Lei 15.397/2026."
+],
+[
+"A pena da receptação simples é de reclusão de 1 a 4 anos.",
+"Desde a Lei 15.397/2026 é de **2 a 6 anos** e multa."
+],
+[
+"Na receptação culposa, sendo primário o agente, o juiz pode deixar de aplicar a pena.",
+"O **§ 5º do art. 180 foi revogado** pela Lei 15.358/2026."
+],
+[
+"A receptação só é punível se o autor do crime anterior for condenado.",
+"É punível ainda que ele seja **desconhecido ou isento de pena** (art. 180, § 4º)."
+],
+[
+"A receptação qualificada do § 1º exige que o agente saiba da origem criminosa.",
+"Basta que **deva saber**, no exercício de atividade comercial ou industrial."
+],
+[
+"Ceder conta bancária para dinheiro de crime é fraude eletrônica, com pena de 4 a 8 anos.",
+"É o § 2º, VII, punido com a pena do **caput**: 1 a 5 anos e multa."
+],
+[
+"O art. 180-A alcança apenas semovente domesticável de produção.",
+"Desde 2026 alcança também **animal doméstico**, com pena de 3 a 8 anos."
+],
+[
+"O pagamento do cheque sem fundos depois do recebimento da denúncia extingue a punibilidade.",
+"Súmula 554 do STF: **não obsta** o prosseguimento da ação penal."
+]
+],
+"fecho": [
+"Estelionato **1 a 5**; fraude eletrônica e ativos virtuais **4 a 8**.",
+"O § 5º do art. 171 **caiu**: não há mais representação no Código.",
+"Conta laranja é § 2º, VII, com a pena do caput.",
+"Receptação **2 a 6**; qualificada **3 a 8**; culposa, detenção de 1 mês a 1 ano.",
+"Receptação de animal **3 a 8**, inclusive doméstico.",
+"Dobro para bem público e para fios, cabos e cargas; **2/3** para facção.",
+"Receptação é autônoma: vale ainda que o autor anterior seja desconhecido."
+],
+"sim": [
+{
+"e": "Com a revogação do § 5º do art. 171 do Código Penal pela Lei 15.397/2026, a ação penal no crime de estelionato, como regra, é",
+"alts": [
+"pública condicionada à representação da vítima.",
+"privada, mediante queixa.",
+"pública incondicionada.",
+"pública condicionada à requisição do Ministro da Justiça.",
+"privada subsidiária da pública."
+],
+"g": 2,
+"com": "Revogado o § 5º, não há regra especial no art. 171, e vale o art. 100 do Código Penal: a ação penal é pública incondicionada. A opção A era a regra entre 2019 e abril de 2026.",
+"card": "02"
+},
+{
+"e": "João, comerciante de peças usadas, compra em sua loja, por um décimo do preço de mercado, peças que deve saber serem produto de furto. A conduta corresponde a",
+"alts": [
+"receptação simples, com reclusão de 2 a 6 anos e multa.",
+"receptação qualificada, com reclusão de 3 a 8 anos e multa.",
+"receptação culposa, com detenção de 1 mês a 1 ano.",
+"favorecimento real.",
+"furto qualificado pela fraude."
+],
+"g": 1,
+"com": "No exercício de atividade comercial, com coisa que deve saber ser produto de crime, incide o § 1º do art. 180: 3 a 8 anos. A receptação culposa (opção C) é a de quem adquire fora do comércio, pela desproporção de preço.",
+"card": "10"
+},
+{
+"e": "Assinale a opção que indica corretamente a pena do crime de cessão de conta laranja, incluído no Código Penal pela Lei 15.397/2026.",
+"alts": [
+"Reclusão de 4 a 8 anos, e multa.",
+"Reclusão de 2 a 6 anos, e multa.",
+"Detenção de 1 a 2 anos, e multa.",
+"Reclusão de 1 a 5 anos, e multa.",
+"Reclusão de 3 a 8 anos, e multa."
+],
+"g": 3,
+"com": "O art. 171, § 2º, VII, diz “nas mesmas penas incorre quem”, de modo que a pena é a do caput: 1 a 5 anos e multa. A opção A é a da fraude eletrônica do § 2º-A.",
+"card": "04"
+},
+{
+"e": "Sobre a receptação, julgue a afirmativa correta.",
+"alts": [
+"A receptação culposa admite perdão judicial ao agente primário, nos termos do art. 180, § 5º.",
+"A receptação não é punível quando é desconhecido o autor do crime de que proveio a coisa.",
+"A receptação de fios e cabos de energia elétrica tem a pena aumentada de 2/3.",
+"A receptação pressupõe que o fato anterior seja crime ou contravenção penal.",
+"Tratando-se de bens do patrimônio da União, aplica-se em dobro a pena prevista no caput."
+],
+"g": 4,
+"com": "O art. 180, § 6º, dobra a pena do caput quando o bem é do patrimônio público. A opção A está errada porque o § 5º foi revogado pela Lei 15.358/2026; no § 7º, fios e cabos levam a pena em dobro, não 2/3, que é o aumento do § 8º, das facções.",
+"card": "13"
+},
+{
+"e": "Maria, enganada por telefone, acredita falar com o gerente do banco e ela mesma faz uma transferência para a conta indicada pelo golpista. A conduta do golpista configura",
+"alts": [
+"furto mediante fraude eletrônica.",
+"estelionato na forma do art. 171, § 2º-A, com reclusão de 4 a 8 anos e multa.",
+"estelionato simples, com reclusão de 1 a 5 anos e multa.",
+"apropriação indébita.",
+"receptação própria."
+],
+"g": 1,
+"com": "Quem movimentou o dinheiro foi a vítima, induzida a erro por contato telefônico: é a fraude eletrônica do § 2º-A. Se o agente tivesse usado a senha captada para transferir ele mesmo, seria furto mediante fraude (opção A).",
+"card": "03"
+},
+{
+"e": "Pedro furtou e, dias depois, vendeu o aparelho furtado a Lucas, que conhecia a origem do bem. Sobre a responsabilidade de Pedro e de Lucas,",
+"alts": [
+"Pedro responde por furto; Lucas, por receptação própria.",
+"ambos respondem por receptação.",
+"Pedro responde por furto e receptação; Lucas, por receptação.",
+"Pedro responde por furto; Lucas é impunível, por ser mero adquirente.",
+"ambos respondem por furto, em concurso de pessoas."
+],
+"g": 0,
+"com": "O autor do crime anterior não pratica receptação do próprio proveito: Pedro responde pelo furto. Lucas adquiriu coisa que sabia ser produto de crime, o que é receptação própria, hoje punida com 2 a 6 anos e multa.",
+"card": "09"
+},
+{
+"e": "Em relação aos crimes de estelionato e de receptação praticados sem violência ou grave ameaça, assinale a opção correta quanto às imunidades dos arts. 181 a 183 do Código Penal.",
+"alts": [
+"Não se aplicam aos crimes de estelionato e receptação, por serem crimes de fraude.",
+"Aplicam-se a todos os crimes do Título II, inclusive estelionato e receptação.",
+"Aplicam-se apenas ao furto e à apropriação indébita.",
+"Aplicam-se somente quando o prejuízo é de pequeno valor.",
+"Aplicam-se ainda que a vítima tenha mais de 60 anos de idade."
+],
+"g": 1,
+"com": "O art. 181 fala em “qualquer dos crimes previstos neste título”, o que inclui o estelionato e a receptação. A opção E erra porque o art. 183, III, afasta a imunidade quando a vítima tem 60 anos ou mais.",
+"card": "14"
+}
+],
+"conferir": [
+"Confirme no edital a data de corte da legislação. As Leis 15.358 (24/03/2026) e 15.397 (30/04/2026) mudaram este capítulo.",
+"Materiais anteriores a 2026 trazem a receptação simples com 1 a 4 anos, o perdão judicial da receptação culposa e a representação no estelionato. Para a prova vale o texto atual.",
+"A repercussão da revogação do § 5º do art. 171 sobre fatos anteriores a 30/04/2026 ainda rende discussão. Para a objetiva, responda pelo texto em vigor.",
+"Procurei súmula específica sobre a constitucionalidade da pena do art. 180, § 1º, e não localizei enunciado sumulado. Não decore tese sobre isso."
+],
+"fontes": [
+[
+"NORMA",
+"Código Penal, arts. 171 a 183-A e art. 92, texto compilado",
+"https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+],
+[
+"NORMA",
+"Lei 15.397/2026 (estelionato, receptação e receptação de animal)",
+"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15397.htm"
+],
+[
+"NORMA",
+"Lei 15.358/2026 (marco legal do combate ao crime organizado)",
+"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15358.htm"
+],
+[
+"NORMA",
+"Lei 9.426/1996 (redação anterior do art. 180)",
+"https://www.planalto.gov.br/ccivil_03/leis/l9426.htm"
+],
+[
+"NORMA",
+"Lei 13.330/2016 (redação anterior do art. 180-A)",
+"https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13330.htm"
+],
+[
+"SÚMULA",
+"STF 521 e 554; STJ 17, 24, 48 e 73",
+""
+]
+]
+}
