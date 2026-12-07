@@ -1,0 +1,480 @@
+{
+"id": "w8-4",
+"area": "Direito Penal",
+"conferido": "07/12/2026",
+"titulo": "Funcionário público: **peculato, corrupção e prevaricação**",
+"lead": "Arts. 312 a 327 do Código Penal, o Capítulo I dos crimes contra a administração pública. O Gran registra 20 questões Cebraspe neste item, e quase todas giram em torno do verbo do tipo e do tamanho da pena.",
+"trilha": [
+[
+"Peculato e verbas",
+"arts. 312 a 315"
+],
+[
+"Concussão e corrupção passiva",
+"arts. 316 e 317"
+],
+[
+"Prevaricação e omissões",
+"arts. 318 a 324"
+],
+[
+"Sigilo e conceito de funcionário",
+"arts. 325 a 327"
+]
+],
+"nums": [
+[
+"2 a 12 anos",
+"reclusão no peculato, na concussão e na corrupção passiva"
+],
+[
+"3 meses a 1 ano",
+"detenção na prevaricação, no peculato culposo e na corrupção passiva privilegiada"
+],
+[
+"1/3",
+"aumento se o autor ocupa cargo em comissão ou função de direção (art. 327, § 2º)"
+],
+[
+"3 a 8 anos",
+"excesso de exação e facilitação de contrabando ou descaminho"
+]
+],
+"mudou": [],
+"mudou_nota": "Nenhuma lei de 2025 ou 2026 tocou os arts. 312 a 327. A última mudança foi a **Lei 13.964/2019** (Pacote Anticrime), que elevou a pena da concussão de 2 a 8 para **2 a 12 anos**. As Leis 15.358, 15.397 e 15.517, de 2026, mexeram em outros capítulos do Código Penal, não neste.",
+"cards": [
+{
+"t": "Peculato",
+"ctx": "O funcionário se apropria de dinheiro, valor ou bem móvel, público ou particular, que tem sob posse em razão do cargo, ou o desvia.",
+"key": "Reclusão de **2 a 12 anos** e multa.",
+"pts": [
+"Apropriação: fica com a coisa. Desvio: dá a ela destino diverso, em proveito próprio ou alheio.",
+"O bem pode ser de particular, desde que o funcionário o tenha em razão do cargo.",
+"É crime próprio, mas o particular pode ser coautor se conhecer a condição do funcionário."
+],
+"fonte": "CP, art. 312, caput."
+},
+{
+"t": "Peculato-furto",
+"ctx": "O funcionário não tem a posse do bem, mas o subtrai valendo-se da facilidade que o cargo lhe dá.",
+"key": "Mesma pena do caput: **2 a 12 anos** e multa.",
+"pts": [
+"O que diferencia do furto qualificado é a facilidade decorrente da qualidade de funcionário.",
+"Também responde quem apenas concorre para a subtração."
+],
+"fonte": "CP, art. 312, § 1º.",
+"mac": "Sem posse e com facilidade do cargo: peculato-furto."
+},
+{
+"t": "Peculato culposo",
+"ctx": "O funcionário concorre culposamente para o crime de outrem.",
+"key": "Detenção de **3 meses a 1 ano**. A reparação do dano antes da sentença irrecorrível **extingue a punibilidade**.",
+"pts": [
+"Se a reparação é posterior à sentença irrecorrível, reduz de metade a pena imposta.",
+"É a única hipótese do capítulo em que a devolução apaga o crime.",
+"No peculato doloso a devolução pode render, no máximo, arrependimento posterior."
+],
+"fonte": "CP, art. 312, §§ 2º e 3º."
+},
+{
+"t": "Peculato mediante erro de outrem",
+"ctx": "O funcionário recebe dinheiro ou utilidade por erro de quem paga e fica com ele.",
+"key": "Reclusão de **1 a 4 anos** e multa.",
+"pts": [
+"Também chamado de peculato-estelionato, mas o erro não é provocado pelo agente.",
+"Se o funcionário provoca o erro, a figura é outra: estelionato ou concussão."
+],
+"fonte": "CP, art. 313."
+},
+{
+"t": "Crimes de informática do funcionário",
+"ctx": "Duas figuras criadas em 2000 para os sistemas da administração.",
+"key": "Inserir dados falsos (art. 313-A): **2 a 12 anos**. Modificar sistema sem autorização (art. 313-B): **3 meses a 2 anos**.",
+"pts": [
+"O art. 313-A exige funcionário autorizado e fim de vantagem indevida ou de causar dano.",
+"O art. 313-B alcança qualquer funcionário e dispensa esse fim especial.",
+"No art. 313-B, dano à administração ou ao administrado aumenta de 1/3 até a metade."
+],
+"fonte": "CP, arts. 313-A e 313-B.",
+"mac": "313-A é inserir dado falso; 313-B é mexer no sistema."
+},
+{
+"t": "Documento e verba pública",
+"ctx": "Duas condutas de pena bem diferente.",
+"key": "Extravio de livro ou documento (art. 314): **1 a 4 anos**. Emprego irregular de verbas (art. 315): **1 a 3 meses** ou multa.",
+"pts": [
+"O art. 314 é subsidiário: só se o fato não constituir crime mais grave.",
+"No art. 315 a verba é aplicada em finalidade diversa da prevista em lei, sem proveito pessoal."
+],
+"fonte": "CP, arts. 314 e 315."
+},
+{
+"t": "Concussão",
+"ctx": "O funcionário **exige** vantagem indevida, para si ou para outro, ainda que fora da função ou antes de assumi-la, mas em razão dela.",
+"key": "Reclusão de **2 a 12 anos** e multa.",
+"pts": [
+"O verbo é exigir: há imposição, não pedido.",
+"Não exige violência nem grave ameaça; se houver, o caminho é a extorsão.",
+"Crime formal: consuma com a exigência, mesmo sem receber nada."
+],
+"fonte": "CP, art. 316, caput (Lei 13.964/2019)."
+},
+{
+"t": "Excesso de exação",
+"ctx": "O funcionário exige tributo que sabe ou deveria saber indevido, ou cobra o devido por meio vexatório ou gravoso que a lei não autoriza.",
+"key": "Reclusão de **3 a 8 anos** e multa.",
+"pts": [
+"Se desvia para si o que recebeu para os cofres públicos: 2 a 12 anos (§ 2º).",
+"Aqui entra a cobrança humilhante, mesmo de tributo devido."
+],
+"fonte": "CP, art. 316, §§ 1º e 2º."
+},
+{
+"t": "Corrupção passiva",
+"ctx": "Solicitar ou receber vantagem indevida, ou aceitar promessa dela, em razão da função.",
+"key": "Reclusão de **2 a 12 anos** e multa. Aumento de **1/3** se o funcionário retarda ou omite ato de ofício, ou o pratica com infração de dever.",
+"pts": [
+"Três verbos: solicitar, receber e aceitar promessa.",
+"Crime formal nas formas solicitar e aceitar promessa.",
+"Não é necessária bilateralidade: pode haver corrupção passiva sem corrupção ativa."
+],
+"fonte": "CP, art. 317, caput e § 1º."
+},
+{
+"t": "Corrupção passiva privilegiada",
+"ctx": "O funcionário pratica, deixa de praticar ou retarda ato de ofício cedendo a pedido ou influência de outrem, sem vantagem.",
+"key": "Detenção de **3 meses a 1 ano**, ou multa.",
+"pts": [
+"Não há vantagem indevida: há favor.",
+"Se o motivo é sentimento ou interesse próprio, o crime é prevaricação."
+],
+"fonte": "CP, art. 317, § 2º."
+},
+{
+"t": "Prevaricação",
+"ctx": "Retardar ou deixar de praticar ato de ofício, ou praticá-lo contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal.",
+"key": "Detenção de **3 meses a 1 ano** e multa.",
+"pts": [
+"O elemento que decide é o interesse ou sentimento pessoal.",
+"Sem esse motivo, o fato pode ser só falta disciplinar.",
+"O art. 319-A pune o diretor ou agente que deixa o preso com celular: detenção de 3 meses a 1 ano."
+],
+"fonte": "CP, arts. 319 e 319-A.",
+"mac": "Prevaricação é por capricho próprio; § 2º do 317 é por pedido alheio."
+},
+{
+"t": "Omissões e excessos do funcionário",
+"ctx": "Quatro figuras de pena pequena que a banca gosta de embaralhar.",
+"key": "Condescendência criminosa (art. 320) e abandono de função (art. 323): **15 dias a 1 mês**. Advocacia administrativa (art. 321): **1 a 3 meses**. Violência arbitrária (art. 322): **6 meses a 3 anos**.",
+"pts": [
+"Condescendência: deixar de responsabilizar subordinado por indulgência.",
+"Advocacia administrativa com interesse ilegítimo: 3 meses a 1 ano, além da multa.",
+"Abandono com prejuízo público: 3 meses a 1 ano; em faixa de fronteira: 1 a 3 anos.",
+"Parte da doutrina vê o art. 322 revogado pela lei de abuso de autoridade; o texto segue no Código."
+],
+"fonte": "CP, arts. 320 a 324."
+},
+{
+"t": "Violação de sigilo funcional",
+"ctx": "Revelar fato sigiloso conhecido em razão do cargo, ou facilitar a revelação.",
+"key": "Detenção de **6 meses a 2 anos**, ou multa. Se resulta dano: reclusão de **2 a 6 anos** e multa.",
+"pts": [
+"Incorre na mesma pena quem empresta senha e permite acesso de pessoa não autorizada a banco de dados público.",
+"Também quem usa indevidamente o acesso restrito.",
+"Devassar sigilo de proposta de concorrência (art. 326): 3 meses a 1 ano e multa."
+],
+"fonte": "CP, arts. 325 e 326."
+},
+{
+"t": "Quem é funcionário público",
+"ctx": "Conceito penal, mais amplo que o administrativo.",
+"key": "Quem exerce cargo, emprego ou função pública, ainda que **transitoriamente ou sem remuneração**.",
+"pts": [
+"Equiparado: quem atua em entidade paraestatal e quem trabalha para empresa contratada ou conveniada para atividade típica da administração.",
+"Cargo em comissão ou função de direção ou assessoramento: pena aumentada de 1/3.",
+"Segundo a Súmula 599 do STJ, o princípio da insignificância não se aplica aos crimes contra a administração pública."
+],
+"fonte": "CP, art. 327; Súmula 599 do STJ."
+}
+],
+"avancado": [
+[
+"Exigir, solicitar ou ameaçar",
+"Três crimes vizinhos se separam pelo verbo e pelo meio. Exigir vantagem em razão da função é concussão (art. 316). Solicitar, receber ou aceitar promessa é corrupção passiva (art. 317). Se o funcionário usa violência ou grave ameaça para obter vantagem econômica, sai do capítulo e vai para a extorsão (art. 158)."
+],
+[
+"Prevaricação ou corrupção passiva privilegiada",
+"Os dois têm a mesma pena, de 3 meses a 1 ano, e a mesma conduta de retardar ou omitir ato de ofício. O que muda é o motivo. Interesse ou sentimento pessoal do próprio funcionário: prevaricação (art. 319). Cedeu a pedido ou influência de outro, sem vantagem: art. 317, § 2º."
+],
+[
+"Reparação do dano no peculato",
+"Só o peculato culposo tem a extinção da punibilidade pela reparação feita antes da sentença irrecorrível (art. 312, § 3º). No peculato doloso a devolução espontânea, antes do recebimento da denúncia, pode valer como arrependimento posterior do art. 16, com redução de 1/3 a 2/3, mas não apaga o crime."
+]
+],
+"miolo": [
+{
+"tipo": "tabela",
+"t": "O verbo decide o crime",
+"cab": [
+"Conduta",
+"Crime",
+"Pena"
+],
+"lin": [
+[
+"Apropriar-se ou desviar bem que tem em razão do cargo",
+"Peculato (art. 312)",
+"2 a 12 anos"
+],
+[
+"Exigir vantagem indevida",
+"Concussão (art. 316)",
+"2 a 12 anos"
+],
+[
+"Solicitar, receber ou aceitar promessa de vantagem",
+"Corrupção passiva (art. 317)",
+"2 a 12 anos"
+],
+[
+"Omitir ato de ofício por interesse pessoal",
+"Prevaricação (art. 319)",
+"3 meses a 1 ano"
+],
+[
+"Omitir ato de ofício a pedido de outrem",
+"Corrupção passiva privilegiada (art. 317, § 2º)",
+"3 meses a 1 ano"
+],
+[
+"Patrocinar interesse privado na administração",
+"Advocacia administrativa (art. 321)",
+"1 a 3 meses"
+],
+[
+"Deixar de responsabilizar subordinado por indulgência",
+"Condescendência criminosa (art. 320)",
+"15 dias a 1 mês"
+]
+]
+},
+{
+"tipo": "fluxo",
+"t": "O funcionário quis vantagem indevida. Qual crime?",
+"q": "De que modo ele buscou a vantagem?",
+"ramos": [
+{
+"r": "Exigiu, impondo-se",
+"ok": 1,
+"txt": "Concussão, art. 316: reclusão de 2 a 12 anos e multa.",
+"pts": [
+"Basta a exigência: não precisa receber.",
+"Sem violência nem grave ameaça."
+]
+},
+{
+"r": "Pediu, recebeu ou aceitou promessa",
+"txt": "Corrupção passiva, art. 317: reclusão de 2 a 12 anos e multa.",
+"pts": [
+"Aumento de 1/3 se retarda, omite ou infringe dever funcional."
+]
+},
+{
+"r": "Usou violência ou grave ameaça",
+"txt": "Extorsão, art. 158: reclusão de 4 a 10 anos e multa.",
+"pts": [
+"Sai do título dos crimes contra a administração."
+]
+}
+]
+},
+{
+"tipo": "regua",
+"t": "As penas do capítulo em escada",
+"lin": [
+[
+"15 dias a 1 mês",
+"condescendência criminosa, abandono de função, exercício funcional irregular"
+],
+[
+"1 a 3 meses",
+"advocacia administrativa, emprego irregular de verbas"
+],
+[
+"3 meses a 1 ano",
+"prevaricação, peculato culposo, art. 317, § 2º, art. 319-A"
+],
+[
+"6 meses a 2 anos",
+"violação de sigilo funcional"
+],
+[
+"1 a 4 anos",
+"peculato mediante erro, extravio de documento"
+],
+[
+"3 a 8 anos",
+"excesso de exação, facilitação de contrabando"
+],
+[
+"2 a 12 anos",
+"peculato, concussão, corrupção passiva, art. 313-A"
+]
+]
+},
+{
+"tipo": "macete",
+"t": "Para não trocar os nomes",
+"txt": "Peculato é dinheiro na mão; concussão é exigência; corrupção passiva é pedido; prevaricação é preguiça com motivo pessoal; condescendência é passar a mão na cabeça do subordinado."
+}
+],
+"peg": [
+[
+"Na concussão, o funcionário solicita a vantagem indevida.",
+"Na concussão ele **exige**. Solicitar é corrupção passiva (art. 317)."
+],
+[
+"A pena da concussão é de reclusão de 2 a 8 anos.",
+"Desde a Lei 13.964/2019 é de **2 a 12 anos** e multa."
+],
+[
+"A reparação do dano antes da sentença extingue a punibilidade em qualquer peculato.",
+"Só no peculato **culposo** (art. 312, § 3º)."
+],
+[
+"Só pode ser sujeito do peculato quem é bem remunerado e ocupa cargo efetivo.",
+"Funcionário público, para fins penais, é quem exerce função pública **mesmo sem remuneração** ou transitoriamente (art. 327)."
+],
+[
+"O peculato só alcança bens públicos.",
+"Alcança também **bem particular** que o funcionário tenha em razão do cargo."
+],
+[
+"O princípio da insignificância pode afastar o peculato de pequeno valor.",
+"Segundo a **Súmula 599 do STJ**, ele não se aplica aos crimes contra a administração pública."
+],
+[
+"Quem deixa de praticar ato de ofício a pedido de um amigo comete prevaricação.",
+"Comete corrupção passiva **privilegiada** (art. 317, § 2º). Prevaricação exige interesse ou sentimento **pessoal**."
+],
+[
+"A corrupção passiva só se configura se houver alguém praticando corrupção ativa.",
+"Os crimes são **autônomos**: pode haver corrupção passiva sem a ativa, e o contrário."
+]
+],
+"fecho": [
+"Peculato, concussão, corrupção passiva e art. 313-A: todos **2 a 12** anos.",
+"Prevaricação, peculato culposo e art. 317, § 2º: **3 meses a 1 ano**.",
+"Exigir é concussão; pedir, receber ou aceitar é corrupção passiva.",
+"Motivo pessoal é prevaricação; pedido de outro é art. 317, § 2º.",
+"Só o peculato **culposo** tem extinção pela reparação do dano.",
+"Funcionário público é até quem atua sem remuneração ou de passagem.",
+"Cargo em comissão ou direção: pena aumentada de **1/3** (art. 327, § 2º)."
+],
+"sim": [
+{
+"e": "Um policial, em razão da função, exige de um comerciante a quantia de R$ 2.000 para não lavrar um auto. O comerciante se recusa e nada é pago. Nessa situação, a conduta do policial configura",
+"alts": [
+"corrupção passiva consumada.",
+"concussão consumada.",
+"concussão tentada, porque nada foi recebido.",
+"extorsão consumada.",
+"prevaricação."
+],
+"g": 1,
+"com": "O verbo exigir é o da concussão (art. 316), crime formal: consuma com a exigência, ainda que a vantagem não seja entregue. A corrupção passiva pressupõe solicitar, receber ou aceitar promessa, e não impor.",
+"card": "07"
+},
+{
+"e": "Acerca do peculato, assinale a opção correta.",
+"alts": [
+"O objeto material deve ser necessariamente bem público.",
+"A pena do peculato doloso é de reclusão de 1 a 4 anos e multa.",
+"No peculato culposo, a reparação do dano, se posterior à sentença irrecorrível, extingue a punibilidade.",
+"No peculato culposo, a reparação do dano anterior à sentença irrecorrível extingue a punibilidade.",
+"O peculato-furto pressupõe que o funcionário tenha a posse do bem em razão do cargo."
+],
+"g": 3,
+"com": "Art. 312, § 3º: a reparação anterior à sentença irrecorrível extingue a punibilidade; a posterior apenas reduz de metade a pena. A opção A erra porque o bem pode ser particular, e a E inverte o § 1º, que exige justamente a ausência de posse.",
+"card": "03"
+},
+{
+"e": "Um servidor deixa de aplicar multa a um infrator porque foi convencido por um vereador amigo, sem receber nada em troca. A conduta corresponde a",
+"alts": [
+"prevaricação (art. 319).",
+"corrupção passiva privilegiada (art. 317, § 2º).",
+"advocacia administrativa (art. 321).",
+"condescendência criminosa (art. 320).",
+"fato atípico, por ausência de vantagem indevida."
+],
+"g": 1,
+"com": "Ceder a pedido ou influência de outrem, sem vantagem, é a figura do art. 317, § 2º, com detenção de 3 meses a 1 ano. A prevaricação, mais tentadora, exigiria interesse ou sentimento pessoal do próprio servidor.",
+"card": "10"
+},
+{
+"e": "Com relação ao conceito penal de funcionário público, julgue a situação: um estagiário não remunerado de uma repartição e um empregado de empresa contratada para executar atividade típica da administração pública praticam, nessa condição, peculato. Assinale a opção correta.",
+"alts": [
+"Nenhum dos dois pode ser sujeito ativo, por falta de vínculo estatutário.",
+"Apenas o estagiário pode, porque atua dentro da repartição.",
+"Ambos respondem: o primeiro é funcionário público e o segundo é a ele equiparado.",
+"Apenas o empregado da contratada pode, porque recebe remuneração.",
+"Ambos respondem, mas com a pena aumentada de um terço em qualquer caso."
+],
+"g": 2,
+"com": "O art. 327, caput, abrange quem exerce função pública ainda que sem remuneração, e o § 1º equipara quem trabalha para empresa contratada ou conveniada para atividade típica da administração. O aumento de 1/3 do § 2º é só para cargo em comissão ou função de direção ou assessoramento.",
+"card": "14"
+},
+{
+"e": "Assinale a opção que indica corretamente a pena cominada ao crime de excesso de exação, na forma do art. 316, § 1º, do Código Penal.",
+"alts": [
+"Detenção de 3 meses a 1 ano e multa.",
+"Reclusão de 2 a 12 anos e multa.",
+"Reclusão de 1 a 4 anos e multa.",
+"Detenção de 6 meses a 2 anos ou multa.",
+"Reclusão de 3 a 8 anos e multa."
+],
+"g": 4,
+"com": "O excesso de exação tem reclusão de 3 a 8 anos e multa, a mesma faixa da facilitação de contrabando ou descaminho (art. 318). A opção B é a pena do caput do art. 316, distrator frequente.",
+"card": "08"
+},
+{
+"e": "Um agente público empresta sua senha a um amigo, que acessa dados sigilosos do sistema da polícia civil. Não houve dano demonstrado. A conduta se enquadra em",
+"alts": [
+"violação de sigilo funcional (art. 325, § 1º, I), com detenção de 6 meses a 2 anos, ou multa.",
+"inserção de dados falsos em sistema de informações (art. 313-A), com reclusão de 2 a 12 anos.",
+"modificação não autorizada de sistema de informações (art. 313-B).",
+"prevaricação (art. 319).",
+"fato atípico, pois quem acessou os dados não era funcionário público."
+],
+"g": 0,
+"com": "O art. 325, § 1º, I, pune quem permite ou facilita, por empréstimo de senha, o acesso de pessoa não autorizada a sistemas da administração; a pena é a do caput. O art. 313-A exigiria inserir, alterar ou excluir dados, o que não ocorreu.",
+"card": "13"
+}
+],
+"conferir": [
+"Confirme no edital a data de corte da legislação. Os arts. 312 a 327 não foram alterados em 2025 nem em 2026, mas a prova pode cobrar comparação com as penas novas de outros capítulos.",
+"Parte da doutrina sustenta que o art. 322 (violência arbitrária) foi revogado pela Lei 13.869/2019. O artigo segue no texto compilado do Código Penal, e a Cebraspe costuma cobrar a letra da lei."
+],
+"fontes": [
+[
+"NORMA",
+"Código Penal, arts. 312 a 327, texto compilado",
+"https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+],
+[
+"NORMA",
+"Lei 13.964/2019 (Pacote Anticrime), art. 1º, que alterou o art. 316 do CP",
+"https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/L13964.htm"
+],
+[
+"NORMA",
+"Lei 9.983/2000 (arts. 313-A, 313-B, 325, §§ 1º e 2º, e 327, § 1º)",
+"https://www.planalto.gov.br/ccivil_03/leis/l9983.htm"
+],
+[
+"SÚMULA",
+"STJ 599 (insignificância e crimes contra a administração pública)",
+""
+]
+]
+}

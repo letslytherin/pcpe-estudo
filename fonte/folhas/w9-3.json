@@ -1,0 +1,499 @@
+{
+"id": "w9-3",
+"area": "Direito Penal",
+"conferido": "07/12/2026",
+"titulo": "Particular e justiça: **desacato, corrupção ativa e falso testemunho**",
+"lead": "Arts. 328 a 359 do Código Penal: o que o particular faz contra a administração e o que qualquer pessoa faz contra a administração da justiça, já com o novo art. 338-A, de dezembro de 2025.",
+"trilha": [
+[
+"Resistência, desobediência e desacato",
+"arts. 328 a 331"
+],
+[
+"Corrupção ativa e tráfico de influência",
+"arts. 332 e 333"
+],
+[
+"Descaminho, contrabando e sonegação",
+"arts. 334 a 337-A"
+],
+[
+"Administração da justiça",
+"arts. 338 a 359"
+]
+],
+"nums": [
+[
+"2 a 12 anos",
+"corrupção ativa (art. 333), a mesma pena da corrupção passiva"
+],
+[
+"2 a 8 anos",
+"denunciação caluniosa (art. 339)"
+],
+[
+"2 a 4 anos",
+"falso testemunho (art. 342); no suborno do art. 343, 3 a 4 anos"
+],
+[
+"2 a 5 anos",
+"contrabando, tráfico de influência, sonegação previdenciária e o novo art. 338-A"
+]
+],
+"mudou": [
+{
+"antes": "Descumprir medida protetiva só era crime na Lei Maria da Penha (art. 24-A da Lei 11.340/2006). Fora dali, discutia-se desobediência.",
+"agora": "**Lei 15.280/2025** (05/12/2025) criou o **art. 338-A** do Código Penal: descumprir decisão judicial que defere medidas protetivas de urgência, reclusão de **2 a 5 anos** e multa, qualquer que seja a competência, cível ou criminal, do juiz que as deferiu.",
+"cobra": "Pena do art. 338-A e a regra de que só o juiz concede fiança no flagrante."
+},
+{
+"antes": "Na sonegação de contribuição previdenciária, a confissão e o pagamento antes da ação fiscal sempre extinguiam a punibilidade (art. 337-A, § 1º).",
+"agora": "**LC 225/2026** (08/01/2026, Código de Defesa do Contribuinte) acrescentou os §§ 5º e 6º: a extinção **não se aplica** ao devedor contumaz declarado em decisão administrativa definitiva e inscrito no Cadin.",
+"cobra": "“O pagamento sempre extingue a punibilidade.” Errado desde 2026."
+}
+],
+"mudou_nota": "Fora esses dois pontos, os arts. 328 a 359 não mudaram. O art. 350 (exercício arbitrário ou abuso de poder) continua **revogado** pela Lei 13.869/2019, que passou a tratar do abuso de autoridade em lei própria.",
+"cards": [
+{
+"t": "Usurpação de função pública",
+"ctx": "O particular exerce função pública que não lhe pertence.",
+"key": "Detenção de **3 meses a 2 anos** e multa. Se aufere vantagem: reclusão de **2 a 5 anos** e multa.",
+"pts": [
+"Não basta se dizer funcionário: é preciso praticar atos próprios da função.",
+"Dizer-se funcionário sem praticar atos é falsa identidade (art. 307)."
+],
+"fonte": "CP, art. 328."
+},
+{
+"t": "Resistência",
+"ctx": "Opor-se à execução de ato legal, com violência ou ameaça ao funcionário competente ou a quem o auxilia.",
+"key": "Detenção de **2 meses a 2 anos**. Se o ato não se executa por causa da resistência: reclusão de **1 a 3 anos**.",
+"pts": [
+"O ato tem de ser legal: contra ato ilegal não há resistência.",
+"As penas somam-se às dos crimes de violência.",
+"A fuga sem violência, para não ser preso, não é resistência."
+],
+"fonte": "CP, art. 329."
+},
+{
+"t": "Desobediência e desacato",
+"ctx": "Duas condutas que a banca gosta de comparar.",
+"key": "Desobediência (art. 330): detenção de **15 dias a 6 meses** e multa. Desacato (art. 331): detenção de **6 meses a 2 anos**, ou multa.",
+"pts": [
+"Desobediência: descumprir ordem legal, sem violência nem ameaça.",
+"Desacato: menosprezar o funcionário no exercício da função ou em razão dela.",
+"Em 2017 a Terceira Seção do STJ decidiu que o desacato continua sendo crime."
+],
+"fonte": "CP, arts. 330 e 331.",
+"mac": "Violência é resistência; silêncio é desobediência; ofensa é desacato."
+},
+{
+"t": "Tráfico de influência",
+"ctx": "Solicitar, exigir, cobrar ou obter vantagem a pretexto de influir em ato de funcionário público.",
+"key": "Reclusão de **2 a 5 anos** e multa. Aumento de **metade** se o agente alega que a vantagem também é para o funcionário.",
+"pts": [
+"A influência é só um pretexto: o funcionário pode não existir ou nada saber.",
+"Se o pretexto é influir em juiz, jurado, membro do Ministério Público, perito ou testemunha, o crime é exploração de prestígio (art. 357)."
+],
+"fonte": "CP, art. 332."
+},
+{
+"t": "Corrupção ativa",
+"ctx": "Oferecer ou prometer vantagem indevida a funcionário público para que pratique, omita ou retarde ato de ofício.",
+"key": "Reclusão de **2 a 12 anos** e multa. Aumento de **1/3** se o funcionário retarda, omite ou infringe dever funcional.",
+"pts": [
+"Só há corrupção ativa com os verbos oferecer e prometer.",
+"Quem atende a uma exigência do funcionário (concussão) não comete corrupção ativa.",
+"O crime é autônomo: não depende de o funcionário aceitar."
+],
+"fonte": "CP, art. 333."
+},
+{
+"t": "Descaminho e contrabando",
+"ctx": "Iludir tributo de importação ou exportação, ou trazer mercadoria proibida.",
+"key": "Descaminho (art. 334): reclusão de **1 a 4 anos**. Contrabando (art. 334-A): reclusão de **2 a 5 anos**.",
+"pts": [
+"Nos dois, a pena é aplicada em dobro se o crime é praticado em transporte aéreo, marítimo ou fluvial.",
+"Descaminho é fraude no tributo; contrabando é mercadoria proibida.",
+"O STJ admite o princípio da insignificância no descaminho; o valor de referência é fixado em tese repetitiva."
+],
+"fonte": "CP, arts. 334 e 334-A."
+},
+{
+"t": "Fraudes e documentos",
+"ctx": "Três figuras curtas do capítulo do particular.",
+"key": "Fraude a concorrência (art. 335): **6 meses a 2 anos**. Inutilização de edital (art. 336): **1 mês a 1 ano**. Subtração de documento (art. 337): **2 a 5 anos**.",
+"pts": [
+"No art. 335 também responde quem se abstém de licitar em razão de vantagem oferecida.",
+"O art. 337 é subsidiário: só se o fato não constituir crime mais grave."
+],
+"fonte": "CP, arts. 335 a 337."
+},
+{
+"t": "Sonegação de contribuição previdenciária",
+"ctx": "Suprimir ou reduzir contribuição previdenciária por omissão de folha, de lançamento ou de receitas.",
+"key": "Reclusão de **2 a 5 anos** e multa. O pagamento espontâneo antes da ação fiscal extingue a punibilidade, **salvo para o devedor contumaz**.",
+"pts": [
+"A exceção do devedor contumaz veio com a LC 225/2026 (§§ 5º e 6º).",
+"Deixar de ser devedor contumaz não apaga a vedação quanto ao período anterior.",
+"Não confundir com a apropriação indébita previdenciária do art. 168-A."
+],
+"fonte": "CP, art. 337-A (LC 225/2026).",
+"novo": 1
+},
+{
+"t": "Crimes em licitações",
+"ctx": "Capítulo II-B, trazido para o Código Penal pela Lei 14.133/2021.",
+"key": "Contratação direta ilegal (art. 337-E): reclusão de **4 a 8 anos** e multa.",
+"pts": [
+"Os tipos vão do art. 337-E ao art. 337-P e substituíram os crimes da antiga Lei 8.666/1993.",
+"Alcançam o agente público e o particular que participa da fraude."
+],
+"fonte": "CP, arts. 337-E a 337-P (Lei 14.133/2021)."
+},
+{
+"t": "Descumprimento de medidas protetivas",
+"ctx": "Crime novo, aberto a qualquer medida protetiva de urgência deferida por decisão judicial.",
+"key": "Reclusão de **2 a 5 anos** e multa. No flagrante, **só a autoridade judicial** pode conceder fiança.",
+"pts": [
+"A configuração não depende da competência cível ou criminal do juiz que deferiu a medida.",
+"Não exclui outras sanções cabíveis.",
+"A medida protetiva da Lei Maria da Penha continua com tipo próprio no art. 24-A daquela lei, com a mesma pena."
+],
+"fonte": "CP, art. 338-A (Lei 15.280/2025).",
+"novo": 1
+},
+{
+"t": "Falsas comunicações à autoridade",
+"ctx": "Três crimes que se separam pelo alvo da falsidade.",
+"key": "Denunciação caluniosa (art. 339): **2 a 8 anos** e multa. Comunicação falsa (art. 340): **1 a 6 meses** ou multa. Autoacusação falsa (art. 341): **3 meses a 2 anos** ou multa.",
+"pts": [
+"Na denunciação caluniosa há uma pessoa determinada, que o agente sabe inocente.",
+"A pena sobe de 1/6 com anonimato ou nome suposto, e cai de metade se a imputação é de contravenção.",
+"O art. 339 alcança inquérito civil, processo disciplinar e ação de improbidade."
+],
+"fonte": "CP, arts. 339 a 341.",
+"mac": "Acusa outro inocente: 339. Inventa crime sem apontar ninguém: 340. Acusa a si mesmo: 341."
+},
+{
+"t": "Falso testemunho e suborno",
+"ctx": "Afirmação falsa, negativa ou silêncio de testemunha, perito, contador, tradutor ou intérprete.",
+"key": "Falso testemunho (art. 342): reclusão de **2 a 4 anos** e multa. Subornar a testemunha (art. 343): reclusão de **3 a 4 anos** e multa.",
+"pts": [
+"A retratação antes da sentença no processo em que houve o falso torna o fato não punível.",
+"Aumento de 1/6 a 1/3 por suborno ou para produzir prova em processo penal.",
+"Súmula 165 do STJ: o falso testemunho em processo trabalhista é julgado pela Justiça Federal."
+],
+"fonte": "CP, arts. 342 e 343; Súmula 165 do STJ."
+},
+{
+"t": "Coação, fraude e justiça pelas próprias mãos",
+"ctx": "Condutas que atingem o andamento do processo.",
+"key": "Coação no curso do processo (art. 344): **1 a 4 anos** e multa, além da violência. Fraude processual (art. 347): **3 meses a 2 anos** e multa.",
+"pts": [
+"No art. 344 a pena sobe de 1/3 até a metade se o processo envolve crime contra a dignidade sexual.",
+"A fraude processual tem pena em dobro se destinada a processo penal, ainda que não iniciado.",
+"Exercício arbitrário das próprias razões (art. 345): 15 dias a 1 mês ou multa; sem violência, só se procede por queixa."
+],
+"fonte": "CP, arts. 344 a 347."
+},
+{
+"t": "Favorecimento, fuga e crimes do advogado",
+"ctx": "O bloco final do capítulo.",
+"key": "Favorecimento pessoal (art. 348) e real (art. 349): detenção de **1 a 6 meses** e multa.",
+"pts": [
+"No favorecimento pessoal, ascendente, descendente, cônjuge ou irmão do criminoso fica isento de pena.",
+"Entregar celular em presídio (art. 349-A): detenção de 3 meses a 1 ano.",
+"Promover a fuga de preso (art. 351): 6 meses a 2 anos; a mão armada ou em grupo, reclusão de 2 a 6 anos.",
+"Patrocínio infiel (art. 355) e sonegação de papel (art. 356): 6 meses a 3 anos e multa."
+],
+"fonte": "CP, arts. 348 a 357."
+}
+],
+"avancado": [
+[
+"Resistência, desobediência e desacato na mesma cena",
+"Os três podem aparecer na mesma abordagem policial, e o que separa é o meio. Violência ou ameaça contra o policial que executa ato legal: resistência (art. 329). Recusa a cumprir ordem legal, sem violência: desobediência (art. 330). Ofensa ou menosprezo ao policial: desacato (art. 331). A simples fuga, sem violência, não é nenhum dos três."
+],
+[
+"Corrupção ativa não é o espelho da passiva",
+"Os tipos são autônomos e os verbos não se encaixam. Corrupção ativa só existe em oferecer ou prometer. Se o funcionário exigiu, quem pagou foi vítima de concussão e não responde por corrupção ativa. E a corrupção passiva nas formas solicitar ou aceitar promessa pode existir sem qualquer corrupção ativa."
+],
+[
+"Retratação no falso testemunho",
+"O art. 342, § 2º, é uma causa de extinção da punibilidade pela retratação, e o prazo é a sentença do processo em que o falso ocorreu, não o do processo pelo crime de falso. É crime de mão própria: só a testemunha pode praticá-lo, mas o STF admite a participação de quem a instiga, como o advogado que orienta a mentira."
+]
+],
+"miolo": [
+{
+"tipo": "tabela",
+"t": "Reação do particular ao agente público",
+"cab": [
+"Conduta",
+"Crime",
+"Pena"
+],
+"lin": [
+[
+"Violência ou ameaça contra o ato legal",
+"Resistência (art. 329)",
+"2 meses a 2 anos"
+],
+[
+"Não cumprir ordem legal, sem violência",
+"Desobediência (art. 330)",
+"15 dias a 6 meses"
+],
+[
+"Ofender o funcionário em função",
+"Desacato (art. 331)",
+"6 meses a 2 anos"
+],
+[
+"Exercer função que não é sua",
+"Usurpação (art. 328)",
+"3 meses a 2 anos"
+],
+[
+"Oferecer ou prometer vantagem",
+"Corrupção ativa (art. 333)",
+"2 a 12 anos"
+],
+[
+"Cobrar vantagem a pretexto de influir",
+"Tráfico de influência (art. 332)",
+"2 a 5 anos"
+]
+]
+},
+{
+"tipo": "fluxo",
+"t": "Alguém levou à polícia uma história falsa. Qual crime?",
+"q": "Contra quem é a falsidade?",
+"ramos": [
+{
+"r": "Contra pessoa determinada que sabe inocente",
+"ok": 1,
+"txt": "Denunciação caluniosa, art. 339: reclusão de 2 a 8 anos e multa.",
+"pts": [
+"Precisa dar causa a inquérito, processo, PAD, inquérito civil ou ação de improbidade.",
+"Anonimato ou nome suposto: aumento de 1/6."
+]
+},
+{
+"r": "Sem apontar ninguém: inventou o crime",
+"txt": "Comunicação falsa de crime, art. 340: detenção de 1 a 6 meses ou multa.",
+"pts": [
+"Exemplo clássico: comunicar roubo que não houve."
+]
+},
+{
+"r": "Contra si mesmo",
+"txt": "Autoacusação falsa, art. 341: detenção de 3 meses a 2 anos ou multa.",
+"pts": [
+"Crime inexistente ou praticado por outra pessoa."
+]
+}
+]
+},
+{
+"tipo": "regua",
+"t": "As penas da administração da justiça em escada",
+"lin": [
+[
+"15 dias a 1 mês",
+"exercício arbitrário das próprias razões (art. 345)"
+],
+[
+"1 a 6 meses",
+"favorecimento pessoal e favorecimento real"
+],
+[
+"3 meses a 2 anos",
+"autoacusação falsa, fraude processual"
+],
+[
+"1 a 4 anos",
+"reingresso de estrangeiro expulso, coação no curso do processo"
+],
+[
+"2 a 4 anos",
+"falso testemunho ou falsa perícia"
+],
+[
+"2 a 5 anos",
+"descumprimento de medidas protetivas (art. 338-A)"
+],
+[
+"2 a 8 anos",
+"denunciação caluniosa"
+]
+]
+},
+{
+"tipo": "macete",
+"t": "Para separar as duas pontas do capítulo",
+"txt": "Até o art. 337-A o alvo é a administração em geral; do art. 338 em diante o alvo é a justiça: processo, prova, preso e advogado."
+}
+],
+"peg": [
+[
+"A fuga do suspeito, sem violência, para não ser preso, configura resistência.",
+"A resistência exige **violência ou ameaça** ao funcionário (art. 329)."
+],
+[
+"A pena do contrabando é de reclusão de 1 a 4 anos.",
+"Essa é a do **descaminho**. O contrabando é de **2 a 5 anos** (art. 334-A)."
+],
+[
+"Quem paga a vantagem exigida por um policial comete corrupção ativa.",
+"Não: o policial comete **concussão**, e quem paga é vítima. A corrupção ativa exige oferecer ou prometer."
+],
+[
+"No falso testemunho, a retratação só vale até o recebimento da denúncia pelo crime de falso.",
+"Vale até a **sentença do processo em que o falso ocorreu** (art. 342, § 2º)."
+],
+[
+"Na denunciação caluniosa, basta imputar crime a alguém, mesmo acreditando na acusação.",
+"O tipo exige que o agente **saiba** o imputado inocente (art. 339)."
+],
+[
+"O pagamento da contribuição previdenciária sonegada sempre extingue a punibilidade.",
+"Desde a **LC 225/2026** não vale para o **devedor contumaz** inscrito no Cadin."
+],
+[
+"Descumprir medida protetiva só é crime quando a vítima é mulher em contexto doméstico.",
+"Desde a Lei 15.280/2025, o **art. 338-A** do Código Penal alcança qualquer medida protetiva de urgência deferida por decisão judicial."
+],
+[
+"O irmão que esconde o criminoso responde por favorecimento pessoal.",
+"É **isento de pena** (art. 348, § 2º), como ascendente, descendente e cônjuge."
+]
+],
+"fecho": [
+"Corrupção ativa: **2 a 12**, igual à passiva, mas só com oferecer ou prometer.",
+"Descaminho **1 a 4**; contrabando **2 a 5**; dobro em transporte aéreo, marítimo ou fluvial.",
+"Denunciação caluniosa **2 a 8**; falso testemunho **2 a 4**; suborno **3 a 4**.",
+"Novo art. 338-A: medidas protetivas, **2 a 5 anos**, fiança só pelo juiz.",
+"Devedor contumaz não extingue a punibilidade do art. 337-A.",
+"Violência é resistência; recusa é desobediência; ofensa é desacato.",
+"Retratação no falso testemunho vale até a sentença do processo de origem."
+],
+"sim": [
+{
+"e": "Durante uma abordagem, um homem recusa-se a entregar os documentos e chama o policial de incompetente, sem qualquer agressão física ou ameaça. Em seguida, foge a pé e é alcançado. A conduta do homem configura",
+"alts": [
+"resistência e desacato, em concurso material.",
+"apenas resistência, pela fuga.",
+"desacato, e eventualmente desobediência, mas não resistência.",
+"apenas desobediência, porque não houve violência.",
+"nenhum crime, por se tratar de exercício do direito de crítica."
+],
+"g": 2,
+"com": "A ofensa ao policial em função é desacato (art. 331), e a recusa a cumprir ordem legal pode ser desobediência (art. 330). A resistência, alternativa mais tentadora, exigiria violência ou ameaça ao funcionário, o que não ocorreu; a fuga sem violência não a configura.",
+"card": "03"
+},
+{
+"e": "Um empresário, atendendo a exigência feita por um fiscal, entrega-lhe R$ 5.000 para evitar a lavratura de um auto de infração. Nesse caso, quanto à responsabilidade do empresário,",
+"alts": [
+"responde por corrupção ativa, na forma do art. 333 do Código Penal.",
+"responde por tráfico de influência, na forma do art. 332.",
+"não responde por corrupção ativa, pois a iniciativa foi do funcionário, que cometeu concussão.",
+"responde por corrupção ativa privilegiada, com pena reduzida de um terço.",
+"responde por favorecimento real."
+],
+"g": 2,
+"com": "A corrupção ativa exige oferecer ou prometer. Quando o funcionário exige, há concussão (art. 316) e quem cede à exigência é vítima. A opção A é o distrator principal: a bilateralidade não é exigida nem presumida.",
+"card": "05"
+},
+{
+"e": "Assinale a opção que indica corretamente a pena do crime de descumprimento de medidas protetivas de urgência, previsto no art. 338-A do Código Penal.",
+"alts": [
+"Detenção de 3 meses a 2 anos.",
+"Detenção de 15 dias a 6 meses e multa.",
+"Reclusão de 2 a 8 anos e multa.",
+"Reclusão de 1 a 4 anos.",
+"Reclusão de 2 a 5 anos e multa."
+],
+"g": 4,
+"com": "O art. 338-A, incluído pela Lei 15.280/2025, prevê reclusão de 2 a 5 anos e multa, e permite fiança, no flagrante, apenas pela autoridade judicial. A opção A é a pena antiga do art. 24-A da Lei Maria da Penha, hoje também de 2 a 5 anos.",
+"card": "10"
+},
+{
+"e": "Uma testemunha mentiu em audiência de instrução. Antes de proferida a sentença naquele processo, ela retorna a juízo e declara a verdade. Nessa situação, segundo o art. 342 do Código Penal,",
+"alts": [
+"o fato deixa de ser punível, em razão da retratação.",
+"a pena é reduzida de um sexto a um terço.",
+"a pena é reduzida de metade.",
+"o crime permanece punível, mas a retratação é atenuante genérica.",
+"o fato só deixaria de ser punível se a retratação ocorresse antes do oferecimento da denúncia pelo falso."
+],
+"g": 0,
+"com": "O art. 342, § 2º, afasta a punibilidade se o agente se retrata ou declara a verdade antes da sentença no processo em que o falso ocorreu. A opção E troca esse marco pelo do processo que apura o próprio falso testemunho.",
+"card": "12"
+},
+{
+"e": "João, sabendo que Pedro é inocente, formula representação à corregedoria e dá causa à instauração de processo administrativo disciplinar contra ele, imputando-lhe infração ético-disciplinar. Usou nome suposto. A conduta de João corresponde a",
+"alts": [
+"comunicação falsa de contravenção, com a pena diminuída de metade.",
+"denunciação caluniosa, com a pena aumentada de sexta parte.",
+"calúnia, por se tratar de imputação de fato não criminoso.",
+"fato atípico, porque o art. 339 exige inquérito policial ou processo judicial.",
+"autoacusação falsa."
+],
+"g": 1,
+"com": "Desde a Lei 14.110/2020 o art. 339 abrange processo administrativo disciplinar e imputação de infração ético-disciplinar; o nome suposto aumenta a pena de sexta parte (§ 1º). A opção D ignora essa redação.",
+"card": "11"
+},
+{
+"e": "Acerca da sonegação de contribuição previdenciária (art. 337-A do Código Penal), assinale a opção correta.",
+"alts": [
+"A pena é de detenção de 3 meses a 2 anos e multa.",
+"A declaração e o pagamento espontâneos antes do início da ação fiscal extinguem a punibilidade em qualquer hipótese.",
+"O crime só se configura após o trânsito em julgado da ação de improbidade.",
+"A declaração e o pagamento espontâneos antes do início da ação fiscal não extinguem a punibilidade do devedor contumaz inscrito no Cadin.",
+"A pena é de reclusão de 2 a 12 anos e multa, por equiparação ao peculato."
+],
+"g": 3,
+"com": "A LC 225/2026 incluiu os §§ 5º e 6º no art. 337-A: a extinção do § 1º não alcança o devedor contumaz declarado em decisão administrativa definitiva e inscrito no Cadin. A opção B era a resposta correta até 2025 e segue como distrator forte. A pena do caput é de reclusão de 2 a 5 anos e multa.",
+"card": "08"
+}
+],
+"conferir": [
+"Confirme no edital a data de corte da legislação. O art. 338-A é de 05/12/2025 e os §§ 5º e 6º do art. 337-A são de 08/01/2026.",
+"Confira o valor atual do limite de insignificância que o STJ aplica ao descaminho antes de usá-lo em questão de cálculo. A tese repetitiva existe, mas o valor de referência já foi reajustado.",
+"A relação entre o art. 338-A do Código Penal e o art. 24-A da Lei Maria da Penha ainda está se firmando na doutrina. Hoje as duas penas são iguais: reclusão de 2 a 5 anos e multa."
+],
+"fontes": [
+[
+"NORMA",
+"Código Penal, arts. 328 a 359, texto compilado",
+"https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+],
+[
+"NORMA",
+"Lei 15.280/2025 (criou o art. 338-A do CP)",
+"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15280.htm"
+],
+[
+"NORMA",
+"Lei Complementar 225/2026 (Código de Defesa do Contribuinte)",
+"https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp225.htm"
+],
+[
+"NORMA",
+"Lei 14.133/2021 (crimes em licitações, arts. 337-E a 337-P do CP)",
+"https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/L14133.htm"
+],
+[
+"NORMA",
+"Lei 11.340/2006, art. 24-A (medidas protetivas)",
+"https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm"
+],
+[
+"SÚMULA",
+"STJ 165 (falso testemunho em processo trabalhista)",
+""
+]
+]
+}

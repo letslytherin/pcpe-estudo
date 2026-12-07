@@ -1,0 +1,520 @@
+{
+"id": "w9-4",
+"area": "Direito Penal",
+"conferido": "07/12/2026",
+"titulo": "Leis penais especiais I: **hediondos, tortura, racismo e abuso**",
+"lead": "Lei 8.072/1990, Lei 9.455/1997, Lei 7.716/1989 e Lei 13.869/2019. É o item que mais mudou em 2025 e 2026: a progressão nos hediondos subiu para 70% e a tortura ganhou uma nova conduta.",
+"trilha": [
+[
+"Crimes hediondos",
+"Lei 8.072/1990, arts. 1º e 2º"
+],
+[
+"Tortura",
+"Lei 9.455/1997, art. 1º"
+],
+[
+"Racismo e injúria racial",
+"Lei 7.716/1989"
+],
+[
+"Abuso de autoridade",
+"Lei 13.869/2019"
+]
+],
+"nums": [
+[
+"70%",
+"da pena para o primário progredir em crime hediondo (LEP, art. 112, V, desde 2026)"
+],
+[
+"2 a 8 anos",
+"tortura na forma básica; se resulta morte, 8 a 16 anos"
+],
+[
+"2 a 5 anos",
+"injúria racial (art. 2º-A da Lei 7.716/1989)"
+],
+[
+"1 a 4 anos",
+"detenção na maior parte dos crimes de abuso de autoridade"
+]
+],
+"mudou": [
+{
+"antes": "Progressão em crime hediondo: 40% da pena para o primário, 50% com resultado morte, 60% para o reincidente e 70% para o reincidente com resultado morte (Lei 13.964/2019).",
+"agora": "**Lei 15.358/2026** (24/03/2026) elevou tudo: **70%** primário, **75%** com resultado morte, **80%** reincidente e **85%** reincidente com resultado morte. O inciso VI-A, que trazia 55% para o feminicídio, foi revogado: o feminicídio foi para os 75%.",
+"cobra": "Os percentuais antigos como distrator, sobretudo 40% e 60%."
+},
+{
+"antes": "Hediondo era só o homicídio qualificado pelos incisos listados do art. 121, § 2º.",
+"agora": "**Lei 15.159/2025** (03/07/2025): hediondo é o homicídio qualificado do art. 121, § 2º, **sem lista de incisos**, ou seja, qualquer qualificadora.",
+"cobra": "Questão que pergunta se determinada qualificadora torna o crime hediondo."
+},
+{
+"antes": "A lista de hediondos não trazia o vicaricídio nem os crimes de domínio territorial.",
+"agora": "**Lei 15.384/2026** (09/04/2026) incluiu o **vicaricídio** (art. 121-B do CP) no inciso I-C. A **Lei 15.358/2026** acrescentou o inciso VIII ao parágrafo único: domínio social estruturado e favorecimento ao domínio social estruturado.",
+"cobra": "Nomes novos na lista do art. 1º."
+},
+{
+"antes": "A tortura tinha duas formas no art. 1º: constrangimento com fim específico (inciso I) e castigo a quem está sob guarda (inciso II).",
+"agora": "**Lei 15.410/2026** (20/05/2026) criou o **inciso III**: submeter mulher, de forma reiterada, a intenso sofrimento físico ou mental no contexto de violência doméstica e familiar, sem prejuízo das penas de outras infrações.",
+"cobra": "“A tortura só se configura com fim de obter confissão.” Errado.",
+"novo": 1
+}
+],
+"mudou_nota": "A Lei 7.716/1989 (racismo) não mudou desde a Lei 14.532/2023, que criou a injúria racial do art. 2º-A. A Lei 13.869/2019 (abuso de autoridade) não mudou desde a Lei 14.321/2022, que criou a violência institucional do art. 15-A. A Lei 15.487/2026 (06/08/2026) ampliou os crimes do ECA incluídos no parágrafo único do art. 1º da Lei 8.072/1990.",
+"cards": [
+{
+"t": "Quais crimes são hediondos",
+"ctx": "A lista do art. 1º é taxativa: não existe hediondo por semelhança.",
+"key": "Entre outros: **homicídio qualificado**, feminicídio, latrocínio, roubo circunstanciado por arma de fogo, extorsão qualificada pela restrição da liberdade, lesão ou morte, extorsão mediante sequestro, estupro e estupro de vulnerável.",
+"pts": [
+"Também: epidemia com morte, falsificação de medicamentos, furto com explosivo que cause perigo comum.",
+"Também: induzimento a suicídio pela internet e tráfico de pessoas contra criança ou adolescente.",
+"Tortura, tráfico de drogas e terrorismo não são hediondos: são **equiparados** (CF, art. 5º, XLIII)."
+],
+"fonte": "Lei 8.072/1990, art. 1º; CF, art. 5º, XLIII."
+},
+{
+"t": "O que entrou na lista em 2025 e 2026",
+"ctx": "Quatro novidades recentes do art. 1º.",
+"key": "Qualquer **homicídio qualificado**; **vicaricídio** (art. 121-B); crimes do ECA ampliados; **domínio social estruturado**.",
+"pts": [
+"Lei 15.159/2025: o inciso I passou a falar do art. 121, § 2º, sem listar incisos.",
+"Lei 15.384/2026: inciso I-C, vicaricídio, reclusão de 20 a 40 anos no Código Penal.",
+"Lei 15.487/2026: nova redação do inciso VII do parágrafo único, com mais tipos do ECA.",
+"Lei 15.358/2026: inciso VIII do parágrafo único, reclusão de 20 a 40 anos no marco do crime organizado."
+],
+"fonte": "Lei 8.072/1990, art. 1º, I, I-C e parágrafo único, VII e VIII.",
+"novo": 1
+},
+{
+"t": "O que significa ser hediondo",
+"ctx": "As vedações do art. 2º.",
+"key": "Insuscetível de **anistia, graça, indulto e fiança**. Prisão temporária de **30 dias**, prorrogável por igual período.",
+"pts": [
+"O § 1º manda iniciar a pena em regime fechado, mas a Súmula Vinculante 26 do STF afasta a obrigatoriedade.",
+"Livramento condicional: mais de 2/3 da pena, vedado ao reincidente específico (CP, art. 83, V).",
+"Associação criminosa para hediondo: reclusão de 3 a 6 anos (art. 8º da Lei 8.072/1990)."
+],
+"fonte": "Lei 8.072/1990, arts. 2º, 5º e 8º; Súmula Vinculante 26 do STF."
+},
+{
+"t": "Progressão de regime nos hediondos",
+"ctx": "Os percentuais estão na Lei de Execução Penal, não na Lei 8.072.",
+"key": "Primário **70%**; com resultado morte **75%**; reincidente **80%**; reincidente com resultado morte **85%**.",
+"pts": [
+"Os 75% valem também para quem comanda organização criminosa ultraviolenta e para o feminicídio de primário.",
+"Nessas hipóteses, e nos 85%, o livramento condicional é vedado.",
+"O tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006) não conta como hediondo para a progressão."
+],
+"fonte": "LEP, art. 112, V a VIII (Lei 15.358/2026).",
+"novo": 1
+},
+{
+"t": "Tortura: as duas formas clássicas",
+"ctx": "O art. 1º, I, exige um fim específico; o inciso II não.",
+"key": "Inciso I: constranger com violência ou grave ameaça para obter **informação, declaração ou confissão**, para provocar ação criminosa ou por **discriminação racial ou religiosa**.",
+"pts": [
+"Inciso II: submeter quem está sob guarda, poder ou autoridade a intenso sofrimento, como castigo ou medida preventiva.",
+"O § 1º equipara quem submete preso ou internado a sofrimento por ato não previsto em lei.",
+"Sem o fim específico do inciso I e fora da hipótese do inciso II, o fato pode ser lesão corporal ou abuso de autoridade."
+],
+"fonte": "Lei 9.455/1997, art. 1º, I, II e § 1º."
+},
+{
+"t": "Tortura contra mulher",
+"ctx": "Conduta criada em maio de 2026 para a violência doméstica prolongada.",
+"key": "Submeter mulher, **reiteradamente**, a intenso sofrimento físico ou mental, no contexto de violência doméstica e familiar.",
+"pts": [
+"A reiteração é elemento do tipo: um episódio isolado não basta.",
+"Não exige fim específico nem relação de guarda.",
+"As penas de outras infrações praticadas no mesmo contexto continuam sendo aplicadas."
+],
+"fonte": "Lei 9.455/1997, art. 1º, III (Lei 15.410/2026).",
+"novo": 1
+},
+{
+"t": "Tortura: penas e aumentos",
+"ctx": "Uma pena-base e três degraus.",
+"key": "Reclusão de **2 a 8 anos**. Lesão grave ou gravíssima: **4 a 10**. Morte: **8 a 16**.",
+"pts": [
+"Tortura por omissão de quem tinha o dever de evitar ou apurar: detenção de 1 a 4 anos.",
+"Aumento de 1/6 a 1/3 se o agente é público, se a vítima é criança, gestante, adolescente, pessoa com deficiência ou maior de 60 anos, ou se há sequestro.",
+"O resultado morte ou lesão é preterdoloso: se houver dolo de matar, o crime é outro."
+],
+"fonte": "Lei 9.455/1997, art. 1º, §§ 2º a 4º.",
+"mac": "2 a 8, 4 a 10, 8 a 16: a escada da tortura."
+},
+{
+"t": "Tortura: efeitos e garantias",
+"ctx": "Aqui mora uma das pegadinhas preferidas da banca.",
+"key": "A condenação **acarreta** a perda do cargo e a interdição pelo **dobro** do prazo da pena. É crime inafiançável e insuscetível de **graça ou anistia**.",
+"pts": [
+"A lei da tortura não menciona indulto; a Lei 8.072/1990 menciona.",
+"O condenado inicia o cumprimento em regime fechado, salvo na forma omissiva do § 2º.",
+"A lei vale mesmo para crime fora do Brasil, se a vítima é brasileira ou o agente está em jurisdição brasileira."
+],
+"fonte": "Lei 9.455/1997, art. 1º, §§ 5º a 7º, e art. 2º."
+},
+{
+"t": "Racismo: a lei e as condutas",
+"ctx": "Punem-se os crimes resultantes de discriminação ou preconceito de raça, cor, etnia, religião ou procedência nacional.",
+"key": "Obstar acesso a cargo público ou negar emprego: reclusão de **2 a 5 anos**. Recusar atendimento em comércio, bar ou transporte: **1 a 3 anos**.",
+"pts": [
+"Negar ingresso em escola ou hotel: reclusão de 3 a 5 anos.",
+"Impedir acesso às Forças Armadas, ou o casamento e a convivência familiar: 2 a 4 anos.",
+"Os crimes de racismo são imprescritíveis e inafiançáveis (CF, art. 5º, XLII).",
+"Em 2019 o STF equiparou a homofobia e a transfobia ao racismo (ADO 26 e MI 4733)."
+],
+"fonte": "Lei 7.716/1989, arts. 1º a 14; CF, art. 5º, XLII."
+},
+{
+"t": "Injúria racial",
+"ctx": "Desde 2023 deixou de estar só no Código Penal e virou crime de racismo.",
+"key": "Injuriar alguém em razão de raça, cor, etnia ou procedência nacional: reclusão de **2 a 5 anos** e multa.",
+"pts": [
+"Concurso de 2 ou mais pessoas: pena aumentada de metade.",
+"Aumento de 1/3 até a metade se o crime ocorre em contexto de descontração, diversão ou recreação (art. 20-A).",
+"Aumento de 1/3 até a metade se praticado por funcionário público no exercício da função (art. 20-B).",
+"A vítima deve estar acompanhada de advogado ou defensor em todos os atos (art. 20-D)."
+],
+"fonte": "Lei 7.716/1989, arts. 2º-A, 20-A, 20-B e 20-D (Lei 14.532/2023)."
+},
+{
+"t": "Incitação e nazismo",
+"ctx": "O art. 20 pune a propagação do preconceito.",
+"key": "Praticar, induzir ou incitar discriminação ou preconceito: reclusão de **1 a 3 anos** e multa.",
+"pts": [
+"Divulgar a suástica para fins de nazismo: reclusão de 2 a 5 anos e multa.",
+"Pelos meios de comunicação, redes sociais ou internet: 2 a 5 anos e multa.",
+"Em contexto esportivo, religioso, artístico ou cultural: 2 a 5 anos e proibição de frequência por 3 anos.",
+"Obstar ou impedir prática religiosa, com ou sem violência: mesma pena do caput."
+],
+"fonte": "Lei 7.716/1989, art. 20, §§ 1º, 2º, 2º-A e 2º-B."
+},
+{
+"t": "Abuso de autoridade: quem responde e por quê",
+"ctx": "O crime não está só na conduta: está na finalidade.",
+"key": "Só há abuso se o agente age para **prejudicar outrem, beneficiar a si ou a terceiro, ou por mero capricho ou satisfação pessoal**.",
+"pts": [
+"Sujeito ativo: qualquer agente público, servidor ou não, de qualquer Poder, inclusive membros do Judiciário e do Ministério Público.",
+"A divergência na interpretação da lei ou na avaliação de fatos e provas **não** é abuso (art. 1º, § 2º).",
+"O conceito de agente público abrange quem atua sem remuneração ou transitoriamente."
+],
+"fonte": "Lei 13.869/2019, arts. 1º e 2º."
+},
+{
+"t": "Abuso de autoridade no dia da polícia",
+"ctx": "Os tipos que mais interessam a quem trabalha com prisão e interrogatório.",
+"key": "Quase todos têm detenção de **1 a 4 anos** e multa, ou de **6 meses a 2 anos** e multa nas figuras mais leves.",
+"pts": [
+"Não comunicar a prisão em flagrante ao juiz no prazo legal, ou não entregar a nota de culpa em 24 horas: 6 meses a 2 anos.",
+"Prosseguir no interrogatório de quem optou pelo silêncio ou pediu advogado: 1 a 4 anos.",
+"Interrogar o preso no repouso noturno, fora do flagrante e sem consentimento assistido: 6 meses a 2 anos.",
+"Cumprir busca domiciliar depois das 21h ou antes das 5h, ou invadir imóvel sem ordem: 1 a 4 anos."
+],
+"fonte": "Lei 13.869/2019, arts. 12, 13, 15, 18, 20, 21, 22, 25 e 28."
+},
+{
+"t": "Abuso: ação penal e efeitos",
+"ctx": "Dois pontos que caem quase sempre juntos.",
+"key": "Ação penal **pública incondicionada**, com ação privada subsidiária em **6 meses** se o Ministério Público não denunciar no prazo.",
+"pts": [
+"Efeitos da condenação: inabilitação para cargo público de 1 a 5 anos e perda do cargo.",
+"Esses dois efeitos exigem **reincidência** em crime de abuso e **não são automáticos**: precisam ser declarados na sentença.",
+"Violência institucional (art. 15-A): detenção de 3 meses a 1 ano; se o agente intimida a vítima, pena em dobro.",
+"As sanções penais são independentes das civis e administrativas."
+],
+"fonte": "Lei 13.869/2019, arts. 3º a 6º e 15-A."
+}
+],
+"avancado": [
+[
+"Hediondo, equiparado e a lista taxativa",
+"Hediondos são os crimes do art. 1º da Lei 8.072/1990. Equiparados são tortura, tráfico de drogas e terrorismo, por força do art. 5º, XLIII, da Constituição. A lista é taxativa: um crime grave que não esteja ali não é hediondo, por mais violento que seja. E as consequências práticas são as mesmas para hediondos e equiparados."
+],
+[
+"Tortura ou abuso de autoridade",
+"Os dois podem nascer do mesmo ato de um policial. A tortura exige intenso sofrimento físico ou mental e, no inciso I, um fim específico, como obter confissão; a pena é de 2 a 8 anos de reclusão, com perda automática do cargo. O abuso de autoridade exige a finalidade de prejudicar, beneficiar ou satisfazer capricho pessoal; a pena é de detenção e a perda do cargo depende de reincidência. Constranger o preso a situação vexatória, sem intenso sofrimento, fica no art. 13 da Lei 13.869/2019."
+],
+[
+"Injúria racial depois de 2023",
+"A Lei 14.532/2023 criou o art. 2º-A na Lei 7.716/1989 e trouxe a injúria racial para a lei de racismo, com pena de 2 a 5 anos. Antes ela estava no art. 140, § 3º, do Código Penal. A consequência é prática: como crime de racismo, é imprescritível e inafiançável pelo art. 5º, XLII, da Constituição. O art. 140, § 3º, segue existindo para a injúria por religião, deficiência ou idade."
+]
+],
+"miolo": [
+{
+"tipo": "tabela",
+"t": "Progressão nos hediondos: antes e agora",
+"cab": [
+"Situação",
+"Antes (2019)",
+"Agora (2026)"
+],
+"lin": [
+[
+"Primário",
+"40%",
+"70%"
+],
+[
+"Primário, com resultado morte",
+"50%",
+"75%"
+],
+[
+"Feminicídio, primário",
+"55%",
+"75%"
+],
+[
+"Comando de organização criminosa para hediondo",
+"50%",
+"75%"
+],
+[
+"Reincidente",
+"60%",
+"80%"
+],
+[
+"Reincidente, com resultado morte",
+"70%",
+"85%"
+]
+]
+},
+{
+"tipo": "tabela",
+"t": "Tortura, abuso e lesão no mesmo fato",
+"cab": [
+"Elemento",
+"Tortura",
+"Abuso de autoridade"
+],
+"lin": [
+[
+"Lei",
+"9.455/1997",
+"13.869/2019"
+],
+[
+"Exige intenso sofrimento",
+"Sim",
+"Não"
+],
+[
+"Finalidade exigida",
+"Confissão, ação criminosa, discriminação ou castigo",
+"Prejudicar, beneficiar ou capricho pessoal"
+],
+[
+"Pena-base",
+"Reclusão de 2 a 8 anos",
+"Detenção, em regra de 1 a 4 anos"
+],
+[
+"Perda do cargo",
+"Efeito da condenação",
+"Só com reincidência e declaração motivada"
+],
+[
+"Natureza",
+"Equiparado a hediondo",
+"Crime comum"
+]
+]
+},
+{
+"tipo": "passos",
+"t": "Prendeu em flagrante: o que a lei de abuso exige",
+"lin": [
+"Identificar-se ao preso no momento da captura (art. 16).",
+"Comunicar a prisão imediatamente ao juiz, no prazo legal (art. 12).",
+"Avisar a família ou a pessoa indicada pelo preso, imediatamente (art. 12, parágrafo único, II).",
+"Entregar a nota de culpa em até 24 horas, assinada, com o motivo da prisão e os nomes do condutor e das testemunhas (art. 12, parágrafo único, III).",
+"Garantir entrevista pessoal e reservada com o advogado (art. 20).",
+"Não prosseguir no interrogatório se o preso calar-se ou pedir advogado (art. 15, parágrafo único).",
+"Não interrogar no repouso noturno fora do flagrante (art. 18).",
+"Não manter presos de sexos diferentes na mesma cela (art. 21)."
+]
+},
+{
+"tipo": "macete",
+"t": "A diferença de uma palavra",
+"txt": "Tortura: inafiançável e insuscetível de graça ou anistia. Hediondo: sem anistia, graça, indulto e fiança. Racismo: imprescritível e inafiançável. Quem troca indulto por imprescritível erra a questão."
+}
+],
+"peg": [
+[
+"O primário condenado por crime hediondo progride de regime após cumprir 40% da pena.",
+"São **70%** desde a Lei 15.358/2026 (LEP, art. 112, V)."
+],
+[
+"A tortura é crime hediondo.",
+"É **equiparado** a hediondo, não hediondo (CF, art. 5º, XLIII)."
+],
+[
+"A Lei de Tortura veda expressamente a concessão de indulto.",
+"Ela veda **graça e anistia** e a fiança. O indulto aparece na Lei 8.072/1990."
+],
+[
+"A tortura só existe quando praticada por agente público.",
+"Pode ser praticada por **particular**; a condição de agente público apenas aumenta a pena de 1/6 a 1/3."
+],
+[
+"Na lei de abuso de autoridade, a perda do cargo é efeito automático da condenação.",
+"Depende de **reincidência** em crime de abuso e precisa ser declarada motivadamente (art. 4º, parágrafo único)."
+],
+[
+"Decidir de modo contrário à jurisprudência configura abuso de autoridade.",
+"A **divergência na interpretação** da lei ou na avaliação de fatos e provas não é abuso (art. 1º, § 2º)."
+],
+[
+"A injúria racial continua prevista apenas no art. 140, § 3º, do Código Penal.",
+"Desde a Lei 14.532/2023 ela está no **art. 2º-A da Lei 7.716/1989**, com pena de 2 a 5 anos e multa."
+],
+[
+"Os crimes de abuso de autoridade são de ação penal pública condicionada à representação da vítima.",
+"São de ação penal pública **incondicionada** (art. 3º), com ação privada subsidiária em 6 meses."
+]
+],
+"fecho": [
+"Progressão no hediondo: **70, 75, 80 e 85%**. Esqueça os 40 e 60%.",
+"Hediondo é lista taxativa; tortura, tráfico e terrorismo são equiparados.",
+"Tortura: **2 a 8**; lesão grave **4 a 10**; morte **8 a 16**.",
+"Tortura tem perda do cargo como efeito; abuso exige reincidência.",
+"Abuso de autoridade só com finalidade de prejudicar, beneficiar ou capricho.",
+"Injúria racial está no art. 2º-A da lei de racismo: **2 a 5 anos**.",
+"Racismo é imprescritível; hediondo não tem indulto; tortura não tem graça."
+],
+"sim": [
+{
+"e": "João foi condenado, em definitivo, pela prática de crime hediondo sem resultado morte, sendo primário. Quanto ao requisito objetivo da progressão de regime, de acordo com a Lei de Execução Penal em vigor, ele deverá cumprir ao menos",
+"alts": [
+"40% da pena.",
+"50% da pena.",
+"60% da pena.",
+"70% da pena.",
+"75% da pena."
+],
+"g": 3,
+"com": "A Lei 15.358/2026 deu nova redação ao art. 112, V, da LEP: 70% para o condenado por crime hediondo ou equiparado, se primário. A opção A traz o percentual antigo, da Lei 13.964/2019, que ainda aparece em materiais desatualizados.",
+"card": "04"
+},
+{
+"e": "Assinale a opção correta a respeito da Lei 9.455/1997.",
+"alts": [
+"O crime de tortura é hediondo, por expressa previsão da Lei 8.072/1990.",
+"A tortura é inafiançável e insuscetível de graça, anistia e indulto.",
+"Se da tortura resulta morte, a pena é de reclusão de 4 a 10 anos.",
+"A tortura só pode ser praticada por agente público no exercício da função.",
+"Submeter mulher, reiteradamente, a intenso sofrimento físico ou mental, no contexto de violência doméstica e familiar, constitui crime de tortura."
+],
+"g": 4,
+"com": "É o inciso III do art. 1º, incluído pela Lei 15.410/2026. A opção B é a pegadinha clássica: a lei da tortura veda graça e anistia, não indulto. Com resultado morte a pena é de 8 a 16 anos.",
+"card": "06"
+},
+{
+"e": "Um delegado, por antipatia pessoal em relação a um investigado, prossegue no interrogatório depois de o preso declarar que exercerá o direito ao silêncio. Não houve violência nem sofrimento intenso. A conduta configura",
+"alts": [
+"crime de abuso de autoridade, com detenção de 1 a 4 anos e multa.",
+"crime de tortura, na forma do art. 1º, I, a, da Lei 9.455/1997.",
+"crime de constrangimento ilegal, previsto no art. 146 do Código Penal.",
+"mera falta disciplinar, por ausência de previsão legal específica.",
+"crime de abuso de autoridade, de ação penal pública condicionada à representação."
+],
+"g": 0,
+"com": "O art. 15, parágrafo único, I, da Lei 13.869/2019 pune quem prossegue no interrogatório de quem optou pelo silêncio, com detenção de 1 a 4 anos e multa, e a finalidade de satisfação pessoal está presente. A tortura exigiria intenso sofrimento, e a ação penal é incondicionada.",
+"card": "13"
+},
+{
+"e": "Em uma partida de futebol amador, um torcedor dirige a outro ofensas relacionadas à sua cor, em tom de brincadeira, acompanhado de dois amigos que repetem as ofensas. Quanto ao enquadramento,",
+"alts": [
+"o fato é injúria simples do art. 140, caput, do Código Penal.",
+"o fato é injúria racial do art. 2º-A da Lei 7.716/1989, com aumento de metade pelo concurso de pessoas e aumento de 1/3 até a metade pelo contexto de recreação.",
+"o fato é atípico, porque praticado em tom de brincadeira.",
+"o fato é incitação ao racismo do art. 20 da Lei 7.716/1989.",
+"o fato é injúria racial, mas sem qualquer causa de aumento."
+],
+"g": 1,
+"com": "A injúria racial está no art. 2º-A desde a Lei 14.532/2023; o parágrafo único aumenta de metade se há concurso de 2 ou mais pessoas, e o art. 20-A aumenta de 1/3 até a metade no contexto de descontração, diversão ou recreação. O tom de brincadeira, longe de afastar o crime, agrava a pena.",
+"card": "10"
+},
+{
+"e": "Acerca dos efeitos da condenação, assinale a opção correta.",
+"alts": [
+"Na tortura e no abuso de autoridade, a perda do cargo é efeito automático da condenação.",
+"Na tortura e no abuso de autoridade, a perda do cargo depende de reincidência.",
+"No abuso de autoridade, a perda do cargo é automática; na tortura, depende de reincidência.",
+"Na tortura, a condenação acarreta a perda do cargo e a interdição para seu exercício pelo dobro do prazo da pena; no abuso de autoridade, a perda depende de reincidência e de declaração motivada.",
+"Em nenhuma das duas leis a condenação produz efeito sobre o cargo público."
+],
+"g": 3,
+"com": "O art. 1º, § 5º, da Lei 9.455/1997 diz que a condenação acarreta a perda do cargo e a interdição pelo dobro do prazo da pena. Já o art. 4º, parágrafo único, da Lei 13.869/2019 condiciona a inabilitação e a perda à reincidência em crime de abuso, vedando o automatismo.",
+"card": "08"
+},
+{
+"e": "Com relação à Lei 8.072/1990, assinale a opção correta.",
+"alts": [
+"A lista de crimes hediondos é exemplificativa, cabendo ao juiz reconhecer a hediondez de crimes de gravidade equivalente.",
+"O tráfico de drogas e o terrorismo são crimes hediondos.",
+"É hediondo o homicídio qualificado, qualquer que seja a qualificadora do art. 121, § 2º, do Código Penal.",
+"Os crimes hediondos admitem fiança, mas não anistia, graça ou indulto.",
+"A prisão temporária nos crimes hediondos tem prazo de 5 dias, prorrogável por igual período."
+],
+"g": 2,
+"com": "A Lei 15.159/2025 retirou a lista de incisos do art. 1º, I: hediondo é o homicídio qualificado do art. 121, § 2º, sem recorte. A lista do art. 1º é taxativa, tráfico e terrorismo são equiparados, a fiança é vedada e a temporária é de 30 dias prorrogáveis.",
+"card": "02"
+}
+],
+"conferir": [
+"Confirme no edital a data de corte da legislação. As mudanças desta folha são de 03/07/2025 (Lei 15.159), 24/03/2026 (Lei 15.358), 09/04/2026 (Lei 15.384), 20/05/2026 (Lei 15.410) e 06/08/2026 (Lei 15.487).",
+"Materiais e questões anteriores a 2026 trazem a progressão de 40%, 50%, 55%, 60% e 70%. Para a prova vale 70%, 75%, 80% e 85%.",
+"A Lei 15.402/2026 (08/05/2026) também reescreveu o caput e os incisos I a III do art. 112 da LEP, para os crimes não hediondos. Confira a redação antes de responder questão sobre percentual de crime comum."
+],
+"fontes": [
+[
+"NORMA",
+"Lei 8.072/1990 (crimes hediondos), texto compilado",
+"https://www.planalto.gov.br/ccivil_03/leis/l8072.htm"
+],
+[
+"NORMA",
+"Lei 9.455/1997 (tortura)",
+"https://www.planalto.gov.br/ccivil_03/leis/l9455.htm"
+],
+[
+"NORMA",
+"Lei 7.716/1989 (racismo), com a Lei 14.532/2023",
+"https://www.planalto.gov.br/ccivil_03/leis/l7716.htm"
+],
+[
+"NORMA",
+"Lei 13.869/2019 (abuso de autoridade)",
+"https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/L13869.htm"
+],
+[
+"NORMA",
+"Lei 7.210/1984 (LEP), art. 112, com a Lei 15.358/2026",
+"https://www.planalto.gov.br/ccivil_03/leis/l7210.htm"
+],
+[
+"NORMA",
+"Lei 15.410/2026 (nova forma de tortura)",
+"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15410.htm"
+],
+[
+"SÚMULA",
+"Súmula Vinculante 26 do STF (progressão em crime hediondo)",
+""
+],
+[
+"TESE",
+"STF, ADO 26 e MI 4733 (homofobia e transfobia equiparadas ao racismo)",
+""
+]
+]
+}
