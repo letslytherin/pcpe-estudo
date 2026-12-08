@@ -1,0 +1,55 @@
+{
+"id":"w5-6","area":"Direito Processual Penal","conferido":"08/12/2026",
+"titulo":"Medidas **cautelares pessoais**",
+"lead":"Arts. 282, 283, 319, 320, 350-A e 350-B do Código de Processo Penal: regras gerais, cautelares diversas da prisão e as novas protetivas.",
+"trilha":[["Regras gerais","arts. 282 e 283"],["Diversas da prisão","art. 319"],["Saída do País","art. 320"],["Protetivas","arts. 350-A e 350-B"]],
+"nums":[["9","medidas cautelares diversas da prisão no art. 319"],["5 dias","para a parte contrária se manifestar, salvo urgência"],["24 horas","para entregar o passaporte"],["2","critérios: necessidade e adequação"]],
+"mudou":[
+ {"antes":"O CPP não tinha um título de medidas protetivas para crimes sexuais.","agora":"**Lei 15.280/2025** (05/12/2025): art. 350-A (protetivas em crimes contra a dignidade sexual, com **monitoração eletrônica**) e art. 350-B (proibir atividade com vulneráveis).","cobra":"Quem pede o 350-B: polícia, MP ou **vítima**."},
+ {"antes":"A preventiva não tinha critérios legais de periculosidade.","agora":"**Lei 15.272/2025** (26/11/2025): critérios no art. 312, § 3º, e proibição de decretar por gravidade abstrata (§ 4º).","cobra":"Detalhes na folha de prisão preventiva."}
+],
+"mudou_nota":"A Lei 15.358/2026 também incluiu hipótese de preventiva no art. 313. O art. 319 não mudou.",
+"cards":[
+ {"t":"Necessidade e adequação","ctx":"Toda cautelar passa pelos dois filtros.","key":"**Necessidade** (lei penal, investigação, instrução, evitar crimes) e **adequação** (gravidade, fato, pessoa).","pts":["Podem ser aplicadas isoladas ou cumuladas.","Não cabem se a infração não tem pena de prisão."],"fonte":"CPP, art. 282, I, II e § 1º; art. 283, § 1º."},
+ {"t":"Quem pede e quem decreta","ctx":"Sistema acusatório.","key":"Só o **juiz** decreta, e **nunca de ofício** na primeira decretação.","pts":["Na investigação: representação do delegado ou pedido do MP.","No processo: requerimento das partes."],"fonte":"CPP, art. 282, § 2º."},
+ {"t":"Contraditório","ctx":"Ouvir antes é a regra.","key":"Parte contrária intimada para falar em **5 dias**.","pts":["Exceção: urgência ou perigo de ineficácia.","A exceção precisa de fundamento no caso concreto."],"fonte":"CPP, art. 282, § 3º."},
+ {"t":"Descumprimento","ctx":"O que o juiz pode fazer.","key":"**Substituir**, **cumular** ou, **em último caso**, decretar a preventiva.","pts":["Depende de requerimento do MP, assistente ou querelante.","Prisão não é automática."],"fonte":"CPP, art. 282, § 4º; art. 312, § 1º."},
+ {"t":"Revogar e voltar a decretar","ctx":"Cautelar dura enquanto durar o motivo.","key":"O juiz pode revogar ou substituir **de ofício** ou a pedido.","pts":["Revogação: quando faltar motivo para manter.","Pode voltar a decretar se surgirem novas razões."],"fonte":"CPP, art. 282, § 5º."},
+ {"t":"Preventiva é a última opção","ctx":"Subsidiariedade.","key":"Só quando **não couber** outra cautelar.","pts":["A recusa da substituição deve ser fundamentada e individualizada.","Ninguém é preso senão em flagrante ou por ordem escrita e fundamentada do juiz."],"fonte":"CPP, art. 282, § 6º; art. 283."},
+ {"t":"Art. 319, I a IV","ctx":"Comparecer e não ir.","key":"Comparecimento periódico; proibição de **lugares**, de **contato** e de sair da **Comarca**.","pts":["Lugares: para evitar novas infrações.","Contato: com pessoa determinada.","Comarca: por conveniência da investigação ou instrução."],"fonte":"CPP, art. 319, I a IV."},
+ {"t":"Art. 319, V e VI","ctx":"Casa à noite e afastamento da função.","key":"Recolhimento **noturno e nos dias de folga**; **suspensão** de função pública ou atividade econômica.","pts":["Recolhimento exige residência e trabalho fixos.","Suspensão exige justo receio de uso para crimes.","STJ, Tema 1155: o recolhimento noturno conta na pena (detração)."],"fonte":"CPP, art. 319, V e VI; STJ, Tema 1155."},
+ {"t":"Art. 319, VII a IX","ctx":"Internação, fiança e tornozeleira.","key":"Internação provisória: violência ou grave ameaça, **inimputável ou semi** e risco de reiteração.","pts":["Depende de conclusão dos peritos.","Fiança pode ser cumulada com outras medidas.","Monitoração eletrônica."],"fonte":"CPP, art. 319, VII a IX e § 4º."},
+ {"t":"Sair do País","ctx":"Passaporte.","key":"Juiz comunica a fiscalização; passaporte entregue em **24 horas**.","pts":["O prazo corre da intimação do indiciado ou acusado.","É diferente da proibição de sair da Comarca (art. 319, IV)."],"fonte":"CPP, art. 320."},
+ {"t":"Protetivas em crime sexual","ctx":"Havendo indícios, o juiz aplica de imediato.","key":"Cumuladas com **monitoração eletrônica**; vítima recebe dispositivo de alerta.","pts":["Armas, afastamento do lar, proibição de aproximação e contato.","Visitas a dependentes, alimentos, programas de reeducação.","Vale para vítima vulnerável, qualquer que seja o crime."],"fonte":"CPP, art. 350-A.","novo":1},
+ {"t":"Proibição de atividade com vulneráveis","ctx":"Em qualquer fase.","key":"Pedem: **autoridade policial, MP ou vítima**.","pts":["Exige prova do crime e indício de autoria.","Exige perigo gerado pela liberdade."],"fonte":"CPP, art. 350-B.","novo":1}
+],
+"avancado":[
+ ["De ofício: o que pode","Decretar pela primeira vez: não. Revogar, substituir ou voltar a decretar com novas razões: o texto do § 5º permite de ofício. A Súmula 676 do STJ proíbe o juiz de decretar ou converter o flagrante em preventiva de ofício."],
+ ["Parlamentares","Para o STF (ADI 5.526), o Judiciário pode impor cautelares do art. 319 a parlamentar. Se a medida atrapalhar o mandato, a Casa respectiva decide se a mantém."],
+ ["Cautelar não é pena","Não se usa cautelar para antecipar castigo. Ela precisa de fato concreto e atual, e a gravidade do crime em abstrato não basta."]
+],
+"miolo":[
+ {"tipo":"passos","t":"Ordem de raciocínio do juiz","lin":["A infração tem pena de prisão?","Há pedido de quem pode pedir?","A medida é necessária e adequada?","Há urgência? Se não, ouvir a parte em **5 dias**.","Uma cautelar diversa basta? Se não, justificar a preventiva."]},
+ {"tipo":"tabela","t":"Parecidas, mas diferentes","cab":["Medida","Detalhe decisivo"],"lin":[["Recolhimento domiciliar (319, V)","noturno e folgas; residência e trabalho fixos"],["Prisão domiciliar (317)","substitui a preventiva; só sai com autorização"],["Proibição de sair da Comarca","art. 319, IV"],["Proibição de sair do País","art. 320; passaporte em 24 h"]]},
+ {"tipo":"fluxo","t":"Descumpriu a cautelar","q":"Há requerimento do MP, assistente ou querelante?","ramos":[{"r":"Sim","ok":1,"txt":"Juiz substitui, cumula ou, em último caso, prende.","pts":["Prisão exige fundamentação."]},{"r":"Não","txt":"O § 4º não autoriza agir de ofício.","pts":["Primeiro é preciso o pedido."]}]}
+],
+"peg":[
+ ["O juiz pode decretar cautelar de ofício durante o processo.","**Não pode** (art. 282, § 2º)."],
+ ["Descumprida a medida, a prisão preventiva é obrigatória.","É o **último caso**."],
+ ["Cabe cautelar em infração punida só com multa.","**Não cabe** (art. 283, § 1º)."],
+ ["O recolhimento noturno independe de trabalho fixo.","Exige **residência e trabalho fixos**."],
+ ["As cautelares não podem ser cumuladas.","**Podem** (art. 282, § 1º)."],
+ ["O delegado pode impor a monitoração eletrônica do art. 319.","As cautelares do Título são decretadas pelo **juiz**."]
+],
+"fecho":["Filtros: **necessidade** e **adequação**.","Juiz não decreta **de ofício**; revogar e substituir, pode.","Contraditório em **5 dias**, salvo urgência.","Descumprimento: substituir, somar, e só por último prender.","**9** medidas no art. 319; passaporte em **24 h**.","Crime sexual: protetiva com **tornozeleira**."],
+"sim":[
+ {"e":"Durante inquérito policial, as medidas cautelares podem ser decretadas pelo juiz","alts":["de ofício, se houver urgência.","somente a requerimento da vítima.","mediante representação do delegado ou requerimento do Ministério Público.","apenas depois do recebimento da denúncia.","por requisição do delegado, sem análise judicial."],"g":2,"com":"Art. 282, § 2º. A urgência dispensa a oitiva prévia da outra parte, mas não autoriza o juiz a agir de ofício.","card":"02"},
+ {"e":"Um réu descumpriu a proibição de contato imposta pelo juiz. Havendo requerimento do Ministério Público, o juiz","alts":["deve decretar a preventiva de imediato.","pode substituir a medida, impor outra em cumulação ou, em último caso, decretar a preventiva.","só pode advertir o réu.","deve revogar a medida.","pode apenas aplicar fiança."],"g":1,"com":"Art. 282, § 4º. A letra A ignora que a prisão é a última opção.","card":"04"},
+ {"e":"Não é medida cautelar diversa da prisão prevista no art. 319 do CPP","alts":["o comparecimento periódico em juízo.","a monitoração eletrônica.","a suspensão do exercício de função pública.","a fiança.","a prestação de serviços à comunidade."],"g":4,"com":"Prestação de serviços é pena restritiva de direitos do Código Penal, não cautelar do art. 319.","card":"09"},
+ {"e":"A internação provisória do art. 319 exige","alts":["crime com violência ou grave ameaça, laudo de inimputabilidade ou semi-imputabilidade e risco de reiteração.","qualquer crime e pedido da família.","apenas dúvida sobre a sanidade.","crime culposo e residência fixa.","condenação transitada em julgado."],"g":0,"com":"Art. 319, VII: os três requisitos são cumulativos.","card":"09"},
+ {"e":"Determinada a proibição de ausentar-se do País, o indiciado será intimado a entregar o passaporte no prazo de","alts":["5 dias.","10 dias.","48 horas.","24 horas.","72 horas."],"g":3,"com":"Art. 320. O prazo de 5 dias (letra A) é o do contraditório do art. 282, § 3º.","card":"10"},
+ {"e":"Quanto às medidas protetivas do art. 350-A do CPP, incluído em 2025, assinale a opção correta.","alts":["Dependem de condenação.","Só se aplicam à violência doméstica.","Dispensam comunicação ao Ministério Público.","Proíbem o auxílio da força policial.","São cumuladas com a monitoração eletrônica do autor."],"g":4,"com":"Art. 350-A, § 5º. Elas exigem apenas indícios de crime contra a dignidade sexual, e a providência é comunicada ao MP.","card":"11"}
+],
+"conferir":["Os arts. 350-A e 350-B são de dezembro de 2025. Pode haver regulamentação ou questionamento no STF até a prova."],
+"fontes":[["NORMA","Código de Processo Penal, arts. 282 a 350-B, texto compilado","https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm"],["NORMA","Lei 15.280/2025","https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15280.htm"],["NORMA","Lei 15.272/2025","https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15272.htm"],["SÚMULA","STJ 676",""],["TESE","STJ, Tema 1155",""],["JULGADO","STF, ADI 5.526",""]]
+}

@@ -1,0 +1,54 @@
+{
+"id":"w8-7","area":"Português","conferido":"08/12/2026",
+"titulo":"Regência **verbal e nominal**",
+"lead":"Qual preposição o verbo ou o nome pede, quando o sentido muda a regência e como isso afeta pronomes e crase.",
+"trilha":[["Transitividade","com ou sem preposição"],["Verbos que mudam","sentido define"],["Nomes","preposição fixa"],["Efeitos","pronomes e crase"]],
+"nums":[["a","assistir (ver), aspirar (desejar), visar (pretender), obedecer"],["sem preposição","implicar (acarretar): implica custos"],["X a Y","preferir: prefiro café a chá, sem “mais” nem “do que”"],["o / lhe","o, a: objeto direto; lhe: objeto indireto de pessoa"]],
+"mudou":[],
+"mudou_nota":"Sem norma nova. Vale a norma-padrão descrita nas gramáticas e nos dicionários de regência.",
+"cards":[
+ {"t":"A regra de base","ctx":"O verbo ou o nome “manda” no complemento.","key":"Verbo transitivo **direto**: sem preposição. **Indireto**: com preposição.","pts":["O, a, os, as substituem objeto direto.","Lhe, lhes substituem objeto indireto de pessoa.","Vi o filme: vi-o. Obedeço ao pai: obedeço-lhe."],"fonte":"Norma-padrão: regência verbal."},
+ {"t":"Assistir","ctx":"Muda com o sentido.","key":"Ver: **assistir a**. Ajudar: **assistir** (direto, preferido).","pts":["Assisti ao jogo.","O médico assistiu o ferido.","Caber (direito): este direito assiste ao réu.","No sentido de ver, não aceita “lhe”: assisti a ele."],"fonte":"Norma-padrão."},
+ {"t":"Aspirar e visar","ctx":"Dois verbos de mesmo desenho.","key":"Desejar ou pretender: pede **a**. Sentido físico: **direto**.","pts":["Aspiro ao cargo. Aspirei o pó.","Viso à aprovação. Visei o passaporte (pus visto).","Mirar: visou o alvo.","Antes de infinitivo, “visa melhorar” é aceito."],"mac":"Quem sonha pede “a”; quem cheira ou carimba, não.","fonte":"Norma-padrão."},
+ {"t":"Obedecer, responder, agradar","ctx":"Pedem a preposição a.","key":"**Obedecer a**, **desobedecer a**, **responder a**, **agradar a** (satisfazer).","pts":["Obedeça ao regulamento.","Respondi ao ofício.","Agradar sem preposição: fazer carinho.","Obedecer aceita voz passiva: a lei foi obedecida."],"fonte":"Norma-padrão."},
+ {"t":"Preferir e simpatizar","ctx":"Erros muito comuns na fala.","key":"**Preferir isto a aquilo**. **Simpatizar com** (sem “me”).","pts":["Errado: prefiro mais café do que chá.","Errado: simpatizei-me com ele.","Antipatizar segue a mesma regra."],"fonte":"Norma-padrão."},
+ {"t":"Implicar, namorar, querer","ctx":"Direto ou indireto conforme o sentido.","key":"Implicar (acarretar): **sem “em”**. Namorar: **sem “com”**.","pts":["A decisão implica gastos.","Implicar com: ter birra. Implicar-se em: envolver-se.","Querer (desejar): direto. Querer a: estimar."],"fonte":"Norma-padrão."},
+ {"t":"Chegar, ir, morar","ctx":"Movimento e permanência.","key":"Movimento: **a** (ou para). Permanência: **em**.","pts":["Cheguei ao trabalho; vou ao cinema.","Moro na Rua da Aurora; resido em Olinda.","Situado e sito: em."],"fonte":"Norma-padrão."},
+ {"t":"Lembrar e esquecer","ctx":"O pronome decide a preposição.","key":"Sem pronome: **direto**. Com pronome (-se): **de**.","pts":["Esqueci o nome. Esqueci-me do nome.","Lembrei a data. Lembrei-me da data.","Lembrar alguém de algo também vale."],"mac":"Pronome e “de” andam juntos: ou os dois, ou nenhum.","fonte":"Norma-padrão."},
+ {"t":"Pagar, perdoar, informar","ctx":"Verbos com dois complementos.","key":"Pagar e perdoar: **coisa** direta, **pessoa** com a.","pts":["Paguei a conta ao garçom.","Perdoei a dívida ao amigo.","Informar algo a alguém, ou alguém de algo.","Nunca dois indiretos: informei-lhe de que (errado)."],"fonte":"Norma-padrão."},
+ {"t":"Proceder, custar, precisar","ctx":"Outros que a banca gosta.","key":"Proceder (realizar): **a**. Custar (ser difícil): **a** alguém.","pts":["A polícia procedeu ao exame.","Custou-me aceitar (e não “eu custei a”).","Proceder sem complemento: ter fundamento.","Precisar de: necessitar. Precisar: indicar com exatidão."],"fonte":"Norma-padrão."},
+ {"t":"Preposição antes do relativo","ctx":"A preposição do verbo vai para antes do pronome.","key":"O cargo **a que** aspiro; o filme **a que** assisti.","pts":["A lei de que preciso.","A cidade em que moro (ou onde).","A pessoa com quem simpatizo.","Cujo não admite artigo depois: cujo o (errado)."],"fonte":"Norma-padrão."},
+ {"t":"Crase e regência","ctx":"Crase é a preposição a mais o artigo a.","key":"Há crase se o termo **pede a** e a palavra seguinte **aceita artigo a**.","pts":["Obedeço à norma. Obedeço ao código.","Visa à promoção.","Sem crase antes de verbo e de masculino."],"fonte":"Norma-padrão."},
+ {"t":"Regência nominal","ctx":"Substantivos, adjetivos e advérbios também pedem preposição.","key":"**Apto a/para**, **favorável a**, **acessível a**, **compatível com**, **ávido de/por**.","pts":["Com “a”: alheio, anterior, fiel, preferível, referente.","Com “de”: capaz, passível, isento, digno.","Com “em”: perito, versado, residente.","Com “por/de”: respeito por, medo de."],"fonte":"Norma-padrão."}
+],
+"avancado":[
+ ["Dois verbos, um complemento","Não junte verbos de regências diferentes com um só complemento. Errado: “Li e gostei do livro.” Certo: “Li o livro e gostei dele.”"],
+ ["Sujeito não leva preposição","Na norma estrita, não se contrai a preposição com o sujeito do infinitivo: “está na hora de o juiz decidir”, e não “do juiz decidir”."],
+ ["Voz passiva","Em regra só o verbo transitivo direto vai para a passiva. Obedecer, pagar e perdoar são aceitos. Assistir (ver) na passiva é condenado pela tradição."]
+],
+"miolo":[
+ {"tipo":"tabela","t":"Sentido muda a regência","cab":["Verbo","Direto","Indireto"],"lin":[["assistir","ajudar","ver (a)"],["aspirar","sorver","desejar (a)"],["visar","mirar, dar visto","pretender (a)"],["querer","desejar","estimar (a)"],["agradar","acariciar","satisfazer (a)"],["implicar","acarretar","ter birra (com)"]]},
+ {"tipo":"fluxo","t":"“O” ou “lhe”?","q":"O complemento do verbo pede preposição a?","ramos":[{"r":"Não","ok":1,"txt":"Use o, a, os, as.","pts":["Convidei-o. Informei-a."]},{"r":"Sim, e é pessoa","ok":1,"txt":"Use lhe, lhes.","pts":["Paguei-lhe. Obedeço-lhe.","Exceção: assistir (ver) e aspirar (desejar) pedem “a ele”."]}]},
+ {"tipo":"macete","t":"Teste do relativo","txt":"Desmonte a frase: “o cargo ___ que aspiro” → “aspiro **ao** cargo” → “o cargo **a** que aspiro”."}
+],
+"peg":[
+ ["Assistimos o julgamento pela televisão.","No sentido de ver: assistimos **ao** julgamento."],
+ ["Prefiro estudar do que dormir.","Prefiro estudar **a** dormir."],
+ ["A medida implicará em demissões.","Implicará **demissões**, sem “em”."],
+ ["Esqueci do documento.","Esqueci **o** documento, ou esqueci-**me do** documento."],
+ ["Informei-lhe de que o prazo acabou.","Informei-**o de que**, ou informei-**lhe que**."],
+ ["O cargo que aspiro é concorrido.","O cargo **a que** aspiro."],
+ ["Chegamos no aeroporto cedo.","Chegamos **ao** aeroporto."]
+],
+"fecho":["Assistir (ver), aspirar (desejar), visar (pretender): **a**.","Obedecer, responder, proceder: **a**.","Prefiro isto **a** aquilo.","Implicar (acarretar) e namorar: **sem** preposição.","Esquecer-**se de** ou esquecer **algo**.","A preposição vai **antes** do relativo."],
+"sim":[
+ {"e":"Assinale a opção em que a regência está de acordo com a norma-padrão.","alts":["Os candidatos assistiram o vídeo.","A nova regra implica em custos.","Prefiro a investigação do que o plantão.","Os servidores obedecem ao regulamento.","Esqueci do prazo."],"g":3,"com":"Obedecer pede a preposição a. A mais tentadora é a B: “implicar em” é comum na fala, mas na norma-padrão o verbo é direto.","card":"04"},
+ {"e":"Assinale a opção que completa corretamente: “Este é o cargo ___ aspiro.”","alts":["a que","que","de que","em que","por que"],"g":0,"com":"Aspirar, no sentido de desejar, pede a: aspiro ao cargo. “Que”, sem preposição, é o erro mais comum.","card":"11"},
+ {"e":"Na frase “O delegado informou o resultado ao agente”, a reescrita correta é","alts":["O delegado informou-lhe do resultado.","O delegado o informou ao resultado.","O delegado informou-o do resultado.","O delegado informou a ele do resultado.","O delegado lhe informou sobre ao resultado."],"g":2,"com":"Informar alguém de algo: “o” (agente) e “do resultado”. A letra A usa dois complementos indiretos.","card":"09"},
+ {"e":"Assinale a opção correta.","alts":["Simpatizei-me com a nova equipe.","A perícia procedeu o exame do local.","Ela namora com o colega.","Custei a entender o texto.","Lembrei-me da data da prova."],"g":4,"com":"Lembrar-se pede de. A letra D é corrente, mas a norma-padrão prefere “custou-me entender”.","card":"08"},
+ {"e":"“As medidas visam ___ redução da criminalidade.” A lacuna é preenchida corretamente por","alts":["a","à","há","na","da"],"g":1,"com":"Visar (pretender) pede a, e “redução” aceita o artigo a: crase. A letra A perde o artigo, que é exigido pela especificação “da criminalidade”.","card":"12"},
+ {"e":"Assinale a opção em que a regência nominal está incorreta.","alts":["Era favorável à proposta.","Estava apto para o serviço.","O novo horário é compatível a meu curso.","O ato é passível de recurso.","Mostrou-se fiel aos princípios."],"g":2,"com":"Compatível pede com: compatível com meu curso. As demais estão corretas.","card":"13"}
+],
+"conferir":["Alguns usos têm aceitação variável entre gramáticos (visar sem “a”, assistir no sentido de ajudar com “a”). Na prova, escolha a forma tradicional."],
+"fontes":[["NORMA","Norma-padrão da língua portuguesa: regência verbal e nominal (gramáticas e dicionários de regência)",""]]
+}
