@@ -1,0 +1,51 @@
+{
+"id":"w10-12","area":"Estatística","conferido":"08/12/2026",
+"titulo":"Duas variáveis juntas: **covariância e correlação**",
+"lead":"Sinal e força da relação linear, efeito de somar e multiplicar constantes, r², Spearman e a diferença entre correlação e causa.",
+"trilha":[["Covariância","sinal da relação"],["Correlação","força, de −1 a +1"],["Transformações","somar e multiplicar"],["Interpretação","r², causa, postos"]],
+"nums":[["−1 ≤ r ≤ +1","limites do coeficiente de correlação de Pearson"],["r = 0","não há relação **linear**; pode haver outra"],["r²","fração da variação de Y explicada pela reta de regressão simples"],["2·Cov","termo que entra na variância de X + Y"]],
+"mudou":[],
+"mudou_nota":"Matéria sem lei: são definições estatísticas, que não mudam.",
+"cards":[
+ {"t":"Covariância","ctx":"Média dos produtos dos desvios.","key":"Cov(X,Y) = **E(XY) − E(X)·E(Y)**.","pts":["Positiva: tendem a crescer juntas.","Negativa: uma cresce e a outra tende a cair.","Depende das unidades; não mede força sozinha."],"mac":"Média do produto menos produto das médias.","fonte":"Estatística descritiva."},
+ {"t":"População e amostra","ctx":"Soma dos produtos dos desvios dividida por:","key":"**n** na população; **n − 1** na amostra.","pts":["No r, o divisor se cancela.","Cov(X,X) = Var(X)."],"fonte":"Estatística descritiva."},
+ {"t":"Correlação de Pearson","ctx":"Covariância padronizada.","key":"r = **Cov(X,Y) / (σx·σy)**.","pts":["Sem unidade.","Sinal igual ao da covariância.","Exige as duas variâncias diferentes de zero."],"fonte":"Coeficiente de Pearson."},
+ {"t":"Como ler o r","ctx":"Sinal dá a direção; módulo dá a força.","key":"**+1 ou −1**: pontos exatamente sobre uma reta.","pts":["r = −0,9 é relação mais forte que r = +0,6.","r não é a inclinação da reta.","r = 0,8 não significa “80% dos pontos”."],"fonte":"Coeficiente de Pearson."},
+ {"t":"Somar e multiplicar na covariância","ctx":"U = aX + b e V = cY + d.","key":"Cov(U,V) = **a·c·Cov(X,Y)**.","pts":["Somar constante não muda nada.","Multiplicar muda pelo produto das constantes."],"fonte":"Propriedades da covariância."},
+ {"t":"Somar e multiplicar no r","ctx":"Mudança de escala ou de origem.","key":"|r| **não muda**; o sinal inverte se **a·c < 0**.","pts":["Trocar reais por centavos não altera r.","Y = 3X + 5 dá r = +1; Y = −2X + 7 dá r = −1."],"mac":"Só o sinal das multiplicações importa.","fonte":"Propriedades da correlação."},
+ {"t":"Variância da soma","ctx":"Variáveis que podem estar relacionadas.","key":"Var(X ± Y) = Var X + Var Y **± 2·Cov(X,Y)**.","pts":["Se Cov = 0: Var(X − Y) = Var X **+** Var Y.","Var(aX + bY) = a²Var X + b²Var Y + 2ab·Cov."],"fonte":"Propriedades da variância."},
+ {"t":"Independência","ctx":"Independentes implica covariância zero.","key":"Covariância zero **não garante** independência.","pts":["Exemplo: X em −1, 0 e 1, igualmente prováveis, e Y = X².","Cov = 0, mas Y depende totalmente de X."],"fonte":"Teoria da probabilidade."},
+ {"t":"r² e a reta de regressão","ctx":"Regressão linear simples, Y = a + bX.","key":"b = **Cov/Var X** = r·(σy/σx).","pts":["r² é o coeficiente de determinação, entre 0 e 1.","r = −0,8 dá r² = 0,64: 64% explicados.","b e r têm o mesmo sinal."],"fonte":"Regressão linear simples."},
+ {"t":"Spearman","ctx":"Correlação calculada sobre os **postos** (posições).","key":"Mede relação **monótona**, não só linear.","pts":["Sem empates: 1 − 6Σd²/[n(n² − 1)].","Serve para dados ordinais e resiste melhor a extremos."],"fonte":"Coeficiente de Spearman."},
+ {"t":"Correlação não é causa","ctx":"Duas variáveis andam juntas.","key":"Pode haver uma **terceira variável** por trás.","pts":["Venda de sorvete e afogamentos sobem com o calor.","Um único ponto extremo pode inflar ou esconder o r de Pearson."],"fonte":"Interpretação estatística."}
+],
+"avancado":[
+ ["A conta pelo atalho","Pares (1,2), (2,3), (3,7): E(X) = 2, E(Y) = 4, E(XY) = (2 + 6 + 21)/3 = 29/3. Cov = 29/3 − 8 = 5/3. Var X = 2/3 e Var Y = 14/3. r = 5/√28 ≈ 0,94."],
+ ["Soma e diferença","Se Var X = 9, Var Y = 16 e r = 0,5, então Cov = 0,5 × 3 × 4 = 6. Var(X + Y) = 25 + 12 = 37. Var(X − Y) = 25 − 12 = 13."],
+ ["r alto não prova que é reta","Uma curva sempre crescente pode ter r de Pearson alto e menor que 1, e Spearman igual a 1. Olhe o gráfico de dispersão."]
+],
+"miolo":[
+ {"tipo":"tabela","t":"Operação e efeito","cab":["Operação","Covariância","Correlação"],"lin":[["X + 10","igual","igual"],["3X","vezes 3","igual"],["3X e 2Y","vezes 6","igual"],["−X","troca o sinal","troca o sinal"],["−X e −Y","igual","igual"]]},
+ {"tipo":"regua","t":"Valores de r","lin":[["−1","reta decrescente perfeita"],["0","sem relação linear"],["+1","reta crescente perfeita"]]},
+ {"tipo":"macete","t":"Para não confundir","txt":"Covariância tem unidade e não tem limite. Correlação não tem unidade e fica entre −1 e +1."}
+],
+"peg":[
+ ["Se a correlação entre duas variáveis é nula, elas são independentes.","Só falta relação **linear**."],
+ ["Multiplicar todos os valores de X por 10 multiplica o coeficiente de correlação por 10.","r **não muda**; a covariância é que fica 10 vezes maior."],
+ ["Uma correlação de −0,9 é mais fraca que uma de 0,3.","A força está no **módulo**: −0,9 é muito mais forte."],
+ ["A variância da diferença de variáveis independentes é a diferença das variâncias.","É a **soma** das variâncias."],
+ ["Se r = 0,7, a reta explica 70% da variação de Y.","Explica r² = **49%**."],
+ ["Correlação forte demonstra que uma variável causa a outra.","Correlação **não prova causa**."]
+],
+"fecho":["Cov = média do produto **menos** produto das médias.","r = Cov dividida pelos **desvios-padrão**, entre −1 e +1.","Somar constante não muda; multiplicar muda a Cov, não o |r|.","Var(X ± Y) leva **± 2Cov**.","Independente dá Cov zero; a volta **não vale**.","r² é o explicado; correlação não é causa."],
+"sim":[
+ {"e":"Sabe-se que Cov(X,Y) = 12, o desvio-padrão de X é 4 e a variância de Y é 25. O coeficiente de correlação linear entre X e Y é","alts":["0,12.","0,48.","0,75.","0,60.","3,00."],"g":3,"com":"σy = √25 = 5. r = 12/(4 × 5) = 0,60. A opção A usa a variância (25) no lugar do desvio-padrão.","card":"03"},
+ {"e":"A correlação entre X e Y é 0,8. Definindo U = 2X + 3 e V = −5Y + 1, a correlação entre U e V é","alts":["−0,8.","0,8.","−8,0.","−0,5.","0."],"g":0,"com":"Somas não mudam r. Como 2 × (−5) é negativo, só o sinal inverte. A opção B esquece o sinal.","card":"06"},
+ {"e":"Se Var X = 4, Var Y = 9 e Cov(X,Y) = 2, então Var(X − Y) é igual a","alts":["5.","13.","9.","17.","11."],"g":2,"com":"4 + 9 − 2 × 2 = 9. A opção D é Var(X + Y); a B esquece a covariância.","card":"07"},
+ {"e":"Em uma regressão linear simples, o coeficiente de correlação é −0,6. É correto afirmar que","alts":["a reta é crescente e explica 60% da variação de Y.","a reta é decrescente e explica 36% da variação de Y.","a reta é decrescente e explica 60% da variação de Y.","a inclinação da reta é necessariamente −0,6.","a reta explica −36% da variação de Y."],"g":1,"com":"r negativo: inclinação negativa. r² = 0,36. A inclinação só seria −0,6 se os desvios-padrão fossem iguais.","card":"09"},
+ {"e":"Assinale a opção correta sobre covariância e independência.","alts":["Covariância nula implica independência.","Variáveis independentes têm correlação igual a 1.","Covariância negativa indica independência.","A covariância é um número sem unidade.","Variáveis independentes têm covariância nula."],"g":4,"com":"A implicação vale em um só sentido. A opção A é a inversa, que é falsa.","card":"08"},
+ {"e":"Para um conjunto de dados, X tem desvio-padrão 2, Y tem desvio-padrão 6 e a correlação é 0,5. A inclinação da reta de regressão de Y sobre X é","alts":["0,17.","0,50.","1,50.","3,00.","6,00."],"g":2,"com":"b = r·σy/σx = 0,5 × 6/2 = 1,5. A opção A inverte a razão entre os desvios.","card":"09"}
+],
+"conferir":[],
+"fontes":[["BASE","Teoria elementar de covariância, correlação e regressão, com cálculos refeitos",""]]
+}

@@ -1,0 +1,51 @@
+{
+"id":"w11-12","area":"Estatística","conferido":"08/12/2026",
+"titulo":"O formato da distribuição: **assimetria e curtose**",
+"lead":"Para que lado vai a cauda, como ficam média, mediana e moda, os coeficientes de Pearson e Bowley e os três tipos de curtose.",
+"trilha":[["Assimetria","lado da cauda"],["Coeficientes","Pearson, Bowley, momentos"],["Curtose","pico e caudas"],["Leitura","boxplot e transformações"]],
+"nums":[["média > mediana > moda","ordem típica na assimetria positiva (distribuição unimodal)"],["3","curtose por momentos da distribuição normal"],["0,263","curtose percentílica da distribuição normal"],["−1 a +1","limites do coeficiente de assimetria de Bowley"]],
+"mudou":[],
+"mudou_nota":"Matéria sem lei: são definições estatísticas, que não mudam.",
+"cards":[
+ {"t":"Distribuição simétrica","ctx":"Os dois lados são espelhos.","key":"**Média = mediana**; se unimodal, também a moda.","pts":["Coeficiente de assimetria igual a zero.","Média igual à mediana, sozinha, não garante simetria."],"fonte":"Estatística descritiva."},
+ {"t":"Assimetria positiva","ctx":"Cauda longa à **direita**.","key":"Em geral: **moda < mediana < média**.","pts":["Poucos valores muito altos puxam a média.","Exemplo típico: renda."],"mac":"O sinal aponta para a cauda.","fonte":"Estatística descritiva."},
+ {"t":"Assimetria negativa","ctx":"Cauda longa à **esquerda**.","key":"Em geral: **média < mediana < moda**.","pts":["Poucos valores muito baixos puxam a média.","Exemplo: notas de prova fácil."],"mac":"Na negativa, os valores crescem como no dicionário: média, mediana, moda.","fonte":"Estatística descritiva."},
+ {"t":"Coeficientes de Pearson","ctx":"Distância entre medidas, em desvios-padrão.","key":"**(média − moda)/s** ou **3(média − mediana)/s**.","pts":["Média 50, mediana 47, s = 10: 3 × 3/10 = 0,9.","Relação empírica: média − moda ≈ 3(média − mediana)."],"fonte":"Coeficientes de Pearson."},
+ {"t":"Coeficiente de Bowley","ctx":"Usa só os quartis.","key":"**(Q3 + Q1 − 2·Q2)/(Q3 − Q1)**.","pts":["Q1 = 10, Q2 = 14, Q3 = 30: (40 − 28)/20 = 0,6.","Fica entre −1 e +1.","Não é afetado por valores extremos."],"fonte":"Coeficiente quartílico."},
+ {"t":"Assimetria por momentos","ctx":"Terceiro momento central padronizado.","key":"**m3/σ³**.","pts":["Desvios ao cubo mantêm o sinal.","Positivo: cauda à direita. Negativo: à esquerda."],"fonte":"Momentos estatísticos."},
+ {"t":"Curtose","ctx":"Compara o formato com a curva normal, sobretudo as caudas.","key":"Quarto momento: **m4/σ⁴**; normal vale **3**.","pts":["Maior que 3: leptocúrtica.","Igual a 3: mesocúrtica.","Menor que 3: platicúrtica."],"fonte":"Momentos estatísticos."},
+ {"t":"Excesso de curtose","ctx":"Alguns enunciados e programas já subtraem 3.","key":"Excesso = **m4/σ⁴ − 3**; normal vale **zero**.","pts":["Positivo: lepto. Negativo: plati.","Leia se o número dado é curtose ou excesso."],"fonte":"Momentos estatísticos."},
+ {"t":"Curtose percentílica","ctx":"Usa quartis e percentis.","key":"K = **(Q3 − Q1)/[2(P90 − P10)]**; normal ≈ **0,263**.","pts":["K menor que 0,263: leptocúrtica.","K maior que 0,263: platicúrtica."],"mac":"Aqui é ao contrário do momento: número menor, pico maior.","fonte":"Coeficiente percentílico de curtose."},
+ {"t":"Boxplot","ctx":"A posição da mediana na caixa dá uma pista.","key":"Mediana perto de **Q1** e bigode superior longo: **assimetria positiva**.","pts":["Mediana perto de Q3 e bigode inferior longo: negativa.","O boxplot não mostra a curtose diretamente."],"fonte":"Análise exploratória."},
+ {"t":"Somar e multiplicar","ctx":"Y = aX + b, com a diferente de zero.","key":"Somar constante **não muda** assimetria nem curtose.","pts":["a positivo: nada muda.","a negativo: a assimetria troca de sinal.","A curtose não muda em nenhum caso."],"fonte":"Propriedades dos momentos padronizados."}
+],
+"avancado":[
+ ["Curtose não é variância","Duas distribuições podem ter a mesma variância e curtoses diferentes. A curtose é padronizada: depende do formato, não da escala. Ela reflete principalmente o peso das caudas."],
+ ["Normal com qualquer média e desvio","Toda normal tem assimetria 0 e curtose 3, seja qual for a média ou o desvio-padrão. Uma normal “achatada” por desvio grande continua mesocúrtica."],
+ ["A ordem das medidas é regra prática","Moda, mediana e média em ordem valem para distribuições unimodais bem comportadas. Não use a ordem como prova matemática do sinal do terceiro momento."]
+],
+"miolo":[
+ {"tipo":"tabela","t":"Os três tipos de curtose","cab":["Tipo","m4/σ⁴","Excesso","Percentílica"],"lin":[["Leptocúrtica (pontiaguda)","> 3","> 0","< 0,263"],["Mesocúrtica (normal)","3","0","0,263"],["Platicúrtica (achatada)","< 3","< 0","> 0,263"]]},
+ {"tipo":"fluxo","t":"Para que lado?","q":"A média é maior que a mediana?","ramos":[{"r":"Sim: positiva","ok":1,"txt":"Cauda à direita.","pts":["Pearson com sinal +."]},{"r":"Média menor: negativa","txt":"Cauda à esquerda.","pts":["Pearson com sinal −."]}]},
+ {"tipo":"macete","t":"Nomes","txt":"Lepto = fino e alto. Plati = prato, achatado. Meso = meio, a normal."}
+],
+"peg":[
+ ["Na assimetria positiva, a cauda mais longa fica à esquerda.","Fica à **direita**."],
+ ["Em uma distribuição com assimetria positiva, a média é menor que a moda.","A média costuma ser **maior** que a moda."],
+ ["Curtose por momentos igual a zero caracteriza a distribuição normal.","A normal tem curtose **3**; zero é o **excesso**."],
+ ["Curtose percentílica de 0,20 indica distribuição platicúrtica.","0,20 é menor que 0,263: **leptocúrtica**."],
+ ["Somar 5 a todos os dados aumenta o coeficiente de assimetria.","**Não muda**."],
+ ["Distribuição com desvio-padrão grande é necessariamente platicúrtica.","Curtose **não mede escala**."]
+],
+"fecho":["O sinal da assimetria aponta para a **cauda longa**.","Positiva: moda < mediana < **média**.","Pearson: **3(média − mediana)/s**.","Bowley: (Q3 + Q1 − 2Q2)/(Q3 − Q1).","Normal: curtose **3**, excesso **0**, percentílica **0,263**.","Somar constante não muda o formato."],
+"sim":[
+ {"e":"Uma distribuição tem média 40, mediana 43 e desvio-padrão 9. O segundo coeficiente de assimetria de Pearson é","alts":["1,0.","−0,33.","0,33.","−3,0.","−1,0."],"g":4,"com":"3 × (40 − 43)/9 = −1,0. A opção B esquece o fator 3, e a A troca o sinal.","card":"04"},
+ {"e":"Em um conjunto de dados, Q1 = 20, Q2 = 35 e Q3 = 40. O coeficiente quartílico de assimetria é","alts":["0,50.","−0,50.","−0,25.","0,75.","−10."],"g":1,"com":"(40 + 20 − 70)/(40 − 20) = −10/20 = −0,50. A mediana perto de Q3 indica cauda à esquerda.","card":"05"},
+ {"e":"Sobre uma distribuição unimodal com forte assimetria positiva, é mais provável que","alts":["a média supere a mediana, e esta supere a moda.","a moda supere a mediana, e esta supere a média.","média, mediana e moda sejam iguais.","a mediana supere a média e a moda.","a cauda longa esteja nos valores baixos."],"g":0,"com":"Os valores altos puxam a média para a direita. A opção B é o caso da assimetria negativa.","card":"02"},
+ {"e":"Uma variável tem segundo momento central igual a 4 e quarto momento central igual a 80. Quanto à curtose, a distribuição é","alts":["mesocúrtica.","platicúrtica.","assimétrica positiva.","leptocúrtica.","impossível de classificar sem a média."],"g":3,"com":"σ⁴ = 4² = 16. Curtose = 80/16 = 5, maior que 3. Quem divide por 4 em vez de 16 erra a conta.","card":"07"},
+ {"e":"Se Q3 − Q1 = 12 e P90 − P10 = 20, o coeficiente percentílico de curtose e a classificação são, respectivamente,","alts":["0,60 e platicúrtica.","0,30 e leptocúrtica.","0,30 e platicúrtica.","0,263 e mesocúrtica.","1,20 e platicúrtica."],"g":2,"com":"K = 12/(2 × 20) = 0,30, maior que 0,263: platicúrtica. A opção A esquece o 2 do denominador.","card":"09"},
+ {"e":"A variável X tem assimetria 0,8 e curtose 4. Para Y = −2X + 10, a assimetria e a curtose são","alts":["0,8 e 4.","−1,6 e 8.","−0,8 e −4.","−0,8 e 4.","8,4 e 16."],"g":3,"com":"O multiplicador negativo só inverte o sinal da assimetria. A curtose não muda.","card":"11"}
+],
+"conferir":[],
+"fontes":[["BASE","Teoria de medidas de forma, com cálculos refeitos",""]]
+}
