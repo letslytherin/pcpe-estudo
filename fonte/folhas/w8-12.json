@@ -1,0 +1,50 @@
+{
+"id":"w8-12","area":"Estatística","conferido":"08/12/2026",
+"titulo":"O quanto os dados se espalham: **medidas de dispersão**",
+"lead":"Amplitude, desvio médio, variância, desvio padrão, coeficiente de variação, propriedades e escore padronizado.",
+"trilha":[["Amplitudes","total e interquartil"],["Variância","população e amostra"],["Relativa","coeficiente de variação"],["Propriedades","somar e multiplicar"]],
+"nums":[["n − 1","divisor da variância **amostral**; na populacional é N"],["zero","soma dos desvios em relação à média, sempre"],["k²","fator da variância quando os dados são multiplicados por **k**"],["DP / média","coeficiente de variação, sem unidade"]],
+"mudou":[],
+"mudou_nota":"Matéria de cálculo: não há norma que altere as fórmulas.",
+"cards":[
+ {"t":"Amplitude total","ctx":"A medida mais simples.","key":"**Maior − menor**.","pts":["Dados 2, 4, 4, 4, 5, 5, 7, 9: amplitude 7.","Usa só os extremos.","Muito sensível a valores discrepantes."],"fonte":"Estatística descritiva."},
+ {"t":"Amplitude interquartil","ctx":"Faixa dos 50% centrais.","key":"**AIQ = Q3 − Q1**.","pts":["Quase não sente os extremos.","Desvio quartílico = AIQ / 2.","É a altura da caixa no box plot."],"fonte":"Estatística descritiva."},
+ {"t":"Desvio médio","ctx":"Média das distâncias até a média.","key":"**Σ|x − média| / n**.","pts":["O módulo impede que os desvios se anulem.","No exemplo: 12/8 = 1,5."],"fonte":"Estatística descritiva."},
+ {"t":"Variância populacional","ctx":"Média dos desvios ao quadrado.","key":"**σ² = Σ(x − μ)² / N**.","pts":["Exemplo: média 5; soma dos quadrados 32.","σ² = 32/8 = 4.","Unidade fica ao quadrado."],"fonte":"Estatística descritiva."},
+ {"t":"Variância amostral","ctx":"Quando os dados são só uma amostra.","key":"**s² = Σ(x − x̄)² / (n − 1)**.","pts":["Exemplo: 32/7 ≈ 4,57.","O n − 1 corrige o viés da estimativa.","Para o mesmo conjunto, s² é maior que σ²."],"fonte":"Inferência: estimador não viesado."},
+ {"t":"Atalho da variância","ctx":"Útil quando o enunciado dá a soma dos quadrados.","key":"**σ² = média dos quadrados − quadrado da média**.","pts":["Exemplo: soma dos quadrados 232; 232/8 = 29.","29 − 25 = 4."],"mac":"“média dos quadrados menos quadrado da média”, nessa ordem.","fonte":"Identidade algébrica da variância."},
+ {"t":"Desvio padrão","ctx":"Raiz quadrada da variância.","key":"**DP = √variância**.","pts":["Mesma unidade dos dados.","Nunca é negativo.","DP = 0 só se todos os valores são iguais."],"fonte":"Estatística descritiva."},
+ {"t":"Coeficiente de variação","ctx":"Compara conjuntos com unidades ou médias diferentes.","key":"**CV = DP / média**, em geral em %.","pts":["Exemplo: 2/5 = 40%.","Menor CV: conjunto mais homogêneo.","Perde sentido com média zero ou perto de zero."],"fonte":"Estatística descritiva (Pearson)."},
+ {"t":"Somar ou subtrair constante","ctx":"Todos os dados andam juntos.","key":"A média muda; a **dispersão não muda**.","pts":["Variância, DP e amplitude ficam iguais.","Com média positiva, somar valor positivo **reduz o CV**."],"fonte":"Propriedades da variância."},
+ {"t":"Multiplicar por constante","ctx":"Mudança de escala.","key":"DP vezes **|k|**; variância vezes **k²**.","pts":["Reajuste de 10%: DP sobe 10%, variância sobe 21%.","Com k positivo, o CV não muda."],"fonte":"Propriedades da variância."},
+ {"t":"Escore padronizado","ctx":"Posição em número de desvios padrão.","key":"**z = (x − média) / DP**.","pts":["z negativo: abaixo da média.","Os z têm média 0 e DP 1.","Serve para comparar notas de provas diferentes."],"fonte":"Padronização de variáveis."}
+],
+"avancado":[
+ ["Dados agrupados","Use o ponto médio de cada classe e pese pela frequência: Σf(x − média)² dividido por n (ou n − 1). O resultado é aproximado."],
+ ["Juntar dois grupos","A variância do total não é só a média das variâncias. Soma-se a variância entre as médias dos grupos. Só quando as médias são iguais basta a média ponderada das variâncias."],
+ ["Desigualdade de Chebyshev","Para qualquer distribuição, pelo menos 1 − 1/k² dos dados ficam a até k desvios padrão da média, com k > 1. Com k = 2, ao menos 75%."]
+],
+"miolo":[
+ {"tipo":"tabela","t":"Exemplo completo: 2, 4, 4, 4, 5, 5, 7, 9","cab":["Medida","Valor"],"lin":[["Média","5"],["Amplitude","7"],["Desvio médio","1,5"],["Variância populacional","4"],["Desvio padrão populacional","2"],["Variância amostral","≈ 4,57"],["CV (populacional)","40%"]]},
+ {"tipo":"tabela","t":"O que a transformação faz","cab":["Medida","y = x + c","y = kx"],"lin":[["Média","soma c","vezes k"],["Desvio padrão","igual","vezes |k|"],["Variância","igual","vezes k²"],["CV (k > 0, média > 0)","muda","igual"]]},
+ {"tipo":"passos","t":"Variância à mão","lin":["Ache a média.","Subtraia a média de cada valor.","Eleve cada desvio ao quadrado.","Some.","Divida por N (população) ou n − 1 (amostra)."]}
+],
+"peg":[
+ ["Somar 10 a todos os valores aumenta o desvio padrão em 10.","O DP **não muda**."],
+ ["Dobrar todos os valores dobra a variância.","A variância fica **4 vezes** maior."],
+ ["O conjunto com maior desvio padrão é sempre o menos homogêneo.","Com médias diferentes, compare o **CV**."],
+ ["A variância tem a mesma unidade dos dados.","Tem a unidade **ao quadrado**."],
+ ["A variância pode ser negativa se os dados forem negativos.","É soma de quadrados: **nunca negativa**."]
+],
+"fecho":["População divide por **N**; amostra por **n − 1**.","DP é a raiz da variância.","Somar constante não mexe na dispersão.","Multiplicar por k: DP × |k|, variância × **k²**.","Comparar conjuntos: **CV**.","Atalho: média dos quadrados menos quadrado da média."],
+"sim":[
+ {"e":"A variância populacional do conjunto {1, 3, 5, 7, 9} é","alts":["10.","8.","2√2.","40.","4."],"g":1,"com":"Média 5; quadrados dos desvios 16, 4, 0, 4, 16, soma 40; 40/5 = 8. A opção 10 usa o divisor amostral (40/4).","card":"04"},
+ {"e":"Os salários de um grupo têm desvio padrão de R$ 400. Se todos receberem aumento fixo de R$ 200, o novo desvio padrão será","alts":["R$ 600.","R$ 200.","R$ 440.","R$ 400.","R$ 160."],"g":3,"com":"Somar constante desloca os dados sem espalhá-los. A opção R$ 600 soma o aumento ao DP.","card":"09"},
+ {"e":"Uma variável tem variância 25. Se cada valor for multiplicado por 3, a nova variância será","alts":["225.","75.","28.","25.","15."],"g":0,"com":"3² × 25 = 225. A opção 15 é o novo desvio padrão; 75 multiplica só por 3.","card":"10"},
+ {"e":"Turma A: média 50 e desvio padrão 10. Turma B: média 80 e desvio padrão 12. Assinale a opção correta.","alts":["A é mais homogênea, pois tem menor desvio padrão.","As duas têm a mesma dispersão relativa.","B tem CV de 12% e é mais homogênea.","A tem CV de 15% e é mais homogênea.","B é mais homogênea, pois seu CV é 15%, contra 20% de A."],"g":4,"com":"CV de A = 10/50 = 20%; de B = 12/80 = 15%. A opção A compara só o desvio padrão.","card":"08"},
+ {"e":"Em uma população, a média é 6 e a média dos quadrados dos valores é 45. O desvio padrão é","alts":["9.","39.","3.","√39.","81."],"g":2,"com":"Variância = 45 − 36 = 9; desvio padrão = 3. A opção 9 é a variância; 39 esquece de elevar a média ao quadrado.","card":"06"},
+ {"e":"Um candidato tirou 70 em uma prova de média 60 e desvio padrão 5. Seu escore padronizado é","alts":["10.","0,5.","2.","−2.","14."],"g":2,"com":"z = (70 − 60)/5 = 2. A opção 10 é o desvio sem dividir pelo DP.","card":"11"}
+],
+"conferir":["Se o enunciado não disser se os dados são população ou amostra, procure a palavra “amostra” e veja qual valor aparece entre as alternativas."],
+"fontes":[["BASE","Definições e fórmulas de estatística descritiva, com cálculos refeitos",""]]
+}

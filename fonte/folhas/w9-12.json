@@ -1,0 +1,50 @@
+{
+"id":"w9-12","area":"Estatística","conferido":"08/12/2026",
+"titulo":"Escolher quem entra: **técnicas de amostragem**",
+"lead":"População e amostra, métodos probabilísticos e não probabilísticos, erros, erro padrão e tamanho da amostra.",
+"trilha":[["Conceitos","população e amostra"],["Probabilísticas","há sorteio"],["Não probabilísticas","sem sorteio"],["Precisão","erro e tamanho"]],
+"nums":[["k = N/n","intervalo da amostragem **sistemática**"],["DP/√n","erro padrão da média (reposição ou população grande)"],["4 vezes","de amostra para cortar o erro **pela metade**"],["385","amostra para erro de 5 pontos, 95% de confiança e p = 0,5, em população grande"]],
+"mudou":[],
+"mudou_nota":"Matéria de método: não há norma que altere os conceitos.",
+"cards":[
+ {"t":"População, amostra e censo","ctx":"População é o todo de interesse. Amostra é uma parte.","key":"**Parâmetro** é da população; **estatística** é da amostra.","pts":["Censo examina todos.","Estimador é a regra; estimativa é o número obtido.","Amostrar poupa tempo e custo."],"fonte":"Teoria da amostragem."},
+ {"t":"Probabilística x não probabilística","ctx":"A diferença está no sorteio.","key":"Probabilística: cada elemento tem chance **conhecida e maior que zero**.","pts":["As chances não precisam ser iguais.","Só ela permite medir o erro amostral com rigor.","Não probabilística depende de escolha ou facilidade."],"fonte":"Teoria da amostragem."},
+ {"t":"Aleatória simples","ctx":"Sorteio direto sobre a lista toda.","key":"Todas as amostras de tamanho n têm a **mesma chance**.","pts":["Exige a lista completa da população.","Pode ser com ou sem reposição."],"fonte":"Teoria da amostragem."},
+ {"t":"Sistemática","ctx":"Sorteia o primeiro e pula de k em k.","key":"**k = N/n**; início sorteado entre 1 e k.","pts":["N = 1.000 e n = 50: k = 20.","Início 7: entram 7, 27, 47...","Periodicidade na lista pode viciar a amostra."],"fonte":"Teoria da amostragem."},
+ {"t":"Estratificada","ctx":"Divide em grupos e sorteia **dentro de todos**.","key":"Estratos **homogêneos por dentro** e diferentes entre si.","pts":["Uniforme: mesmo número em cada estrato.","Proporcional: segue o peso do estrato.","Ótima (Neyman): mais onde há mais gente e mais variação."],"mac":"estrato: sorteio em todos os grupos.","fonte":"Teoria da amostragem."},
+ {"t":"Conglomerados","ctx":"Divide em grupos e sorteia **os grupos**.","key":"Conglomerados **heterogêneos por dentro** e parecidos entre si.","pts":["Examina todos do grupo sorteado (um estágio).","Mais barata em populações espalhadas.","Costuma ter erro maior que a aleatória simples do mesmo tamanho."],"mac":"conglomerado: sorteio de grupos.","fonte":"Teoria da amostragem."},
+ {"t":"Múltiplos estágios","ctx":"Sorteios em etapas.","key":"Sorteia grupos e, depois, **unidades dentro deles**.","pts":["Exemplo: municípios, depois bairros, depois casas.","Combina métodos."],"fonte":"Teoria da amostragem."},
+ {"t":"Não probabilísticas","ctx":"Sem sorteio.","key":"**Conveniência, julgamento, cotas e bola de neve**.","pts":["Conveniência: quem está à mão.","Julgamento: o pesquisador escolhe os típicos.","Cotas: parece a estratificada, mas sem sorteio.","Bola de neve: um indica o outro."],"fonte":"Teoria da amostragem."},
+ {"t":"Erros","ctx":"Dois tipos que a banca troca.","key":"**Amostral**: por olhar só uma parte. **Não amostral**: falha de coleta ou registro.","pts":["Censo não tem erro amostral.","Censo pode ter erro não amostral.","Amostra maior não corrige viés de seleção."],"fonte":"Teoria da amostragem."},
+ {"t":"Erro padrão da média","ctx":"Quanto a média amostral varia de uma amostra a outra.","key":"**EP = σ / √n**.","pts":["σ = 20 e n = 100: EP = 2.","Sem reposição e população finita: multiplique por √[(N−n)/(N−1)].","Teorema central do limite: com n grande, a média tende à normal."],"fonte":"Distribuição amostral da média."},
+ {"t":"Tamanho da amostra","ctx":"Para população grande.","key":"Média: **n = (zσ/E)²**. Proporção: **n = z²p(1−p)/E²**.","pts":["z = 1,96 para 95% de confiança.","Sem noção de p, use 0,5: é o caso mais exigente.","Arredonde sempre para cima."],"fonte":"Dimensionamento de amostras."}
+],
+"avancado":[
+ ["Estrato x conglomerado","Estratificada: poucos iguais dentro, diferentes entre si, e todos os grupos entram. Conglomerado: cada grupo é uma miniatura da população, e só alguns grupos entram."],
+ ["Tamanho da população pesa pouco","Em populações grandes, a precisão depende do número de pessoas na amostra, quase não da fração. Uma amostra de 1.000 serve para uma cidade grande ou para um país, se bem sorteada."],
+ ["Viés não some com tamanho","Enquete voluntária na internet com milhões de respostas continua sem representar quem não respondeu."]
+],
+"miolo":[
+ {"tipo":"tabela","t":"Qual método é?","cab":["Pista do enunciado","Método"],"lin":[["sorteio na lista inteira","aleatória simples"],["um a cada 10 da fila","sistemática"],["sorteio dentro de cada faixa etária","estratificada"],["sorteio de quarteirões inteiros","conglomerados"],["entrevistar quem passa","conveniência"],["preencher número fixo por sexo, sem sorteio","cotas"],["entrevistado indica outro","bola de neve"]]},
+ {"tipo":"fluxo","t":"Estratificada ou conglomerado?","q":"Entram elementos de todos os grupos?","ramos":[{"r":"Sim: estratificada","ok":1,"txt":"Sorteio dentro de cada estrato.","pts":["Grupos homogêneos."]},{"r":"Não: conglomerados","txt":"Sorteiam-se alguns grupos.","pts":["Grupos heterogêneos."]}]},
+ {"tipo":"passos","t":"Alocação proporcional","lin":["Ache o peso do estrato: Ni/N.","Multiplique pelo tamanho da amostra n.","Exemplo: N = 500, estrato com 200, n = 50: entram 20."]}
+],
+"peg":[
+ ["Na amostragem estratificada, sorteiam-se alguns estratos e examinam-se todos os seus elementos.","Isso é **conglomerado**."],
+ ["A amostragem por cotas é probabilística.","**Não há sorteio**."],
+ ["Dobrar a amostra reduz o erro padrão pela metade.","Reduz por **√2**; para metade, quadruplique."],
+ ["O censo é livre de qualquer erro.","Livre só do **erro amostral**."],
+ ["Toda amostragem probabilística dá chances iguais a todos.","Basta chance **conhecida e não nula**."]
+],
+"fecho":["Parâmetro: população. Estatística: amostra.","Sistemática: **k = N/n**.","Estrato: entra gente de **todos** os grupos.","Conglomerado: entram **alguns** grupos.","Cotas e conveniência: sem sorteio.","EP = σ/√n; metade do erro pede **4n**."],
+"sim":[
+ {"e":"Uma pesquisa divide os servidores por cargo e sorteia alguns em cada um dos cargos. Trata-se de amostragem","alts":["por conglomerados.","estratificada.","sistemática.","por cotas.","aleatória simples."],"g":1,"com":"Há sorteio dentro de todos os grupos. Cotas também usa grupos, mas sem sorteio.","card":"05"},
+ {"e":"De um cadastro de 2.400 fichas numeradas, deseja-se uma amostra sistemática de 120. Sorteado o início 13, a terceira ficha selecionada é a de número","alts":["39.","33.","73.","60.","53."],"g":4,"com":"k = 2.400/120 = 20. Entram 13, 33, 53. A opção 33 é a segunda ficha.","card":"04"},
+ {"e":"Para estimar a renda em uma cidade, sorteiam-se 10 quarteirões e entrevistam-se todas as famílias deles. Essa técnica é a amostragem","alts":["estratificada proporcional.","por julgamento.","sistemática.","por conglomerados.","por conveniência."],"g":3,"com":"Sorteiam-se grupos inteiros. Na estratificada entrariam famílias de todos os quarteirões.","card":"06"},
+ {"e":"Uma população tem desvio padrão 30. Em amostra aleatória de 225 elementos, com reposição, o erro padrão da média é","alts":["2.","0,13.","4.","15.","450."],"g":0,"com":"30/√225 = 30/15 = 2. A opção 0,13 divide por n sem tirar a raiz.","card":"10"},
+ {"e":"População de 800 pessoas tem um estrato com 320. Em amostra estratificada proporcional de 60, o número de pessoas desse estrato é","alts":["30.","32.","24.","20.","40."],"g":2,"com":"320/800 = 40%; 40% de 60 = 24. A opção 30 seria metade, e 40 confunde com o percentual.","card":"05"},
+ {"e":"Mantidas as demais condições, para reduzir o erro padrão da média a um terço, em população grande, o tamanho da amostra deve ser","alts":["multiplicado por 3.","multiplicado por 9.","dividido por 3.","multiplicado por √3.","multiplicado por 6."],"g":1,"com":"EP = σ/√n: para dividir por 3, √n triplica e n fica 9 vezes maior.","card":"10"}
+],
+"conferir":[],
+"fontes":[["BASE","Teoria elementar de amostragem, com cálculos refeitos",""]]
+}

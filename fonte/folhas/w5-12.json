@@ -1,0 +1,50 @@
+{
+"id":"w5-12","area":"Estatística","conferido":"08/12/2026",
+"titulo":"Chances na ponta do lápis: **probabilidade**",
+"lead":"Espaço amostral, regra da soma, regra do produto, condicional, probabilidade total, Bayes e distribuição binomial.",
+"trilha":[["Base","evento e complemento"],["Soma","“ou”"],["Produto","“e” e condicional"],["Voltar a causa","total e Bayes"]],
+"nums":[["0 a 1","toda probabilidade fica nesse intervalo"],["1 − P(A)","chance de A **não** ocorrer; use em “pelo menos um”"],["P(A)+P(B)−P(A∩B)","chance de **A ou B**"],["P(A∩B)/P(B)","chance de **A dado B**, com P(B) > 0"]],
+"mudou":[],
+"mudou_nota":"Matéria de cálculo: não há norma que altere as regras.",
+"cards":[
+ {"t":"Espaço amostral e evento","ctx":"Espaço amostral é o conjunto de todos os resultados. Evento é uma parte dele.","key":"Clássica: **P = favoráveis / possíveis**, se os resultados são equiprováveis.","pts":["Dado: P(par) = 3/6 = 0,5.","Dois dados: 36 resultados.","Soma 7 em dois dados: 6/36 = 1/6."],"fonte":"Definição clássica de probabilidade."},
+ {"t":"Axiomas","ctx":"As três regras que sempre valem.","key":"**0 ≤ P(A) ≤ 1**, P(espaço todo) = 1 e eventos exclusivos somam.","pts":["Evento impossível: probabilidade 0.","Evento certo: probabilidade 1.","Resultado acima de 1 ou negativo é erro de conta."],"fonte":"Axiomas de Kolmogorov."},
+ {"t":"Complementar","ctx":"O contrário do evento.","key":"**P(não A) = 1 − P(A)**.","pts":["“Pelo menos um” = 1 − “nenhum”.","3 moedas, ao menos 1 cara: 1 − 1/8 = 7/8."],"mac":"viu “pelo menos um”, calcule o “nenhum”.","fonte":"Regra do complementar."},
+ {"t":"Regra da soma","ctx":"Chance de A **ou** B (ou ambos).","key":"**P(A∪B) = P(A) + P(B) − P(A∩B)**.","pts":["Sem a subtração, a parte comum conta duas vezes.","Mutuamente exclusivos: P(A∩B) = 0.","Carta de 52: rei ou copas = 4/52 + 13/52 − 1/52 = 16/52."],"fonte":"Teorema da soma."},
+ {"t":"Condicional","ctx":"Já se sabe que B aconteceu.","key":"**P(A|B) = P(A∩B) / P(B)**.","pts":["O espaço amostral encolhe para B.","Dado deu par: chance de ser 2 = 1/3.","P(A|B) e P(B|A) em geral são diferentes."],"fonte":"Definição de probabilidade condicional."},
+ {"t":"Regra do produto","ctx":"Chance de A **e** B.","key":"**P(A∩B) = P(A) × P(B|A)**.","pts":["Sem reposição, o segundo sorteio muda.","5 bolas, 3 azuis: duas azuis = 3/5 × 2/4 = 0,3.","Com reposição: 3/5 × 3/5 = 0,36."],"fonte":"Teorema do produto."},
+ {"t":"Independência","ctx":"Um evento não muda a chance do outro.","key":"Independentes: **P(A∩B) = P(A) × P(B)**.","pts":["Equivale a P(A|B) = P(A).","Exclusivos com chances positivas **não** são independentes.","Se A e B são independentes, os complementares também são."],"fonte":"Definição de independência."},
+ {"t":"Probabilidade total","ctx":"O evento pode vir por vários caminhos que não se sobrepõem.","key":"**P(B) = Σ P(Ai) × P(B|Ai)**.","pts":["Máquina X faz 60% e erra 2%; Y faz 40% e erra 5%.","P(defeito) = 0,012 + 0,020 = 0,032."],"fonte":"Teorema da probabilidade total."},
+ {"t":"Teorema de Bayes","ctx":"Dado o efeito, qual a chance da causa?","key":"**P(Ai|B) = P(Ai) × P(B|Ai) / P(B)**.","pts":["Peça com defeito: veio de X = 0,012/0,032 = 0,375.","Veio de Y = 0,020/0,032 = 0,625.","O numerador é um caminho; o denominador, todos."],"mac":"“sabendo que deu B, qual a chance de ter vindo de A” é Bayes.","fonte":"Teorema de Bayes."},
+ {"t":"Contagem","ctx":"Para achar favoráveis e possíveis.","key":"Ordem importa: **arranjo**. Não importa: **combinação** C(n,p) = n!/[p!(n−p)!].","pts":["Comissão de 2 entre 5 pessoas: 10.","Presidente e vice entre 5: 20."],"fonte":"Análise combinatória."},
+ {"t":"Binomial","ctx":"n tentativas independentes, 2 resultados, mesma chance p.","key":"**P(X=k) = C(n,k) × p^k × (1−p)^(n−k)**.","pts":["Média: np. Variância: np(1−p).","4 moedas, exatamente 2 caras: 6/16 = 0,375."],"fonte":"Distribuição binomial."}
+],
+"avancado":[
+ ["Exclusivo não é independente","Se A e B não podem ocorrer juntos, saber que A ocorreu zera a chance de B. Logo há dependência, desde que as duas chances sejam positivas."],
+ ["Taxa-base em testes","Doença em 1% das pessoas; teste acerta 90% dos doentes e dá falso positivo em 10% dos sãos. Chance de doença com teste positivo: 0,009 / (0,009 + 0,099) = 1/12, cerca de 8%. Não é 90%."],
+ ["Sem reposição não é binomial","Se o sorteio não repõe, a chance muda a cada retirada. Conte com combinações (modelo hipergeométrico)."]
+],
+"miolo":[
+ {"tipo":"tabela","t":"Palavra do enunciado, conta que você faz","cab":["Enunciado","Conta"],"lin":[["A ou B","soma e tira a interseção"],["A e B","produto"],["sabendo que, dado que","condicional"],["pelo menos um","1 − nenhum"],["exatamente k em n","binomial, se independentes"],["qual a origem, dado o resultado","Bayes"]]},
+ {"tipo":"fluxo","t":"Retirada com ou sem reposição?","q":"O item sorteado volta antes do próximo sorteio?","ramos":[{"r":"Volta","ok":1,"txt":"Sorteios independentes.","pts":["Mesma chance a cada vez."]},{"r":"Não volta","txt":"Sorteios dependentes.","pts":["Reduza o total e os favoráveis."]}]},
+ {"tipo":"macete","t":"Cheque o resultado","txt":"“A e B” nunca é maior que P(A). “A ou B” nunca é menor que P(A). Se passar disso, a conta está errada."}
+],
+"peg":[
+ ["Para quaisquer eventos, P(A∪B) = P(A) + P(B).","Só se forem **mutuamente exclusivos**."],
+ ["Eventos mutuamente exclusivos são independentes.","Com chances positivas, são **dependentes**."],
+ ["P(A|B) é sempre igual a P(B|A).","Em geral **diferem**: mudam os denominadores."],
+ ["Depois de 5 caras seguidas, a coroa ficou mais provável.","Lançamentos são independentes: segue **0,5**."],
+ ["Sem reposição, P(duas azuis) é o quadrado da chance da primeira.","O segundo fator **muda**."]
+],
+"fecho":["“Ou” soma e **tira a interseção**.","“E” multiplica: P(A) × P(B|A).","Independentes: **P(A) × P(B)**.","Pelo menos um = **1 − nenhum**.","Dado que: divida pela chance da condição.","Bayes: um caminho dividido por todos."],
+"sim":[
+ {"e":"Em um dado honesto de seis faces, a probabilidade de sair número par ou maior que 3 é","alts":["1/2.","5/6.","1.","2/3.","1/3."],"g":3,"com":"Pares {2,4,6}; maiores que 3 {4,5,6}; união {2,4,5,6} = 4/6. Somar 3/6 + 3/6 = 1 esquece a interseção {4,6}.","card":"04"},
+ {"e":"Uma urna tem 4 bolas brancas e 6 pretas. Retiram-se 2 bolas sem reposição. A probabilidade de ambas serem brancas é","alts":["2/15.","4/25.","2/5.","3/25.","1/3."],"g":0,"com":"4/10 × 3/9 = 12/90 = 2/15. A opção 4/25 supõe reposição.","card":"06"},
+ {"e":"Uma moeda honesta é lançada 4 vezes. A probabilidade de sair pelo menos uma cara é","alts":["1/2.","1/16.","15/16.","3/4.","7/8."],"g":2,"com":"1 − (1/2)^4 = 15/16. A opção 7/8 corresponde a 3 lançamentos.","card":"03"},
+ {"e":"A e B são eventos independentes com P(A) = 0,4 e P(B) = 0,5. Então P(A∪B) é","alts":["0,90.","0,70.","0,20.","0,50.","0,10."],"g":1,"com":"P(A∩B) = 0,2 e a união é 0,4 + 0,5 − 0,2 = 0,7. A opção 0,90 trata os eventos como exclusivos.","card":"07"},
+ {"e":"A delegacia A registra 70% das ocorrências, das quais 10% são furtos; a delegacia B registra 30%, das quais 30% são furtos. Escolhida uma ocorrência de furto, a probabilidade de ser da delegacia B é","alts":["30%.","9%.","16%.","43,75%.","56,25%."],"g":4,"com":"A: 0,7 × 0,1 = 0,07. B: 0,3 × 0,3 = 0,09. Total 0,16. B dado furto = 0,09/0,16 = 56,25%. A opção 43,75% é a chance de ser da A.","card":"09"},
+ {"e":"Uma questão tem 5 alternativas e um candidato chuta 3 questões desse tipo, de forma independente. A probabilidade de acertar exatamente uma é","alts":["0,200.","0,384.","0,128.","0,488.","0,600."],"g":1,"com":"C(3,1) × 0,2 × 0,8² = 3 × 0,2 × 0,64 = 0,384. A opção 0,128 esquece o fator 3; 0,488 é “pelo menos uma”.","card":"11"}
+],
+"conferir":[],
+"fontes":[["BASE","Teoria elementar de probabilidade, com todos os cálculos refeitos",""]]
+}
