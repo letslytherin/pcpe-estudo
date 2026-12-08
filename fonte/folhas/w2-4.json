@@ -1,0 +1,56 @@
+{
+"id":"w2-4","area":"Direito Processual Penal","conferido":"08/12/2026",
+"titulo":"Inquérito policial I: **características, início e diligências**",
+"lead":"Arts. 4º a 23 do Código de Processo Penal: o que é o inquérito, como começa, o que a polícia faz e em quanto tempo termina.",
+"trilha":[["Conceito","arts. 4º, 9º, 12 e 20"],["Início","art. 5º"],["Diligências","arts. 6º, 7º, 13 a 14-A"],["Prazos","art. 10 e leis especiais"]],
+"nums":[["10 dias","inquérito com indiciado preso (regra do CPP)"],["30 dias","inquérito com indiciado solto (regra do CPP)"],["+15 dias","prorrogação com preso pelo juiz das garantias (art. 3º-B, § 2º)"],["30 e 90 dias","preso e solto na Lei de Drogas, podendo dobrar"]],
+"mudou":[
+ {"antes":"Decadência de queixa e representação: 6 meses em todos os casos comuns.","agora":"**Lei 15.438/2026** (18/06/2026): em violência doméstica e familiar contra a mulher, o prazo é de **12 meses**.","cobra":"“O prazo é sempre de 6 meses.” Errado."},
+ {"antes":"Sem prazo próprio de inquérito para os crimes do marco do crime organizado.","agora":"**Lei 15.358/2026** (24/03/2026): nos crimes que ela cria, **90 dias** com preso e **270 dias** solto, prorrogável por igual período.","cobra":"Prazo especial usado como distrator da regra de 10 e 30."}
+],
+"mudou_nota":"Os arts. 4º a 23 do CPP não foram reescritos por essas leis.",
+"cards":[
+ {"t":"O que é","ctx":"Procedimento da polícia judiciária para apurar infração e autoria.","key":"É **administrativo** e prepara a ação penal.","pts":["Presidido pela autoridade policial (delegado).","Outras autoridades também podem investigar, quando a lei prevê.","Não há condenação nem contraditório pleno."],"fonte":"CPP, art. 4º e parágrafo único."},
+ {"t":"Características","ctx":"As palavras que a banca troca.","key":"**Escrito, sigiloso, inquisitivo, dispensável, indisponível, oficial e oficioso**.","pts":["Discricionário: o delegado escolhe a ordem das diligências.","Dispensável: o MP pode denunciar com outras provas.","Indisponível: o delegado não arquiva."],"mac":"“ESIDIOO”: escrito, sigiloso, inquisitivo, dispensável, indisponível, oficial, oficioso.","fonte":"CPP, arts. 9º, 12, 17, 20 e 39, § 5º."},
+ {"t":"Sigilo e advogado","ctx":"Sigilo existe, mas não tranca o defensor.","key":"Defensor acessa as provas **já documentadas** (Súmula Vinculante 14).","pts":["Não alcança diligência em andamento.","Atestado de antecedentes não menciona inquérito aberto contra o requerente."],"fonte":"CPP, art. 20; Súmula Vinculante 14."},
+ {"t":"Início na ação pública incondicionada","ctx":"Quem faz o inquérito nascer.","key":"**De ofício**, por **requisição** do juiz ou do MP, ou a **requerimento** do ofendido.","pts":["Prisão em flagrante também dá início.","Qualquer pessoa pode comunicar o crime; apura-se a procedência.","Indeferido o requerimento: recurso ao chefe de Polícia."],"fonte":"CPP, art. 5º, I, II e §§ 2º e 3º."},
+ {"t":"Representação e queixa","ctx":"Quando a vítima precisa querer.","key":"Sem **representação**, o inquérito não começa; na ação privada, precisa de **requerimento**.","pts":["Prazo de decadência: 6 meses, em regra.","Violência doméstica contra a mulher: 12 meses."],"fonte":"CPP, arts. 5º, §§ 4º e 5º, e 38.","novo":1},
+ {"t":"Delação anônima","ctx":"A chamada notícia inqualificada.","key":"Sozinha, **não** basta: primeiro se **verificam** as informações.","pts":["Confirmada a procedência, instaura-se o inquérito.","Medida invasiva só com elementos além da denúncia anônima."],"fonte":"CPP, art. 5º, § 3º; jurisprudência do STF."},
+ {"t":"Diligências do art. 6º","ctx":"O que fazer logo que souber do crime.","key":"Preservar o local até os **peritos** e só apreender objetos **depois de liberados**.","pts":["Ouvir ofendido e indiciado.","Reconhecimentos, acareações e exame de corpo de delito.","Identificação datiloscópica, se possível, e antecedentes.","Informações sobre filhos da pessoa presa."],"fonte":"CPP, art. 6º."},
+ {"t":"Reprodução simulada","ctx":"A reconstituição.","key":"Pode, se **não contrariar a moralidade ou a ordem pública**.","pts":["O investigado não é obrigado a participar ativamente."],"fonte":"CPP, art. 7º."},
+ {"t":"Pedidos e curador","ctx":"Defesa e vítima podem pedir diligências.","key":"A diligência pedida é feita **a juízo da autoridade**.","pts":["Exame de corpo de delito em vestígios não pode ser negado (art. 184).","Curador para indiciado menor (art. 15): sem aplicação para maior de 18."],"fonte":"CPP, arts. 14, 15 e 184."},
+ {"t":"Defensor no uso de força letal","ctx":"Policial investigado por fato do exercício profissional.","key":"É **citado** e tem **48 horas** para constituir defensor.","pts":["Sem defensor: a instituição indica um em 48 horas.","Vale para força letal consumada ou tentada."],"fonte":"CPP, art. 14-A."},
+ {"t":"Dados cadastrais e sinais","ctx":"Poderes ligados a sequestro e tráfico de pessoas.","key":"Cadastro: requisição direta, em **24 horas**. Localização: com **autorização judicial**.","pts":["Cadastro: crimes como sequestro, tráfico de pessoas e extorsão mediante sequestro.","Juiz silente por 12 horas: requisita-se direto e avisa o juiz.","Sinal: até 30 dias, renovável uma vez; inquérito em até 72 horas."],"fonte":"CPP, arts. 13-A e 13-B."},
+ {"t":"Prazos do CPP","ctx":"Contagem e prorrogação.","key":"**10 dias** preso; **30 dias** solto.","pts":["Com preventiva, conta do dia em que se cumpre a prisão.","Preso: prorroga por até 15 dias; o STF afastou a soltura automática.","Solto e fato difícil: novas diligências no prazo fixado."],"fonte":"CPP, arts. 3º-B, § 2º, e 10; STF, ADI 6.298."},
+ {"t":"Prazos especiais","ctx":"Leis que fogem do 10 e 30.","key":"Federal: **15 + 15** preso. Drogas: **30 e 90**, podendo dobrar.","pts":["Economia popular: 10 dias, preso ou solto.","Crimes da Lei 15.358: 90 preso e 270 solto, prorrogável."],"fonte":"Lei 5.010/1966, art. 66; Lei 11.343/2006, art. 51; Lei 1.521/1951, art. 10; Lei 15.358/2026, art. 5º.","novo":1}
+],
+"avancado":[
+ ["Vício no inquérito","Como o inquérito é peça informativa, a irregularidade nele, em regra, não anula a ação penal. Prova ilícita, porém, não entra no processo."],
+ ["Incomunicabilidade","O art. 21 ainda está escrito no CPP, mas a doutrina majoritária entende que não foi recepcionado: nem no estado de defesa a Constituição a permite (art. 136, § 3º, IV)."],
+ ["Valor da prova","O juiz não pode decidir só com elementos da investigação, salvo provas cautelares, não repetíveis e antecipadas (art. 155)."]
+],
+"miolo":[
+ {"tipo":"tabela","t":"Prazos para concluir","cab":["Caso","Preso","Solto"],"lin":[["CPP","10 dias (+ até 15)","30 dias"],["Justiça Federal","15 + 15","30 dias"],["Drogas","30 (dobra)","90 (dobra)"],["Economia popular","10","10"],["Lei 15.358/2026","90","270, prorrogável por igual período"]]},
+ {"tipo":"passos","t":"Do crime ao relatório","lin":["Notícia do crime.","Verificar procedência e instaurar.","Preservar local e colher provas (art. 6º).","Indiciar, se houver base, por ato fundamentado.","Relatar e enviar os autos."]}
+],
+"peg":[
+ ["O delegado pode arquivar o inquérito quando não houver crime.","**Não pode** (art. 17)."],
+ ["O inquérito é indispensável para a denúncia.","É **dispensável**."],
+ ["O advogado não tem acesso a nada porque o inquérito é sigiloso.","Acessa o que já está **documentado** (SV 14)."],
+ ["Do indeferimento do pedido de abertura cabe recurso ao juiz.","Cabe ao **chefe de Polícia**."],
+ ["Delação anônima autoriza, por si só, instaurar o inquérito.","Antes é preciso **verificar a procedência**."],
+ ["O ofendido tem direito a que a diligência requerida seja feita.","Fica **a juízo da autoridade** (art. 14)."],
+ ["Estourado o prazo com preso, a soltura é automática.","O STF **afastou** o relaxamento automático."]
+],
+"fecho":["Inquérito: escrito, sigiloso, inquisitivo, **dispensável** e **indisponível**.","Delegado **não arquiva**.","Representação condiciona o início.","Prazo comum: **10 preso, 30 solto**.","Drogas **30/90**; Federal **15+15**; economia popular **10**.","Defesa vê o que está documentado."],
+"sim":[
+ {"e":"Sobre as características do inquérito policial, assinale a opção correta.","alts":["É indispensável ao oferecimento da denúncia.","Pode ser arquivado pela autoridade policial.","É regido pelo contraditório pleno.","É público, como o processo.","É dispensável, mas, uma vez instaurado, não pode ser arquivado pela autoridade policial."],"g":4,"com":"Arts. 17 e 39, § 5º. A alternativa B é a pegadinha clássica.","card":"02"},
+ {"e":"Do despacho do delegado que indefere o requerimento do ofendido para abertura de inquérito cabe recurso","alts":["ao juiz das garantias.","ao chefe de Polícia.","ao Ministério Público.","ao tribunal de justiça.","à câmara de revisão ministerial."],"g":1,"com":"Art. 5º, § 2º. O MP pode requisitar, mas o recurso previsto é ao chefe de Polícia.","card":"04"},
+ {"e":"João está preso em flagrante por furto. Pela regra do CPP, o inquérito deve terminar em","alts":["5 dias.","15 dias.","10 dias.","30 dias.","90 dias."],"g":2,"com":"Art. 10: 10 dias com preso. Os 15 são da Justiça Federal e da prorrogação.","card":"12"},
+ {"e":"A autoridade policial recebe ligação anônima dizendo que certa pessoa desvia dinheiro. Ela deve","alts":["verificar a procedência das informações e, confirmadas, instaurar o inquérito.","instaurar de imediato o inquérito.","arquivar a notícia, pois o anonimato é vedado.","pedir de pronto interceptação telefônica.","enviar ao juiz para que decida se há inquérito."],"g":0,"com":"Art. 5º, § 3º. A denúncia anônima sozinha não sustenta inquérito nem medida invasiva.","card":"06"},
+ {"e":"O defensor do investigado pede vista dos autos do inquérito. Ele tem direito de acessar","alts":["tudo, inclusive diligências em andamento.","nada, por causa do sigilo.","somente o relatório final.","os elementos de prova já documentados que interessem à defesa.","apenas com autorização do Ministério Público."],"g":3,"com":"Súmula Vinculante 14. O erro da A é incluir diligência em curso.","card":"03"},
+ {"e":"Nos crimes previstos na Lei de Drogas, o prazo do inquérito, com o indiciado solto, é de","alts":["30 dias, improrrogável.","60 dias.","270 dias.","15 dias.","90 dias, podendo ser duplicado pelo juiz."],"g":4,"com":"Art. 51 da Lei 11.343/2006. Os 270 dias são da Lei 15.358/2026.","card":"13"}
+],
+"conferir":["O art. 21 (incomunicabilidade) continua no texto do Planalto. A não recepção é posição majoritária; não localizei decisão do STF com efeito geral.","Prazo do inquérito solto na Justiça Federal: a Lei 5.010 só fala do preso; aplica-se os 30 dias do CPP."],
+"fontes":[["NORMA","Código de Processo Penal, arts. 4º a 23 e 38, texto compilado","https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm"],["NORMA","Lei 15.438/2026","https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15438.htm"],["NORMA","Lei 15.358/2026, art. 5º","https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15358.htm"],["NORMA","Lei 11.343/2006, art. 51","https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm"],["NORMA","Lei 5.010/1966, art. 66","https://www.planalto.gov.br/ccivil_03/leis/l5010.htm"],["NORMA","Lei 1.521/1951, art. 10","https://www.planalto.gov.br/ccivil_03/leis/l1521.htm"],["SÚMULA","STF, Súmula Vinculante 14",""]]
+}

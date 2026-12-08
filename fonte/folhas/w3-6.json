@@ -1,0 +1,50 @@
+{
+"id":"w3-6","area":"Direito Processual Penal","conferido":"08/12/2026",
+"titulo":"Inquérito II: **delegado, indiciamento, arquivamento e ANPP**",
+"lead":"Lei 12.830/2013 e arts. 17, 18, 28 e 28-A do Código de Processo Penal.",
+"trilha":[["Delegado","Lei 12.830/2013"],["Indiciamento","art. 2º, § 6º"],["Arquivamento","arts. 17, 18 e 28"],["ANPP","art. 28-A"]],
+"nums":[["< 4 anos","pena mínima que permite o ANPP"],["30 dias","para a vítima pedir revisão do arquivamento"],["5 anos","sem ANPP, transação ou sursis processual anterior"],["1/3 a 2/3","redução na prestação de serviço do ANPP"]],
+"mudou":[],
+"mudou_nota":"Valem a Lei 12.830/2013 sem alteração e os arts. 28 e 28-A com a redação da Lei 13.964/2019, lidos como o STF decidiu nas ADIs 6.298, 6.299, 6.300 e 6.305.",
+"cards":[
+ {"t":"Natureza da função","ctx":"O que diz a Lei 12.830.","key":"Funções **jurídicas, essenciais e exclusivas de Estado**.","pts":["O delegado conduz a investigação por inquérito ou outro procedimento legal.","Requisita perícia, informações, documentos e dados."],"fonte":"Lei 12.830/2013, art. 2º, caput e §§ 1º e 2º."},
+ {"t":"Avocação e remoção","ctx":"Proteção contra interferência.","key":"Inquérito só é avocado ou redistribuído por **superior**, em **despacho fundamentado**.","pts":["Motivo: interesse público, ou descumprimento de regulamento que prejudique a eficácia.","Remoção do delegado só por ato fundamentado."],"fonte":"Lei 12.830/2013, art. 2º, §§ 4º e 5º."},
+ {"t":"Indiciamento","ctx":"Apontar formalmente o provável autor.","key":"**Privativo do delegado**, por ato **fundamentado**.","pts":["Análise técnico-jurídica: autoria, materialidade e circunstâncias.","Juiz e MP não podem mandar indiciar."],"mac":"Indiciar é do delegado; denunciar é do MP.","fonte":"Lei 12.830/2013, art. 2º, § 6º."},
+ {"t":"Cargo de delegado","ctx":"Requisito e tratamento.","key":"Privativo de **bacharel em Direito**.","pts":["Mesmo tratamento protocolar de juízes, defensores, promotores e advogados."],"fonte":"Lei 12.830/2013, art. 3º."},
+ {"t":"MP também investiga","ctx":"A polícia não tem monopólio.","key":"O STF reconhece o **poder de investigação do MP** (Tema 184).","pts":["Com respeito aos direitos do investigado e controle judicial.","O MP não preside o inquérito policial."],"fonte":"CPP, art. 4º, parágrafo único; STF, RE 593.727."},
+ {"t":"Quem arquiva","ctx":"A polícia nunca.","key":"O **MP** decide o arquivamento e, segundo o STF, **submete ao juiz**.","pts":["Comunica vítima, investigado e polícia.","Pode enviar à instância de revisão ministerial.","O delegado não pode mandar arquivar."],"fonte":"CPP, arts. 17 e 28; STF, ADI 6.298."},
+ {"t":"Revisão do arquivamento","ctx":"Quem pode provocar o órgão superior do MP.","key":"Vítima ou representante: **30 dias** da comunicação.","pts":["O juiz também pode provocar, se houver patente ilegalidade ou teratologia (STF).","Crime contra União, Estado ou Município: a chefia da advocacia do ente."],"fonte":"CPP, art. 28, §§ 1º e 2º; STF, ADI 6.298."},
+ {"t":"Reabrir depois de arquivado","ctx":"Regra geral: arquivamento por falta de prova.","key":"Pode haver novas pesquisas com **notícia de outras provas**; denúncia exige **prova nova**.","pts":["Fato atípico faz coisa julgada material: não reabre.","Para o STJ, o mesmo vale para a extinção da punibilidade (salvo certidão de óbito falsa)."],"fonte":"CPP, art. 18; Súmula 524 do STF."},
+ {"t":"ANPP: requisitos","ctx":"Acordo antes da ação penal, se não for caso de arquivar.","key":"Confissão **formal e circunstanciada**, sem violência ou grave ameaça, pena mínima **inferior a 4 anos**.","pts":["Causas de aumento e diminuição entram na conta.","Precisa ser suficiente para reprovar e prevenir."],"fonte":"CPP, art. 28-A, caput e § 1º."},
+ {"t":"ANPP: condições","ctx":"Ajustadas cumulativa e alternativamente.","key":"Reparar o dano, renunciar a bens, serviço à comunidade, prestação pecuniária ou outra condição.","pts":["Serviço: pena mínima reduzida de 1/3 a 2/3.","Prisão nunca é condição."],"fonte":"CPP, art. 28-A, I a V."},
+ {"t":"ANPP: vedações","ctx":"Quando não cabe.","key":"Cabendo **transação**, reincidente ou habitual, benefício em **5 anos**, violência doméstica ou contra a mulher.","pts":["Exceção na habitualidade: infrações passadas insignificantes."],"fonte":"CPP, art. 28-A, § 2º."},
+ {"t":"ANPP: homologação e fim","ctx":"Papel do juiz.","key":"Escrito, assinado por MP, investigado e defensor; há **audiência** de homologação.","pts":["Condições ruins: juiz devolve ao MP.","Cumprido: extinção da punibilidade.","Descumprido: MP comunica, rescinde e denuncia.","Recusa do MP em propor: pedir órgão superior."],"fonte":"CPP, art. 28-A, §§ 3º a 14."}
+],
+"avancado":[
+ ["Antecedentes","O ANPP celebrado e cumprido não aparece em certidão de antecedentes, salvo para impedir novo benefício em 5 anos. Inquéritos e ações em curso não agravam a pena-base (Súmula 444 do STJ)."],
+ ["Execução do ANPP","Homologado o acordo, o juiz devolve os autos ao MP, que inicia a execução no juízo de execução penal. Na fase de investigação, quem homologa é o juiz das garantias."],
+ ["Promotor que investiga","A participação de membro do MP na investigação não o torna impedido ou suspeito para denunciar (Súmula 234 do STJ)."]
+],
+"miolo":[
+ {"tipo":"passos","t":"Caminho do arquivamento","lin":["MP decide arquivar.","Submete ao juiz e comunica vítima, investigado e polícia.","Vítima tem 30 dias para pedir revisão.","Instância ministerial homologa ou revê."]},
+ {"tipo":"fluxo","t":"Cabe reabrir?","q":"O arquivamento foi por atipicidade do fato?","ramos":[{"r":"Sim","txt":"Não reabre.","pts":["Coisa julgada material."]},{"r":"Não: falta de prova","ok":1,"txt":"Pode reabrir.","pts":["Notícia de outras provas para investigar.","Prova nova para denunciar."]}]}
+],
+"peg":[
+ ["O juiz pode determinar que o delegado indicie o investigado.","Indiciamento é **privativo do delegado**."],
+ ["O delegado pode arquivar o inquérito se o fato for atípico.","**Nunca** arquiva (art. 17)."],
+ ["O ANPP cabe em crime com pena mínima de até 4 anos.","A pena mínima tem de ser **inferior** a 4."],
+ ["O ANPP dispensa confissão.","Exige confissão **formal e circunstanciada**."],
+ ["A vítima tem 15 dias para pedir revisão do arquivamento.","São **30 dias**."],
+ ["O inquérito pode ser avocado por qualquer superior, sem justificativa.","Exige **despacho fundamentado** e motivo legal."]
+],
+"fecho":["Delegado: função jurídica, essencial e exclusiva de Estado.","Indiciamento: privativo e fundamentado.","Polícia **não arquiva**; MP arquiva e há controle.","Vítima: **30 dias**.","ANPP: confissão, sem violência, mínima **menor que 4**.","ANPP cumprido: extingue a punibilidade."],
+"sim":[
+ {"e":"De acordo com a Lei 12.830/2013, o indiciamento","alts":["é privativo do delegado de polícia e exige ato fundamentado.","pode ser requisitado pelo juiz.","é feito pelo Ministério Público.","independe de fundamentação.","pode ser feito por qualquer policial."],"g":0,"com":"Art. 2º, § 6º. A requisição judicial de indiciamento não é admitida.","card":"03"},
+ {"e":"Um inquérito foi arquivado por falta de base para a denúncia. Meses depois, surge notícia de nova testemunha. A autoridade policial","alts":["nada pode fazer, pois houve coisa julgada material.","só pode agir após anulação judicial do arquivamento.","pode proceder a novas pesquisas.","deve oferecer denúncia.","depende de requerimento da vítima em 30 dias."],"g":2,"com":"Art. 18 do CPP. A alternativa A só valeria para atipicidade ou extinção da punibilidade.","card":"08"},
+ {"e":"Assinale a hipótese em que, preenchidos os demais requisitos, pode ser proposto o ANPP.","alts":["Roubo com grave ameaça.","Furto simples praticado por réu primário que confessou formal e circunstancialmente.","Lesão contra a mulher em violência doméstica.","Infração de menor potencial ofensivo em que cabe transação.","Crime com pena mínima de 4 anos."],"g":1,"com":"Furto simples não tem violência e a pena mínima é de 1 ano. A E erra porque 4 não é inferior a 4.","card":"09"},
+ {"e":"A vítima discorda do arquivamento do inquérito. Ela pode submeter a matéria à revisão da instância ministerial no prazo de","alts":["5 dias.","10 dias.","15 dias.","30 dias.","6 meses."],"g":3,"com":"Art. 28, § 1º. Seis meses é o prazo comum de representação.","card":"07"},
+ {"e":"Cumprido integralmente o acordo de não persecução penal,","alts":["o processo é suspenso por 2 anos.","o MP promove o arquivamento.","o investigado é absolvido.","o acordo passa a constar como antecedente.","o juízo competente decreta a extinção da punibilidade."],"g":4,"com":"Art. 28-A, § 13. Não é absolvição nem simples arquivamento.","card":"12"}
+],
+"conferir":["O § 1º do art. 2º da Lei 12.830 tem a anotação “Vide ADI 5043” no Planalto; confira o alcance dado pelo STF antes da prova.","O texto da decisão do STF sobre o art. 28 foi conferido em resumos de terceiros; o portal do STF recusou a leitura da notícia oficial."],
+"fontes":[["NORMA","Lei 12.830/2013","https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12830.htm"],["NORMA","Código de Processo Penal, arts. 17, 18, 28 e 28-A","https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm"],["JULGADO","STF, ADIs 6.298, 6.299, 6.300 e 6.305; RE 593.727 (Tema 184)",""],["SÚMULA","STF 524; STJ 234 e 444",""]]
+}

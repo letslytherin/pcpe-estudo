@@ -1,0 +1,53 @@
+{
+"id":"w8-6","area":"Português","conferido":"08/12/2026",
+"titulo":"Concordância: **verbal e nominal**",
+"lead":"O verbo concorda com o sujeito; artigo, adjetivo, numeral e pronome concordam com o nome. A prova cobra as exceções.",
+"trilha":[["Regra geral","verbo e sujeito"],["Impessoais","haver, fazer"],["Casos especiais","se, quantidade, que e quem"],["Nominal","anexo, meio, é proibido"]],
+"nums":[["Há","no sentido de existir, fica no singular"],["Faz","com tempo decorrido, fica no singular"],["VTD + se","o verbo concorda com o sujeito paciente"],["VTI + se","o verbo fica na 3ª do singular"]],
+"mudou":[],
+"mudou_nota":"São regras da norma-padrão. O Acordo Ortográfico não mudou a concordância.",
+"cards":[
+ {"t":"Regra geral","ctx":"Ache o sujeito antes de olhar o verbo.","key":"O verbo concorda com o **núcleo do sujeito**.","pts":["Certo: O preço dos combustíveis subiu.","Certo: Faltam duas testemunhas.","Termo com preposição não é o núcleo."],"mac":"Pergunte “quem faz?” e risque os termos com “de”.","fonte":"Norma-padrão."},
+ {"t":"Sujeito composto","ctx":"Dois ou mais núcleos.","key":"Antes do verbo: **plural**. Depois: plural ou concorda com o **mais próximo**.","pts":["O delegado e o agente chegaram.","Chegou o delegado e o agente. Chegaram também serve.","Eu e tu: nós. Tu e ele: vós ou vocês."],"fonte":"Norma-padrão."},
+ {"t":"Haver impessoal","ctx":"Haver no sentido de existir ou ocorrer.","key":"Fica na **3ª do singular**, inclusive o auxiliar.","pts":["Houve muitos problemas.","Deve haver provas.","Existir é pessoal: devem existir provas."],"fonte":"Norma-padrão."},
+ {"t":"Fazer e tempo","ctx":"Tempo passado e clima.","key":"**Faz** dez anos. **Vai fazer** dois meses.","pts":["Fazer indicando tempo é impessoal.","Verbos de fenômeno da natureza também são."],"fonte":"Norma-padrão."},
+ {"t":"Se apassivador","ctx":"Verbo transitivo direto + se.","key":"Concorda com o **sujeito paciente**.","pts":["Vendem-se casas (casas são vendidas).","Apuraram-se os fatos."],"mac":"Dá para virar “são feitos”? Então flexione.","fonte":"Norma-padrão."},
+ {"t":"Se indeterminador","ctx":"Verbo com preposição, intransitivo ou de ligação + se.","key":"Fica no **singular**.","pts":["Precisa-se de agentes.","Trata-se de crimes graves.","Vive-se bem aqui."],"fonte":"Norma-padrão."},
+ {"t":"Partitivos e porcentagem","ctx":"A maioria de, parte de, 30% de.","key":"**A maioria dos presos** fugiu ou fugiram.","pts":["Porcentagem: concorda com o termo que a segue ou com o número.","1% dos alunos faltou ou faltaram.","Mais de um: singular (mais de um agente saiu)."],"fonte":"Norma-padrão."},
+ {"t":"Que e quem","ctx":"Pronomes relativos como sujeito.","key":"Fui **eu que fiz**. Fui eu quem **fez** (ou fiz).","pts":["Com “que”, concorda com o antecedente.","Um dos que: plural é o preferido (um dos que mais estudam)."],"fonte":"Norma-padrão."},
+ {"t":"Verbo ser","ctx":"Pode concordar com o predicativo.","key":"**São** duas horas. Hoje **são** 8 de dezembro.","pts":["Tudo são flores.","Com pessoa como sujeito, concorda com a pessoa.","Quantidade: dois quilos é pouco."],"fonte":"Norma-padrão."},
+ {"t":"Adjetivo com vários nomes","ctx":"Posição muda a regra.","key":"Antes dos nomes: concorda com o **mais próximo**. Depois: próximo ou **plural**.","pts":["Escolheu má hora e lugar.","Carro e moto novos (ou nova).","Masculino com feminino no plural vai para o masculino."],"fonte":"Norma-padrão."},
+ {"t":"Anexo, incluso, obrigado","ctx":"Palavras que variam.","key":"Seguem o nome: **anexas** as fotos; ela disse **obrigada**.","pts":["“Em anexo” não varia.","Mesmo e próprio também variam: elas mesmas.","Quite varia no número: estamos quites."],"fonte":"Norma-padrão; VOLP."},
+ {"t":"Meio, bastante, menos","ctx":"Advérbio não varia.","key":"**Meio** cansada; **meia** garrafa; **menos** pessoas.","pts":["Bastante com nome varia: bastantes provas.","Bastante com adjetivo ou verbo não varia.","“Menas” não existe.","Alerta é invariável como advérbio."],"fonte":"Norma-padrão."},
+ {"t":"É proibido, é necessário","ctx":"Depende de haver artigo.","key":"Sem determinante: **é proibido** entrada. Com artigo: **é proibida a** entrada.","pts":["Água é bom. Esta água é boa."],"fonte":"Norma-padrão."}
+],
+"avancado":[
+ ["Sujeito oracional","Quando o sujeito é uma oração, o verbo fica no singular: Convém que se apurem os fatos. Falta fazer duas diligências."],
+ ["Sujeito depois do verbo","A banca afasta ou inverte o sujeito: Cabem ao delegado as providências. O sujeito é “as providências”."],
+ ["Expressões com “ou” e “nem”","Se o “ou” exclui, singular: João ou Pedro será o chefe. Se inclui, plural: dinheiro ou fama atraem."]
+],
+"miolo":[
+ {"tipo":"tabela","t":"Singular ou plural?","cab":["Frase","Forma certa"],"lin":[["___ muitas falhas (haver)","Houve"],["___ existir provas","Devem"],["___ de indícios (tratar-se)","Trata-se"],["___ os documentos (analisar + se)","Analisaram-se"],["___ cinco anos (fazer, tempo)","Faz"]]},
+ {"tipo":"fluxo","t":"Verbo + se","q":"O verbo pede objeto sem preposição?","ramos":[{"r":"Sim","ok":1,"txt":"Voz passiva: concorde.","pts":["Alugam-se salas."]},{"r":"Não","txt":"Sujeito indeterminado: singular.","pts":["Precisa-se de salas."]}]}
+],
+"peg":[
+ ["Haviam muitas pessoas no local.","**Havia**: haver no sentido de existir não varia."],
+ ["Tratam-se de casos graves.","**Trata-se**: há preposição."],
+ ["Vende-se carros.","**Vendem-se** carros."],
+ ["Fazem três anos que estudo.","**Faz** três anos."],
+ ["Ela está meia nervosa.","**Meio** nervosa."],
+ ["Segue anexo as certidões.","**Seguem anexas** as certidões."],
+ ["Deve existir outros motivos.","**Devem** existir."]
+],
+"fecho":["Ache o **núcleo** do sujeito.","Haver (existir) e fazer (tempo): **singular**.","VTD + se concorda; com preposição, singular.","Partitivo aceita as duas formas.","Meio e menos: advérbio não varia.","Com artigo: é proibida a entrada."],
+"sim":[
+ {"e":"Assinale a opção em que a concordância está de acordo com a norma-padrão.","alts":["Haviam várias denúncias.","Fazem dois meses que ele saiu.","Precisam-se de peritos.","Devem haver testemunhas.","Apuraram-se as responsabilidades."],"g":4,"com":"“As responsabilidades” é sujeito paciente. Em D, o auxiliar de haver impessoal também fica no singular.","card":"05"},
+ {"e":"Na frase “Existe, nos autos, indícios de fraude”, a correção exige","alts":["trocar “Existe” por “Há” ou por “Existem”.","trocar “indícios” por “indício” apenas, sem outra solução possível.","manter, pois o verbo existir é impessoal.","trocar “Existe” por “Haviam”.","retirar as vírgulas."],"g":0,"com":"Existir é pessoal (Existem indícios); haver é impessoal (Há indícios).","card":"03"},
+ {"e":"Assinale a opção correta.","alts":["Ela mesmo fez o relatório.","Seguem anexo as fotos.","A testemunha ficou meio confusa.","Havia menas provas.","É proibido a entrada."],"g":2,"com":"“Meio” é advérbio de “confusa”. Em E, o artigo exige “proibida”.","card":"12"},
+ {"e":"A forma verbal está correta em:","alts":["Tratam-se de provas ilícitas.","A maioria dos suspeitos fugiu.","Fui eu que fez a denúncia.","Vão fazer cinco anos do crime.","Cabe ao agente as diligências."],"g":1,"com":"Partitivo admite o singular. Em E, o sujeito “as diligências” pede “Cabem”.","card":"07"},
+ {"e":"Na frase “Mais de um policial ___ ferido, e ___ muitas reclamações”, completam corretamente","alts":["saíram; houve.","saiu; houveram.","saíram; houveram.","saiu; houve.","saiu; haviam."],"g":3,"com":"“Mais de um” leva o verbo ao singular; haver impessoal também.","card":"07"},
+ {"e":"Assinale a opção em que a concordância nominal está incorreta.","alts":["Elas disseram muito obrigadas.","Há bastantes indícios.","Estamos quites.","Água é bom para a saúde.","Seguem incluso as guias."],"g":4,"com":"“Incluso” concorda com “as guias”: seguem inclusas.","card":"11"}
+],
+"conferir":["Há gramáticos que divergem sobre porcentagem e “um dos que”. Não há norma oficial única; confira como a banca tratou o ponto em provas anteriores."],
+"fontes":[["NORMA","VOLP, Academia Brasileira de Letras","https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"],["REFERÊNCIA","Gramáticas da norma-padrão (concordância verbal e nominal)",""]]
+}
