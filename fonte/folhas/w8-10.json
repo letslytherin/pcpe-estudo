@@ -1,0 +1,57 @@
+{
+"id":"w8-10","area":"Raciocínio Lógico","conferido":"09/12/2026",
+"titulo":"Lógica proposicional: **tabelas-verdade e equivalências**",
+"lead":"Conectivos, tabelas-verdade, tautologia, equivalências e negações. Todas as tabelas e todos os gabaritos foram recalculados em 09/12/2026.",
+"trilha":[["Proposição","o que tem valor lógico"],["Conectivos","e, ou, ou...ou, se...então, se e somente se"],["Tabela-verdade","2^n linhas"],["Equivalências e negações","contrapositiva, De Morgan"]],
+"nums":[["2^n","linhas da tabela-verdade com n proposições simples"],["F só em V→F","o condicional só é falso com antecedente V e consequente F"],["p→q ≡ ¬q→¬p","equivalência por contrapositiva"],["¬(p→q) ≡ p∧¬q","a negação do condicional"]],
+"mudou":[],
+"mudou_nota":"Sem norma jurídica envolvida. É lógica clássica: as regras não mudam.",
+"cards":[
+ {"t":"O que é proposição","ctx":"Sentença declarativa que pode ser V ou F.","key":"Tem **valor lógico**: verdadeiro ou falso, e nunca os dois.","pts":["Não são proposições: perguntas, ordens, exclamações e sentenças abertas (“x + 1 = 5”).","“Esta frase é falsa” é paradoxo, e não proposição.","Simples: sem conectivo. Composta: com conectivo."],"fonte":"Lógica proposicional clássica.","mac":"Se não dá para dizer V ou F, não é proposição."},
+ {"t":"Os três princípios","ctx":"Base da lógica clássica.","key":"**Identidade**, **não contradição** e **terceiro excluído**.","pts":["Não contradição: nenhuma proposição é V e F ao mesmo tempo.","Terceiro excluído: ou é V ou é F; não há terceiro valor."],"fonte":"Lógica proposicional clássica."},
+ {"t":"Negação","ctx":"Símbolo ¬p (ou ~p).","key":"A negação **inverte** o valor lógico. ¬¬p ≡ p.","pts":["¬p é V quando p é F.","Negar “Todo A é B” é “Algum A não é B”.","Negar “Nenhum A é B” é “Algum A é B”."],"fonte":"Lógica proposicional clássica."},
+ {"t":"Conjunção “e”","ctx":"Símbolo p ∧ q.","key":"Só é **verdadeira** quando as **duas** são verdadeiras.","pts":["VV = V; VF = F; FV = F; FF = F.","Basta uma falsa para a conjunção ser falsa."],"fonte":"Lógica proposicional clássica."},
+ {"t":"Disjunção inclusiva “ou”","ctx":"Símbolo p ∨ q.","key":"Só é **falsa** quando as **duas** são falsas.","pts":["VV = V; VF = V; FV = V; FF = F.","O “ou” comum da prova é o inclusivo, salvo se vier “ou...ou”."],"fonte":"Lógica proposicional clássica."},
+ {"t":"Disjunção exclusiva “ou...ou”","ctx":"Símbolo p ⊻ q.","key":"É verdadeira quando os valores são **diferentes**.","pts":["VV = F; VF = V; FV = V; FF = F.","É a negação do bicondicional: p ⊻ q ≡ ¬(p ↔ q)."],"fonte":"Lógica proposicional clássica."},
+ {"t":"Condicional “se...então”","ctx":"Símbolo p → q: p é antecedente, q é consequente.","key":"Só é **falso** quando p é **V** e q é **F**.","pts":["VV = V; VF = F; FV = V; FF = V.","Antecedente falso torna o condicional verdadeiro.","“q, se p” e “p somente se q” também escrevem p → q."],"fonte":"Lógica proposicional clássica.","mac":"Promessa quebrada: só falha quando prometeu (V) e não cumpriu (F)."},
+ {"t":"Bicondicional “se e somente se”","ctx":"Símbolo p ↔ q.","key":"É verdadeiro quando os dois têm o **mesmo valor**.","pts":["VV = V; VF = F; FV = F; FF = V.","p ↔ q ≡ (p → q) ∧ (q → p)."],"fonte":"Lógica proposicional clássica."},
+ {"t":"Número de linhas da tabela","ctx":"Cada proposição simples dobra as linhas.","key":"**2^n** linhas: 1 → 2; 2 → 4; 3 → 8; 4 → **16**; 5 → 32.","pts":["Conte só as proposições simples, e não os conectivos.","Letras repetidas contam uma vez."],"fonte":"Lógica proposicional clássica."},
+ {"t":"Tautologia, contradição e contingência","ctx":"Classificação pela última coluna da tabela.","key":"Tautologia: **sempre V**. Contradição: **sempre F**. Contingência: **mistura**.","pts":["p ∨ ¬p é tautologia; p ∧ ¬p é contradição.","(p ∧ q) → p é tautologia.","p → ¬p é contingência: equivale a ¬p."],"fonte":"Lógica proposicional clássica."},
+ {"t":"Equivalências do condicional","ctx":"Três formas de dizer o mesmo.","key":"**p → q ≡ ¬q → ¬p ≡ ¬p ∨ q**","pts":["Contrapositiva: troca a ordem e nega os dois.","A recíproca (q → p) e a inversa (¬p → ¬q) **não** são equivalentes ao original.","Exemplo: “Se estudo, passo” ≡ “Não estudo ou passo”."],"fonte":"Lógica proposicional clássica.","mac":"Contrapositiva: inverte e nega."},
+ {"t":"Leis de De Morgan","ctx":"Negação de “e” e de “ou”.","key":"¬(p ∧ q) ≡ **¬p ∨ ¬q**. ¬(p ∨ q) ≡ **¬p ∧ ¬q**.","pts":["Troca o conectivo e nega cada parte.","“Não estuda ou não trabalha” é a negação de “estuda e trabalha”.","“Não estuda e não trabalha” é a negação de “estuda ou trabalha”."],"fonte":"Lógica proposicional clássica."},
+ {"t":"Negação do condicional e do bicondicional","ctx":"As mais cobradas.","key":"¬(p → q) ≡ **p ∧ ¬q**. ¬(p ↔ q) ≡ **p ⊻ q**.","pts":["Negar “Se chove, a rua molha”: “Chove e a rua não molha”.","Nunca negue o condicional com outro “se...então”."],"fonte":"Lógica proposicional clássica."},
+ {"t":"Condição suficiente e necessária","ctx":"Leitura de p → q.","key":"**p** é condição **suficiente** para q. **q** é condição **necessária** para p.","pts":["“Se Pedro é agente, é servidor”: ser agente basta para ser servidor.","Ser servidor é necessário para ser agente.","“p somente se q” significa p → q."],"fonte":"Lógica proposicional clássica."}
+],
+"avancado":[
+ ["Tabela rápida","Em vez de montar todas as linhas, procure a linha que torna a proposição falsa. Em p → q basta p V e q F. Se essa linha for impossível, é tautologia."],
+ ["Valor lógico a partir de uma pista","Se a questão diz que “p ∧ q” é verdadeira, então p e q são ambas V. Se diz que “p → q” é falsa, então p é V e q é F. Parta do que só tem um jeito de acontecer."],
+ ["Ou inclusivo na linguagem comum","Na linguagem comum, “ou” às vezes é exclusivo. Na prova, sem “ou...ou” nem texto que exclua, use o inclusivo."]
+],
+"miolo":[
+ {"tipo":"tabela","t":"Tabela-verdade com duas proposições","cab":["p","q","p∧q","p∨q","p⊻q","p→q","p↔q"],"lin":[["V","V","V","V","F","V","V"],["V","F","F","V","V","F","F"],["F","V","F","V","V","V","F"],["F","F","F","F","F","V","V"]]},
+ {"tipo":"tabela","t":"Negações em um quadro","cab":["Original","Negação"],"lin":[["p ∧ q","¬p ∨ ¬q"],["p ∨ q","¬p ∧ ¬q"],["p → q","p ∧ ¬q"],["p ↔ q","p ⊻ q"],["Todo A é B","Algum A não é B"],["Nenhum A é B","Algum A é B"]]},
+ {"tipo":"fluxo","t":"Como negar uma frase composta","q":"Qual é o conectivo principal da frase?","ramos":[{"r":"“e” ou “ou”","txt":"Use De Morgan.","pts":["Troque o conectivo e negue as duas partes."]},{"r":"“se...então”","ok":1,"txt":"Mantenha a primeira parte, troque por “e” e negue a segunda.","pts":["¬(p → q) é p ∧ ¬q."]}]},
+ {"tipo":"macete","t":"Equivalentes do condicional","txt":"Só duas formas equivalem a **p → q**: a contrapositiva **¬q → ¬p** e **¬p ∨ q**. A recíproca e a inversa são as armadilhas."}
+],
+"peg":[
+ ["A negação de “se p, então q” é “se p, então não q”.","É **p e não q**."],
+ ["A recíproca de p → q é equivalente a p → q.","**Não é**. A equivalente é a contrapositiva ¬q → ¬p."],
+ ["Um condicional com antecedente falso é falso.","É **verdadeiro**: só é falso com V e F, nessa ordem."],
+ ["A tabela-verdade de 4 proposições tem 8 linhas.","Tem **16** linhas (2^4)."],
+ ["A negação de “p ou q” é “não p ou não q”.","É “**não p e não q**” (De Morgan)."],
+ ["O bicondicional é verdadeiro quando as duas são verdadeiras e só nesse caso.","Também é V quando as duas são **falsas**."],
+ ["“p somente se q” significa q → p.","Significa **p → q**."]
+],
+"fecho":["Proposição: **V ou F**, sem pergunta e sem ordem.","E só é V com **duas V**; ou só é F com **duas F**.","Condicional: falso só em **V → F**.","Bicondicional: V quando **iguais**; ou exclusivo: V quando **diferentes**.","**2^n** linhas na tabela.","Equivalente de p → q: **¬q → ¬p** e **¬p ∨ q**.","Nega “se...então” com **p e não q**."],
+"sim":[
+ {"e":"A negação da proposição “Se chove, então a rua molha” é","alts":["Se não chove, então a rua não molha.","Se a rua molha, então chove.","Chove e a rua não molha.","Não chove e a rua molha.","Não chove ou a rua molha."],"g":2,"com":"¬(p → q) ≡ p ∧ ¬q. A opção A é a inversa, e a B, a recíproca. A opção E é equivalente ao condicional original (¬p ∨ q), e não à negação.","card":"13"},
+ {"e":"A proposição “Se Ana é policial, então Bia é delegada” é logicamente equivalente a","alts":["Se Bia não é delegada, então Ana não é policial.","Se Bia é delegada, então Ana é policial.","Se Ana não é policial, então Bia não é delegada.","Ana é policial e Bia não é delegada.","Ana não é policial e Bia é delegada."],"g":0,"com":"A contrapositiva inverte e nega: ¬q → ¬p. A opção B é a recíproca e a C é a inversa, e nenhuma delas é equivalente. A D é a negação do condicional.","card":"11"},
+ {"e":"O número de linhas da tabela-verdade de uma proposição composta formada por 4 proposições simples distintas é igual a","alts":["8","12","10","32","16"],"g":4,"com":"São 2^4 = 16 linhas. A opção A (8) é 2^3, e a D (32) é 2^5.","card":"09"},
+ {"e":"Considere p verdadeira e q falsa. Entre as proposições abaixo, a única verdadeira é","alts":["p → q","p ↔ q","¬p ∨ q","p ∧ ¬q","¬p ∧ q"],"g":3,"com":"Com p = V e q = F: p → q é F; p ↔ q é F; ¬p ∨ q é F ∨ F = F; p ∧ ¬q é V ∧ V = V; ¬p ∧ q é F ∧ F = F.","card":"07"},
+ {"e":"Assinale a opção que apresenta uma tautologia.","alts":["p ∧ ¬p","(p ∧ q) → p","p → ¬p","p ∨ q","p ↔ ¬p"],"g":1,"com":"(p ∧ q) → p é sempre V: se p ∧ q é V, p é V. A opção A e a E são contradições, e C e D são contingências.","card":"10"},
+ {"e":"A negação da proposição “Carlos estuda ou trabalha” é","alts":["Carlos não estuda ou não trabalha.","Carlos não estuda ou trabalha.","Carlos não estuda e não trabalha.","Carlos estuda e não trabalha.","Se Carlos estuda, então não trabalha."],"g":2,"com":"De Morgan: ¬(p ∨ q) ≡ ¬p ∧ ¬q. A opção A é a negação de “Carlos estuda e trabalha”.","card":"12"},
+ {"e":"Sabe-se que é verdadeira a proposição “Se Pedro é agente, então Pedro é servidor público”. Com base nessa informação, assinale a opção correta.","alts":["Ser servidor é condição suficiente para ser agente.","Não ser servidor é condição suficiente para ser agente.","Ser agente é condição suficiente e necessária para ser servidor.","Ser agente é condição necessária para ser servidor.","Ser agente é condição suficiente para ser servidor."],"g":4,"com":"Em p → q, p é suficiente para q, e q é necessária para p. A opção A e a D inverteram os papéis, e a C trata como bicondicional.","card":"14"}
+],
+"conferir":["Conteúdo de lógica clássica; nenhuma norma envolvida. Se o edital inclui quantificadores e argumentação, confirme se estas folhas cobrem tudo."],
+"fontes":[["REGRA","Lógica proposicional clássica: tabelas-verdade recalculadas linha a linha",""]]
+}

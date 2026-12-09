@@ -1,0 +1,56 @@
+{
+"id":"w8-9","area":"Raciocínio Lógico","conferido":"09/12/2026",
+"titulo":"Sequências, **PA e PG**",
+"lead":"Termo geral, soma, termo médio, interpolação e PG infinita. Todas as fórmulas e todos os exemplos desta folha foram recalculados em 09/12/2026.",
+"trilha":[["Sequências","lei de formação"],["Progressão aritmética","termo geral e soma"],["Progressão geométrica","termo geral, soma e PG infinita"],["Propriedades","termo médio, interpolação, soma de 1 a n"]],
+"nums":[["an = a1 + (n − 1)·r","termo geral da PA"],["Sn = (a1 + an)·n / 2","soma dos n primeiros termos da PA"],["an = a1·q^(n − 1)","termo geral da PG"],["S∞ = a1 / (1 − q)","soma da PG infinita, só se |q| < 1"]],
+"mudou":[],
+"mudou_nota":"Sem norma jurídica envolvida. Matemática básica: as fórmulas não mudam.",
+"cards":[
+ {"t":"Sequência e lei de formação","ctx":"Uma lista ordenada de números.","key":"A posição **n** é o **índice** do termo: a1 é o primeiro, a2 o segundo.","pts":["A lei diz como achar cada termo: por fórmula (an = 3n + 1) ou por recorrência (an+1 = an + 4).","Para achar o termo de ordem n, troque n na fórmula."],"fonte":"Matemática básica: sequências numéricas.","mac":"Primeiro termo é a1, e não a0."},
+ {"t":"Progressão aritmética (PA)","ctx":"Cada termo é o anterior mais um valor fixo.","key":"A **razão r** é constante: r = a2 − a1.","pts":["r > 0: crescente; r < 0: decrescente; r = 0: constante.","Exemplo: 5, 9, 13, 17. Razão 4."],"fonte":"Matemática básica: PA."},
+ {"t":"Termo geral da PA","ctx":"Achar qualquer termo sem listar todos.","key":"**an = a1 + (n − 1)·r**","pts":["Exemplo: PA 5, 9, 13, ... Para n = 20: 5 + 19·4 = **81**.","Também vale an = ak + (n − k)·r."],"fonte":"Matemática básica: PA.","mac":"Multiplica por (n − 1), e não por n."},
+ {"t":"Número de termos da PA","ctx":"Quantos termos há entre dois valores.","key":"**n = (an − a1) / r + 1**","pts":["Múltiplos de 7 de 7 a 98: (98 − 7)/7 + 1 = **14** termos.","Esquecer o “+ 1” é o erro mais comum."],"fonte":"Matemática básica: PA."},
+ {"t":"Soma dos termos da PA","ctx":"Soma de Gauss: pares dos extremos somam o mesmo valor.","key":"**Sn = (a1 + an)·n / 2**","pts":["PA 5, 9, ..., 81 (20 termos): (5 + 81)·20/2 = **860**.","Múltiplos de 7 de 7 a 98: (7 + 98)·14/2 = **735**."],"fonte":"Matemática básica: PA."},
+ {"t":"Termo médio e três termos em PA","ctx":"O termo central é a média aritmética dos vizinhos.","key":"Se a, b, c estão em PA: **2b = a + c**. Três termos: **x − r, x, x + r**.","pts":["Soma de três termos em PA = 3x, o que dá o termo do meio de graça.","Em qualquer PA, termos equidistantes dos extremos somam o mesmo valor."],"fonte":"Matemática básica: propriedades da PA."},
+ {"t":"Progressão geométrica (PG)","ctx":"Cada termo é o anterior multiplicado por um valor fixo.","key":"A **razão q** é constante: q = a2 / a1.","pts":["q > 1 com termos positivos: crescente. 0 < q < 1: decrescente.","q < 0: sinais alternados. q = 1: constante.","Exemplo: 3, 6, 12, 24. Razão 2."],"fonte":"Matemática básica: PG."},
+ {"t":"Termo geral da PG","ctx":"Mesma ideia da PA, com potência.","key":"**an = a1·q^(n − 1)**","pts":["PG 3, 6, 12, ... Para n = 8: 3·2^7 = **384**.","PG 2, 6, 18, ... Para n = 6: 2·3^5 = **486**."],"fonte":"Matemática básica: PG."},
+ {"t":"Soma dos n primeiros termos da PG","ctx":"Fórmula que usa a razão.","key":"**Sn = a1·(q^n − 1) / (q − 1)**, para q ≠ 1","pts":["PG 3, 6, 12, ... com 8 termos: 3·(256 − 1)/1 = **765**.","Se q = 1, todos os termos são iguais e Sn = n·a1."],"fonte":"Matemática básica: PG."},
+ {"t":"Soma da PG infinita","ctx":"Só existe se a razão for pequena.","key":"**S∞ = a1 / (1 − q)**, com |q| < 1","pts":["PG 12, 6, 3, ...: q = 1/2, soma 12/(1/2) = **24**.","PG 20, 10, 5, ...: soma **40**.","Se |q| ≥ 1, a soma infinita não é um número finito."],"fonte":"Matemática básica: séries geométricas.","mac":"Sem o módulo de q menor que 1, não há soma infinita."},
+ {"t":"Termo médio da PG","ctx":"O termo central é a média geométrica dos vizinhos.","key":"Se a, b, c estão em PG: **b² = a·c**","pts":["2, x, 18 em PG: x² = 36, x = 6 (ou −6).","A razão pode ser negativa, então o termo do meio também."],"fonte":"Matemática básica: propriedades da PG."},
+ {"t":"Interpolação de meios","ctx":"Inserir termos entre dois valores dados.","key":"PA: razão = **(b − a)/(k + 1)**. PG: razão = **raiz (k+1)-ésima de b/a**.","pts":["4 meios aritméticos entre 3 e 23: r = 20/5 = 4 → 3, 7, 11, 15, 19, 23.","3 meios geométricos entre 2 e 32: q⁴ = 16, q = 2 → 2, 4, 8, 16, 32.","k é a quantidade de termos inseridos; o total é k + 2."],"fonte":"Matemática básica: interpolação."},
+ {"t":"Somas famosas","ctx":"Aparecem direto em prova.","key":"1 + 2 + ... + n = **n(n + 1)/2**. Soma dos n primeiros ímpares = **n²**.","pts":["Soma de 1 a 100: 100·101/2 = 5050.","Soma dos 10 primeiros ímpares: 100.","Soma dos n primeiros pares = n(n + 1)."],"fonte":"Matemática básica: PA."}
+],
+"avancado":[
+ ["PA e PG juntas","Se os expoentes estão em PA de razão r, as potências estão em PG de razão k^r. Exemplo: 2^1, 2^3, 2^5 forma uma PG de razão 2^2 = 4. A banca usa isso para misturar os dois assuntos."],
+ ["Contar termos positivos","Em PA decrescente, resolva an > 0. PA 100, 93, 86, ...: 100 − 7(n − 1) > 0 dá n − 1 < 14,28, então n ≤ 15. O último termo positivo é a15 = 2."],
+ ["Sequências que não são PA nem PG","1, 4, 9, 16 (quadrados) e 1, 1, 2, 3, 5 (Fibonacci) têm lei própria. Teste: r constante é PA; q constante é PG; senão procure a lei por diferenças."]
+],
+"miolo":[
+ {"tipo":"tabela","t":"PA x PG lado a lado","cab":["Ponto","PA","PG"],"lin":[["Como cresce","soma r","multiplica por q"],["Termo geral","a1 + (n−1)·r","a1·q^(n−1)"],["Soma de n termos","(a1 + an)·n/2","a1·(q^n − 1)/(q − 1)"],["Termo médio","2b = a + c","b² = a·c"],["Soma infinita","não existe (r ≠ 0)","a1/(1 − q), se |q| < 1"]]},
+ {"tipo":"passos","t":"Roteiro de resolução","lin":["Descubra se é PA (diferença constante) ou PG (razão constante).","Anote a1, r ou q e o que a questão pede (an, n ou Sn).","Escolha a fórmula certa.","Recalcule substituindo na lei e confira o valor.","Veja se o resultado faz sentido (sinal, ordem de grandeza)."]},
+ {"tipo":"tabela","t":"Exemplos para treinar","cab":["Exemplo","Resposta"],"lin":[["PA 7, 12, 17, ..., a30","152"],["Múltiplos de 6 de 6 a 96: soma","816"],["PA 5, 8, 11: três termos, soma 24, produto 440","5, 8 e 11"],["PG 2, 6, 18, ..., a6","486"],["PG 20, 10, 5, ...: soma infinita","40"]]},
+ {"tipo":"macete","t":"Contar termos","txt":"Para contar termos em PA, **subtraia, divida pela razão e some 1**. Para contar números de 20 a 100, ambos incluídos: 100 − 20 = 80, mais 1 = **81** números."}
+],
+"peg":[
+ ["Em uma PA, an = a1 + n·r.","É **a1 + (n − 1)·r**."],
+ ["Entre 7 e 98, os múltiplos de 7 são 13.","São **14** (7, 14, ..., 98): (98 − 7)/7 + 1."],
+ ["A soma infinita da PG 3, 6, 12, ... é 3/(1 − 2) = −3.","Como q = 2 e |q| > 1, **não há soma finita**."],
+ ["Se b² = a·c, então a, b, c estão em PA.","Isso é a condição de **PG** (para PA: 2b = a + c)."],
+ ["Entre 3 e 23, inserir 4 termos em PA dá razão 20/4 = 5.","A razão é 20/**5** = 4, pois são k + 1 = 5 intervalos."],
+ ["A soma dos 10 primeiros números ímpares é 55.","É **100** (n² com n = 10); 55 é a soma de 1 a 10."],
+ ["Toda sequência crescente é uma PA.","Só se a diferença entre termos consecutivos for **constante**."]
+],
+"fecho":["PA soma **r**; PG multiplica por **q**.","Termo geral da PA usa **(n − 1)**.","Número de termos da PA: divide e **soma 1**.","Soma da PA: **(a1 + an)·n/2**.","Termo médio: PA com **2b = a + c**; PG com **b² = a·c**.","PG infinita só com **|q| < 1**.","Interpolação: razão com **k + 1** intervalos."],
+"sim":[
+ {"e":"Na progressão aritmética 7, 12, 17, 22, ..., o 30.º termo é igual a","alts":["147","152","157","150","145"],"g":1,"com":"a30 = 7 + 29·5 = 152. A opção A (147) usa 28 vezes a razão; a C (157) usa 30 vezes, o erro de usar n no lugar de n − 1.","card":"03"},
+ {"e":"A soma de todos os múltiplos de 6 compreendidos entre 1 e 100 é igual a","alts":["800","832","824","816","850"],"g":3,"com":"Os múltiplos vão de 6 a 96: n = (96 − 6)/6 + 1 = 16. S = (6 + 96)·16/2 = 816.","card":"05"},
+ {"e":"Em uma progressão geométrica, a1 = 2 e a2 = 6. O sexto termo dessa sequência é","alts":["162","1458","486","324","972"],"g":2,"com":"A razão é 3. a6 = 2·3^5 = 2·243 = 486. A opção A (162) é 2·3^4, o erro de usar o expoente n − 2.","card":"08"},
+ {"e":"A soma dos infinitos termos da progressão geométrica 20, 10, 5, 5/2, ... é igual a","alts":["30","80","60","50","40"],"g":4,"com":"A razão é 1/2. S = 20/(1 − 1/2) = 40. Como |q| < 1, a soma existe.","card":"10"},
+ {"e":"Três números estão em progressão aritmética crescente. A soma deles é 24 e o produto é 440. O maior desses números é","alts":["8","9","10","12","11"],"g":4,"com":"Com x − r, x, x + r: 3x = 24, x = 8. Produto: 8·(64 − r²) = 440, logo r² = 9, r = 3. Os números são 5, 8 e 11. A opção A é o termo do meio.","card":"06"},
+ {"e":"Para que os números 2, x e 18, nessa ordem, formem uma progressão geométrica de termos positivos, o valor de x deve ser","alts":["6","8","9","10","36"],"g":0,"com":"Em PG, b² = a·c: x² = 36, x = 6 (positivo). A opção D (10) é a média aritmética de 2 e 18, e a E é o produto sem a raiz.","card":"11"},
+ {"e":"Na progressão aritmética decrescente 100, 93, 86, ..., o número de termos positivos é","alts":["14","16","13","17","15"],"g":4,"com":"an = 100 − 7(n − 1) > 0 dá n − 1 < 14,28, então n ≤ 15. O último termo positivo é a15 = 2, e a16 = −5.","card":"03"}
+],
+"conferir":["Conteúdo de matemática básica; nenhuma norma envolvida. Se o edital detalhar “sequências” com recorrência ou Fibonacci, pode ser preciso ampliar esta folha."],
+"fontes":[["REGRA","Fórmulas de PA e PG, conferidas por recálculo de cada exemplo",""]]
+}
