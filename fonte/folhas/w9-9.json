@@ -1,0 +1,52 @@
+{
+"id":"w9-9","area":"Informática","conferido":"10/12/2026",
+"titulo":"Planilhas: **Excel, fórmulas e referências**",
+"lead":"Como o Excel calcula, o que o cifrão trava, o que muda ao copiar uma fórmula, funções básicas, atalhos e limites da planilha.",
+"trilha":[["Fórmulas","sinal de igual e operadores"],["Precedência","a ordem das contas"],["Referências","relativa, absoluta e mista"],["Funções","SOMA, MÉDIA, atalhos e limites"]],
+"nums":[["1.048.576","linhas por planilha"],["16.384","colunas por planilha (a última é XFD)"],["F4","alterna entre os tipos de referência na fórmula"],["3 tipos","de referência: relativa (A1), absoluta ($A$1) e mista (A$1 ou $A1)"]],
+"mudou":[],
+"mudou_nota":"Não há lei sobre o tema. Vale a documentação atual da Microsoft para o Excel do Microsoft 365, em português. Exemplos conferidos por cálculo.",
+"cards":[
+ {"t":"Fórmula","ctx":"O que o Excel entende como conta.","key":"Toda fórmula começa com **=**.","pts":["Sem o sinal, o conteúdo é texto ou número.","Parênteses mudam a ordem do cálculo.","Mudou a célula de origem, o resultado é recalculado."],"fonte":"Microsoft, operadores de cálculo e precedência."},
+ {"t":"Operadores","ctx":"Os que mais caem.","key":"**^** potência, **%** porcentagem, **&** junta textos, **<>** diferente.","pts":["= < > <= >= comparam e dão VERDADEIRO ou FALSO.","Dois-pontos (:) é intervalo; A1:A3 são 3 células.","Espaço é interseção entre intervalos."],"fonte":"Microsoft, operadores de cálculo e precedência."},
+ {"t":"Precedência","ctx":"Quem é calculado primeiro.","key":"**Negação, %, ^, * /, + −, &, comparação**.","pts":["Antes de todos: operadores de referência.","Empate: da esquerda para a direita.","=5+2*3 dá 11; =(5+2)*3 dá 21."],"fonte":"Microsoft, operadores de cálculo e precedência."},
+ {"t":"Sinal de menos","ctx":"Pegadinha clássica.","key":"=−2^2 dá **4**, não −4.","pts":["A negação vem antes da potência no Excel.","Para obter −4, escreva =−(2^2).","=0−2^2 dá −4, pois aí o menos é subtração."],"fonte":"Microsoft, ordem de precedência."},
+ {"t":"Referência relativa","ctx":"A1, sem cifrão.","key":"Ao copiar, ela **se ajusta** à nova posição.","pts":["=A1+B1 copiada uma linha para baixo vira =A2+B2.","Copiada uma coluna para a direita vira =B1+C1.","Mover (recortar e colar) não altera o que a fórmula aponta."],"fonte":"Microsoft, referências relativas, absolutas e mistas."},
+ {"t":"Referência absoluta e mista","ctx":"O cifrão trava o que vem depois dele.","key":"**$A$1** trava tudo; **$A1** trava a coluna; **A$1** trava a linha.","pts":["Copiando 2 para baixo e 2 para a direita:","$A1 vira $A3; A$1 vira C$1; A1 vira C3."],"mac":"Cifrão é prego: segura o que está logo à direita.","fonte":"Microsoft, referências relativas, absolutas e mistas."},
+ {"t":"Referência a outra planilha","ctx":"Dentro e fora do arquivo.","key":"Outra aba: **Plan2!A1**.","pts":["Outro arquivo: [Pasta.xlsx]Plan2!A1.","Nome de aba com espaço vai entre apóstrofos: 'Mês 1'!A1.","O ponto de exclamação separa a aba da célula."],"fonte":"Microsoft, ajuda do Excel (referências)."},
+ {"t":"SOMA e MÉDIA","ctx":"As funções básicas.","key":"MÉDIA **ignora vazias e textos**, mas **conta o zero**.","pts":["=SOMA(A1:A3) soma 3 células.","=SOMA(A1;A3) soma só A1 e A3.","Com 6, vazio e 0 no intervalo, a média é 3."],"fonte":"Microsoft, função MÉDIA."},
+ {"t":"Separadores","ctx":"Excel configurado em português.","key":"**;** separa argumentos; **:** marca intervalo.","pts":["=SOMA(A1:B2) são 4 células.","=SOMA(A1;B2) são 2 células.","A documentação traduzida às vezes usa vírgula, como no Excel em inglês."],"fonte":"Microsoft, operadores de referência."},
+ {"t":"Alça de preenchimento","ctx":"O quadradinho no canto da seleção.","key":"Arrastar **copia fórmulas** e **continua séries**.","pts":["Com 1 e 2 selecionados, segue 3, 4, 5.","Dias e meses seguem a sequência.","Ctrl+D preenche para baixo."],"fonte":"Microsoft, atalhos do Excel."},
+ {"t":"Atalhos","ctx":"Excel em português, no Windows.","key":"**F2** edita; **F4** trava; **Alt+=** AutoSoma.","pts":["Ctrl+1: Formatar Células.","Alt+Enter: nova linha na mesma célula.","Ctrl+Enter: repete a entrada em todas as selecionadas.","F11 cria gráfico em nova planilha."],"fonte":"Microsoft, atalhos de teclado no Excel."},
+ {"t":"Arquivo e limites","ctx":"Pasta de trabalho e planilha.","key":"O arquivo é a **pasta de trabalho** (.xlsx); cada aba é uma planilha.","pts":["Macros exigem .xlsm.","Uma célula guarda até 32.767 caracteres.","Uma fórmula tem até 8.192 caracteres."],"fonte":"Microsoft, especificações e limites do Excel."}
+],
+"avancado":[
+ ["Como acompanhar uma cópia","Conte quantas linhas e colunas a fórmula andou. Some esse deslocamento a tudo o que não tem cifrão. O que tem cifrão antes fica igual."],
+ ["Texto que parece número","No operador +, o Excel converte o texto \"2\" em número. Já a função SOMA ignora textos que estão dentro de um intervalo."],
+ ["Porcentagem como operador","10% é o mesmo que 0,1. =200*10% dá 20. Para aumentar 10%, use =A1*(1+10%) ou =A1*1,1."]
+],
+"miolo":[
+ {"tipo":"tabela","t":"Fórmula em C1 copiada para D3 (1 coluna e 2 linhas)","cab":["Em C1","Em D3"],"lin":[["=A1","=B3"],["=$A$1","=$A$1"],["=$A1","=$A3"],["=A$1","=B$1"]]},
+ {"tipo":"passos","t":"Resolva =2+3*2^2&\"x\"","lin":["Potência: 2^2 = 4.","Multiplicação: 3*4 = 12.","Adição: 2+12 = 14.","Concatenação: resultado é o texto **14x**."]},
+ {"tipo":"tabela","t":"Teclas de função","cab":["Tecla","Faz"],"lin":[["F2","edita a célula"],["F4","muda o tipo de referência ou repete a ação"],["F9","recalcula as pastas abertas"],["F11","gráfico em nova planilha"],["F12","salvar como"]]}
+],
+"peg":[
+ ["Em $A1, a linha fica fixa quando a fórmula é copiada.","Fica fixa a **coluna** A; a linha muda."],
+ ["A fórmula =−3^2 resulta em −9.","Resulta em **9**: a negação vem antes."],
+ ["A função MÉDIA considera as células vazias como zero.","Células vazias são **ignoradas**."],
+ ["=SOMA(A1;A5) soma as cinco células de A1 a A5.","Soma só **A1 e A5**; o intervalo usa dois-pontos."],
+ ["Ao copiar uma fórmula, as referências relativas permanecem iguais.","Elas **se ajustam** à posição."],
+ ["Uma planilha do Excel tem número ilimitado de linhas.","São **1.048.576** linhas e 16.384 colunas."]
+],
+"fecho":["Fórmula começa com **=**.","Ordem: negação, %, ^, * /, + −, &, comparação.","**$** trava o que vem logo depois dele.","Intervalo usa **:**; lista de argumentos usa **;**.","MÉDIA ignora vazio e texto, mas conta zero.","F4 alterna as referências; Alt+= faz a AutoSoma."],
+"sim":[
+ {"e":"Em uma planilha do Excel, a célula C2 contém a fórmula =$A2+B$1. Ao ser copiada para a célula E5, a fórmula passará a ser","alts":["=$A5+D$1","=$C5+D$1","=$A2+B$1","=$A5+B$4","=$C2+D$4"],"g":0,"com":"A cópia andou 2 colunas e 3 linhas. Em $A2 só a linha muda (A5). Em B$1 só a coluna muda (D1).","card":"06"},
+ {"e":"Assinale o resultado da fórmula =10-2^2*2.","alts":["128","2","12","18","−6"],"g":1,"com":"Primeiro 2^2 = 4, depois 4*2 = 8, depois 10−8 = 2. Quem calcula da esquerda para a direita chega a 128.","card":"03"},
+ {"e":"As células A1, A2, A3 e A4 contêm, respectivamente, 10, 0, um texto e nada. O resultado de =MÉDIA(A1:A4) é","alts":["2,5","10","5","3,33","uma mensagem de erro."],"g":2,"com":"Entram só o 10 e o 0: média 5. O texto e a célula vazia ficam de fora. 2,5 trataria os dois como zero.","card":"08"},
+ {"e":"As células A1, A2 e A3 contêm 4, 5 e 6. O valor retornado por =SOMA(A1;A3) é","alts":["15","9","11","10","5"],"g":3,"com":"O ponto e vírgula separa argumentos: soma A1 (4) e A3 (6). Para as três, o correto é A1:A3, que daria 15.","card":"09"},
+ {"e":"Ao digitar uma fórmula, o usuário quer transformar a referência B2 em $B$2 usando o teclado. A tecla a pressionar é","alts":["F2","F5","F9","F12","F4"],"g":4,"com":"F4 percorre as combinações de cifrão. F2 edita a célula, F9 recalcula e F12 abre o salvar como.","card":"11"},
+ {"e":"A fórmula =\"PC\"&\"-\"&\"PE\" retorna","alts":["um erro de valor.","PC PE","PC&-&PE","PC-PE","VERDADEIRO"],"g":3,"com":"O & junta textos. As aspas delimitam o texto e não aparecem no resultado.","card":"02"}
+],
+"conferir":["Confirme no seu Excel o separador de argumentos: depende das configurações regionais. Em português do Brasil, o usual é o ponto e vírgula."],
+"fontes":[["MANUAL","Microsoft, operadores de cálculo e precedência","https://support.microsoft.com/pt-br/excel/calculation-operators-and-precedence-in-excel"],["MANUAL","Microsoft, referências relativas, absolutas e mistas","https://support.microsoft.com/pt-br/excel/switch-between-relative-absolute-and-mixed-references"],["MANUAL","Microsoft, função MÉDIA","https://support.microsoft.com/pt-br/excel/functions/average-function"],["MANUAL","Microsoft, atalhos de teclado no Excel","https://support.microsoft.com/pt-br/accessibility/excel/keyboard-shortcuts-in-excel"],["MANUAL","Microsoft, especificações e limites do Excel","https://support.microsoft.com/pt-br/excel/excel-specifications-and-limits"]]
+}

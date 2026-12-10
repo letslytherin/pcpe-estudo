@@ -1,0 +1,52 @@
+{
+"id":"w8-8","area":"Informática","conferido":"10/12/2026",
+"titulo":"Editor de texto: **Word 365** no Windows",
+"lead":"Atalhos em português, formatação de parágrafo, seções e quebras, revisão, referências, mala direta e formatos de arquivo.",
+"trilha":[["Atalhos","versão em português"],["Formatação","fonte, parágrafo e estilos"],["Páginas","quebras e seções"],["Ferramentas","revisão, referências e mala direta"]],
+"nums":[["Ctrl+B","salvar o documento (em português, B não é negrito)"],["Ctrl+N","negrito; para documento novo use Ctrl+O"],["F12","abre o “Salvar como”"],["4 quebras","de seção: próxima página, contínua, par e ímpar"]],
+"mudou":[],
+"mudou_nota":"Não há lei sobre o tema. Vale a documentação atual da Microsoft para o Word do Microsoft 365. O Word para Mac e o Word na Web têm atalhos diferentes.",
+"cards":[
+ {"t":"Arquivo","ctx":"Atalhos do Word em português, no Windows.","key":"**Ctrl+O** novo; **Ctrl+A** abrir; **Ctrl+B** salvar.","pts":["F12: salvar como.","Ctrl+P: imprimir.","Ctrl+W: fechar o documento."],"mac":"A de Abrir, O de nOvo, B de gravar (salvar).","fonte":"Microsoft, Atalhos de teclado no Word."},
+ {"t":"Edição","ctx":"Recortar, copiar, colar e desfazer.","key":"**Ctrl+X, C, V**; desfazer **Ctrl+Z**; refazer **Ctrl+Y**.","pts":["Ctrl+Shift+V: colar somente o texto.","F4: repete a última ação, se possível.","F5: abre o “Ir para”."],"fonte":"Microsoft, Atalhos de teclado no Word."},
+ {"t":"Fonte","ctx":"Aparência dos caracteres.","key":"**Ctrl+N** negrito, **Ctrl+I** itálico, **Ctrl+S** sublinhado.","pts":["Ctrl+] aumenta e Ctrl+[ diminui a fonte em 1 ponto.","Shift+F3: alterna maiúsculas e minúsculas.","Ctrl+D: caixa de diálogo Fonte."],"fonte":"Microsoft, Atalhos de teclado no Word."},
+ {"t":"Parágrafo","ctx":"Alinhamento e espaçamento.","key":"**Ctrl+Q** esquerda, **Ctrl+E** centralizar, **Ctrl+J** justificar.","pts":["Ctrl+1: espaçamento simples.","Ctrl+2: espaçamento duplo.","Ctrl+5: espaçamento 1,5."],"mac":"J de Justificar, E de cEntro, Q de esQuerda.","fonte":"Microsoft, Atalhos de teclado no Word."},
+ {"t":"Estilos e sumário","ctx":"A base de um documento organizado.","key":"O sumário automático usa os **estilos de título**.","pts":["Mudou o texto ou a página: atualize o sumário.","Alterar um estilo muda todos os trechos que o usam.","F9 atualiza os campos selecionados."],"fonte":"Microsoft, ajuda do Word (guia Referências)."},
+ {"t":"Quebra de página","ctx":"Mandar o texto para a página seguinte.","key":"**Ctrl+Enter** insere quebra de página.","pts":["Não é preciso apertar Enter várias vezes.","Quebra de página não cria seção nova."],"fonte":"Microsoft, Atalhos de teclado no Word."},
+ {"t":"Quebra de seção","ctx":"Quando só uma parte muda de layout.","key":"Seções permitem **orientação, margens, colunas e numeração** diferentes.","pts":["Próxima página: nova seção na página seguinte.","Contínua: nova seção na mesma página.","Par ou ímpar: começa na próxima página par ou ímpar."],"fonte":"Microsoft, Usar quebras de seção."},
+ {"t":"Modos de exibição","ctx":"Guia Exibição.","key":"O padrão de trabalho é o **Layout de Impressão**.","pts":["Modo de Leitura: para ler.","Layout da Web: como página da web.","Estrutura de Tópicos: reorganiza títulos.","Rascunho: foco no texto."],"fonte":"Microsoft, ajuda do Word (guia Exibição)."},
+ {"t":"Revisão","ctx":"Trabalho em equipe e correção.","key":"**Ctrl+Shift+E** liga o **Controlar Alterações**.","pts":["As mudanças ficam marcadas até alguém aceitar ou rejeitar.","Ctrl+Alt+M: insere comentário.","F7: ortografia e gramática."],"fonte":"Microsoft, Atalhos de teclado no Word."},
+ {"t":"Referências","ctx":"Guia Referências.","key":"Nota de rodapé: **Ctrl+Alt+F**.","pts":["Rodapé: nota no fim da página.","Nota de fim: no fim do documento ou da seção.","Ali também ficam sumário, citações e índice."],"fonte":"Microsoft, Atalhos de teclado no Word."},
+ {"t":"Mala direta","ctx":"Guia Correspondências.","key":"Junta um **documento principal** a uma **fonte de dados**.","pts":["Gera cartas, e-mails, envelopes e etiquetas.","Os campos de mesclagem mudam a cada destinatário.","A fonte pode ser uma planilha ou lista de contatos."],"fonte":"Microsoft, ajuda do Word (mala direta)."},
+ {"t":"Formatos de arquivo","ctx":"As extensões que caem.","key":"**.docx** padrão; **.docm** com macros; **.dotx** modelo.","pts":[".docx não guarda macros.",".doc é o formato antigo.","O Word salva em PDF e em ODT."],"fonte":"Microsoft, referência de formatos do Office."}
+],
+"avancado":[
+ ["Cabeçalho diferente em cada capítulo","Não basta quebrar a página. É preciso criar quebras de seção e desligar, na nova seção, a opção “Vincular ao Anterior” do cabeçalho ou rodapé."],
+ ["Uma página em paisagem no meio","Crie uma seção antes e outra depois da página e mude a orientação só da seção do meio. Sem as quebras, a mudança vale para o documento todo."],
+ ["Pincel de formatação","Copia a formatação, não o texto. Um clique aplica uma vez. Dois cliques mantêm o pincel ligado para vários trechos, até apertar Esc."]
+],
+"miolo":[
+ {"tipo":"tabela","t":"Português x inglês: o que confunde","cab":["Ação","Word em português","Word em inglês"],"lin":[["Salvar","Ctrl+B","Ctrl+S"],["Negrito","Ctrl+N","Ctrl+B"],["Sublinhado","Ctrl+S","Ctrl+U"],["Abrir","Ctrl+A","Ctrl+O"],["Novo","Ctrl+O","Ctrl+N"]]},
+ {"tipo":"fluxo","t":"Que quebra usar?","q":"Só uma parte do documento precisa de layout próprio?","ramos":[{"r":"Não: quebra de página","txt":"Apenas começa uma página nova.","pts":["Ctrl+Enter."]},{"r":"Sim: quebra de seção","ok":1,"txt":"Cada seção tem suas margens, orientação, colunas e numeração.","pts":["Mesma página: contínua.","Página seguinte: próxima página."]}]},
+ {"tipo":"tabela","t":"Guias e o que está nelas","cab":["Guia","Procure ali"],"lin":[["Inserir","tabela, imagem, cabeçalho e rodapé"],["Layout","margens, orientação, colunas e quebras"],["Referências","sumário, notas e citações"],["Correspondências","mala direta, envelopes e etiquetas"],["Revisão","ortografia, comentários e controle de alterações"],["Exibição","modos de exibição, zoom e janelas"]]}
+],
+"peg":[
+ ["No Word em português, Ctrl+B aplica negrito.","**Ctrl+B salva**; negrito é Ctrl+N."],
+ ["Ctrl+O abre um documento existente.","Ctrl+O cria um **novo**; abrir é Ctrl+A."],
+ ["Para ter uma única página em paisagem, basta uma quebra de página.","É preciso **quebra de seção**."],
+ ["Um arquivo .docx pode armazenar macros.","Para macros, **.docm**."],
+ ["Com o Controlar Alterações ligado, o texto apagado some definitivamente.","Fica **marcado** até ser aceito ou rejeitado."],
+ ["O sumário automático se atualiza sozinho a cada palavra digitada.","Precisa ser **atualizado**."]
+],
+"fecho":["**Ctrl+B** salva, **Ctrl+N** negrito, **Ctrl+S** sublinhado.","Ctrl+O novo, Ctrl+A abrir, F12 salvar como.","Ctrl+Q, Ctrl+E e Ctrl+J: esquerda, centro e justificado.","Layout diferente em parte do texto: **quebra de seção**.","Mala direta: documento principal + fonte de dados.",".docx padrão; .docm macros; .dotx modelo."],
+"sim":[
+ {"e":"No Microsoft Word 365 em português, para Windows, o atalho que salva o documento é","alts":["Ctrl+S.","Ctrl+B.","Ctrl+A.","Ctrl+G.","Ctrl+O."],"g":1,"com":"Em português, Ctrl+B salva. Ctrl+S, que salva na versão em inglês, aqui sublinha.","card":"01"},
+ {"e":"Um servidor precisa que apenas a terceira página de um relatório fique em orientação paisagem. Ele deve","alts":["inserir quebras de página antes e depois dela.","mudar o modo de exibição para Layout da Web.","inserir quebras de seção antes e depois dela e mudar a orientação dessa seção.","usar o pincel de formatação.","salvar a página em um arquivo .dotx."],"g":2,"com":"Orientação é propriedade da seção. A quebra de página só muda o ponto em que a página começa.","card":"07"},
+ {"e":"Para gerar a mesma carta para vários destinatários, trocando automaticamente nome e endereço, usa-se","alts":["o Controlar Alterações.","a Estrutura de Tópicos.","o sumário automático.","a mala direta, na guia Correspondências.","a nota de fim."],"g":3,"com":"A mala direta mescla o documento principal com uma fonte de dados.","card":"11"},
+ {"e":"Assinale a extensão do arquivo do Word habilitado para macros.","alts":[".docm",".docx",".dotx",".odt",".pdf"],"g":0,"com":"O “m” indica macro. O .docx não armazena macros e o .dotx é um modelo sem macros.","card":"12"},
+ {"e":"Com o cursor em um parágrafo, o usuário pressionou Ctrl+J. Com isso, o parágrafo ficou","alts":["alinhado à esquerda.","centralizado.","com espaçamento duplo.","com recuo na primeira linha.","justificado."],"g":4,"com":"Ctrl+J justifica. Esquerda é Ctrl+Q, centro é Ctrl+E e espaçamento duplo é Ctrl+2.","card":"04"},
+ {"e":"Um sumário automático do Word é montado a partir","alts":["das palavras em negrito.","dos parágrafos com estilos de título.","das notas de rodapé.","das quebras de página.","dos comentários."],"g":1,"com":"São os estilos de título que informam o nível de cada entrada. Negrito aplicado à mão não conta.","card":"05"}
+],
+"conferir":["Selecionar tudo e alinhar à direita: a página em português da Microsoft mistura as teclas do inglês (Ctrl+A e Ctrl+R). Na versão em português o usual é Ctrl+T e Ctrl+G; confirme no próprio Word.","Localizar e substituir também aparecem de forma inconsistente na página oficial. Teste no seu Word antes da prova."],
+"fontes":[["MANUAL","Microsoft, Atalhos de teclado no Word","https://support.microsoft.com/pt-br/accessibility/word/keyboard-shortcuts-in-word"],["MANUAL","Microsoft, quebras de seção","https://support.microsoft.com/pt-br/word/use-section-breaks-to-change-the-layout-or-formatting-in-one-section-of-your-word-document"]]
+}

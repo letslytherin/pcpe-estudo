@@ -1,0 +1,52 @@
+{
+"id":"w9-10","area":"Raciocínio Lógico","conferido":"10/12/2026",
+"titulo":"Argumentação: **validade e quantificadores**",
+"lead":"Argumento válido, regras de inferência, falácias, “todo, algum, nenhum” e a negação de frases com quantificadores.",
+"trilha":[["Argumento","premissas e conclusão"],["Regras","inferências válidas e falácias"],["Quantificadores","todo, algum, nenhum"],["Negação","como negar cada frase"]],
+"nums":[["V → F","é o único caso em que a condicional p → q é falsa"],["¬q → ¬p","contrapositiva, equivalente a p → q"],["∃ e ¬","negar “todo A é B” dá “existe A que não é B”"],["2 falácias","clássicas: afirmar o consequente e negar o antecedente"]],
+"mudou":[],
+"mudou_nota":"É matéria de lógica: não há norma. As regras abaixo foram conferidas por tabela-verdade.",
+"cards":[
+ {"t":"Argumento válido","ctx":"Premissas levam a uma conclusão.","key":"Válido: **não há** caso com premissas V e conclusão F.","pts":["Validade é da forma, não do assunto.","Um argumento válido pode ter conclusão falsa, se houver premissa falsa.","Válido com premissas verdadeiras chama-se sólido."],"fonte":"Lógica proposicional."},
+ {"t":"Modus ponens","ctx":"Afirmar o antecedente.","key":"p → q; **p**; logo **q**.","pts":["Se chove, a rua molha. Choveu. Logo, a rua molhou."],"fonte":"Regra de inferência."},
+ {"t":"Modus tollens","ctx":"Negar o consequente.","key":"p → q; **não q**; logo **não p**.","pts":["Se chove, a rua molha. A rua não molhou. Logo, não choveu."],"fonte":"Regra de inferência."},
+ {"t":"Silogismo hipotético","ctx":"Condicionais em cadeia.","key":"p → q; q → r; logo **p → r**.","pts":["Serve para ligar várias premissas em fila.","Pela contrapositiva: também vale não r → não p."],"fonte":"Regra de inferência."},
+ {"t":"Silogismo disjuntivo","ctx":"Eliminar uma das alternativas.","key":"p ou q; **não p**; logo **q**.","pts":["Com “ou” inclusivo, saber que p é V não diz nada sobre q.","Com “ou… ou” (exclusivo), p verdadeiro dá q falso."],"fonte":"Regra de inferência."},
+ {"t":"Falácias","ctx":"Parecem válidas, mas não são.","key":"p → q; **q**; logo p: **inválido**.","pts":["Afirmar o consequente: a rua molhou, logo choveu (não segue).","Negar o antecedente: não choveu, logo a rua não molhou (não segue)."],"mac":"Com a condicional, só “afirmo a frente” ou “nego o fim”.","fonte":"Tabela-verdade."},
+ {"t":"Como resolver","ctx":"Várias premissas e uma pergunta.","key":"Comece pela premissa **simples** (ou pela conjunção).","pts":["Descubra o valor de uma letra e siga a cadeia.","Se nenhuma premissa for simples, teste uma hipótese.","Para refutar: tente premissas V e conclusão F."],"fonte":"Método da tabela-verdade."},
+ {"t":"Todo, algum, nenhum","ctx":"Leitura por conjuntos.","key":"**Todo A é B**: A está **dentro** de B.","pts":["Algum A é B: A e B se cruzam (pelo menos um).","Nenhum A é B: A e B separados.","“Algum” não exclui que sejam todos."],"fonte":"Lógica de primeira ordem; diagramas."},
+ {"t":"Conversões","ctx":"O que pode inverter.","key":"**Algum** e **nenhum** invertem; **todo** não.","pts":["Algum A é B equivale a algum B é A.","Nenhum A é B equivale a nenhum B é A.","Todo A é B não garante que todo B é A.","Todo A é B equivale a: quem não é B não é A."],"fonte":"Lógica de primeira ordem."},
+ {"t":"Negação de quantificadores","ctx":"A cobrança mais comum.","key":"¬(todo) = **algum não**. ¬(algum) = **nenhum**.","pts":["Todo policial é atento: existe policial que não é atento.","Algum preso fugiu: nenhum preso fugiu.","Nenhum carro é azul: algum carro é azul."],"mac":"Negar “todo” nunca dá “nenhum”.","fonte":"Leis de De Morgan para quantificadores."},
+ {"t":"Notação","ctx":"Primeira ordem.","key":"**∀** = para todo. **∃** = existe pelo menos um.","pts":["Todo A é B: ∀x (A(x) → B(x)).","Algum A é B: ∃x (A(x) ∧ B(x)).","Com ∀ usa-se →; com ∃ usa-se ∧."],"fonte":"Lógica de primeira ordem."},
+ {"t":"Dois quantificadores","ctx":"A ordem importa.","key":"**∀x ∃y** é diferente de **∃y ∀x**.","pts":["Todo suspeito tem um advogado: cada um pode ter o seu.","Existe um advogado de todos os suspeitos: é o mesmo para todos.","Negar: troque cada ∀ por ∃ e negue o final."],"fonte":"Lógica de primeira ordem."}
+],
+"avancado":[
+ ["Conclusão com “algum”","De “todo A é B” e “todo B é C” segue “todo A é C”. Não segue “algum C é A” se não houver garantia de que existe algum A. Em prova, só conclua o que vale em todos os desenhos possíveis."],
+ ["Dois “algum” não concluem","De “algum A é B” e “algum B é C” não se tira nada sobre A e C: os elementos de B podem ser diferentes."],
+ ["Premissas contraditórias","Se as premissas não podem ser verdadeiras juntas, o argumento é válido por definição, pois não há caso de premissas V e conclusão F. Ele não é sólido."]
+],
+"miolo":[
+ {"tipo":"tabela","t":"As quatro frases e suas negações","cab":["Afirmação","Negação"],"lin":[["Todo A é B","Algum A não é B"],["Nenhum A é B","Algum A é B"],["Algum A é B","Nenhum A é B"],["Algum A não é B","Todo A é B"]]},
+ {"tipo":"tabela","t":"Condicional p → q: o que se pode concluir","cab":["Sei que","Concluo"],"lin":[["p é V","q é V"],["q é F","p é F"],["p é F","nada sobre q"],["q é V","nada sobre p"]]},
+ {"tipo":"passos","t":"Testar a validade","lin":["Escreva premissas e conclusão com letras.","Suponha a **conclusão falsa**.","Tente deixar **todas as premissas verdadeiras**.","Conseguiu: inválido. Deu contradição: válido."]}
+],
+"peg":[
+ ["Todo argumento válido tem conclusão verdadeira.","Só se as **premissas** forem verdadeiras."],
+ ["Se p → q e q é verdadeira, então p é verdadeira.","É a falácia de **afirmar o consequente**."],
+ ["A negação de “todos os suspeitos mentiram” é “nenhum suspeito mentiu”.","É “**algum** suspeito não mentiu”."],
+ ["“Todo delegado é servidor” equivale a “todo servidor é delegado”.","A universal afirmativa **não se inverte**."],
+ ["De “algum A é B” conclui-se que “algum A não é B”.","“Algum” pode ser **todos**."],
+ ["Se p ou q é verdadeira e p é verdadeira, q é falsa.","No “ou” inclusivo, q pode ser **V ou F**."]
+],
+"fecho":["Válido: nunca premissas **V** com conclusão **F**.","Ponens: afirma o antecedente. Tollens: nega o consequente.","Afirmar o consequente e negar o antecedente: **inválido**.","Negar “todo”: **algum não**. Negar “algum”: **nenhum**.","“Algum” e “nenhum” invertem; “todo” não.","∀ vai com →; ∃ vai com ∧."],
+"sim":[
+ {"e":"Considere as premissas: “Se o alarme tocou, então houve invasão” e “Não houve invasão”. Delas se conclui validamente que","alts":["o alarme tocou.","houve invasão e o alarme não tocou.","o alarme está quebrado.","o alarme não tocou.","nada se pode concluir."],"g":3,"com":"É modus tollens: negado o consequente, nega-se o antecedente. A última opção seria o caso se a segunda premissa fosse “houve invasão”.","card":"03"},
+ {"e":"A negação de “Todos os agentes entregaram o relatório” é","alts":["Nenhum agente entregou o relatório.","Pelo menos um agente não entregou o relatório.","Algum agente entregou o relatório.","Todos os agentes não entregaram o relatório.","Se é agente, não entregou o relatório."],"g":1,"com":"Basta um que não tenha entregado para a frase ser falsa. “Nenhum” é forte demais: é a distratora mais comum.","card":"10"},
+ {"e":"Premissas: “Se Rui é culpado, Saulo mentiu.” “Se Saulo mentiu, Tânia viu o crime.” “Tânia não viu o crime.” Conclui-se que","alts":["Rui não é culpado e Saulo não mentiu.","Rui é culpado.","Saulo mentiu, mas Rui é inocente.","Rui não é culpado, mas Saulo mentiu.","nada se conclui sobre Rui."],"g":0,"com":"Tânia não viu: por tollens, Saulo não mentiu; de novo por tollens, Rui não é culpado.","card":"04"},
+ {"e":"Assinale o argumento inválido.","alts":["p → q; p; logo q.","p → q; não q; logo não p.","p ou q; não q; logo p.","p → q; q → r; logo p → r.","p → q; q; logo p."],"g":4,"com":"A última forma afirma o consequente: com p falso e q verdadeiro, as premissas são V e a conclusão é F.","card":"06"},
+ {"e":"Sabe-se que todo perito é servidor e que algum servidor é piloto. Com base apenas nisso,","alts":["algum perito é piloto.","nenhum perito é piloto.","não se pode concluir que algum perito é piloto.","todo piloto é perito.","todo servidor é perito."],"g":2,"com":"O piloto que é servidor pode estar fora do conjunto dos peritos. Como há desenho em que cruza e desenho em que não cruza, nem “algum” nem “nenhum” seguem.","card":"08"},
+ {"e":"A negação de “Existe um suspeito que conhece todas as vítimas” é","alts":["Nenhum suspeito conhece vítima alguma.","Existe um suspeito que não conhece vítima alguma.","Todo suspeito conhece alguma vítima.","Para todo suspeito, existe pelo menos uma vítima que ele não conhece.","Existe uma vítima que nenhum suspeito conhece."],"g":3,"com":"A negação troca ∃ por ∀ e ∀ por ∃ e nega o final: ∀ suspeito, ∃ vítima que ele não conhece. A última opção é mais forte: exige a mesma vítima para todos.","card":"12"}
+],
+"conferir":["Em lógica de primeira ordem, “todo A é B” não garante que exista algum A. Se o enunciado pressupõe que há elementos, siga o enunciado."],
+"fontes":[["REGRA","Lógica proposicional e de primeira ordem; conferência por tabela-verdade",""]]
+}
