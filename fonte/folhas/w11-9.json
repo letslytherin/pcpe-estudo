@@ -1,0 +1,50 @@
+{
+"id":"w11-9","area":"Informática","conferido":"10/12/2026",
+"titulo":"Apresentações: **PowerPoint 365**",
+"lead":"Slide mestre e layouts, temas, animações e transições, modos de exibição, atalhos de apresentação e formatos de arquivo no PowerPoint para Windows.",
+"trilha":[["Estrutura","mestre, layout e tema"],["Movimento","transição e animação"],["Apresentar","modos e atalhos"],["Salvar","formatos de arquivo"]],
+"nums":[["F5","apresenta desde o começo"],["Shift+F5","apresenta a partir do slide atual"],["B ou W","tela preta ou tela branca durante a apresentação"],[".ppsx","arquivo que abre direto como apresentação de slides"]],
+"mudou":[],
+"mudou_nota":"Não há lei neste item. Referência: documentação oficial da Microsoft consultada em 10/12/2026, para o PowerPoint no Windows.",
+"cards":[
+ {"t":"Slide mestre","ctx":"O molde que manda nos demais slides.","key":"O que se altera no mestre vale para os **slides baseados nele**.","pts":["Abre pela guia Exibir.","É o slide do topo no painel de miniaturas.","Bom para fonte, logotipo e rodapé repetidos."],"fonte":"O que é um slide mestre (Microsoft)."},
+ {"t":"Layout e tema","ctx":"Duas ideias que a banca troca.","key":"**Layout** é a disposição das caixas; **tema** é o conjunto de **cores, fontes e efeitos**.","pts":["Cada mestre tem vários layouts.","O tema fica na guia Design.","Dois temas na apresentação criam mais de um mestre."],"fonte":"O que é um slide mestre (Microsoft)."},
+ {"t":"Transição","ctx":"Efeito na passagem de um slide para outro.","key":"Transição age sobre o **slide inteiro**.","pts":["Fica na guia Transições.","Aplicar a Todos repete o efeito.","Permite definir duração, som e avanço automático."],"fonte":"Guia Transições do PowerPoint (Microsoft)."},
+ {"t":"Animação","ctx":"Efeito sobre o que está dentro do slide.","key":"Animação age sobre **objetos**: texto, imagem, forma, gráfico.","pts":["Tipos: entrada, ênfase, saída e trajetória.","Início: ao clicar, com o anterior ou após o anterior.","O Painel de Animação organiza a ordem."],"fonte":"Guia Animações do PowerPoint (Microsoft)."},
+ {"t":"Modos de exibição","ctx":"Cada modo serve a uma tarefa.","key":"Para reordenar slides vendo todos juntos: **Classificação de Slides**.","pts":["Normal: edição do dia a dia.","Estrutura de Tópicos: só o texto organizado.","Anotações: slide com as notas do orador.","Modo de Leitura: apresenta dentro de uma janela."],"fonte":"Guia Exibir do PowerPoint (Microsoft)."},
+ {"t":"Modo do Apresentador","ctx":"Uma tela para o público, outra para quem fala.","key":"Quem apresenta vê **notas, próximo slide e cronômetro**; o público vê só o slide.","pts":["Alt+F5 inicia nesse modo.","Pede, em geral, um segundo monitor ou projetor."],"fonte":"Atalhos para veicular apresentações (Microsoft)."},
+ {"t":"Atalhos para iniciar e sair","ctx":"Os mais cobrados.","key":"**F5** do começo; **Shift+F5** do slide atual; **Esc** encerra.","pts":["Enter, barra de espaço ou seta avançam.","Backspace ou seta para a esquerda voltam.","Número do slide e Enter: vai direto a ele."],"mac":"o Shift “segura” você no slide em que está.","fonte":"Atalhos para veicular apresentações (Microsoft)."},
+ {"t":"Atalhos durante a apresentação","ctx":"Para pausar e apontar.","key":"**B** ou ponto: tela preta. **W** ou vírgula: tela branca.","pts":["Esc encerra a apresentação.","Home e End: primeiro e último slide.","F1: lista de atalhos."],"fonte":"Atalhos para veicular apresentações (Microsoft)."},
+ {"t":"Criar e organizar","ctx":"Comandos de edição.","key":"**Ctrl+M** insere um slide novo na apresentação.","pts":["Ctrl+D duplica o que está selecionado.","Slide novo aproveita o layout do slide atual, em regra.","Slide oculto continua no arquivo, mas é pulado.","Seções agrupam slides."],"fonte":"Atalhos do PowerPoint (Microsoft)."},
+ {"t":"Formatos de arquivo","ctx":"A extensão diz o comportamento.","key":"**.pptx** edita; **.ppsx** abre já apresentando; **.potx** é modelo.","pts":[".pptm guarda macros.","Também salva em PDF, MP4, GIF, JPG, PNG e ODP.",".thmx guarda só o tema."],"mac":"S de show: ppSx.","fonte":"Formatos de arquivo suportados pelo PowerPoint (Microsoft)."}
+],
+"avancado":[
+ ["Mestre e slide solto","Um logotipo posto no mestre não sai pelo modo Normal. Para apagar ou mover, é preciso voltar ao Slide Mestre."],
+ ["Mestre editado depois","Se o layout for alterado quando já há slides prontos, pode ser preciso reaplicar o layout neles. Por isso a Microsoft recomenda editar o mestre antes."],
+ [".ppsx também se edita","O .ppsx abre em apresentação ao dar dois cliques. Aberto de dentro do PowerPoint, ele pode ser editado. Não é um arquivo protegido."]
+],
+"miolo":[
+ {"tipo":"tabela","t":"Transição x animação","cab":["Ponto","Transição","Animação"],"lin":[["Age sobre","o slide","o objeto"],["Quando","na troca de slides","dentro do slide"],["Guia","Transições","Animações"]]},
+ {"tipo":"tabela","t":"Extensões","cab":["Extensão","Para que serve"],"lin":[[".pptx","apresentação comum"],[".pptm","apresentação com macros"],[".ppsx","abre como show"],[".potx","modelo"],[".thmx","tema"],[".mp4","vídeo"]]},
+ {"tipo":"fluxo","t":"O que alterar?","q":"A mudança deve aparecer em todos os slides?","ramos":[{"r":"Sim","ok":1,"txt":"Altere no Slide Mestre.","pts":["Fonte, logotipo, rodapé e posição das caixas."]},{"r":"Não","txt":"Altere no modo Normal, só no slide.","pts":["Ou troque o layout daquele slide."]}]}
+],
+"peg":[
+ ["Animação é o efeito aplicado na passagem entre dois slides.","Isso é **transição**. Animação age sobre objetos."],
+ ["A tecla F5 inicia a apresentação a partir do slide atual.","F5 começa **do início**. Do slide atual é Shift+F5."],
+ ["O arquivo .ppsx não pode ser editado.","Pode, se for **aberto de dentro** do PowerPoint."],
+ ["Um slide oculto é apagado da apresentação.","Continua **no arquivo**; só é pulado na apresentação."],
+ ["Trocar o tema muda apenas o slide selecionado, sempre.","Por padrão, o tema vale para **a apresentação**; dá para aplicar só aos selecionados."],
+ ["No Modo do Apresentador, o público também vê as anotações.","As notas aparecem **só para quem apresenta**."]
+],
+"fecho":["**Transição**: entre slides. **Animação**: objetos.","Mestre muda todos os slides baseados nele.","**F5** do início; **Shift+F5** do atual; Esc sai.","B preta; W branca.",".ppsx abre apresentando; .potx é modelo."],
+"sim":[
+ {"e":"No PowerPoint 365, para que o logotipo de um órgão apareça na mesma posição em todos os slides, o procedimento mais adequado é inseri-lo","alts":["em cada slide, no modo Normal.","no Painel de Animação.","na guia Transições, com Aplicar a Todos.","nas anotações do orador.","no Slide Mestre."],"g":4,"com":"O mestre repassa o conteúdo aos slides baseados nele. A opção A funciona, mas dá trabalho e não garante a mesma posição.","card":"01"},
+ {"e":"O efeito que faz um título surgir na tela quando o apresentador clica, sem trocar de slide, é uma","alts":["transição de slide.","animação de entrada.","animação de saída.","mudança de layout.","troca de tema."],"g":1,"com":"É efeito sobre um objeto, que passa a aparecer: animação de entrada. Transição ocorre na troca de slides.","card":"04"},
+ {"e":"Durante uma apresentação, o orador quer deixar a tela preta por alguns instantes. Ele pode pressionar","alts":["a tecla W.","a tecla Esc.","a tecla B.","Shift+F5.","Ctrl+M."],"g":2,"com":"B (ou ponto) escurece a tela. W deixa a tela branca, e Esc encerra a apresentação.","card":"08"},
+ {"e":"Um servidor quer enviar um arquivo que, ao receber dois cliques, abra diretamente em modo de apresentação. O formato indicado é","alts":[".ppsx",".pptx",".potx",".thmx",".pptm"],"g":0,"com":"O .ppsx abre em Apresentação de Slides. O .pptx abre no modo Normal, e o .potx é um modelo.","card":"10"},
+ {"e":"Com o slide 7 selecionado, o atalho que inicia a apresentação a partir dele é","alts":["F5.","Alt+F4.","Ctrl+F5.","Shift+F5.","F1."],"g":3,"com":"Shift+F5 começa no slide atual. F5 voltaria ao slide 1.","card":"07"},
+ {"e":"Para reorganizar a ordem de vários slides vendo todas as miniaturas na tela, o modo mais indicado é","alts":["Modo de Leitura.","Classificação de Slides.","Anotações.","Slide Mestre.","Modo do Apresentador."],"g":1,"com":"A Classificação de Slides mostra as miniaturas lado a lado e permite arrastar. O Slide Mestre serve para o molde, não para a ordem.","card":"05"}
+],
+"conferir":["Atalhos de edição como negrito e nova apresentação mudam entre o Office em português e o em inglês, e a página da Microsoft usa o teclado dos EUA. Por isso a folha não os cobra.","Nomes de guias e modos podem variar um pouco na versão web e no Mac. Confira se o edital indica Windows."],
+"fontes":[["DOC","Microsoft: o que é um slide mestre","https://support.microsoft.com/pt-br/office/b9abb2a0-7aef-4257-a14e-4329c904da54"],["DOC","Microsoft: atalhos para veicular apresentações","https://support.microsoft.com/pt-br/office/1524ffce-bd2a-45f4-9a7f-f18b992b93a0"],["DOC","Microsoft: formatos de arquivo do PowerPoint","https://support.microsoft.com/pt-br/office/252c6fa0-a4bc-41be-ac82-b77c9773f9dc"]]
+}
