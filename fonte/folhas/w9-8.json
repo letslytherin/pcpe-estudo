@@ -1,0 +1,50 @@
+{
+"id":"w9-8","area":"Português","conferido":"10/12/2026",
+"titulo":"Colocação pronominal: **próclise, mesóclise e ênclise**",
+"lead":"Onde vai o pronome átono: as palavras que atraem, o início de frase, os futuros, o particípio e as locuções verbais.",
+"trilha":[["Pronomes","me, te, se, o, a, lhe, nos, vos"],["Próclise","palavras que atraem"],["Ênclise e mesóclise","regra geral e futuros"],["Locuções","infinitivo, gerúndio, particípio"]],
+"nums":[["3","posições: antes (próclise), no meio (mesóclise) e depois (ênclise)"],["2","tempos da mesóclise: futuro do presente e futuro do pretérito"],["0","pronome átono depois de particípio"],["1º","lugar da frase: não se começa com pronome átono na escrita formal"]],
+"mudou":[],
+"mudou_nota":"Sem mudança. Valem as regras da norma-padrão escrita; o uso falado no Brasil é mais livre.",
+"cards":[
+ {"t":"Pronomes átonos","ctx":"Apoiam-se no verbo.","key":"**me, te, se, o, a, lhe, nos, vos** e plurais.","pts":["o, a: em regra objeto direto (vi-o).","lhe: em regra objeto indireto (obedeci-lhe).","Próclise: não o vi. Ênclise: vi-o. Mesóclise: vê-lo-ei."],"fonte":"Manual de Redação da Presidência, 2ª ed., item 9.2.5."},
+ {"t":"Negativas","ctx":"A atração mais cobrada.","key":"**não, nunca, jamais, nada, ninguém, nem** puxam o pronome.","pts":["Não me informaram.","Ninguém se apresentou.","Vírgula entre a palavra e o verbo desfaz a atração."],"fonte":"Manual de Redação da Presidência, 2ª ed., item 9.2.5.2."},
+ {"t":"Relativos e conjunções subordinativas","ctx":"Orações subordinadas pedem próclise.","key":"**que, quem, onde, quando, se, porque, embora**.","pts":["O laudo que me enviaram.","Quando se confirmou o fato.","Se lhe perguntarem, responda."],"mac":"viu “que”, pense em antes.","fonte":"Manual de Redação da Presidência, 2ª ed., item 9.2.5.2."},
+ {"t":"Outras atrações","ctx":"Também chamam o pronome para antes.","key":"Advérbios, indefinidos, demonstrativos neutros, interrogativos.","pts":["Advérbio sem vírgula: aqui se trabalha. Com vírgula: aqui, trabalha-se.","Tudo se resolveu; isso me preocupa.","Quem lhe contou?"],"fonte":"Gramática normativa."},
+ {"t":"Em + gerúndio e frases de desejo","ctx":"Dois casos especiais de próclise.","key":"**Em se tratando**; **Deus lhe pague**.","pts":["Em + gerúndio pede próclise.","Frases optativas e exclamativas com sujeito antes: bons ventos o levem."],"fonte":"Manual de Redação da Presidência, 2ª ed., item 9.2.5.1."},
+ {"t":"Ênclise","ctx":"É a posição quando nada atrai e o futuro não está em jogo.","key":"Obrigatória no **início de frase**.","pts":["Informaram-me o resultado.","Imperativo afirmativo: apresente-se.","Gerúndio sem “em” e sem atração: saiu, afastando-se."],"fonte":"Manual de Redação da Presidência, 2ª ed., item 9.2.5.1."},
+ {"t":"Mesóclise","ctx":"Só com os dois futuros do indicativo.","key":"**Dir-lhe-ei**; **far-se-ia**.","pts":["Com palavra atrativa, vira próclise: não lhe direi.","Nunca ênclise ao futuro: “direi-lhe” é erro.","Com sujeito expresso, a próclise também serve: eu lhe direi."],"fonte":"Manual de Redação da Presidência, 2ª ed., item 9.2.5.3."},
+ {"t":"Infinitivo","ctx":"É a forma mais livre.","key":"Com atração: **próclise ou ênclise**.","pts":["Para não o aborrecer.","Para não aborrecê-lo.","Saiu para lhe falar ou para falar-lhe."],"fonte":"Manual de Redação da Presidência, 2ª ed., item 9.2.5.2."},
+ {"t":"Particípio","ctx":"Nunca recebe o pronome depois dele.","key":"**“havia aproximado-se”** é erro.","pts":["Certo: havia-se aproximado ou se havia aproximado.","Com atração: não se havia aproximado."],"fonte":"Manual de Redação da Presidência, 2ª ed., item 9.2.5.4."},
+ {"t":"Locuções verbais","ctx":"Auxiliar + infinitivo ou gerúndio.","key":"Sem atração: **antes, no meio ou depois**.","pts":["Nós lhe devemos dizer. Devemos-lhe dizer. Devemos dizer-lhe.","Com atração: não lhe devemos dizer ou não devemos dizer-lhe.","“Devemos lhe dizer” é fala corrente; o Manual manda evitar."],"fonte":"Manual de Redação da Presidência, 2ª ed., item 9.2.5.4."},
+ {"t":"Formas lo e no","ctx":"O som final do verbo muda o pronome.","key":"R, S, Z → **lo**. Som nasal → **no**.","pts":["cumprir + o = cumpri-lo; fez + o = fê-lo.","fizeram + o = fizeram-no; põe + a = põe-na.","queixamos + nos = queixamo-nos."],"fonte":"Gramática normativa."}
+],
+"avancado":[
+ ["Quando há duas posições certas","Com sujeito expresso e nenhuma palavra atrativa, as duas formas são aceitas: “O delegado se retirou” e “O delegado retirou-se”. Questão que diz que só uma é correta costuma errar."],
+ ["A vírgula que corta a atração","Em “Hoje se decide”, o advérbio atrai. Em “Hoje, decide-se”, a vírgula separa o advérbio, e a ênclise volta. Mas oração intercalada não desfaz a atração: em “Não, a meu ver, se justifica”, o “não” continua a atrair."],
+ ["Conjunção coordenativa","“E” e “mas” não costumam atrair: “Chegou e sentou-se”. Já “nem” é negativa e atrai: “Não chegou nem se desculpou”."]
+],
+"miolo":[
+ {"tipo":"fluxo","t":"Como decidir","q":"Há palavra que atrai antes do verbo?","ramos":[{"r":"Sim","ok":1,"txt":"Próclise, com qualquer tempo, até no futuro.","pts":["Não me dirá."]},{"r":"Não","txt":"Veja o tempo do verbo.","pts":["Futuro no início: mesóclise (dir-me-á).","Outros tempos no início: ênclise (disse-me)."]}]},
+ {"tipo":"tabela","t":"Certo x errado","cab":["Certo","Errado"],"lin":[["Entregaram-me o ofício.","Me entregaram o ofício."],["Não se sabe a causa.","Não sabe-se a causa."],["Enviar-lhe-ei a cópia.","Enviarei-lhe a cópia."],["Tinha-se retirado.","Tinha retirado-se."],["O caso que se apurou.","O caso que apurou-se."]]}
+],
+"peg":[
+ ["Em “não trata-se de erro”, a ênclise está correta.","A negativa atrai: **não se trata**."],
+ ["A mesóclise pode ser usada com o presente do indicativo.","Só com os **futuros** do indicativo."],
+ ["Em “farei-lhe uma visita”, a colocação está correta.","Não há ênclise ao futuro: **far-lhe-ei** ou **eu lhe farei**."],
+ ["É correto escrever “tinham afastado-se”.","Não há ênclise ao **particípio**: tinham-se afastado."],
+ ["Depois de qualquer vírgula, o pronome deve vir antes do verbo.","Ao contrário: após pausa, sem atração, a regra é a **ênclise**."],
+ ["Em “para não incomodá-lo”, há erro, porque o “não” exige próclise.","Com **infinitivo**, as duas posições são aceitas."]
+],
+"fecho":["Palavra negativa, **que** e conjunção subordinativa: **antes**.","Início de frase: **nunca** pronome átono.","Futuro sem atração no início: **no meio**.","Particípio **não** aceita pronome depois.","Infinitivo aceita **antes ou depois**.","R, S, Z viram **lo**; nasal vira **no**."],
+"sim":[
+ {"e":"Assinale a opção em que a colocação pronominal está de acordo com a norma-padrão.","alts":["Me informaram que o prazo acabou.","O servidor não apresentou-se ao chefe.","O relatório que enviaram-me está incompleto.","Informarei-lhe o resultado amanhã.","Ninguém se opôs à proposta."],"g":4,"com":"“Ninguém” atrai o pronome. Nas outras há pronome no início, negativa e relativo ignorados e ênclise ao futuro.","card":"02"},
+ {"e":"No trecho “O sistema se tornou obsoleto”, o deslocamento do pronome para depois do verbo (“O sistema tornou-se obsoleto”)","alts":["causaria erro, pois o sujeito atrai o pronome.","manteria a correção gramatical.","exigiria o emprego de mesóclise.","alteraria o sentido original.","exigiria vírgula depois de “sistema”."],"g":1,"com":"Sujeito substantivo não é palavra atrativa: próclise e ênclise são aceitas, sem mudança de sentido.","card":"06"},
+ {"e":"Assinale a opção em que se emprega corretamente a mesóclise.","alts":["Não dir-se-á nada sobre o caso.","Quando enviar-se-ão os laudos?","Realizar-se-á a audiência na próxima semana.","Realiza-se-ia a perícia ontem.","A testemunha que apresentar-se-á amanhã foi intimada."],"g":2,"com":"No início de frase, com futuro do presente, cabe a mesóclise. Em A, B e E há palavra atrativa; em D a forma não existe.","card":"07"},
+ {"e":"A opção correta quanto à colocação do pronome em locução verbal é:","alts":["Os policiais haviam-se preparado para a operação.","Os policiais haviam preparado-se para a operação.","Os policiais não haviam preparado-se.","Se haviam preparado os policiais para a operação.","Os policiais não preparado-se haviam."],"g":0,"com":"Com particípio, o pronome liga-se ao auxiliar. Em D a frase começa com pronome átono; em B e C há ênclise ao particípio.","card":"09"},
+ {"e":"Ao substituir o complemento em “Os agentes fizeram a apreensão” por um pronome átono, a forma correta é","alts":["fizeram-a.","fizeram-lha.","fizeram-lhe.","fizeram-na.","fize-la."],"g":3,"com":"Verbo terminado em som nasal pede as formas no, na, nos, nas. O “lhe” é para objeto indireto, e “a apreensão” é objeto direto.","card":"11"},
+ {"e":"Assinale a opção em que a posição do pronome está justificada pela presença de palavra atrativa.","alts":["Aqui, fala-se a verdade.","O delegado retirou-se cedo.","Apresente-se ao setor de pessoal.","Afastou-se, deixando-os sozinhos.","Embora se esforçasse, não concluiu o relatório."],"g":4,"com":"“Embora” é conjunção subordinativa e atrai o pronome. Em A, a vírgula depois de “aqui” leva à ênclise.","card":"03"}
+],
+"conferir":["O Manual de Redação tem 3ª edição (2018). Os trechos citados foram lidos na 2ª edição, a que foi possível abrir."],
+"fontes":[["MANUAL","Manual de Redação da Presidência da República, 2ª ed. (2002), item 9.2.5","https://www2.unesp.br/Home/aci_ses/manual-de-redacao-pr.pdf"],["GRAMÁTICA","Regras da gramática normativa, escritas com palavras próprias",""]]
+}
