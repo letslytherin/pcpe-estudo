@@ -396,3 +396,186 @@ banca|q|a taxa de esclarecimento de crimes passou de 40% para 50%. ela aumentou:
 delegado|t|"a criminalidade caiu 100%": cair 100% é zerar. se aparecer isso na sua redação, corta
 calc|t|descontos sucessivos de 10% e 20% dão desconto total de 28%, não 30%. 0,9 × 0,8 = 0,72: sobra 72%
 banca|q|lucro de 20% sobre o custo de 50 reais. o preço de venda é: ;; 70 ;; *60 ;; 62,50 ;; =50 × 1,2 = 60. lucro de 20% sobre a VENDA daria 62,50 (50 ÷ 0,8)
+# w8-11
+dobradas|t|o balancete é a foto de grupo de todas as contas, com o saldo de cada uma. se a soma dos devedores não bate com a dos credores, alguém saiu de olho fechado
+banca|q|o balancete de verificação fechou. isso prova que: ;; a empresa deu lucro ;; a escrituração está correta ;; *a soma dos débitos é igual à dos créditos, e só ;; =lançar na conta errada ou esquecer um lançamento não desequilibra nada. o balancete nem percebe
+dobradas|th|erros que o balancete NÃO pega // lançamento que ninguém fez // lançamento feito duas vezes // conta errada, mas do lado certo // débito e crédito invertidos // mesmo valor errado nos dois lados
+banca|q|qual erro o balancete denuncia? ;; omitir o lançamento inteiro ;; *registrar o débito e esquecer o crédito ;; lançar aluguel em energia elétrica ;; =só desequilibra quando um lado fica diferente do outro
+banca|q|o balancete de verificação é demonstração contábil obrigatória pela lei 6.404? ;; *não, é peça interna de verificação ;; só para companhia aberta ;; sim, no art. 176 ;; =as obrigatórias do art. 176: balanço, DLPA, DRE, DFC e, na aberta, DVA
+banca|q|de onde saem os saldos que vão para o balancete? ;; do balanço patrimonial ;; do livro diário ;; *do livro razão ;; =diário é por data, razão é por conta. saldo de conta mora no razão
+dobradas|t|diário é o instagram: em ordem cronológica. razão é a pasta de arquivos: cada conta na sua gaveta
+banca|q|lancei na conta errada e quero levar o valor para a conta certa. a correção se chama: ;; *transferência ;; estorno ;; complementação ;; =estorno: lançamento inverso que anula tudo. transferência: passa para a conta certa. complementação: ajusta o valor para mais ou para menos
+dobradas|t|natureza das contas sem chorar: ativo e despesa são devedoras. passivo, PL e receita são credoras. as redutoras são do contra, sempre o oposto do grupo
+banca|q|qual conta tem saldo CREDOR no balancete? ;; duplicatas a receber ;; despesa com salários ;; *depreciação acumulada ;; =é redutora do ativo. como o ativo é devedor, ela é credora
+banca|q|saldos: caixa 400, estoques 600, despesas 200, fornecedores 300, capital 700, receitas 200. o total devedor é: ;; 1.000 ;; 1.400 ;; *1.200 ;; =400 + 600 + 200. e os credores: 300 + 700 + 200 = 1.200. fechou
+banca|q|na conciliação bancária, o cheque emitido e ainda não compensado é: ;; *subtraído do saldo do extrato ;; ignorado ;; somado ao saldo do extrato ;; =a empresa já baixou, o banco ainda não sabe. tira do extrato para os dois se encontrarem
+banca|q|extrato: R$ 5.000. há um cheque de R$ 800 ainda não compensado. o saldo contábil é: ;; R$ 5.000 ;; *R$ 4.200 ;; R$ 5.800 ;; =5.000 − 800. o banco ainda vai descontar
+futura|t|conciliação bancária é o banco dizendo que eu tenho 500, eu lembrando que já comprei 480 no cartão, e a gente chegando num acordo
+# w9-11
+dobradas|t|balanço patrimonial numa frase: do lado do ativo, onde o dinheiro ESTÁ. do outro lado, de onde ele VEIO
+banca|q|no ativo, as contas aparecem em ordem: ;; *decrescente de liquidez ;; alfabética ;; crescente de liquidez ;; =primeiro o que vira dinheiro mais rápido. por isso o caixa abre o balanço
+banca|q|quais são os subgrupos do ativo não circulante? ;; *realizável a longo prazo, investimentos, imobilizado e intangível ;; estoques, imobilizado e intangível ;; investimentos, imobilizado, intangível e diferido ;; =o diferido morreu na lei 11.941/2009, mas a banca ainda visita o túmulo
+ativo|t|eu circulante: viro dinheiro logo. eu não circulante: vim pra ficar. eu intangível: ninguém me toca
+banca|q|terreno comprado para valorizar, sem uso na atividade: ;; imobilizado ;; *investimentos ;; estoques ;; =imobilizado é o que a empresa USA. se está parado valorizando, é investimento
+banca|q|marca e patente entram no: ;; *intangível ;; realizável a longo prazo ;; imobilizado ;; =sem corpo físico e usado na atividade. imobilizado é o que dá pra chutar
+banca|q|capital subscrito 100, ainda faltam 30 para os sócios integralizarem. os 30 ficam: ;; *no PL, reduzindo o capital ;; no passivo circulante ;; no ativo, como direito da empresa ;; =capital a integralizar é redutora do PL. parece direito, mas não vai para o ativo
+banca|q|ações em tesouraria são: ;; ativo, porque dá para revender ;; passivo ;; *dedução do patrimônio líquido ;; =a empresa comprou pedaços de si mesma. o PL encolhe
+banca|q|financiamento de máquina com parcela que vence em 6 meses: ;; *circulante, porque vence no exercício seguinte ;; PL ;; não circulante, porque é financiamento ;; =quem manda é o VENCIMENTO, não o que você comprou com ele
+banca|q|seguro anual pago adiantado é: ;; despesa na hora do pagamento ;; *ativo circulante, despesa antecipada ;; passivo circulante ;; =pagou, mas ainda não usou: é direito. vira despesa mês a mês
+dobradas|th|onde mora cada conta? perguntas na ordem // é bem ou direito? ativo. é obrigação? passivo. é dos sócios? PL // vence ou se realiza até o fim do exercício seguinte? circulante // passou disso? não circulante // a empresa usa na operação e dá pra pegar? imobilizado. não dá pra pegar? intangível
+banca|q|ativo total 900, passivo circulante 250, passivo não circulante 350. o PL é: ;; 600 ;; *300 ;; 1.500 ;; =900 − (250 + 350) = 300
+banca|q|dinheiro emprestado a um diretor da companhia, fora do negócio usual, é: ;; *realizável a longo prazo, seja qual for o prazo ;; PL ;; ativo circulante ;; =art. 179, II: crédito não usual com sócio, diretor ou controlada vai para o longo prazo mesmo que vença amanhã
+futura|t|meu balanço pessoal: ativo circulante zero, intangível altíssimo (esperança)
+# w10-10
+dobradas|t|balanço é FOTO: como está hoje. DRE é FILME: o que aconteceu no ano. não confunde o gênero
+banca|q|depois da receita líquida, o primeiro desconto da DRE é: ;; imposto de renda ;; despesa com vendas ;; *custo da mercadoria vendida ;; =receita líquida − CMV = lucro bruto. as despesas só vêm depois
+calc|th|DRE na ordem, decora cantando // receita bruta − deduções = receita LÍQUIDA // receita líquida − CMV = lucro BRUTO // lucro bruto − despesas = resultado OPERACIONAL // − imposto de renda e contribuição social // − participações = lucro LÍQUIDO
+banca|q|receita bruta 1.000, devoluções 100, ICMS sobre vendas 150, CMV 400. o lucro bruto é: ;; *350 ;; 600 ;; 750 ;; =líquida: 1.000 − 100 − 150 = 750. bruto: 750 − 400 = 350
+banca|q|lucro bruto 500, despesas com vendas 120, despesas administrativas 180. sobra antes dos tributos: ;; 320 ;; *200 ;; 380 ;; =500 − 120 − 180
+banca|q|a DVA é obrigatória para: ;; *companhia aberta ;; todas as companhias ;; companhia fechada ;; =art. 176, V. a única do rol com condição de ser aberta
+banca|q|companhia fechada fica dispensada da DFC se tiver menos de R$ 2 milhões de: ;; receita bruta ;; ativo total ;; *patrimônio líquido ;; =art. 176, § 6º. a banca troca por receita e espera você correr
+banca|q|na DFC, pagar fornecedor de mercadoria é fluxo: ;; *operacional ;; de financiamento ;; de investimento ;; =operacional: o dia a dia. investimento: comprar e vender imobilizado. financiamento: empréstimo e sócio
+banca|q|na DFC, comprar um veículo à vista é fluxo: ;; operacional ;; *de investimento ;; de financiamento ;; =comprou ativo de longo prazo. se fosse receber um empréstimo, seria financiamento
+banca|q|depreciação aparece na DFC pelo método indireto como: ;; saída de caixa ;; financiamento ;; *soma ao lucro, porque não saiu dinheiro ;; =ela reduziu o lucro sem gastar um real. devolve na conta
+delegado|t|regime de competência na DRE: a receita entra quando a venda acontece, não quando o dinheiro cai. despesa do mesmo jeito. o caixa que espere
+banca|q|o lucro do ano foi 100, mas o caixa caiu 50. isso é: ;; *possível, porque lucro é competência e caixa é dinheiro ;; proibido por lei ;; erro de escrituração ;; =vendeu a prazo? lucro sobe e caixa não
+banca|q|esqueceram uma despesa de 2024 e descobriram agora, por erro. vai para: ;; *lucros acumulados, como ajuste de exercício anterior ;; a DRE deste ano ;; o ativo diferido ;; =art. 186, § 1º: só erro de ano anterior ou mudança de critério contábil
+dobradas|t|a DMPL pode substituir a DLPA, porque mostra tudo que ela mostra e mais. a DLPA não substitui a DMPL. é tipo irmã mais velha
+# w3-8
+leitura|t|radical é o sobrenome da família: pedra, pedreiro, pedrada, apedrejar. mesmo radical, mesma família
+banca|q|"infelizmente" é formada por: ;; composição ;; *derivação prefixal e sufixal ;; derivação parassintética ;; =existe "infeliz" e existe "felizmente". se uma das metades anda sozinha, não é parassíntese
+banca|q|"entardecer" é formada por: ;; *derivação parassintética ;; derivação prefixal e sufixal ;; derivação regressiva ;; =tira o prefixo: "tardecer" não existe. tira o sufixo: "entarde" não existe. entraram juntos
+leitura|t|teste da parassíntese: tira o prefixo, tira o sufixo. sobrou palavra que existe? não é parassíntese. não sobrou nada? é
+banca|q|"planalto" é: ;; composição por justaposição ;; derivação prefixal ;; *composição por aglutinação ;; =plano + alto, e perdeu som no caminho. perdeu pedaço, aglutinou
+banca|q|"passatempo" é: ;; hibridismo ;; *composição por justaposição ;; composição por aglutinação ;; =passa + tempo, inteirinhos. ninguém perdeu nada
+banca|q|"a perda" vinda do verbo "perder" e "o ataque" vindo de "atacar" são: ;; derivação imprópria ;; *derivação regressiva ;; derivação sufixal ;; =o verbo encolheu e virou nome de ação
+banca|q|em "o amanhã não me assusta", "amanhã" sofreu derivação: ;; sufixal ;; *imprópria ;; regressiva ;; =mudou de classe sem mudar de forma: advérbio virou substantivo, culpa do artigo "o"
+leitura|th|formação de palavras em 5 linhas // prefixo + radical: prefixal (desleal) // radical + sufixo: sufixal (lealdade) // os dois ao mesmo tempo, inseparáveis: parassintética (anoitecer) // verbo que encolheu: regressiva (o ataque) // trocou de classe sem mudar a cara: imprópria (o jantar)
+banca|q|desinência e afixo: qual dos dois cria palavra nova? ;; nenhum ;; *afixo ;; desinência ;; =desinência só flexiona (menino, meninos). afixo deriva (menino, meninice)
+banca|q|qual está certa? ;; anti racista ;; anti-racista ;; *antirracista ;; =prefixo terminado em vogal + R ou S: dobra a consoante e gruda
+banca|q|qual está certa? ;; *micro-ondas ;; microondas ;; micro ondas ;; =vogal igual com vogal igual: hífen no meio pra não brigarem. vogais diferentes grudam: autoescola
+banca|q|qual está certa? ;; mal-criado ;; *malcriado ;; mau-criado ;; =mal só leva hífen antes de vogal ou h: mal-educado, mal-humorado
+futura|t|eu fazendo o teste da parassíntese com o meu nome pra ver se eu existo sem o "concurseira"
+# w10-11
+ativo|t|estoque vale custo ou valor realizável líquido, dos dois o MENOR. contabilidade é pessimista por profissão
+banca|q|o estoque custou 100 e hoje só dá pra vender por 90, gastando 5 pra vender. ele fica por: ;; 100 ;; *85 ;; 90 ;; =valor realizável líquido = 90 − 5 = 85. menor que o custo, então é 85
+banca|q|o estoque custou 100 e o preço de venda subiu para 180. ele fica por: ;; *100 ;; 180 ;; 140 ;; =o menor. lucro que ainda não aconteceu não entra
+banca|q|quais critérios de custo de estoque o CPC 16 admite? ;; PEPS e UEPS ;; *PEPS e custo médio ponderado ;; só o UEPS ;; =UEPS está fora das normas brasileiras. se a alternativa diz que pode, risca
+banca|q|comprei 10 a R$ 5 e depois 10 a R$ 7. vendi 10. pelo PEPS, o CMV é: ;; 60 ;; 70 ;; *50 ;; =primeiro que entra, primeiro que sai: os 10 de R$ 5
+banca|q|comprei 10 a R$ 5 e depois 10 a R$ 7. vendi 10. pelo custo médio, o CMV é: ;; 50 ;; 70 ;; *60 ;; =(50 + 70) ÷ 20 = 6 por unidade × 10
+calc|th|preços subindo: PEPS x média // PEPS manda embora o barato primeiro // CMV menor // lucro MAIOR // estoque final maior // a média fica no meio // preços caindo? inverte tudo
+banca|q|com preços em ALTA, o maior lucro bruto aparece pelo: ;; custo médio ;; *PEPS ;; dá no mesmo ;; =sai o custo antigo e barato: CMV menor, lucro maior
+banca|q|entra no custo do estoque comprado: ;; comissão do vendedor da loja ;; *frete pago pelo comprador ;; ICMS recuperável ;; =frete, seguro e imposto NÃO recuperável entram. o recuperável vira crédito
+banca|q|estoque inicial 200, compras 500, estoque final 150. o CMV é: ;; 450 ;; *550 ;; 850 ;; =CMV = EI + C − EF = 200 + 500 − 150
+dobradas|t|CMV = EI + C − EF. o que tinha, mais o que comprou, menos o que sobrou. o que sumiu foi vendido (ou furtado, aí é com você, futura agente)
+banca|q|pela lei 6.404, o imobilizado é avaliado por: ;; valor justo na data do balanço ;; preço de venda ;; *custo de aquisição menos a depreciação acumulada ;; =art. 183, V
+banca|q|máquina de R$ 50.000, valor residual de R$ 5.000, vida útil de 10 anos, linear. a depreciação anual é: ;; R$ 5.000 ;; *R$ 4.500 ;; R$ 5.500 ;; =(50.000 − 5.000) ÷ 10. quem esquece o residual marca 5.000
+banca|q|bem corpóreo deprecia, direito amortiza e recurso natural: ;; não perde valor ;; deprecia também ;; *exaure ;; =depreciação: máquina. amortização: software, patente. exaustão: mina, floresta
+# w11-11
+dobradas|t|NBC só tem duas famílias: PROFISSIONAIS (como se comporta o contador) e TÉCNICAS (como se faz a contabilidade). apareceu uma terceira? errado
+banca|q|as normas brasileiras de contabilidade são editadas por: ;; congresso nacional ;; *conselho federal de contabilidade ;; receita federal ;; =CFC. o CPC elabora os pronunciamentos e o CFC transforma em NBC
+banca|q|NBC PP é a norma: ;; do setor público ;; *profissional do perito ;; das pequenas empresas ;; =PP: profissional do perito. já a TP é técnica de perícia
+dobradas|th|siglas da NBC sem desespero // P na frente: profissional. T na frente: técnica // PG: geral. PA: auditor independente. PI: auditor interno. PP: perito // TG: geral. TA: auditoria independente. TI: auditoria interna. TP: perícia // TSP: setor público
+banca|q|NBC TG é: ;; técnica de perícia ;; profissional do auditor ;; *técnica geral ;; =T de técnica, G de geral. é onde caem os CPCs: o CPC 16 virou a NBC TG 16
+banca|q|NBC TSP trata de: ;; serviços periciais ;; *setor público ;; sociedades de pequeno porte ;; =TSP: técnica do setor público
+banca|q|as NBC TG são convergentes com as normas do: ;; IFAC ;; ISSB ;; *IASB ;; =TG: IASB. auditoria: IFAC. sustentabilidade (TDS): ISSB
+banca|q|a interpretação técnica pode mudar a essência da norma que interpreta? ;; sim ;; só com aval da receita ;; *não, só esclarece a aplicação ;; =ela explica, não reescreve. quem interpreta não legisla
+banca|q|toda NBC passa por audiência pública, EXCETO: ;; a NBC TG ;; a interpretação técnica ;; *o comunicado técnico ;; =é a exceção expressa da resolução CFC 1.328/2011
+banca|q|norma de auditoria do setor público hoje usa a sigla: ;; NBC TPE ;; *NBC TASP ;; NBC TAG ;; =TAG virou TASP em 2020. TPE é de partidos e eleições
+dobradas|t|"R1" no fim da norma quer dizer que ela foi revisada por inteiro. mudancinha parcial sai como "revisão NBC" e a sigla fica igual
+banca|q|nova norma de apresentação das demonstrações (NBC TG 51) vale para exercícios iniciados a partir de: ;; 1º/1/2026 ;; imediatamente ;; *1º/1/2027 ;; =publicada em 2026, aplicada de 2027 em diante. até lá, NBC TG 26
+futura|t|NBC TG, TA, TI, TP, TSP, TDS, TAS... a contabilidade descobriu a sigla e nunca mais parou
+# w1-4
+delegado|t|legalidade em quatro palavras: lei ANTERIOR, ESCRITA, ESTRITA e CERTA. faltou uma, não tem crime
+banca|q|medida provisória pode criar crime? ;; só se o congresso aprovar depois ;; *não, a CF proíbe ;; sim, se for urgente ;; =art. 62, § 1º, I, b. nem com a maior urgência do mundo
+banca|q|analogia em direito penal: ;; é sempre proibida ;; *só a favor do réu ;; só contra o réu ;; =in bonam partem pode. contra o réu fere a legalidade
+banca|q|e a interpretação extensiva? ;; *é admitida ;; é proibida ;; só por lei complementar ;; =interpretar é achar o alcance da lei que existe. analogia é usar lei de outro caso. a banca troca as duas de propósito
+banca|q|costume antigo da cidade pode revogar lei penal? ;; sim, se ninguém mais reprova a conduta ;; só por decisão do STF ;; *não, só lei revoga lei ;; =costume não cria nem revoga crime
+delegado|th|os 4 vetores da insignificância: MARI // M de mínima ofensividade da conduta // A de ausência de periculosidade social // R de reduzido grau de reprovabilidade // I de inexpressividade da lesão // precisa dos QUATRO ao mesmo tempo
+banca|q|insignificância em violência doméstica contra a mulher: ;; *não cabe ;; cabe se a vítima perdoar ;; cabe se a lesão for leve ;; =súmula 589 do STJ. não é bagatela
+banca|q|"nenhuma pena passará da pessoa do condenado" é o princípio da: ;; *intranscendência (pessoalidade) ;; humanidade ;; individualização ;; =mas a reparação do dano alcança a herança, até o limite dela
+banca|q|punir só as ofensas mais graves aos bens mais importantes é: ;; subsidiariedade ;; adequação social ;; *fragmentariedade ;; =fragmentariedade: QUAIS condutas. subsidiariedade: QUANDO os outros ramos não bastam
+banca|q|não se pune autolesão nem pensamento. princípio da: ;; *alteridade ou lesividade ;; insignificância ;; culpabilidade ;; =precisa atingir bem de OUTRA pessoa. pensar mal do examinador, por enquanto, é livre
+banca|q|lei de drogas depende de portaria pra dizer o que é droga. isso é: ;; analogia ;; norma penal em branco homogênea ;; *norma penal em branco heterogênea ;; =o complemento vem de ato diferente de lei. se viesse de outra lei, seria homogênea
+banca|q|o estado de pernambuco pode criar crime por lei estadual? ;; *não, é competência privativa da união ;; sim, competência concorrente ;; sim, se a CE permitir ;; =CF, art. 22, I. só lei complementar federal pode autorizar questões específicas
+banca|q|a fonte formal imediata do direito penal é: ;; o costume ;; a jurisprudência ;; *a lei ;; =fonte material é a união (quem produz). a formal imediata é só a lei
+futura|t|princípio da insignificância: meu saldo bancário, minha nota em contabilidade e a minha paciência às 23h
+# w1-5
+delegado|t|tempo do crime: ATIVIDADE (quando agiu). lugar do crime: UBIQUIDADE (onde agiu e onde deu resultado). o macete é LUTA: Lugar Ubiquidade, Tempo Atividade
+banca|q|atirou em março, a vítima morreu em maio. o crime foi praticado em: ;; maio ;; nos dois meses ;; *março ;; =teoria da atividade, art. 4º do CP. por isso, se ele tinha 17 em março, é ato infracional
+banca|q|atirou no brasil, a vítima morreu na argentina. lugar do crime: ;; só o brasil ;; *os dois ;; só a argentina ;; =ubiquidade, art. 6º
+banca|q|lei nova deixa de considerar crime o fato pelo qual ele cumpre pena: ;; continua preso, já transitou em julgado ;; *a pena e os efeitos penais acabam ;; só diminui a pena ;; =abolitio criminis, art. 2º. a obrigação civil de indenizar continua de pé
+banca|q|lei mais benéfica alcança condenado com sentença definitiva? ;; *sim ;; só se o MP pedir ;; não, respeita a coisa julgada ;; =art. 2º, parágrafo único. lei penal boa volta no tempo
+banca|q|lei temporária acabou. quem cometeu o crime durante a vigência: ;; fica livre ;; responde por outra lei ;; *continua respondendo por ela ;; =ultratividade, art. 3º. senão era só esperar passar
+banca|q|o juiz pode juntar o melhor da lei antiga com o melhor da nova? ;; sim, tudo pelo réu ;; só o STF ;; *não, escolhe uma inteira ;; =súmula 501 do STJ. combo não é permitido
+delegado|th|lei nova no meio do caminho: qual vale? // melhorou pro réu? volta no tempo // piorou? só pra frente // piorou DURANTE crime permanente ou continuado? aplica a pior (súmula 711) // lei temporária ou excepcional? vale pros fatos do período, mesmo depois de acabar
+banca|q|crime contra a vida do presidente da república, cometido no exterior. se for absolvido lá: ;; só com extradição ;; não pode ser punido aqui ;; *pode ser punido aqui do mesmo jeito ;; =extraterritorialidade incondicionada, art. 7º, I e § 1º. é a mais teimosa
+banca|q|brasileiro comete crime no exterior. pra lei brasileira alcançar: ;; não precisa de nada ;; precisa de tratado ;; *precisa, entre outras condições, que ele entre no brasil ;; =extraterritorialidade condicionada, art. 7º, II e § 2º
+banca|q|navio militar brasileiro parado em porto estrangeiro é: ;; *extensão do território brasileiro ;; terra de ninguém ;; território estrangeiro ;; =público ou a serviço do governo: onde quer que esteja. privado: só em alto-mar
+banca|q|no CÓDIGO PENAL, o dia do começo do prazo: ;; exclui da contagem ;; depende do juiz ;; *inclui na contagem ;; =art. 10. no processo penal é o contrário: exclui o primeiro dia. não deixa os dois se misturarem
+banca|q|condenado lá fora cumpriu pena IDÊNTICA à daqui pelo mesmo crime. no brasil ela: ;; só atenua ;; é ignorada ;; *é computada (descontada) ;; =idêntica: computa. diversa: atenua. art. 8º
+futura|t|ultratividade é o meu ex: acabou, mas continua produzindo efeitos
+# w3-10
+calc|t|equação é balança: o que fizer de um lado, faz do outro. passou pro outro lado, troca a operação. dividiu por negativo em INequação, vira o sinal
+banca|q|3x − 7 = 14. x vale: ;; 7/3 ;; 21 ;; *7 ;; =3x = 21, x = 7
+banca|q|o triplo de um número, menos 5, é igual ao próprio número mais 11. ele é: ;; *8 ;; 6 ;; 16 ;; =3x − 5 = x + 11 → 2x = 16 → x = 8
+banca|q|−2x < 6. então: ;; *x > −3 ;; x > 3 ;; x < −3 ;; =dividiu por −2, o sinal virou. essa é a única pegadinha da inequação e sempre funciona
+calc|t|Δ = b² − 4ac. positivo: duas raízes. zero: uma (dupla). negativo: nenhuma real. descobre antes de sofrer na fórmula
+banca|q|x² − 5x + 6 = 0. as raízes são: ;; −2 e −3 ;; *2 e 3 ;; 1 e 6 ;; =soma 5, produto 6. dois números que somam 5 e multiplicam 6
+calc|th|soma e produto, o atalho // x² − Sx + P = 0 // soma = −b/a (troca o sinal do b) // produto = c/a (mantém o sinal do c) // ache dois números que somem S e multipliquem P // se não achar rápido, vai de fórmula
+banca|q|x² + x − 12 = 0. as raízes são: ;; −3 e 4 ;; *3 e −4 ;; 2 e 6 ;; =soma −1, produto −12: 3 + (−4) = −1 e 3 × (−4) = −12
+banca|q|x + y = 10 e x − y = 4. então x vale: ;; 3 ;; 6 ;; *7 ;; =soma as duas: 2x = 14, x = 7. e y = 3
+banca|q|uma delegacia tem 20 veículos, entre carros (4 rodas) e motos (2 rodas), com 64 rodas. quantos carros? ;; *12 ;; 16 ;; 8 ;; =c + m = 20 e 4c + 2m = 64. se fossem 20 motos, 40 rodas. sobram 24, 2 por carro: 12
+calc|t|truque do "carro e moto": finge que tudo é moto, vê quantas rodas sobram e divide por 2. a resposta são os carros. sem sistema, sem choro
+banca|q|2x + 4y = 8 e x + 2y = 4. o sistema tem: ;; uma solução ;; nenhuma ;; *infinitas soluções ;; =a primeira é o dobro da segunda. é a mesma equação de roupa nova
+banca|q|x² < 9. a solução é: ;; x < −3 ou x > 3 ;; *−3 < x < 3 ;; x < 3 ;; =menor: entre as raízes. maior: fora delas
+banca|q|a idade de ana é o dobro da de bia. somadas, dão 45. ana tem: ;; 15 ;; 35 ;; *30 ;; =b + 2b = 45 → b = 15. a pergunta era ANA. 15 está lá esperando o apressado
+# w2-2
+delegado|t|crime = fato TÍPICO + ILÍCITO + CULPÁVEL. faltou um, acabou a conversa
+banca|q|legítima defesa exclui: ;; a culpabilidade ;; a tipicidade ;; *a ilicitude ;; =o fato é típico, mas permitido. excludentes de ilicitude: LEEE (legítima defesa, estado de necessidade, estrito cumprimento, exercício regular)
+banca|q|menor de 18 anos e doente mental inteiramente incapaz: falta: ;; *culpabilidade ;; ilicitude ;; tipicidade ;; =inimputáveis. culpabilidade = IPE: imputabilidade, potencial consciência da ilicitude, exigibilidade de conduta diversa
+banca|q|ia atirar de novo, mas desistiu porque quis. a vítima sobreviveu. ele responde por: ;; tentativa de homicídio ;; nada ;; *só pelo que já causou (lesão) ;; =desistência voluntária, art. 15. "posso, mas não quero"
+banca|q|ia atirar de novo, mas a polícia chegou. a vítima sobreviveu: ;; desistência voluntária ;; crime impossível ;; *tentativa ;; =tentativa: "quero, mas não posso". parou por força de fora
+delegado|th|parou no meio: qual é qual? // quero, mas não posso: TENTATIVA // posso, mas não quero: DESISTÊNCIA VOLUNTÁRIA // já fiz tudo, corri e evitei o resultado: ARREPENDIMENTO EFICAZ // já consumou, devolvi o dano antes do recebimento da denúncia, sem violência: ARREPENDIMENTO POSTERIOR (reduz de 1/3 a 2/3) // nunca ia dar certo: CRIME IMPOSSÍVEL
+banca|q|arrependimento posterior cabe em roubo com arma na cara da vítima? ;; *não, só em crime sem violência nem grave ameaça ;; só até a sentença ;; sim, se devolver tudo ;; =art. 16. e o limite é o RECEBIMENTO da denúncia ou queixa
+banca|q|deu tiro em quem já estava morto, sem saber: ;; homicídio culposo ;; *crime impossível ;; tentativa de homicídio ;; =objeto absolutamente impróprio, art. 17. se a impropriedade fosse só relativa, seria tentativa
+banca|q|"sei que pode morrer alguém, e dane-se": ;; culpa consciente ;; *dolo eventual ;; dolo direto ;; =assumiu o risco. na culpa consciente ele prevê, mas confia que não vai acontecer
+banca|q|levou o casaco de outra pessoa achando que era o seu: ;; crime impossível ;; erro de proibição ;; *erro de tipo ;; =errou sobre a COISA (era alheia). exclui o dolo, e furto não tem forma culposa: não há crime
+banca|q|o erro de proibição INEVITÁVEL: ;; *isenta de pena ;; reduz a pena ;; exclui o dolo ;; =errou sobre ser proibido. evitável: reduz de 1/6 a 1/3. desconhecer a lei, por si só, não desculpa ninguém
+banca|q|crime culposo admite tentativa? ;; só nos crimes graves ;; *não, o resultado não era querido ;; sim ;; =não dá pra tentar o que não se quis
+banca|q|salva-vidas contratado vê a criança se afogando, pode ajudar e não ajuda. ela morre. ele responde por: ;; *homicídio ;; nada ;; omissão de socorro ;; =é garantidor, art. 13, § 2º: devia e podia agir. quem responde por omissão de socorro é o banhista qualquer
+banca|q|bombeiro em serviço foge do fogo alegando estado de necessidade: ;; pode, a vida é dele ;; *não pode, tem dever legal de enfrentar o perigo ;; só se estiver sem equipamento ;; =art. 24, § 1º
+banca|q|a pena da tentativa é a do crime consumado: ;; reduzida de 1/6 a 1/3 ;; igual ;; *reduzida de 1/3 a 2/3 ;; =quanto mais perto de consumar, menor a redução
+futura|t|minha dieta: desistência voluntária. meu cronograma de estudos: tentativa. minha nota em RL: crime impossível
+# w3-4
+delegado|t|penas do homicídio em escada: culposo 1 a 3, simples 6 a 20, qualificado 12 a 30, feminicídio 20 a 40. decora de baixo pra cima
+banca|q|feminicídio hoje é: ;; qualificadora do homicídio ;; *crime autônomo, com pena de 20 a 40 anos ;; causa de aumento da maria da penha ;; =desde a lei 14.994/2024: art. 121-A. apostila velha diz 12 a 30. joga fora
+banca|q|matou o enteado só para fazer a mãe dele sofrer, em contexto de violência doméstica: ;; feminicídio ;; *vicaricídio ;; homicídio simples ;; =lei 15.384/2026, art. 121-B, 20 a 40 anos. a vítima é outra, o alvo da dor é a mulher
+banca|q|homicídio simples é hediondo? ;; *só em atividade típica de grupo de extermínio ;; nunca ;; sempre ;; =já o QUALIFICADO é sempre hediondo, qualquer inciso, desde a lei 15.159/2025
+banca|q|o pai mata o estuprador da filha logo após descobrir, por relevante valor moral. é: ;; legítima defesa ;; *homicídio privilegiado, com redução de 1/6 a 1/3 ;; homicídio qualificado ;; =art. 121, § 1º. privilégio é causa de DIMINUIÇÃO, não exclui o crime
+banca|q|homicídio privilegiado pode ser também qualificado? ;; *sim, se a qualificadora for objetiva ;; não, são opostos ;; sim, com qualquer qualificadora ;; =o privilégio é subjetivo (motivo). combina com o MEIO, como veneno, não com motivo torpe. e, para o STJ, não é hediondo
+banca|q|matou por encomenda, recebendo dinheiro: ;; *motivo torpe (paga ou promessa) ;; motivo fútil ;; homicídio simples ;; =torpe é nojento (dinheiro, herança). fútil é bobo (briga por pastel)
+delegado|t|TORPE: dá nojo. FÚTIL: dá vergonha alheia. matou por herança, torpe. matou porque pegaram a vaga do estacionamento, fútil
+banca|q|mãe mata o próprio filho logo após o parto, sob influência do estado puerperal: ;; aborto ;; *infanticídio, detenção de 2 a 6 anos ;; homicídio qualificado ;; =art. 123. sem o estado puerperal, é homicídio. e é DETENÇÃO
+banca|q|aborto sem o consentimento da gestante: ;; reclusão de 1 a 4 anos ;; *reclusão de 3 a 10 anos ;; detenção de 1 a 3 anos ;; =a escada: gestante, detenção 1 a 3. com consentimento, reclusão 1 a 4. SEM, reclusão 3 a 10
+banca|q|o aborto em gravidez resultante de estupro, feito por médico, exige: ;; *consentimento da gestante ou, se incapaz, do representante ;; boletim de ocorrência ;; autorização do juiz ;; =art. 128, II. não pede juiz nem BO
+banca|q|atropelou sem querer e matou o próprio filho. o juiz pode: ;; mandar ao júri ;; dobrar a pena ;; *deixar de aplicar a pena (perdão judicial) ;; =art. 121, § 5º, no CULPOSO: a dor já é castigo. e culposo não vai ao júri
+banca|q|latrocínio (roubo com morte) é julgado por: ;; STJ ;; *juiz singular ;; tribunal do júri ;; =súmula 603 do STF. é crime contra o PATRIMÔNIO. júri é só doloso contra a vida
+banca|q|induziu alguém ao suicídio, mas não houve lesão nem morte. há crime? ;; não, exige lesão ou morte ;; só se for pela internet ;; *sim, desde 2019 ;; =art. 122 hoje é formal: 6 meses a 2 anos. com lesão grave, 1 a 3. com morte, 2 a 6
+delegado|th|quem morreu e por quê? // mulher, por ser mulher ou em violência doméstica: FEMINICÍDIO // filho ou parente, pra ela sofrer: VICARICÍDIO // recém-nascido, pela mãe no puerpério: INFANTICÍDIO // feto: ABORTO // pra levar o celular: LATROCÍNIO, e nem é aqui, é patrimônio
+# w3-5
+delegado|t|CDI da honra: Calúnia é Crime falso. Difamação é fato Desonroso. Injúria é xingamento. nessa ordem de pena, da maior pra menor
+banca|q|"o joão furtou o caixa da empresa ontem" (e é mentira, e você sabe): ;; injúria ;; difamação ;; *calúnia ;; =imputou FATO que é CRIME, falso
+banca|q|"a maria chega bêbada no trabalho toda sexta" (e é verdade): ;; calúnia ;; nada, porque é verdade ;; *difamação ;; =fato desonroso que não é crime. na difamação, ser verdade não salva
+banca|q|"você é um incompetente", dito na cara dele: ;; *injúria ;; calúnia ;; difamação ;; =não tem fato, só qualidade. atinge a honra subjetiva
+banca|q|"fulano explora jogo do bicho" (falso). jogo do bicho é contravenção. então é: ;; *difamação ;; injúria ;; calúnia ;; =calúnia exige CRIME. contravenção não conta. pegadinha clássica
+banca|q|cabe exceção da verdade (provar que é verdade) na injúria? ;; só contra funcionário público ;; *não, nunca ;; sim ;; =xingamento não tem o que provar. na calúnia cabe, em regra. na difamação, só contra funcionário público, sobre a função
+banca|q|a retratação antes da sentença isenta de pena: ;; só na injúria ;; *na calúnia e na difamação ;; nos três crimes contra a honra ;; =art. 143. dá pra desmentir um fato. desxingar, não
+banca|q|xingar alguém usando a cor da pele é: ;; difamação ;; *injúria racial da lei 7.716, equiparada a racismo ;; injúria do art. 140, § 3º, do CP ;; =desde a lei 14.532/2023: reclusão de 2 a 5, imprescritível e inafiançável. no CP ficaram religião, idoso e deficiência
+banca|q|lesão com incapacidade para as ocupações habituais por 40 dias: ;; *grave ;; leve ;; gravíssima ;; =mais de 30 dias. é ocupação HABITUAL, não precisa ser trabalho: vale até pra criança e aposentado
+banca|q|a agressão fez a vítima perder a visão dos DOIS olhos: ;; grave ;; leve ;; *gravíssima ;; =perda do sentido. se ficasse só enfraquecida (debilidade), ou perdesse um olho só, seria grave
+delegado|th|grave ou gravíssima? os pares que caem // debilidade: grave. perda ou inutilização: gravíssima // aceleração de parto: grave. aborto: gravíssima // incapaz por mais de 30 dias: grave. incapaz PERMANENTE pro trabalho: gravíssima // perigo de vida: grave. doença incurável ou deformidade permanente: gravíssima
+banca|q|bateu só pra machucar, e a vítima caiu e morreu: ;; *lesão corporal seguida de morte ;; homicídio doloso ;; homicídio culposo ;; =dolo na lesão, culpa na morte: preterdoloso, 4 a 12 anos. não vai ao júri
+banca|q|a pena de maus-tratos hoje é: ;; *reclusão de 2 a 5 anos ;; detenção de 2 meses a 1 ano, ou multa ;; reclusão de 1 a 4 anos ;; =lei 15.163/2025. a pena velha vai estar na prova te esperando
+banca|q|lesão leve em violência doméstica contra a mulher. a ação penal: ;; é privada ;; depende de representação ;; *é pública incondicionada ;; =súmula 542 do STJ. ela não precisa representar e não dá pra "retirar a queixa"
+futura|t|eu respondendo questão de honra: não confundi calúnia com difamação hoje. me respeitem (injúria)
