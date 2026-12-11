@@ -1,0 +1,413 @@
+{
+ "id": "w3-2",
+ "area": "Direito Administrativo",
+ "conferido": "11/12/2026",
+ "titulo": "Poderes da administração: **hierárquico, disciplinar, regulamentar e de polícia**",
+ "lead": "Poderes vinculado e discricionário, hierárquico, disciplinar, regulamentar e de polícia (art. 78 do CTN), prescrição, delegação e abuso de poder.",
+ "trilha": [
+  [
+   "Margem",
+   "vinculado e discricionário"
+  ],
+  [
+   "Internos",
+   "hierárquico e disciplinar"
+  ],
+  [
+   "Normas e polícia",
+   "regulamentar e de polícia"
+  ],
+  [
+   "Limites",
+   "abuso e controle"
+  ]
+ ],
+ "nums": [
+  [
+   "art. 78",
+   "do CTN: definição legal de poder de polícia"
+  ],
+  [
+   "5 anos",
+   "para a ação punitiva federal no exercício do poder de polícia"
+  ],
+  [
+   "3 anos",
+   "de processo parado, sem despacho, geram prescrição intercorrente federal"
+  ],
+  [
+   "2 espécies",
+   "de abuso de poder: excesso de poder e desvio de finalidade"
+  ]
+ ],
+ "mudou": [
+  {
+   "antes": "O art. 49, V, permitia ao Congresso sustar atos normativos do **Poder Executivo** que exorbitassem do poder regulamentar ou da delegação.",
+   "agora": "**EC 142/2026** (03/12/2026): o novo inciso V-A permite sustar também atos normativos do **CNJ e do CNMP** que exorbitem em segurança pública e em direito penal, processual penal e penitenciário.",
+   "cobra": "Quais órgãos e quais matérias."
+  }
+ ],
+ "mudou_nota": "O art. 78 do CTN, a Lei 9.873/1999 e o art. 84, IV e VI, não mudaram neste ponto.",
+ "cards": [
+  {
+   "t": "Vinculado x discricionário",
+   "ctx": "Quanta escolha a lei deixa.",
+   "key": "Discricionariedade é escolha **dentro da lei**.",
+   "pts": [
+    "Vinculado: a lei já diz o que fazer.",
+    "Discricionário: há juízo de conveniência e oportunidade.",
+    "O Judiciário controla a legalidade, não o mérito."
+   ],
+   "fonte": "Doutrina."
+  },
+  {
+   "t": "Poder hierárquico",
+   "ctx": "Organiza a própria casa.",
+   "key": "Permite **ordenar, fiscalizar, rever, delegar e avocar**.",
+   "pts": [
+    "Existe entre órgãos e agentes da mesma pessoa jurídica.",
+    "Não há hierarquia entre a direta e uma entidade."
+   ],
+   "fonte": "Doutrina; Lei 9.784/1999, arts. 11 a 15."
+  },
+  {
+   "t": "Delegação e avocação",
+   "ctx": "Mover competência de lugar.",
+   "key": "**Não se delega**: ato normativo, recurso e competência exclusiva.",
+   "pts": [
+    "Pode-se delegar até a quem não é subordinado.",
+    "A delegação é revogável a qualquer tempo e deve ser publicada.",
+    "Avocação: excepcional, temporária e de órgão inferior."
+   ],
+   "fonte": "Lei 9.784/1999, arts. 12 a 15.",
+   "mac": "CE-NO-RA: competência Exclusiva, ato NOrmativo, Recurso Administrativo."
+  },
+  {
+   "t": "Poder disciplinar",
+   "ctx": "Punir quem tem vínculo especial.",
+   "key": "Alcança **servidores e contratados**, não o cidadão em geral.",
+   "pts": [
+    "Exige contraditório e ampla defesa.",
+    "Há margem na gradação, mas não para deixar de apurar.",
+    "Quando a lei manda demitir, a pena é vinculada (Súmula 650 do STJ)."
+   ],
+   "fonte": "Lei 8.112/1990, arts. 127 e 143; Súmula 650 do STJ."
+  },
+  {
+   "t": "Poder regulamentar",
+   "ctx": "Normas para executar a lei.",
+   "key": "Decreto de execução **não cria** obrigação sem lei.",
+   "pts": [
+    "O chefe do Executivo expede decretos para a fiel execução.",
+    "Decreto autônomo: organização sem aumentar despesa nem criar órgão, e extinção de cargo vago.",
+    "O art. 84, VI, pode ser delegado a ministros, PGR e AGU."
+   ],
+   "fonte": "CF, art. 84, IV, VI e parágrafo único."
+  },
+  {
+   "t": "Sustação pelo Congresso",
+   "ctx": "Freio ao excesso normativo.",
+   "key": "Sustar o que **exorbita** do poder regulamentar.",
+   "pts": [
+    "Atos do Poder Executivo (inciso V).",
+    "Atos do CNJ e do CNMP em segurança pública e matéria penal (inciso V-A)."
+   ],
+   "fonte": "CF, art. 49, V e V-A (EC 142/2026).",
+   "novo": 1
+  },
+  {
+   "t": "Poder de polícia",
+   "ctx": "Limitar direitos em favor do interesse público.",
+   "key": "Limita **liberdade e propriedade**; é fundamento de **taxa**.",
+   "pts": [
+    "Segurança, higiene, ordem, costumes, mercado e outros.",
+    "Regular: órgão competente, limites da lei, devido processo, sem abuso.",
+    "Ciclo: ordem, consentimento, fiscalização e sanção."
+   ],
+   "fonte": "CTN, art. 78; CF, art. 145, II."
+  },
+  {
+   "t": "Atributos do poder de polícia",
+   "ctx": "Três características clássicas.",
+   "key": "**Discricionariedade, autoexecutoriedade e coercibilidade**.",
+   "pts": [
+    "Nem todo ato é discricionário: a licença é vinculada.",
+    "Autoexecutoriedade: age sem ordem judicial, se a lei permite ou há urgência.",
+    "A multa é imposta direto, mas a cobrança forçada vai à Justiça."
+   ],
+   "fonte": "Doutrina."
+  },
+  {
+   "t": "Polícia administrativa x judiciária",
+   "ctx": "Cuidado com o nome.",
+   "key": "Administrativa atinge **bens e atividades**; judiciária, **pessoas**.",
+   "pts": [
+    "Administrativa: ilícito administrativo, vários órgãos.",
+    "Judiciária: infração penal.",
+    "Polícia Civil: polícia judiciária e apuração de infrações penais."
+   ],
+   "fonte": "CF, art. 144, § 4º."
+  },
+  {
+   "t": "Prescrição na polícia federal",
+   "ctx": "Prazo para punir o particular.",
+   "key": "**5 anos** do ato; parado por mais de **3 anos**, prescreve.",
+   "pts": [
+    "Infração permanente: conta de quando cessou.",
+    "Se o fato também é crime, vale o prazo penal.",
+    "Não vale para infração funcional nem tributária."
+   ],
+   "fonte": "Lei 9.873/1999, arts. 1º e 5º."
+  },
+  {
+   "t": "Súmulas de polícia",
+   "ctx": "As mais cobradas.",
+   "key": "Município fixa o **horário do comércio** (SV 38).",
+   "pts": [
+    "Lei municipal não pode barrar comércio do mesmo ramo em certa área (SV 49).",
+    "Multa de trânsito: notificar a autuação e a pena (Súmula 312 do STJ).",
+    "Não se condiciona licenciamento a multa sem notificação (Súmula 127 do STJ)."
+   ],
+   "fonte": "SV 38 e 49; Súmulas 127 e 312 do STJ."
+  },
+  {
+   "t": "Abuso de poder",
+   "ctx": "Ato ilegal por excesso ou desvio.",
+   "key": "Excesso: **vai além** da competência. Desvio: **fim diverso**.",
+   "pts": [
+    "Pode ocorrer por ação ou omissão.",
+    "Cabe mandado de segurança contra ilegalidade ou abuso.",
+    "O crime de abuso de autoridade exige finalidade específica."
+   ],
+   "fonte": "CF, art. 5º, LXIX; Lei 13.869/2019, art. 1º, § 1º."
+  }
+ ],
+ "avancado": [
+  [
+   "Delegação do poder de polícia",
+   "STF, Tema 532: pode ser delegado, por lei, a pessoa privada da administração indireta, de capital majoritariamente público, que preste só serviço público próprio do Estado e sem concorrência. Inclui aplicar multa."
+  ],
+  [
+   "Disciplinar x polícia",
+   "Multa a restaurante por higiene: polícia. Multa a empresa contratada pelo Estado ou suspensão de servidor: disciplinar, porque há vínculo especial."
+  ],
+  [
+   "Prescrição disciplinar federal",
+   "Na Lei 8.112, são 5 anos (demissão), 2 anos (suspensão) e 180 dias (advertência). Não confunda com a Lei 9.873, que trata do particular. Servidor de Pernambuco segue a lei estadual."
+  ]
+ ],
+ "miolo": [
+  {
+   "tipo": "tabela",
+   "t": "Qual poder está em jogo?",
+   "cab": [
+    "Situação",
+    "Poder"
+   ],
+   "lin": [
+    [
+     "Chefe distribui tarefas",
+     "hierárquico"
+    ],
+    [
+     "Servidor é suspenso",
+     "disciplinar"
+    ],
+    [
+     "Decreto detalha a lei",
+     "regulamentar"
+    ],
+    [
+     "Vigilância interdita loja",
+     "de polícia"
+    ],
+    [
+     "Autoridade remove para castigar",
+     "abuso (desvio)"
+    ]
+   ]
+  },
+  {
+   "tipo": "fluxo",
+   "t": "Excesso ou desvio?",
+   "q": "O agente agiu dentro da sua competência?",
+   "ramos": [
+    {
+     "r": "Não, foi além dela: excesso",
+     "txt": "Vício de competência.",
+     "pts": [
+      "Aplica pena que só o superior poderia aplicar."
+     ]
+    },
+    {
+     "r": "Sim, mas com outro fim: desvio",
+     "ok": 1,
+     "txt": "Vício de finalidade.",
+     "pts": [
+      "Remoção usada como castigo."
+     ]
+    }
+   ]
+  }
+ ],
+ "peg": [
+  [
+   "O poder disciplinar alcança qualquer particular que cometa infração.",
+   "Só quem tem **vínculo especial**; o resto é polícia."
+  ],
+  [
+   "A delegação só pode ser feita a órgão subordinado.",
+   "Pode ser a órgão **não subordinado** (Lei 9.784, art. 12)."
+  ],
+  [
+   "A decisão de recurso administrativo é delegável.",
+   "**Não é** (art. 13, II)."
+  ],
+  [
+   "Todo ato de polícia é discricionário.",
+   "A **licença** é ato vinculado."
+  ],
+  [
+   "O decreto de execução pode criar obrigação não prevista em lei.",
+   "Ele serve à **fiel execução** da lei."
+  ],
+  [
+   "A omissão não configura abuso de poder.",
+   "Configura, quando há **dever de agir**."
+  ]
+ ],
+ "fecho": [
+  "Hierarquia só **dentro da mesma pessoa**.",
+  "Disciplinar: vínculo especial. Polícia: todos.",
+  "Não se delega **normativo, recurso, exclusiva**.",
+  "Polícia: discricionariedade, autoexecutoriedade, coercibilidade.",
+  "Excesso é competência; desvio é **finalidade**.",
+  "EC 142/2026: o Congresso também susta atos do **CNJ e do CNMP** em segurança e matéria penal."
+ ],
+ "sim": [
+  {
+   "e": "A suspensão aplicada a um servidor que descumpriu dever funcional decorre diretamente do poder",
+   "alts": [
+    "de polícia.",
+    "regulamentar.",
+    "vinculado.",
+    "normativo.",
+    "disciplinar."
+   ],
+   "g": 4,
+   "com": "Há vínculo especial e infração funcional. O poder de polícia atinge particulares sem esse vínculo.",
+   "card": "04"
+  },
+  {
+   "e": "Nos termos da Lei 9.784/1999, pode ser objeto de delegação",
+   "alts": [
+    "a edição de atos de caráter normativo.",
+    "a decisão de recursos administrativos.",
+    "parte da competência do órgão, mesmo a órgão não subordinado.",
+    "a matéria de competência exclusiva.",
+    "qualquer competência, sem publicação."
+   ],
+   "g": 2,
+   "com": "Art. 12. As opções A, B e D são as vedações do art. 13.",
+   "card": "03"
+  },
+  {
+   "e": "Um superior remove um servidor para localidade distante com o objetivo de puni-lo. Há",
+   "alts": [
+    "desvio de finalidade.",
+    "excesso de poder.",
+    "exercício regular do poder disciplinar.",
+    "exercício do poder de polícia.",
+    "mero ato vinculado."
+   ],
+   "g": 0,
+   "com": "A remoção não é pena: o agente usou o ato para fim diverso. Excesso seria atuar além da competência.",
+   "card": "12"
+  },
+  {
+   "e": "Segundo o STF, a delegação do poder de polícia a pessoa jurídica de direito privado",
+   "alts": [
+    "é sempre vedada.",
+    "é possível por contrato com qualquer empresa privada.",
+    "dispensa lei.",
+    "é possível, por lei, a entidade da indireta de capital majoritariamente público que preste só serviço público, sem concorrência.",
+    "abrange sociedade de economia mista que atue em regime concorrencial."
+   ],
+   "g": 3,
+   "com": "Tema 532. A opção E contraria o requisito do regime não concorrencial.",
+   "card": "07"
+  },
+  {
+   "e": "Com a EC 142/2026, o Congresso Nacional passou a poder sustar também atos normativos que exorbitem do poder regulamentar editados",
+   "alts": [
+    "pelo STF, em qualquer matéria.",
+    "pelo CNJ e pelo CNMP, em segurança pública, direito penal, processual penal e penitenciário.",
+    "pelo TCU, em matéria orçamentária.",
+    "pelo CNJ, em qualquer matéria.",
+    "pelos governadores."
+   ],
+   "g": 1,
+   "com": "Art. 49, V-A. A opção D erra por não limitar a matéria e por esquecer o CNMP.",
+   "card": "06"
+  },
+  {
+   "e": "A respeito da prescrição da ação punitiva federal no exercício do poder de polícia, assinale a opção correta.",
+   "alts": [
+    "É de 2 anos, contados da autuação.",
+    "A ação é imprescritível.",
+    "É de 3 anos, contados do ato.",
+    "É de 5 anos, salvo se o fato for crime, caso em que vale o prazo penal.",
+    "É de 10 anos."
+   ],
+   "g": 3,
+   "com": "Lei 9.873, art. 1º e § 2º. Os 3 anos são da prescrição intercorrente, do processo parado.",
+   "card": "10"
+  }
+ ],
+ "conferir": [
+  "A EC 142 é de 03/12/2026: confirme no edital a data de corte da legislação, pois ela pode ficar fora da prova.",
+  "A Lei 9.873/1999 é federal; não se aplica às sanções de órgãos estaduais de Pernambuco. Confira no edital se o tema estadual é cobrado."
+ ],
+ "fontes": [
+  [
+   "NORMA",
+   "Constituição Federal, arts. 49, 84, 144 e 145",
+   "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  ],
+  [
+   "NORMA",
+   "EC 142/2026",
+   "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm"
+  ],
+  [
+   "NORMA",
+   "CTN, art. 78",
+   "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+  ],
+  [
+   "NORMA",
+   "Lei 9.784/1999, arts. 11 a 15",
+   "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+  ],
+  [
+   "NORMA",
+   "Lei 9.873/1999",
+   "https://www.planalto.gov.br/ccivil_03/leis/l9873.htm"
+  ],
+  [
+   "NORMA",
+   "Lei 13.869/2019, art. 1º",
+   "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869.htm"
+  ],
+  [
+   "NORMA",
+   "Lei 8.112/1990, arts. 127, 142 e 143",
+   "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm"
+  ],
+  [
+   "TESE",
+   "STF, Tema 532 e Súmulas Vinculantes 38 e 49; STJ, Súmulas 127, 312 e 650",
+   ""
+  ]
+ ]
+}

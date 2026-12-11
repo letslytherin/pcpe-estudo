@@ -1,0 +1,418 @@
+{
+ "id": "w2-1",
+ "area": "Direito Administrativo",
+ "conferido": "11/12/2026",
+ "titulo": "Quem faz o quê: **organização administrativa e administração indireta**",
+ "lead": "Art. 37, XIX e XX, e art. 173 da Constituição, DL 200/1967, Lei das Estatais, agências reguladoras, consórcios públicos e entidades do terceiro setor.",
+ "trilha": [
+  [
+   "Técnicas",
+   "desconcentrar e descentralizar"
+  ],
+  [
+   "Indireta",
+   "as 4 categorias"
+  ],
+  [
+   "Regimes",
+   "autarquia, fundação e estatais"
+  ],
+  [
+   "Parceiros",
+   "consórcios e terceiro setor"
+  ]
+ ],
+ "nums": [
+  [
+   "4",
+   "categorias da indireta: autarquia, fundação pública, empresa pública e sociedade de economia mista"
+  ],
+  [
+   "5 anos",
+   "mandato dos dirigentes das agências reguladoras, sem recondução"
+  ],
+  [
+   "6 meses",
+   "quarentena do ex-dirigente de agência reguladora"
+  ],
+  [
+   "3 anos",
+   "de funcionamento regular, no mínimo, para virar OSCIP"
+  ]
+ ],
+ "mudou": [
+  {
+   "antes": "Até 2025, a ANPD era a **Autoridade** Nacional de Proteção de Dados, e a Lei 13.848/2019 listava 11 agências reguladoras.",
+   "agora": "A MP 1.317/2025, convertida na **Lei 15.352/2026** (25/02/2026), fez dela a **Agência** Nacional de Proteção de Dados, a 12ª da lista.",
+   "cobra": "Nome antigo (“Autoridade”) como distrator."
+  },
+  {
+   "antes": "Sem reserva de vagas para mulheres nos conselhos de administração das estatais.",
+   "agora": "**Lei 15.177/2025** (23/07/2025): mínimo de **30%** de mulheres, com preenchimento gradual (10%, 20% e 30% em eleições sucessivas).",
+   "cobra": "Percentual e abrangência."
+  }
+ ],
+ "mudou_nota": "O DL 200/1967 e o art. 37, XIX e XX, não mudaram neste ponto. A Lei 15.364/2026 só acrescentou o microcrédito entre as finalidades das OSCIPs.",
+ "cards": [
+  {
+   "t": "Desconcentração x descentralização",
+   "ctx": "Duas formas de distribuir tarefas.",
+   "key": "Desconcentração cria **órgãos**; descentralização envolve **outra pessoa**.",
+   "pts": [
+    "Desconcentrar: dentro da mesma pessoa jurídica, com hierarquia.",
+    "Descentralizar: para outra pessoa, sem hierarquia.",
+    "Outorga (por lei) transfere o serviço; delegação, só a execução."
+   ],
+   "fonte": "Doutrina; DL 200/1967, art. 6º, III.",
+   "mac": "DesCOncentra: Cria Órgãos."
+  },
+  {
+   "t": "Órgão x entidade",
+   "ctx": "A diferença está na personalidade.",
+   "key": "Órgão **não tem** personalidade jurídica; entidade tem.",
+   "pts": [
+    "Teoria do órgão: a atuação do agente é imputada à pessoa jurídica.",
+    "Órgão, em regra, não vai a juízo; há exceção para defender prerrogativas."
+   ],
+   "fonte": "Lei 9.784/1999, art. 1º, § 2º."
+  },
+  {
+   "t": "Direta e indireta",
+   "ctx": "Quem compõe cada uma.",
+   "key": "Direta: **órgãos** dos entes. Indireta: **4 entidades**.",
+   "pts": [
+    "Há vinculação (tutela, controle finalístico), nunca subordinação.",
+    "Os três Poderes podem ter administração direta e indireta."
+   ],
+   "fonte": "CF, art. 37, caput; DL 200/1967, art. 4º."
+  },
+  {
+   "t": "Criação",
+   "ctx": "Inciso que cai quase literal.",
+   "key": "Lei específica **cria** autarquia e **autoriza** as demais.",
+   "pts": [
+    "Autoriza: empresa pública, sociedade de economia mista e fundação.",
+    "Lei complementar define as áreas de atuação da fundação.",
+    "Subsidiárias e participação em empresa privada: autorização legislativa."
+   ],
+   "fonte": "CF, art. 37, XIX e XX."
+  },
+  {
+   "t": "Autarquia",
+   "ctx": "Serviço autônomo para atividades típicas de Estado.",
+   "key": "Pessoa de **direito público**, criada por lei.",
+   "pts": [
+    "Bens impenhoráveis; paga por precatório.",
+    "Imunidade de impostos ligada às finalidades.",
+    "Responsabilidade objetiva e regime de direito público."
+   ],
+   "fonte": "DL 200/1967, art. 5º, I; CC, art. 41, IV; CF, arts. 37, § 6º, 100 e 150, § 2º."
+  },
+  {
+   "t": "Agências reguladoras",
+   "ctx": "Autarquias de natureza especial.",
+   "key": "Sem subordinação; mandato de **5 anos**, **sem recondução**.",
+   "pts": [
+    "Autonomia funcional, decisória, administrativa e financeira.",
+    "Atos normativos de interesse geral: análise de impacto regulatório.",
+    "Quarentena de **6 meses** após o cargo.",
+    "São 12, com a ANPD desde 2026."
+   ],
+   "fonte": "Lei 13.848/2019, arts. 2º, 3º e 6º; Lei 9.986/2000, arts. 6º e 8º.",
+   "novo": 1
+  },
+  {
+   "t": "Fundação pública",
+   "ctx": "Patrimônio destinado a um fim sem lucro.",
+   "key": "Pode ser de **direito privado** ou de direito público.",
+   "pts": [
+    "De direito público: segue o regime das autarquias.",
+    "De direito privado: a lei autoriza e o registro cria a pessoa.",
+    "O DL 200 fala em direito privado; doutrina e STF admitem as duas."
+   ],
+   "fonte": "DL 200/1967, art. 5º, IV; CF, art. 37, XIX."
+  },
+  {
+   "t": "Empresa pública x economia mista",
+   "ctx": "As duas são de direito privado.",
+   "key": "EP: capital **100% público**, qualquer forma. SEM: sempre **S.A.**",
+   "pts": [
+    "Na EP, outros entes e entidades da indireta podem participar.",
+    "Na SEM, a maioria das ações com voto é pública.",
+    "Foro: EP federal na Justiça Federal; SEM, em regra, na estadual (Súmula 556 do STF)."
+   ],
+   "fonte": "Lei 13.303/2016, arts. 3º e 4º; CF, art. 109, I."
+  },
+  {
+   "t": "Regime das estatais",
+   "ctx": "Mistura de direito privado e regras públicas.",
+   "key": "Concurso e licitação, mas **sem falência**.",
+   "pts": [
+    "Exploradora de atividade econômica: sem privilégio fiscal exclusivo.",
+    "Demissão de empregado concursado exige **motivação** (STF, Tema 1022).",
+    "Vender o controle exige lei e licitação; o de subsidiária dispensa lei (STF, ADI 5624)."
+   ],
+   "fonte": "CF, art. 173; Lei 11.101/2005, art. 2º, I."
+  },
+  {
+   "t": "Consórcio público",
+   "ctx": "União de entes para objetivo comum.",
+   "key": "Associação pública (**direito público**) ou pessoa privada.",
+   "pts": [
+    "O público integra a indireta de **todos** os consorciados.",
+    "Mesmo o privado segue licitação, contas e admissão de direito público.",
+    "A União só entra se os Estados dos Municípios consorciados também entrarem."
+   ],
+   "fonte": "Lei 11.107/2005, arts. 1º e 6º."
+  },
+  {
+   "t": "OS, OSCIP e OSC",
+   "ctx": "Terceiro setor: fora da administração.",
+   "key": "OS: **contrato de gestão**. OSCIP: **termo de parceria**.",
+   "pts": [
+    "OSC: termo de colaboração (plano do poder público).",
+    "Termo de fomento (plano da entidade).",
+    "Acordo de cooperação: sem repasse de dinheiro."
+   ],
+   "fonte": "Lei 9.637/1998, art. 5º; Lei 9.790/1999, art. 9º; Lei 13.019/2014, arts. 2º, 16 e 17."
+  }
+ ],
+ "avancado": [
+  [
+   "Responsabilidade civil",
+   "Direito público e prestadora de serviço público respondem de forma objetiva (art. 37, § 6º). Estatal que explora atividade econômica segue, em regra, o direito privado."
+  ],
+  [
+   "Poder de polícia na indireta",
+   "O STF (Tema 532) admite delegar, por lei, a pessoa privada da indireta, de capital majoritariamente público, que preste só serviço público próprio do Estado, sem concorrência."
+  ],
+  [
+   "Imunidade além da autarquia",
+   "A imunidade recíproca alcança autarquias, fundações e, desde a EC 132/2023, a empresa pública prestadora de serviço postal, no que se ligar às finalidades essenciais."
+  ]
+ ],
+ "miolo": [
+  {
+   "tipo": "tabela",
+   "t": "Quadro das 4 entidades",
+   "cab": [
+    "Entidade",
+    "Personalidade",
+    "Como nasce"
+   ],
+   "lin": [
+    [
+     "Autarquia",
+     "pública",
+     "a lei cria"
+    ],
+    [
+     "Fundação pública",
+     "privada ou pública",
+     "a lei autoriza (a pública pode ser criada por lei)"
+    ],
+    [
+     "Empresa pública",
+     "privada",
+     "a lei autoriza"
+    ],
+    [
+     "Economia mista",
+     "privada (S.A.)",
+     "a lei autoriza"
+    ]
+   ]
+  },
+  {
+   "tipo": "fluxo",
+   "t": "Órgão novo ou entidade nova?",
+   "q": "Nasceu uma nova pessoa jurídica?",
+   "ramos": [
+    {
+     "r": "Não: desconcentração",
+     "txt": "Há hierarquia.",
+     "pts": [
+      "Delegacia, secretaria, ministério."
+     ]
+    },
+    {
+     "r": "Sim: descentralização",
+     "ok": 1,
+     "txt": "Há vinculação, não hierarquia.",
+     "pts": [
+      "Autarquia, fundação, estatal."
+     ]
+    }
+   ]
+  }
+ ],
+ "peg": [
+  [
+   "A criação de uma delegacia especializada é exemplo de descentralização.",
+   "É **desconcentração**: cria-se um órgão."
+  ],
+  [
+   "As autarquias são subordinadas hierarquicamente ao ministério.",
+   "São **vinculadas**: há tutela, não hierarquia."
+  ],
+  [
+   "Lei específica cria a empresa pública.",
+   "A lei **autoriza** a instituição."
+  ],
+  [
+   "A sociedade de economia mista pode adotar qualquer forma societária.",
+   "Só **sociedade anônima**."
+  ],
+  [
+   "As empresas estatais estão sujeitas à falência.",
+   "**Não** (Lei 11.101/2005, art. 2º, I)."
+  ],
+  [
+   "A OS passa a integrar a administração indireta após o contrato de gestão.",
+   "Continua **fora** da administração."
+  ]
+ ],
+ "fecho": [
+  "Órgão: **desconcentração**; entidade: **descentralização**.",
+  "Entre direta e indireta há **vinculação**.",
+  "A lei **cria** autarquia; **autoriza** as outras.",
+  "EP: capital público; SEM: **S.A.**",
+  "Agência: **5 anos**, sem recondução, quarentena de 6 meses.",
+  "OS: contrato de gestão; OSCIP: termo de parceria."
+ ],
+ "sim": [
+  {
+   "e": "Um Estado cria, em sua estrutura de segurança, uma nova delegacia especializada. Trata-se de",
+   "alts": [
+    "descentralização por outorga.",
+    "descentralização por delegação.",
+    "desconcentração, sem criação de nova pessoa jurídica.",
+    "criação de entidade da administração indireta.",
+    "descentralização territorial."
+   ],
+   "g": 2,
+   "com": "Delegacia é órgão: a distribuição é interna, com hierarquia. A opção A exigiria uma nova pessoa jurídica.",
+   "card": "01"
+  },
+  {
+   "e": "De acordo com a Constituição Federal, somente por lei específica poderá ser",
+   "alts": [
+    "criada autarquia e autorizada a instituição de empresa pública.",
+    "criada empresa pública e autorizada a instituição de autarquia.",
+    "criada sociedade de economia mista.",
+    "criado órgão e autorizada a instituição de autarquia.",
+    "autorizada a criação de autarquia."
+   ],
+   "g": 0,
+   "com": "Art. 37, XIX: a lei cria a autarquia e autoriza empresa pública, sociedade de economia mista e fundação. A opção B inverte os verbos.",
+   "card": "04"
+  },
+  {
+   "e": "Acerca das empresas estatais, assinale a opção correta.",
+   "alts": [
+    "A empresa pública deve ter a forma de sociedade anônima.",
+    "A sociedade de economia mista tem capital exclusivamente público.",
+    "Ambas são pessoas jurídicas de direito público.",
+    "Ambas se sujeitam à falência.",
+    "O capital da empresa pública é integralmente detido por entes e entidades públicas."
+   ],
+   "g": 4,
+   "com": "O capital da empresa pública é todo público (Lei 13.303, art. 3º). A forma de S.A. é obrigatória só na economia mista.",
+   "card": "08"
+  },
+  {
+   "e": "Quanto às agências reguladoras federais, é correto afirmar que",
+   "alts": [
+    "seus dirigentes têm mandato de 4 anos, com uma recondução.",
+    "seus dirigentes têm mandato de 5 anos, vedada, em regra, a recondução.",
+    "são órgãos subordinados aos ministérios.",
+    "o ex-dirigente cumpre quarentena de 12 meses.",
+    "têm personalidade de direito privado."
+   ],
+   "g": 1,
+   "com": "Lei 9.986/2000, art. 6º, com a redação da Lei 13.848/2019. A quarentena é de 6 meses.",
+   "card": "06"
+  },
+  {
+   "e": "O consórcio público com personalidade de direito público",
+   "alts": [
+    "não integra a administração indireta.",
+    "integra apenas a administração do ente de maior população.",
+    "é pessoa jurídica do terceiro setor.",
+    "integra a administração indireta de todos os entes consorciados.",
+    "dispensa licitação em suas contratações."
+   ],
+   "g": 3,
+   "com": "Lei 11.107, art. 6º, § 1º. Mesmo o consórcio privado observa as normas de licitação.",
+   "card": "10"
+  },
+  {
+   "e": "A parceria com repasse de recursos, para um plano de trabalho proposto por organização da sociedade civil, é formalizada, em regra, por",
+   "alts": [
+    "contrato de gestão.",
+    "termo de colaboração.",
+    "acordo de cooperação.",
+    "termo de fomento.",
+    "contrato de concessão."
+   ],
+   "g": 3,
+   "com": "Termo de fomento é para plano proposto pela entidade; o de colaboração, para plano da administração.",
+   "card": "11"
+  }
+ ],
+ "conferir": [
+  "Confirme no edital a data de corte da legislação: a Lei 15.177 é de 23/07/2025 e a Lei 15.352 é de 25/02/2026."
+ ],
+ "fontes": [
+  [
+   "NORMA",
+   "Constituição Federal, arts. 37, 100, 109, 150 e 173",
+   "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  ],
+  [
+   "NORMA",
+   "DL 200/1967, arts. 4º a 6º",
+   "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm"
+  ],
+  [
+   "NORMA",
+   "Lei 13.303/2016 (estatais)",
+   "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm"
+  ],
+  [
+   "NORMA",
+   "Lei 13.848/2019 (agências reguladoras)",
+   "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm"
+  ],
+  [
+   "NORMA",
+   "Lei 9.986/2000 (dirigentes das agências)",
+   "https://www.planalto.gov.br/ccivil_03/leis/l9986.htm"
+  ],
+  [
+   "NORMA",
+   "Lei 15.352/2026 (ANPD)",
+   "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15352.htm"
+  ],
+  [
+   "NORMA",
+   "Lei 15.177/2025 (mulheres em conselhos)",
+   "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15177.htm"
+  ],
+  [
+   "NORMA",
+   "Lei 11.107/2005 (consórcios)",
+   "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm"
+  ],
+  [
+   "NORMA",
+   "Lei 13.019/2014 (OSC; ver também Leis 9.637/1998 e 9.790/1999)",
+   "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13019.htm"
+  ],
+  [
+   "TESE",
+   "STF, Temas 532 e 1022; ADI 5624; Súmula 556",
+   ""
+  ]
+ ]
+}

@@ -1,0 +1,349 @@
+{
+ "id": "w10-8",
+ "area": "Raciocínio Lógico",
+ "conferido": "11/12/2026",
+ "titulo": "Contagem de chances: **probabilidade**",
+ "lead": "Capítulo 11: espaço amostral, complementar, união, interseção, probabilidade condicional, independência, repetições e o teorema de Bayes.",
+ "trilha": [
+  [
+   "Base",
+   "favoráveis e possíveis"
+  ],
+  [
+   "E e OU",
+   "interseção e união"
+  ],
+  [
+   "Condicional",
+   "dado que e Bayes"
+  ],
+  [
+   "Repetições",
+   "com e sem reposição"
+  ]
+ ],
+ "nums": [
+  [
+   "0 a 1",
+   "toda probabilidade fica entre 0 (impossível) e 1 (certo)"
+  ],
+  [
+   "1 − P(A)",
+   "probabilidade de A não ocorrer"
+  ],
+  [
+   "36",
+   "resultados possíveis no lançamento de dois dados"
+  ],
+  [
+   "52",
+   "cartas no baralho comum: 4 naipes de 13"
+  ]
+ ],
+ "mudou": [],
+ "mudou_nota": "Sem mudança: são regras matemáticas.",
+ "cards": [
+  {
+   "t": "Definição clássica",
+   "ctx": "Vale quando todos os resultados têm a mesma chance.",
+   "key": "P(A) = **favoráveis / possíveis**.",
+   "pts": [
+    "Dado: P(número par) = 3/6 = 1/2.",
+    "O espaço amostral é a lista de todos os resultados.",
+    "A soma das chances de todos os resultados é 1."
+   ],
+   "fonte": "Probabilidade clássica (Laplace)."
+  },
+  {
+   "t": "Complementar",
+   "ctx": "O contrário do evento pedido.",
+   "key": "P(não A) = **1 − P(A)**.",
+   "pts": [
+    "“Pelo menos um” = 1 − “nenhum”.",
+    "3 moedas, ao menos uma cara: 1 − 1/8 = **7/8**."
+   ],
+   "fonte": "Axiomas da probabilidade.",
+   "mac": "Leu “pelo menos um”? Calcule o “nenhum” e subtraia de 1."
+  },
+  {
+   "t": "União (OU)",
+   "ctx": "Chance de ocorrer A, B ou os dois.",
+   "key": "P(A ou B) = P(A) + P(B) **− P(A e B)**.",
+   "pts": [
+    "Se P(A) = 0,5, P(B) = 0,4 e P(A e B) = 0,2, a união é 0,7.",
+    "Mutuamente exclusivos: a interseção é zero, basta somar."
+   ],
+   "fonte": "Regra da adição."
+  },
+  {
+   "t": "Interseção (E)",
+   "ctx": "Chance de ocorrerem os dois.",
+   "key": "P(A e B) = P(A) × **P(B dado A)**.",
+   "pts": [
+    "Se A e B são independentes: P(A) × P(B).",
+    "Em etapas sucessivas, multiplique os ramos."
+   ],
+   "fonte": "Regra da multiplicação."
+  },
+  {
+   "t": "Independência",
+   "ctx": "Um evento não altera a chance do outro.",
+   "key": "Independentes: **P(A e B) = P(A) × P(B)**.",
+   "pts": [
+    "Equivale a P(A dado B) = P(A).",
+    "Não confunda com exclusivos: exclusivos nunca ocorrem juntos.",
+    "Com chances positivas, exclusivos nunca são independentes."
+   ],
+   "fonte": "Definição de eventos independentes."
+  },
+  {
+   "t": "Probabilidade condicional",
+   "ctx": "Já se sabe que B aconteceu.",
+   "key": "P(A dado B) = **P(A e B) / P(B)**.",
+   "pts": [
+    "O universo encolhe: conte só os casos de B.",
+    "Dado deu número maior que 3: chance de ser par = **2/3**."
+   ],
+   "fonte": "Definição de probabilidade condicional."
+  },
+  {
+   "t": "Com e sem reposição",
+   "ctx": "Urna com 5 bolas vermelhas e 3 azuis; saem duas.",
+   "key": "Duas vermelhas: sem repor, **5/14**; repondo, 25/64.",
+   "pts": [
+    "Sem reposição: 5/8 × 4/7.",
+    "Com reposição: 5/8 × 5/8.",
+    "Uma de cada cor, sem repor: 15/28 (conte as duas ordens)."
+   ],
+   "fonte": "Regra da multiplicação."
+  },
+  {
+   "t": "Sorteio de grupo",
+   "ctx": "Quando a ordem não importa, use combinações.",
+   "key": "P = **combinações favoráveis / combinações totais**.",
+   "pts": [
+    "10 pessoas, 4 mulheres, escolhem-se 3.",
+    "Exatamente 2 mulheres: C(4,2) × C(6,1) = 36.",
+    "Total: C(10,3) = 120. Chance: **3/10**."
+   ],
+   "fonte": "Análise combinatória."
+  },
+  {
+   "t": "Binomial",
+   "ctx": "n tentativas independentes, mesma chance p.",
+   "key": "P(k sucessos) = **C(n,k) × p^k × (1−p)^(n−k)**.",
+   "pts": [
+    "4 moedas, exatamente 2 caras: 6/16 = **3/8**.",
+    "Não esqueça o C(n,k): ele conta as ordens."
+   ],
+   "fonte": "Distribuição binomial."
+  },
+  {
+   "t": "Teorema de Bayes",
+   "ctx": "Sabe-se o resultado e quer-se a origem.",
+   "key": "P(origem dado efeito) = **caminho da origem / soma dos caminhos**.",
+   "pts": [
+    "Máquina A faz 60% com 2% de defeito; B faz 40% com 5%.",
+    "Total de defeito: 1,2% + 2% = 3,2%.",
+    "Peça defeituosa veio de B: 2 / 3,2 = **5/8**."
+   ],
+   "fonte": "Probabilidade total e Bayes."
+  }
+ ],
+ "avancado": [
+  [
+   "Chances x probabilidade",
+   "Dizer que as chances são “de 1 para 4” compara sucesso com fracasso. A probabilidade, nesse caso, é 1/5, e não 1/4."
+  ],
+  [
+   "Dois dados",
+   "A soma não é equiprovável. Soma 7 tem 6 casos (1/6); soma 2 tem 1 caso (1/36). Soma maior que 9 tem 6 casos: também 1/6."
+  ],
+  [
+   "Ordem implícita",
+   "“Uma de cada cor” admite vermelha-azul e azul-vermelha. Quem calcula só uma ordem acha metade da resposta, e ela costuma estar entre as alternativas."
+  ]
+ ],
+ "miolo": [
+  {
+   "tipo": "tabela",
+   "t": "Palavra do enunciado, conta a fazer",
+   "cab": [
+    "Se o texto diz",
+    "Faça"
+   ],
+   "lin": [
+    [
+     "ou",
+     "some e tire a interseção"
+    ],
+    [
+     "e",
+     "multiplique"
+    ],
+    [
+     "pelo menos um",
+     "1 − nenhum"
+    ],
+    [
+     "sabendo que, dado que",
+     "reduza o universo"
+    ],
+    [
+     "sem reposição",
+     "diminua o total a cada retirada"
+    ],
+    [
+     "exatamente k em n",
+     "binomial"
+    ]
+   ]
+  },
+  {
+   "tipo": "passos",
+   "t": "Roteiro para qualquer questão",
+   "lin": [
+    "Defina o evento pedido em uma frase.",
+    "Os resultados têm a mesma chance?",
+    "Há condição (“sabendo que”)? Reduza o universo.",
+    "A ordem importa? Há reposição?",
+    "Confira: a resposta está entre 0 e 1?"
+   ]
+  }
+ ],
+ "peg": [
+  [
+   "Se A e B são mutuamente exclusivos, então são independentes.",
+   "Exclusivos nunca ocorrem juntos; com chances positivas, são **dependentes**."
+  ],
+  [
+   "A probabilidade de A ou B é sempre a soma das duas.",
+   "Só se forem **exclusivos**; senão, subtraia a interseção."
+  ],
+  [
+   "Depois de cinco caras seguidas, a chance de coroa na moeda honesta é maior.",
+   "Os lançamentos são independentes: continua **1/2**."
+  ],
+  [
+   "Em dois dados, todas as somas de 2 a 12 têm a mesma chance.",
+   "**7** é a mais provável (6/36)."
+  ],
+  [
+   "P(A dado B) é igual a P(B dado A).",
+   "Em geral são diferentes; o denominador muda."
+  ],
+  [
+   "Retirar sem reposição não altera a chance da segunda retirada.",
+   "Altera: o total e, talvez, os favoráveis **diminuem**."
+  ]
+ ],
+ "fecho": [
+  "Clássica: **favoráveis sobre possíveis**.",
+  "“Pelo menos um”: **1 − nenhum**.",
+  "OU soma e tira a interseção; E multiplica.",
+  "Condicional: o universo vira o que já se sabe.",
+  "Sem reposição, o denominador **cai**.",
+  "Bayes: caminho que interessa sobre todos os caminhos."
+ ],
+ "sim": [
+  {
+   "e": "Dois dados honestos são lançados. A probabilidade de a soma das faces ser igual a 7 é",
+   "alts": [
+    "1/12.",
+    "1/9.",
+    "7/36.",
+    "1/6.",
+    "1/4."
+   ],
+   "g": 3,
+   "com": "Há 6 pares com soma 7 em 36 possíveis. A opção C troca a contagem dos pares pelo valor da soma.",
+   "card": "01"
+  },
+  {
+   "e": "Uma moeda honesta é lançada três vezes. A probabilidade de sair pelo menos uma cara é",
+   "alts": [
+    "1/8.",
+    "3/8.",
+    "7/8.",
+    "1/2.",
+    "5/8."
+   ],
+   "g": 2,
+   "com": "Nenhuma cara é (1/2)³ = 1/8, logo ao menos uma é 7/8. A opção B é a chance de exatamente uma cara.",
+   "card": "02"
+  },
+  {
+   "e": "Em uma urna há 5 bolas vermelhas e 3 azuis. Retiram-se duas, sem reposição. A probabilidade de ambas serem vermelhas é",
+   "alts": [
+    "25/64.",
+    "5/14.",
+    "5/8.",
+    "4/7.",
+    "15/28."
+   ],
+   "g": 1,
+   "com": "5/8 × 4/7 = 5/14. A opção A supõe reposição; a E é a chance de uma de cada cor.",
+   "card": "07"
+  },
+  {
+   "e": "Os eventos A e B são independentes, com P(A) = 0,8 e P(B) = 0,5. A probabilidade de ocorrer A ou B é",
+   "alts": [
+    "0,4.",
+    "1,3.",
+    "0,7.",
+    "0,8.",
+    "0,9."
+   ],
+   "g": 4,
+   "com": "P(A e B) = 0,4; a união é 0,8 + 0,5 − 0,4 = 0,9. A opção B esquece a interseção e passa de 1.",
+   "card": "03"
+  },
+  {
+   "e": "A máquina A produz 60% das peças, com 2% de defeito; a máquina B, 40%, com 5% de defeito. Sorteada uma peça defeituosa, a probabilidade de ter vindo de B é",
+   "alts": [
+    "5/8.",
+    "2/5.",
+    "1/20.",
+    "3/8.",
+    "5/7."
+   ],
+   "g": 0,
+   "com": "Caminho de B: 0,4 × 0,05 = 0,02. Total: 0,032. Razão: 5/8. A opção B é a fração de produção de B, sem usar o defeito.",
+   "card": "10"
+  },
+  {
+   "e": "De um grupo de 10 agentes, dos quais 4 são mulheres, sorteiam-se 3. A probabilidade de haver exatamente 2 mulheres é",
+   "alts": [
+    "1/5.",
+    "2/5.",
+    "3/10.",
+    "1/3.",
+    "1/2."
+   ],
+   "g": 2,
+   "com": "C(4,2) × C(6,1) = 36 casos favoráveis em C(10,3) = 120: 3/10.",
+   "card": "08"
+  },
+  {
+   "e": "No lançamento de um dado, sabe-se que saiu um número maior que 3. A probabilidade de ele ser par é",
+   "alts": [
+    "1/2.",
+    "2/3.",
+    "1/3.",
+    "5/6.",
+    "1/6."
+   ],
+   "g": 1,
+   "com": "O universo é {4, 5, 6}; os pares são 4 e 6: 2/3. A opção A ignora a informação dada.",
+   "card": "06"
+  }
+ ],
+ "conferir": [],
+ "fontes": [
+  [
+   "REFERÊNCIA",
+   "Teoria elementar das probabilidades; contas dos exemplos e gabaritos refeitas",
+   ""
+  ]
+ ]
+}

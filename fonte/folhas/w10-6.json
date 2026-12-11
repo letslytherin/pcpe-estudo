@@ -1,0 +1,396 @@
+{
+ "id": "w10-6",
+ "area": "Português",
+ "conferido": "11/12/2026",
+ "titulo": "Pontuação: **vírgula, ponto e vírgula, dois-pontos e travessão**",
+ "lead": "Capítulo 13: onde a vírgula é proibida, obrigatória ou facultativa, quando a troca de sinais muda o sentido e o que a banca pergunta sobre reescrita.",
+ "trilha": [
+  [
+   "Proibições",
+   "a ordem direta"
+  ],
+  [
+   "Vírgula",
+   "termos e orações"
+  ],
+  [
+   "Outros sinais",
+   "; : — ( )"
+  ],
+  [
+   "Reescrita",
+   "correção e sentido"
+  ]
+ ],
+ "nums": [
+  [
+   "0 vírgula",
+   "entre sujeito e verbo, e entre verbo e complemento, na ordem direta"
+  ],
+  [
+   "2 vírgulas",
+   "para isolar um termo intercalado: abre e fecha, ou nenhuma"
+  ],
+  [
+   "3 palavras",
+   "regra prática: adjunto adverbial deslocado com 3 palavras ou mais costuma pedir vírgula"
+  ],
+  [
+   "2 sentidos",
+   "oração adjetiva sem vírgula restringe; com vírgula explica"
+  ]
+ ],
+ "mudou": [],
+ "mudou_nota": "Sem mudança. A pontuação segue a norma-padrão descrita nas gramáticas; o Acordo Ortográfico de 1990 trata de grafia, não de vírgula.",
+ "cards": [
+  {
+   "t": "Vírgula proibida",
+   "ctx": "A ordem direta é sujeito, verbo, complemento e adjunto.",
+   "key": "**Não separe** sujeito, verbo e complemento.",
+   "pts": [
+    "Vale mesmo que o sujeito seja muito longo.",
+    "Também não separe o nome do seu adjunto adnominal ou complemento nominal.",
+    "Termo intercalado entre eles é permitido, desde que com duas vírgulas."
+   ],
+   "fonte": "Norma-padrão: sintaxe do período simples.",
+   "mac": "Sujeito comprido dá vontade de pausar. Não pause com vírgula."
+  },
+  {
+   "t": "Enumeração",
+   "ctx": "Termos de mesma função em sequência.",
+   "key": "Vírgula **entre os itens**; antes do “e” final, não.",
+   "pts": [
+    "“Prendeu o suspeito, apreendeu a arma e lavrou o auto.”",
+    "Com “e” ou “nem” repetidos (polissíndeto), a vírgula pode aparecer."
+   ],
+   "fonte": "Norma-padrão: termos coordenados."
+  },
+  {
+   "t": "Vocativo e aposto",
+   "ctx": "Chamamento e termo explicativo.",
+   "key": "São **isolados** por vírgula.",
+   "pts": [
+    "Vocativo: “Senhor delegado, o laudo chegou.”",
+    "Aposto explicativo: “Recife, capital de Pernambuco, sedia o curso.”",
+    "Aposto especificativo não leva: “a cidade de Recife”."
+   ],
+   "fonte": "Norma-padrão: vocativo e aposto."
+  },
+  {
+   "t": "Adjunto adverbial deslocado",
+   "ctx": "Circunstância fora do fim da frase.",
+   "key": "Longo e deslocado: vírgula. Curto: **facultativa**.",
+   "pts": [
+    "“Durante a operação de ontem à noite, houve três prisões.”",
+    "“Ontem houve prisões” e “Ontem, houve prisões” estão corretas.",
+    "No fim da frase, na ordem direta, a vírgula em geral é dispensável."
+   ],
+   "fonte": "Norma-padrão: adjunto adverbial."
+  },
+  {
+   "t": "Zeugma e expressões explicativas",
+   "ctx": "Verbo omitido e marcadores de explicação.",
+   "key": "A vírgula **marca o verbo omitido**.",
+   "pts": [
+    "“Ana investiga fraudes; Bruno, homicídios.”",
+    "“Isto é”, “ou seja”, “por exemplo” e “aliás” vêm isolados."
+   ],
+   "fonte": "Norma-padrão: elipse e expressões intercaladas."
+  },
+  {
+   "t": "Coordenadas",
+   "ctx": "Orações independentes ligadas ou justapostas.",
+   "key": "Vírgula antes de **mas, porém, pois, portanto, logo**.",
+   "pts": [
+    "Assindéticas: “Chegou, viu, saiu.”",
+    "Com “e”: a vírgula é aceita se os sujeitos são diferentes.",
+    "“Pois” conclusivo fica depois do verbo, entre vírgulas: “Está, pois, provado.”",
+    "Conjunção deslocada fica entre vírgulas: “O réu, porém, fugiu.”"
+   ],
+   "fonte": "Norma-padrão: período composto por coordenação."
+  },
+  {
+   "t": "Subordinada substantiva",
+   "ctx": "Oração que faz papel de sujeito, objeto ou predicativo.",
+   "key": "**Sem vírgula** antes dela.",
+   "pts": [
+    "“É preciso que todos colaborem.”",
+    "“O perito afirmou que a assinatura era falsa.”",
+    "Exceção: a apositiva vem após dois-pontos ou vírgula."
+   ],
+   "fonte": "Norma-padrão: subordinadas substantivas."
+  },
+  {
+   "t": "Subordinada adjetiva",
+   "ctx": "Começa por pronome relativo.",
+   "key": "Com vírgula **explica**; sem vírgula **restringe**.",
+   "pts": [
+    "“Os policiais, que estavam armados, reagiram.” Todos estavam armados.",
+    "“Os policiais que estavam armados reagiram.” Só os armados.",
+    "Tirar ou pôr as vírgulas mantém a correção, mas muda o sentido."
+   ],
+   "fonte": "Norma-padrão: subordinadas adjetivas.",
+   "mac": "Vírgula: todos. Sem vírgula: só alguns."
+  },
+  {
+   "t": "Subordinada adverbial",
+   "ctx": "Tempo, causa, condição, concessão e outras.",
+   "key": "Antes da principal: **vírgula**. Depois: em geral, facultativa.",
+   "pts": [
+    "“Se houver flagrante, o agente deve agir.”",
+    "“O agente deve agir se houver flagrante.”",
+    "Vale também para reduzidas antepostas: “Terminada a busca, saíram.”"
+   ],
+   "fonte": "Norma-padrão: subordinadas adverbiais."
+  },
+  {
+   "t": "Ponto e vírgula",
+   "ctx": "Pausa maior que a vírgula e menor que o ponto.",
+   "key": "Separa blocos **que já têm vírgulas**.",
+   "pts": [
+    "Itens de leis e listas longas.",
+    "Orações coordenadas extensas ou em contraste.",
+    "Muitas vezes admite troca por ponto, ajustando a maiúscula."
+   ],
+   "fonte": "Norma-padrão: sinais de pontuação."
+  },
+  {
+   "t": "Dois-pontos",
+   "ctx": "Anunciam o que vem em seguida.",
+   "key": "Introduzem **explicação, enumeração, citação** ou aposto.",
+   "pts": [
+    "“Só pediu uma coisa: silêncio.”",
+    "Podem substituir “pois” ou “porque” implícitos.",
+    "Não use entre o verbo e seus complementos numa lista simples."
+   ],
+   "fonte": "Norma-padrão: sinais de pontuação."
+  },
+  {
+   "t": "Travessão, parênteses e aspas",
+   "ctx": "Intercalação e destaque.",
+   "key": "**Vírgulas, travessões e parênteses** podem intercalar o mesmo trecho.",
+   "pts": [
+    "O travessão duplo dá mais ênfase; os parênteses, menos.",
+    "Um travessão só pode anunciar um fecho, como os dois-pontos.",
+    "Aspas marcam citação, ironia, gíria ou estrangeirismo."
+   ],
+   "fonte": "Norma-padrão: sinais de pontuação."
+  }
+ ],
+ "avancado": [
+  [
+   "Troca de sinais",
+   "Em geral, par de vírgulas, par de travessões e parênteses se equivalem na intercalação. Mas, se o lugar do fechamento já exigia vírgula (fim de oração adverbial anteposta, por exemplo), a vírgula continua depois do parêntese."
+  ],
+  [
+   "Correção x sentido",
+   "A banca separa as duas coisas. Retirar as vírgulas de uma oração adjetiva mantém a correção e altera o sentido. Retirar só uma das duas vírgulas de um intercalado quebra a correção."
+  ],
+  [
+   "Vírgula com “e”",
+   "Antes de “e” a vírgula pode vir com sujeitos diferentes, com valor adversativo (“Estudou muito, e não passou”) ou para fechar um termo intercalado. Nem toda vírgula antes de “e” é erro."
+  ]
+ ],
+ "miolo": [
+  {
+   "tipo": "tabela",
+   "t": "Pode ou não pode",
+   "cab": [
+    "Situação",
+    "Vírgula"
+   ],
+   "lin": [
+    [
+     "Sujeito e verbo",
+     "proibida"
+    ],
+    [
+     "Verbo e objeto",
+     "proibida"
+    ],
+    [
+     "Vocativo",
+     "obrigatória"
+    ],
+    [
+     "Aposto explicativo",
+     "obrigatória (ou outro sinal)"
+    ],
+    [
+     "Adjunto adverbial curto deslocado",
+     "facultativa"
+    ],
+    [
+     "Adverbial antes da principal",
+     "obrigatória, em regra"
+    ],
+    [
+     "Antes de oração substantiva",
+     "proibida, salvo apositiva"
+    ],
+    [
+     "Adjetiva",
+     "depende do sentido"
+    ]
+   ]
+  },
+  {
+   "tipo": "fluxo",
+   "t": "Teste da oração com “que”",
+   "q": "O “que” pode ser trocado por “o qual” e retoma um nome?",
+   "ramos": [
+    {
+     "r": "Não: é conjunção",
+     "txt": "Oração substantiva.",
+     "pts": [
+      "Em regra, sem vírgula."
+     ]
+    },
+    {
+     "r": "Sim: é pronome relativo",
+     "ok": 1,
+     "txt": "Oração adjetiva.",
+     "pts": [
+      "Com vírgula: vale para todos.",
+      "Sem vírgula: vale para parte."
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "macete",
+   "t": "Como conferir um intercalado",
+   "txt": "Apague o trecho entre os dois sinais. O que sobrou precisa ser uma frase inteira e correta. Se sobrar sujeito colado em vírgula, há erro."
+  }
+ ],
+ "peg": [
+  [
+   "Em um sujeito muito extenso, usa-se vírgula antes do verbo para dar clareza.",
+   "A vírgula entre sujeito e verbo é **proibida**, qualquer que seja o tamanho."
+  ],
+  [
+   "A retirada das vírgulas de uma oração adjetiva explicativa não altera o sentido.",
+   "Ela passa a **restritiva**: o sentido muda."
+  ],
+  [
+   "Antes da conjunção “e” a vírgula é sempre incorreta.",
+   "É aceita com **sujeitos diferentes**, valor adversativo ou polissíndeto."
+  ],
+  [
+   "Em “Pedro, o escrivão chegou”, a vírgula separa sujeito e verbo.",
+   "“Pedro” é **vocativo**; o sujeito é “o escrivão”."
+  ],
+  [
+   "Um termo intercalado pode ser marcado apenas pela primeira vírgula.",
+   "São **duas** (ou nenhuma)."
+  ],
+  [
+   "Dois-pontos só introduzem enumerações.",
+   "Também **explicação, citação e aposto**."
+  ]
+ ],
+ "fecho": [
+  "Sujeito, verbo e complemento **não se separam**.",
+  "Intercalado: **duas** vírgulas ou nenhuma.",
+  "Adjetiva com vírgula explica; **sem vírgula restringe**.",
+  "Adverbial antes da principal pede **vírgula**.",
+  "Zeugma: a vírgula ocupa o lugar do verbo.",
+  "Ponto e vírgula separa blocos que já têm vírgulas.",
+  "Responda duas perguntas: continua **correto**? Mantém o **sentido**?"
+ ],
+ "sim": [
+  {
+   "e": "Assinale a opção em que a pontuação está correta.",
+   "alts": [
+    "Os agentes da delegacia de repressão a fraudes, concluíram o relatório.",
+    "Os agentes concluíram, o relatório da operação.",
+    "Ao final do plantão, os agentes concluíram o relatório.",
+    "Os agentes, concluíram ao final do plantão o relatório.",
+    "O relatório que os agentes concluíram, foi enviado."
+   ],
+   "g": 2,
+   "com": "O adjunto adverbial longo anteposto pede vírgula. A opção A separa sujeito e verbo: o sujeito longo não autoriza isso.",
+   "card": "04"
+  },
+  {
+   "e": "No período “Os candidatos que estudaram foram aprovados”, a colocação de vírgulas antes de “que” e depois de “estudaram”",
+   "alts": [
+    "tornaria o período incorreto.",
+    "manteria a correção, mas daria a entender que todos os candidatos estudaram.",
+    "não alteraria o sentido.",
+    "transformaria a oração em substantiva.",
+    "daria a entender que só parte dos candidatos estudou."
+   ],
+   "g": 1,
+   "com": "Com vírgulas, a oração vira adjetiva explicativa e vale para todos. A opção E descreve o sentido atual, sem vírgulas.",
+   "card": "08"
+  },
+  {
+   "e": "Em “A perícia analisou a arma; o laboratório, as digitais”, a vírgula",
+   "alts": [
+    "separa sujeito e verbo, o que é erro.",
+    "isola um vocativo.",
+    "isola um aposto.",
+    "indica a omissão do verbo.",
+    "é facultativa e pode ser retirada sem prejuízo."
+   ],
+   "g": 3,
+   "com": "É zeugma: a vírgula marca o verbo “analisou”, omitido. Retirá-la prejudica a leitura e a correção.",
+   "card": "05"
+  },
+  {
+   "e": "Assinale a opção em que a vírgula é facultativa.",
+   "alts": [
+    "Hoje, não haverá expediente.",
+    "Maria, traga o inquérito.",
+    "O suspeito fugiu, mas foi preso.",
+    "Brasília, a capital do país, sediou o encontro.",
+    "Quando o alarme tocou, todos saíram."
+   ],
+   "g": 0,
+   "com": "Adjunto adverbial curto deslocado admite ou dispensa a vírgula. Nas demais há vocativo, adversativa, aposto explicativo e adverbial anteposta.",
+   "card": "04"
+  },
+  {
+   "e": "Em “O delegado tinha um objetivo: encerrar o inquérito”, os dois-pontos podem ser substituídos, sem prejuízo da correção e do sentido, por",
+   "alts": [
+    "ponto e vírgula.",
+    "reticências.",
+    "aspas.",
+    "nenhum sinal, apenas um espaço.",
+    "travessão."
+   ],
+   "g": 4,
+   "com": "Um travessão único anuncia o aposto, como os dois-pontos. Sem sinal algum, o aposto ficaria colado ao nome.",
+   "card": "12"
+  },
+  {
+   "e": "Assinale a opção incorreta quanto à pontuação.",
+   "alts": [
+    "É necessário, que todos assinem o termo.",
+    "O réu, porém, não compareceu.",
+    "Se houver dúvida, consulte o edital.",
+    "Estavam na sala o delegado, o escrivão e dois agentes.",
+    "A testemunha estava nervosa; o acusado, calmo."
+   ],
+   "g": 0,
+   "com": "A oração substantiva subjetiva (“que todos assinem o termo”) não se separa da principal. Em B, a conjunção deslocada vem corretamente entre vírgulas.",
+   "card": "07"
+  }
+ ],
+ "conferir": [
+  "Não há norma oficial única para a vírgula: o conteúdo segue a gramática normativa. A tentativa de abrir o Manual de Redação da Presidência hoje foi barrada pela proteção do site."
+ ],
+ "fontes": [
+  [
+   "REFERÊNCIA",
+   "Gramática normativa da língua portuguesa (regras consagradas, redigidas com palavras próprias)",
+   ""
+  ],
+  [
+   "NORMA",
+   "Acordo Ortográfico de 1990 (Decreto 6.583/2008): rege a grafia, não a pontuação",
+   "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm"
+  ]
+ ]
+}
