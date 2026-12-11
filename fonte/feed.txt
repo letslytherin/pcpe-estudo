@@ -579,3 +579,205 @@ banca|q|bateu só pra machucar, e a vítima caiu e morreu: ;; *lesão corporal s
 banca|q|a pena de maus-tratos hoje é: ;; *reclusão de 2 a 5 anos ;; detenção de 2 meses a 1 ano, ou multa ;; reclusão de 1 a 4 anos ;; =lei 15.163/2025. a pena velha vai estar na prova te esperando
 banca|q|lesão leve em violência doméstica contra a mulher. a ação penal: ;; é privada ;; depende de representação ;; *é pública incondicionada ;; =súmula 542 do STJ. ela não precisa representar e não dá pra "retirar a queixa"
 futura|t|eu respondendo questão de honra: não confundi calúnia com difamação hoje. me respeitem (injúria)
+# w4-2
+delegado|t|ameaça comum: detenção de 1 a 6 meses e depende de representação. ameaça contra a mulher por ser mulher: pena em dobro e NÃO depende de representação. a banca adora o "em regra"
+banca|q|"vou te matar", dito com seriedade. o crime de ameaça se consuma: ;; *quando a ameaça chega ao conhecimento da vítima ;; quando a vítima registra o b.o. ;; quando o mal acontece ;; =crime formal. não precisa nem que ela fique com medo de verdade, basta ser capaz de intimidar
+banca|q|segue a vítima repetidamente, invade a vida dela e restringe a liberdade dela. é: ;; constrangimento ilegal ;; ameaça ;; *perseguição (stalking), art. 147-A ;; =reclusão de 6 meses a 2 anos. aumenta de metade contra mulher por razões de gênero, criança, adolescente, idoso, com 2 ou mais agentes ou com arma
+banca|q|intimidação sistemática PRESENCIAL (bullying) tem pena de: ;; detenção de 1 a 3 anos ;; *só multa ;; reclusão de 2 a 4 anos ;; =os 2 a 4 anos são do cyberbullying, pela internet, rede social ou jogo on-line
+banca|q|médico opera paciente em iminente perigo de vida, sem o consentimento dele. é constrangimento ilegal? ;; *não, a lei exclui expressamente ;; sim ;; só se a família não autorizar ;; =art. 146, § 3º. também não é crime coagir alguém para impedir suicídio
+banca|q|sequestro de vítima maior de 60 anos: ;; extorsão mediante sequestro ;; simples, 1 a 3 anos ;; *qualificado, 2 a 5 anos ;; =a idade qualifica. vira extorsão mediante sequestro só se o objetivo for conseguir vantagem como resgate
+delegado|th|sequestro ou extorsão mediante sequestro? // prendeu a pessoa e pronto: sequestro e cárcere privado, art. 148 // prendeu pra pedir resgate ou outra vantagem: extorsão mediante sequestro, art. 159, hedionda // prendeu rapidinho pra sacar no caixa: sequestro relâmpago, art. 158, § 3º // pergunta-chave: tem vantagem no meio?
+banca|q|reduzir alguém à condição análoga à de escravo exige restringir a locomoção? ;; só se houver dívida ;; sim, sempre ;; *não, jornada exaustiva ou condições degradantes já bastam ;; =art. 149 tem quatro modos: trabalho forçado, jornada exaustiva, condições degradantes, ou restrição por dívida
+banca|q|tráfico de pessoas: o réu primário que não integra organização criminosa: ;; *tem redução de 1/3 a 2/3 ;; tem perdão judicial ;; não tem benefício ;; =art. 149-A, § 2º. contra criança ou adolescente o crime é hediondo
+banca|q|entrou à noite no quintal da casa, sem permissão. é violação de domicílio: ;; simples ;; *qualificada ;; atípica ;; =noite, lugar ermo, violência, arma ou duas ou mais pessoas: 6 meses a 2 anos. e o quintal faz parte da casa
+banca|q|hospedaria aberta ao público é "casa" para violação de domicílio? ;; só de noite ;; sim, sempre ;; *não, salvo o quarto ocupado ;; =quarto ocupado em habitação coletiva é casa. a recepção e o salão de jogos, não
+banca|q|invadir celular DESCONECTADO da internet pra copiar fotos é crime? ;; *sim, o art. 154-A diz "conectado ou não" ;; não, o tipo exige rede ;; só se for de autoridade ;; =reclusão de 1 a 4 anos. se obtiver conversa privada ou segredo, 2 a 5
+banca|q|ameaça feita por integrante de facção, nesse contexto, hoje tem pena de: ;; *reclusão de 1 a 3 anos ;; detenção de 1 a 6 meses ;; reclusão de 4 a 10 anos ;; =art. 147-C, criado pela lei 15.358/2026. a ameaça comum continua com 1 a 6 meses
+futura|t|stalkear o perfil do examinador da cebraspe ainda não é crime. mas não abusa
+# w4-3
+delegado|t|furto subtrai sem violência. roubo subtrai COM violência ou grave ameaça. extorsão obriga a VÍTIMA a fazer algo. a diferença está em quem age
+banca|q|furto simples hoje tem pena de: ;; *reclusão de 1 a 6 anos ;; detenção de 6 meses a 2 anos ;; reclusão de 1 a 4 anos ;; =lei 15.397/2026. o 1 a 4 é material velho. questão antiga do gran pode estar desatualizada
+banca|q|roubo simples hoje tem pena de: ;; *reclusão de 6 a 10 anos ;; reclusão de 2 a 8 anos ;; reclusão de 4 a 10 anos ;; =lei 15.397/2026. e o latrocínio passou para 24 a 30
+banca|q|pegou o celular e saiu correndo. foi preso a dois quarteirões, sem nunca ter tido a posse tranquila. o furto: ;; *se consumou ;; ficou tentado ;; é crime impossível ;; =súmula 582 do STJ: basta a inversão da posse, ainda que breve, mesmo com perseguição
+banca|q|matou a vítima, mas não conseguiu levar nada. é: ;; tentativa de latrocínio ;; homicídio qualificado ;; *latrocínio consumado ;; =súmula 610 do STF: a morte consumada decide
+banca|q|furto de celular hoje tem pena de: ;; 2 a 8 anos ;; 1 a 6 anos, como qualquer furto ;; *4 a 10 anos ;; =lei 15.397/2026: celular, computador, animal doméstico, veículo para outro estado e fraude eletrônica têm faixa própria
+banca|q|o aumento do repouso noturno (metade) vale no furto qualificado? ;; *não, segundo o STJ ;; sim ;; só com arrombamento ;; =tema 1087. o aumento é para o furto simples
+banca|q|furto privilegiado pode ser também qualificado? ;; nunca ;; *sim, se a qualificadora for objetiva ;; só por decisão do júri ;; =súmula 511 do STJ. primário, coisa de pequeno valor e qualificadora objetiva, como rompimento de obstáculo
+banca|q|loja com câmera e segurança na porta. o furto ali é crime impossível? ;; só se a câmera filmar ;; sim, nunca ia dar certo ;; *não, por si só ;; =súmula 567 do STJ
+banca|q|roubo com arma de fogo de uso PERMITIDO aumenta a pena em: ;; *2/3 ;; 1/3 ;; o dobro ;; =arma branca: 1/3 até a metade. arma de fogo: 2/3. uso restrito ou proibido: dobro
+banca|q|pegou a carteira e só depois, para fugir, empurrou o dono. é: ;; furto e lesão ;; roubo próprio ;; *roubo impróprio ;; =violência DEPOIS da subtração para garantir a coisa ou a fuga. no próprio, a violência vem antes ou durante
+banca|q|exigiu dinheiro sob ameaça. a vítima nunca pagou. a extorsão: ;; não existiu ;; ficou tentada ;; *se consumou ;; =súmula 96 do STJ: crime formal. receber é só o exaurimento
+banca|q|o filho furtou o pai de 65 anos. ele: ;; fica isento de pena, por ser descendente ;; *responde normalmente ;; depende de representação ;; =a imunidade do art. 181 não vale se a vítima tem 60 anos ou mais (art. 183, III). nem em roubo ou crime com violência
+delegado|th|penas do patrimônio em 2026, decora a escada // furto simples: 1 a 6 // furto qualificado: 2 a 8 // furto de celular, carro pra outro estado, fraude eletrônica: 4 a 10 // roubo: 6 a 10 // extorsão: 4 a 10 // latrocínio: 24 a 30
+futura|t|o gran me deu errado numa questão de furto de 2019 e eu fui conferir: a pena mudou em 2026. às vezes não é você, é a lei
+# w4-5
+leitura|t|"meia" ou "meio"? se dá pra trocar por "um pouco", é advérbio e não muda: ela ficou meio cansada. se é metade, concorda: meia hora, meia dúzia
+banca|q|qual está correta? ;; elas estão meias nervosas ;; ela está meia nervosa ;; *ela está meio nervosa ;; ="meio" aqui é advérbio: um pouco nervosa. advérbio não flexiona
+banca|q|"quando eu ___ o resultado, te aviso." (verbo ver) ;; ver ;; *vir ;; vier ;; =futuro do subjuntivo de VER é "vir". "vier" é do verbo VIR. o povo inverte e a banca agradece
+banca|q|qual está de acordo com o acordo ortográfico? ;; *eles leem ;; eles lêm ;; eles lêem ;; =creem, deem, leem, veem perderam o circunflexo
+banca|q|qual acento diferencial continua obrigatório? ;; pêlo (substantivo) ;; pára (verbo) ;; *pôde (passado) ;; =ficaram pôde x pode e pôr x por. pára, pêlo e pólo caíram
+banca|q|"eu ___ os melhores alunos." (verbo premiar) ;; premeo ;; premeio ;; *premio ;; =só MARIO faz -eio: mediar, ansiar, remediar, incendiar, odiar. o resto é regular: premio, negocio
+banca|q|qual está correta? ;; o autor cujo o livro li ;; o autor que o livro li ;; *o autor cujo livro li ;; =cujo nunca leva artigo depois. e concorda com o que vem depois: cuja casa, cujos filhos
+banca|q|"ambos" é: ;; *numeral ;; adjetivo ;; pronome indefinido ;; =numeral dual. "cada" e "algum" é que são pronomes indefinidos
+leitura|th|imperativo sem drama // afirmativo, tu e vós: presente do indicativo sem o s (canta tu, cantai vós) // afirmativo, as outras pessoas: presente do subjuntivo (cante você, cantemos) // negativo: tudo do presente do subjuntivo (não cantes, não canteis) // o imperativo não tem a 1ª pessoa do singular. ninguém manda em si mesmo, pelo menos na gramática
+banca|q|imperativo afirmativo de "fazer" para tu: ;; faça ;; *faze ;; fazes ;; ="fazes" sem o s. "faça" é para você. na fala usamos "faz", mas a prova cobra a norma
+banca|q|"se eu ___ tempo, estudaria mais" (ter). ;; tiver ;; tenho ;; *tivesse ;; =pretérito imperfeito do subjuntivo combina com futuro do pretérito: se tivesse, estudaria. se tiver, estudarei
+banca|q|em "os documentos foram entregues", "entregues" é: ;; adjetivo puro ;; *particípio (forma nominal do verbo) ;; substantivo ;; =as formas nominais são infinitivo, gerúndio e particípio
+banca|q|"intervir" segue a conjugação de: ;; *vir ;; ter ;; ver ;; =ele interveio (não "interviu"). derivados de vir conjugam como vir: interveio, convieram, provieram
+futura|t|eu achando que sabia conjugar verbo até descobrir que "ele interveio" é o certo e "ele interviu" me acompanhou a vida inteira
+# w5-4
+delegado|t|estelionato: a vítima ENTREGA, enganada. furto mediante fraude: a fraude só distrai a vítima e o agente PEGA. quem entregou a coisa decide o crime
+banca|q|estelionato hoje depende de representação da vítima? ;; só se a vítima for pessoa jurídica ;; sim, em regra ;; *não, o § 5º foi revogado em 2026 ;; =lei 15.397/2026. sem regra especial, vale a ação pública incondicionada. material antigo diz o contrário
+banca|q|emprestou a própria conta bancária para receber dinheiro do crime, cobrando ou de graça. desde 2026 é: ;; *estelionato, cessão de conta laranja ;; fato atípico ;; lavagem, sempre ;; =art. 171, § 2º, VII, criado pela lei 15.397/2026. pena de 1 a 5 anos
+banca|q|golpe pelo whatsapp com perfil falso, induzindo a vítima a fazer pix: ;; estelionato simples ;; *fraude eletrônica, 4 a 8 anos ;; furto mediante fraude ;; =art. 171, § 2º-A. contra idoso ou vulnerável, aumenta de 1/3 ao dobro
+banca|q|receptação simples hoje tem pena de: ;; detenção de 1 a 2 anos ;; reclusão de 1 a 4 anos ;; *reclusão de 2 a 6 anos ;; =lei 15.397/2026. a qualificada, do comerciante, é de 3 a 8
+banca|q|o autor do furto nunca foi identificado. dá pra condenar quem comprou o objeto furtado? ;; não, precisa saber quem furtou ;; só se o furto for julgado antes ;; *sim, a receptação é autônoma ;; =art. 180, § 4º: punível ainda que o autor do crime anterior seja desconhecido ou isento de pena
+banca|q|comerciante que DEVIA SABER que o produto era de crime: ;; responde por receptação culposa ;; *responde pela receptação qualificada ;; não responde, precisa saber com certeza ;; =§ 1º do art. 180: "deve saber", no exercício de atividade comercial
+banca|q|comprou celular novo por um décimo do preço, de um desconhecido na rua: ;; *pode ser receptação culposa ;; fato atípico ;; receptação dolosa ;; =preço desproporcional e condição de quem oferece fazem presumir a origem. detenção de 1 mês a 1 ano
+banca|q|receptação de produto de contravenção penal é crime? ;; *não, o antecedente precisa ser crime ;; só se for jogo do bicho ;; sim ;; =a lei fala em "produto de crime"
+banca|q|emitiu cheque sem fundos e pagou DEPOIS do recebimento da denúncia. a ação penal: ;; *continua ;; vira privada ;; é extinta ;; =súmula 554 do STF, a contrario: pagar antes do recebimento impede a ação. depois, não
+banca|q|receptação de bem da união ou de concessionária de serviço público: ;; pena normal ;; pena reduzida ;; *pena em dobro ;; =§ 6º do art. 180. fios, cabos e cargas ferroviárias também dobram
+delegado|th|golpe, qual o crime? // a vítima entregou porque foi enganada: ESTELIONATO // a fraude distraiu e o agente pegou: FURTO QUALIFICADO pela fraude // pelo celular, internet ou perfil falso: FRAUDE ELETRÔNICA // comprou sabendo que era roubado: RECEPTAÇÃO // emprestou a conta: CONTA LARANJA, estelionato do § 2º, VII
+futura|t|o golpe do falso parente pediu pix pra mim. eu, que estou estudando fraude eletrônica: art. 171, § 2º-A, meu bem
+# w8-3
+delegado|t|estupro: 6 a 10. estupro de vulnerável: 10 a 18. com morte: 20 a 40. ação penal: pública incondicionada nos dois. ninguém "retira a queixa"
+banca|q|estupro de vulnerável hoje tem pena de: ;; *reclusão de 10 a 18 anos e multa ;; reclusão de 6 a 10 anos ;; reclusão de 8 a 15 anos ;; =lei 15.280/2025. com lesão grave, 12 a 24. com morte, 20 a 40
+banca|q|menor de 14 anos que consentiu e já tinha experiência sexual. o crime: ;; depende de laudo ;; não existe ;; *existe, a vulnerabilidade é absoluta ;; =art. 217-A, § 4º-A, de 2026, transformou a súmula 593 do STJ em lei: consentimento, experiência e namoro não importam
+banca|q|a ação penal no crime de estupro é: ;; privada ;; condicionada à representação ;; *pública incondicionada ;; =desde a lei 13.718/2018, art. 225
+banca|q|ato libidinoso contra alguém dentro do ônibus, sem violência nem grave ameaça: ;; estupro ;; contravenção ;; *importunação sexual, 1 a 5 anos ;; =art. 215-A. se houver violência ou grave ameaça, aí é estupro
+banca|q|chefe que constrange subordinada buscando favor sexual, usando a posição: ;; estupro ;; *assédio sexual ;; importunação ;; =art. 216-A: exige superioridade hierárquica ou ascendência de emprego, cargo ou função. é DETENÇÃO de 1 a 2 anos
+banca|q|qual destes é crime hediondo? ;; *estupro de vulnerável ;; importunação sexual ;; violação sexual mediante fraude ;; =estupro e estupro de vulnerável são hediondos. importunação, assédio e violação mediante fraude, não
+banca|q|estupro contra vítima de 16 anos, sem lesão: ;; estupro de vulnerável ;; *estupro qualificado pela idade, 8 a 12 ;; estupro simples, 6 a 10 ;; =maior de 14 e menor de 18 qualifica (art. 213, § 1º). menor de 14 vai para o 217-A
+banca|q|divulgar vídeo de cena de sexo de alguém sem consentimento: ;; *art. 218-C, 4 a 10 anos ;; injúria ;; difamação ;; =lei 15.280/2025 subiu a pena. por vingança ou com quem tinha relação íntima, aumenta de 1/3 a 2/3
+banca|q|estupro que resulta em gravidez aumenta a pena de: ;; *metade a 2/3 ;; o dobro ;; 1/6 ;; =art. 234-A, III
+banca|q|violação sexual mediante fraude (fingir ser o marido no escuro, por exemplo): ;; é estupro de vulnerável ;; *não tem violência, o vício é na vontade ;; exige violência ;; =art. 215, 2 a 6 anos. não é hediondo
+delegado|th|crimes sexuais, separa pela forma // violência ou grave ameaça: ESTUPRO // menor de 14 ou sem condição de resistir: ESTUPRO DE VULNERÁVEL // enganou: VIOLAÇÃO SEXUAL MEDIANTE FRAUDE // ato libidinoso sem consentimento e sem violência: IMPORTUNAÇÃO // chefe usando o cargo: ASSÉDIO
+banca|q|descumprir medida protetiva de urgência dada por juiz cível é crime? ;; *sim, art. 338-A do CP ;; não, só se o juiz for criminal ;; só na maria da penha ;; =lei 15.280/2025: reclusão de 2 a 5 anos, qualquer que seja a competência do juiz
+# w4-6
+leitura|t|"havia muitos presos." quantos sujeitos? zero. haver no sentido de existir é impessoal: fica no singular e a oração não tem sujeito. "muitos presos" é objeto direto
+banca|q|em "havia muitos feridos no local", "muitos feridos" é: ;; *objeto direto ;; predicativo ;; sujeito ;; =haver existencial não tem sujeito. por isso nunca vai para o plural: "haviam feridos" está errado
+banca|q|"é importante que você estude." a oração "que você estude" é: ;; adjetiva ;; *subjetiva ;; objetiva direta ;; =é o SUJEITO de "é importante": isso é importante. e sujeito não se separa do verbo com vírgula
+banca|q|em "a prisão do suspeito", "do suspeito" é: ;; objeto indireto ;; adjunto adnominal ;; *complemento nominal ;; =o suspeito SOFRE a ação de prender. se ele praticasse (a fuga do suspeito), seria adjunto adnominal
+leitura|th|complemento nominal ou adjunto adnominal? // o termo sofre a ação? complemento nominal (a prisão DO SUSPEITO) // o termo pratica a ação ou é dono? adjunto adnominal (a fuga do suspeito, a arma do policial) // ligado a adjetivo ou advérbio? sempre complemento nominal (útil À investigação)
+banca|q|"chegaram cansados." o predicado é: ;; verbal ;; nominal ;; *verbo-nominal ;; =tem verbo de ação (chegar) e um predicativo (cansados). os dois núcleos
+banca|q|"ele não veio, pois estava doente." a oração com "pois" é: ;; *explicativa ;; adversativa ;; conclusiva ;; =pois antes do verbo: explica. depois do verbo e entre vírgulas (estava doente, pois, não veio): conclui
+banca|q|"policial, preste atenção!" o termo "policial" é: ;; *vocativo ;; aposto ;; sujeito ;; =chamamento. fica fora da estrutura da oração, isolado por vírgula
+banca|q|"recife, capital de pernambuco, é linda." "capital de pernambuco" é: ;; *aposto explicativo ;; adjunto adnominal ;; vocativo ;; =explica o termo anterior e fica entre vírgulas
+banca|q|"estudou muito, MAS não passou." a oração é coordenada: ;; conclusiva ;; *adversativa ;; aditiva ;; =oposição: mas, porém, contudo, todavia, entretanto, no entanto
+banca|q|"vendem-se casas." o sujeito é: ;; oculto ;; *casas ;; indeterminado ;; =voz passiva sintética: casas são vendidas. por isso o verbo vai para o plural
+banca|q|"precisa-se de agentes." o sujeito é: ;; agentes ;; oculto ;; *indeterminado ;; =verbo com preposição + se: índice de indeterminação. fica no singular sempre
+leitura|t|teste rápido do "se": dá pra virar passiva com "ser"? (casas são vendidas) então é partícula apassivadora e o verbo concorda. não dá, porque tem preposição? (agentes são precisados de?) então é índice de indeterminação, singular
+# w8-4
+delegado|t|EXIGIR: concussão. SOLICITAR, RECEBER, ACEITAR PROMESSA: corrupção passiva. DEIXAR DE FAZER por interesse ou sentimento pessoal: prevaricação. o verbo decide o crime
+banca|q|policial EXIGE dinheiro para não lavrar o flagrante. é: ;; extorsão ;; *concussão ;; corrupção passiva ;; =exigir em razão da função, sem violência: concussão. quem paga é vítima, não corruptor
+banca|q|concussão hoje tem pena de: ;; *reclusão de 2 a 12 anos ;; reclusão de 2 a 8 anos ;; detenção de 1 a 4 anos ;; =pacote anticrime (lei 13.964/2019) igualou à corrupção passiva e ao peculato
+banca|q|servidor se apropria de um notebook particular que estava sob guarda dele, em razão do cargo. é: ;; *peculato ;; furto ;; apropriação indébita ;; =o bem pode ser particular, desde que esteja com ele em razão do cargo
+banca|q|no peculato CULPOSO, a reparação do dano antes da sentença irrecorrível: ;; *extingue a punibilidade ;; reduz a pena ;; não muda nada ;; =depois da sentença irrecorrível, reduz de metade. no peculato DOLOSO, devolver não apaga o crime
+banca|q|estagiário sem remuneração na repartição é funcionário público para o direito penal? ;; só se for concursado ;; não ;; *sim ;; =art. 327: cargo, emprego ou função, ainda que transitoriamente ou sem remuneração
+banca|q|servidor deixa de praticar ato de ofício cedendo a pedido de um amigo influente, sem vantagem: ;; *corrupção passiva privilegiada ;; prevaricação ;; condescendência criminosa ;; =cedeu a pedido ou influência de outrem: art. 317, § 2º. prevaricação é por interesse ou sentimento PRÓPRIO
+banca|q|chefe que, por indulgência, deixa de responsabilizar subordinado que cometeu infração: ;; *condescendência criminosa ;; prevaricação ;; corrupção passiva ;; =art. 320. "deixa pra lá, é gente boa": crime
+banca|q|pode haver corrupção passiva sem corrupção ativa? ;; *sim, são crimes autônomos ;; só na forma tentada ;; não, são inseparáveis ;; =o servidor solicita e o particular recusa: só há passiva
+banca|q|insignificância em peculato de pequeno valor: ;; aplica sempre ;; *não se aplica (súmula 599 do STJ) ;; só se devolver ;; =crimes contra a administração pública, em regra, não admitem
+banca|q|diretor de presídio deixa o preso usar celular: ;; fato atípico ;; prevaricação comum ;; *art. 319-A ;; =detenção de 3 meses a 1 ano. quem entrega o celular no presídio é o art. 349-A
+banca|q|servidor empresta a senha do sistema para pessoa não autorizada acessar banco de dados público: ;; fato atípico ;; *violação de sigilo funcional ;; peculato eletrônico ;; =art. 325, § 1º. inserir dados falsos no sistema é outra coisa: art. 313-A, 2 a 12 anos
+delegado|th|peculato em 4 sabores // apropriação: ficou com o bem que tinha em razão do cargo // desvio: deu outro destino ao bem // furto: não tinha a posse, mas usou a facilidade do cargo pra subtrair // culposo: deixou alguém levar por descuido. o único em que devolver antes da sentença apaga o crime
+# w9-3
+delegado|t|resistência: com violência ou ameaça. desobediência: sem violência, só não cumpre ordem legal. desacato: menospreza. três reações ao mesmo policial, três crimes
+banca|q|na abordagem, o suspeito empurra o policial para não ser algemado. é: ;; *resistência ;; desacato ;; desobediência ;; =opor-se a ato LEGAL com violência ou ameaça. a pena soma com a da violência
+banca|q|o suspeito só sai correndo, sem tocar em ninguém, para não ser preso: ;; desacato ;; *não é resistência ;; resistência ;; =fuga sem violência não é resistência
+banca|q|desacato continua sendo crime? ;; só contra juiz ;; *sim ;; não, o STF revogou ;; =art. 331, detenção de 6 meses a 2 anos, ou multa. o STJ decidiu em 2017 que continua sendo crime
+banca|q|particular OFERECE dinheiro ao policial para não ser multado. o policial recusa: ;; não há crime ;; tentativa de corrupção ativa ;; *corrupção ativa consumada ;; =oferecer já consuma. o crime é autônomo
+banca|q|policial exige dinheiro e o motorista paga com medo. o motorista comete: ;; corrupção ativa ;; *nada, é vítima de concussão ;; favorecimento ;; =corrupção ativa só com OFERECER ou PROMETER
+banca|q|trazer do exterior mercadoria PROIBIDA: ;; receptação ;; descaminho ;; *contrabando, 2 a 5 anos ;; =descaminho é mercadoria permitida sem pagar o imposto: 1 a 4 anos
+banca|q|acusou à polícia uma pessoa que SABIA ser inocente, e instaurou inquérito: ;; *denunciação caluniosa ;; comunicação falsa de crime ;; calúnia ;; =art. 339, 2 a 8 anos. comunicar crime que não existiu, sem apontar ninguém, é o art. 340
+banca|q|testemunha mentiu, mas se retratou antes da sentença do processo onde mentiu: ;; *o fato deixa de ser punível ;; tem a pena reduzida ;; responde mesmo assim ;; =art. 342, § 2º
+banca|q|a mãe esconde o filho procurado pela polícia. ela: ;; responde por resistência ;; responde por favorecimento pessoal ;; *é isenta de pena ;; =art. 348, § 2º: ascendente, descendente, cônjuge ou irmão do criminoso
+banca|q|cobrar sozinho uma dívida de verdade, sem ir à justiça, pegando o bem do devedor: ;; nada ;; furto ;; *exercício arbitrário das próprias razões ;; =art. 345. mesmo sendo legítima, a pretensão tem que passar pelo judiciário
+banca|q|alterar a cena do crime para enganar o perito: ;; favorecimento real ;; falso testemunho ;; *fraude processual, em dobro se for para processo penal ;; =art. 347. vale ainda que o processo penal não tenha começado
+futura|t|eu fazendo justiça com as próprias mãos contra a minha preguiça: exercício arbitrário das próprias razões, art. 345
+# w4-9
+calc|t|função é relação em que cada x tem UMA SÓ imagem. um x com duas setas saindo? não é função. dois x apontando pro mesmo y? tudo bem
+banca|q|f(x) = 2x + 6. a raiz é: ;; 3 ;; *−3 ;; 6 ;; =raiz é onde f(x) = 0: 2x + 6 = 0, x = −3. o 6 é onde a reta corta o eixo y
+banca|q|f(x) = −4x + 1 é: ;; crescente ;; constante ;; *decrescente ;; =o "a" manda: positivo sobe, negativo desce
+banca|q|f(x) = 2x + 1 e g(x) = x − 3. f(g(2)) vale: ;; *−1 ;; 1 ;; 3 ;; =g(2) = −1. f(−1) = −2 + 1 = −1. de dentro pra fora
+banca|q|f(g(x)) é sempre igual a g(f(x))? ;; *não, em geral ;; só se forem afins ;; sim ;; =composição não é comutativa. com afins já dá diferente
+banca|q|a inversa de f(x) = 3x + 2 é: ;; −3x − 2 ;; 1/(3x + 2) ;; *(x − 2)/3 ;; =troca x por y e isola: x = 3y + 2, y = (x − 2)/3. a primeira alternativa é a oposta
+calc|th|inversa em 3 passos // 1. escreve y = f(x) // 2. troca x por y // 3. isola o y // só existe se a função for bijetora (injetora e sobrejetora) // os gráficos de f e da inversa são simétricos em relação à reta y = x
+banca|q|f(x) = 5 para todo x. isso é função? ;; *sim, função constante ;; não, não depende de x ;; só se x > 0 ;; =cada x tem uma imagem só, o 5
+banca|q|um táxi cobra R$ 5 de bandeirada mais R$ 2 por km. 10 km custam: ;; R$ 70 ;; *R$ 25 ;; R$ 20 ;; =f(x) = 2x + 5. f(10) = 25
+banca|q|uma função afim tem f(0) = 3 e f(2) = 7. então f(x) é: ;; 4x + 3 ;; *2x + 3 ;; 3x + 2 ;; =b = f(0) = 3. a = (7 − 3)/(2 − 0) = 2
+banca|q|função em que imagens diferentes vêm de x diferentes, sempre: ;; constante ;; *injetora ;; sobrejetora ;; =injetora: ninguém divide imagem. sobrejetora: a imagem ocupa todo o contradomínio. bijetora: as duas
+futura|t|minha relação com raciocínio lógico não é função: pra cada questão eu tenho umas três respostas diferentes
+# w9-4
+delegado|t|hediondo é lista da lei 8.072. tortura, tráfico e terrorismo NÃO estão nela como hediondos: são EQUIPARADOS, pela CF. a banca troca as palavras
+banca|q|tráfico de drogas é: ;; *equiparado a hediondo ;; hediondo ;; crime comum ;; =CF, art. 5º, XLIII: 3T (tortura, tráfico, terrorismo) têm o mesmo tratamento, mas não estão na lista de hediondos
+banca|q|homicídio qualificado por motivo fútil é hediondo? ;; só se tiver arma de fogo ;; *sim, todo qualificado é ;; não, só alguns incisos ;; =lei 15.159/2025: a lei fala do art. 121, § 2º, sem listar incisos
+banca|q|progressão de regime do condenado PRIMÁRIO por crime hediondo, sem morte, hoje: ;; 40% ;; 50% ;; *70% ;; =lei 15.358/2026: 70% primário, 75% com morte, 80% reincidente, 85% reincidente com morte. material antigo fala em 40%
+banca|q|hediondo é insuscetível de: ;; só anistia ;; liberdade provisória sempre ;; *anistia, graça, indulto e fiança ;; =lei 8.072, art. 2º. a CF cita só graça e anistia. o indulto vem da lei
+banca|q|prisão temporária em crime hediondo: ;; *30 + 30 dias ;; 5 + 5 dias ;; 60 dias ;; =nos outros crimes é 5, prorrogável por 5
+banca|q|regime inicial fechado obrigatório para hediondo: ;; só para reincidente ;; vale ;; *foi afastado pelo STF ;; =o juiz fixa o regime pelo caso concreto (individualização da pena)
+banca|q|policial dá choques no preso para obter confissão: ;; abuso de autoridade ;; *tortura ;; lesão corporal ;; =lei 9.455/97, art. 1º, I, a: sofrimento para obter informação, declaração ou confissão
+banca|q|tortura pode ser praticada por particular? ;; só contra preso ;; não, só agente público ;; *sim ;; =crime comum. ser agente público só aumenta a pena de 1/6 a 1/3
+banca|q|condenação por tortura gera perda do cargo: ;; *automaticamente, com interdição pelo dobro da pena ;; nunca ;; só se o juiz declarar ;; =art. 1º, § 5º. no abuso de autoridade é o contrário: precisa de reincidência e declaração
+banca|q|o delegado prende achando que havia flagrante, e o juiz discorda. pela divergência de interpretação ele comete abuso? ;; sim ;; só se o preso reclamar ;; *não ;; =lei 13.869, art. 1º, § 2º: divergência na interpretação da lei ou na avaliação dos fatos não é abuso
+banca|q|abuso de autoridade exige que o agente atue: ;; *com finalidade de prejudicar, beneficiar ou por capricho ;; com qualquer dolo ;; com culpa ;; =dolo específico, art. 1º, § 1º
+banca|q|a ação penal nos crimes de abuso de autoridade é: ;; condicionada ;; privada ;; *pública incondicionada, com privada subsidiária ;; =art. 3º. se o MP não agir no prazo, a vítima pode, em 6 meses
+banca|q|chamar alguém de "macaco" por causa da cor: ;; injúria do código penal ;; difamação ;; *injúria racial, lei 7.716, 2 a 5 anos ;; =desde 2023 está no art. 2º-A da lei do racismo. imprescritível e inafiançável
+delegado|th|abuso de autoridade no plantão, o que não fazer // não comunicar a prisão ao juiz no prazo // não entregar a nota de culpa em 24 horas // continuar interrogando quem pediu silêncio ou advogado // interrogar preso de madrugada, fora do flagrante e sem consentimento assistido // tudo isso é crime da lei 13.869
+# w10-3
+delegado|t|organização criminosa: 4 ou mais. associação criminosa do CP: 3 ou mais. associação para o tráfico: 2 ou mais. decora contando nos dedos: 4, 3, 2
+banca|q|organização criminosa exige: ;; 2 ou mais pessoas ;; *4 ou mais pessoas ;; 3 ou mais pessoas ;; =lei 12.850, art. 1º, § 1º. e infrações com pena máxima acima de 4 anos, ou transnacionais
+banca|q|ação controlada depende de: ;; nada ;; *só comunicação prévia ao juiz ;; autorização judicial ;; =o juiz pode fixar limites. infiltração é que exige autorização
+banca|q|infiltração virtual de agentes pode durar no máximo: ;; 2 anos e meio ;; *720 dias, somando as renovações ;; 6 meses ;; =cada período é de até 6 meses. o teto é 720 dias
+banca|q|benefícios possíveis da colaboração premiada: ;; *perdão judicial, redução de até 2/3 ou pena restritiva de direitos ;; só redução de 1/6 ;; só não ser preso ;; =e exige resultado: identificar coautores, revelar a estrutura, prevenir crimes, recuperar o produto ou localizar a vítima
+banca|q|corrupção de menores (art. 244-B do ECA) exige provar que o menor foi corrompido? ;; sim ;; *não, é crime formal ;; só se ele já tinha passagem ;; =súmula 500 do STJ
+banca|q|motorista bêbado mata alguém no trânsito. hoje é: ;; homicídio doloso, sempre ;; homicídio culposo simples, 2 a 4 ;; *art. 302, § 3º, reclusão de 5 a 8 ;; =a embriaguez ao volante (art. 306) fica absorvida
+banca|q|o motorista presta socorro imediato e integral à vítima. ele: ;; *não é preso em flagrante nem paga fiança ;; fica isento de pena ;; tem perdão judicial ;; =art. 301 do CTB. responde pelo crime normalmente
+banca|q|embriaguez ao volante se comprova com: ;; só bafômetro ;; só exame de sangue ;; *teste, exame clínico, vídeo, testemunha ou outro meio ;; =art. 306, § 2º. a recusa do bafômetro não impede a prova por outros meios
+banca|q|racha sem lesão nem morte é crime? ;; *sim, detenção de 6 meses a 3 anos ;; não ;; só infração administrativa ;; =art. 308. com lesão grave, 3 a 6. com morte, 5 a 10
+banca|q|guardar arquivo com conteúdo de violência sexual contra criança: ;; *art. 241-B, 3 a 6 anos ;; só infração ;; não é crime, se não divulgar ;; =lei 15.487/2026 subiu as penas. produzir ou divulgar: 4 a 10
+banca|q|ronda virtual do ECA, em ambiente digital público, precisa de autorização judicial? ;; sim, é infiltração ;; *não, a lei dispensa ;; só com o conselho tutelar ;; =art. 190-F, lei 15.487/2026: não é interceptação nem infiltração
+futura|t|associação para o tráfico exige 2 pessoas. eu e meu café somos uma associação para o estudo
+# w4-10
+calc|t|parábola: a > 0, boca pra cima, tem MÍNIMO. a < 0, boca pra baixo, tem MÁXIMO. o vértice é o ponto mais baixo ou mais alto
+banca|q|o x do vértice da parábola é: ;; −b/a ;; −Δ/4a ;; *−b/2a ;; =−b/a é a soma das raízes. o y do vértice é −Δ/4a
+banca|q|f(x) = x² − 6x + 5. o valor mínimo é: ;; 3 ;; 5 ;; *−4 ;; =xv = 6/2 = 3. f(3) = 9 − 18 + 5 = −4
+banca|q|uma viatura tem lucro L(x) = −x² + 10x. o lucro máximo é: ;; *25 ;; 10 ;; 50 ;; =xv = 5. L(5) = −25 + 50 = 25. a < 0: tem máximo
+banca|q|log x + log y é igual a: ;; *log(x · y) ;; log(x + y) ;; log x · log y ;; =soma de logs vira produto. diferença vira divisão
+banca|q|log de 1, em qualquer base válida, vale: ;; não existe ;; 1 ;; *0 ;; =qualquer base elevada a 0 dá 1. log de zero é que não existe
+banca|q|log₂ 32 vale: ;; 6 ;; 16 ;; *5 ;; =2 elevado a quanto dá 32? 2⁵
+calc|th|propriedades do log que caem // log(a·b) = log a + log b // log(a/b) = log a − log b // log(aⁿ) = n · log a // logₐ a = 1 e logₐ 1 = 0 // base sempre positiva e diferente de 1. logaritmando sempre positivo
+banca|q|2ˣ = 64. x vale: ;; *6 ;; 8 ;; 32 ;; =64 = 2⁶. mesma base, iguala os expoentes
+banca|q|a função exponencial f(x) = aˣ pode ter base: ;; negativa ;; *positiva e diferente de 1 ;; igual a 1 ;; =base 1 seria constante. base negativa nem sempre existe nos reais
+banca|q|uma população de 1.000 dobra a cada ano. em 3 anos será: ;; 3.000 ;; 6.000 ;; *8.000 ;; =1.000 · 2³. crescimento exponencial multiplica, não soma
+banca|q|o domínio de f(x) = log x é: ;; todos os reais ;; os reais não negativos ;; *os reais positivos ;; =x > 0. zero também fica fora
+futura|t|minha motivação pra estudar é uma parábola com a < 0: sobe, atinge o máximo às 9h e desce até o chão às 16h
+# w11-3
+delegado|t|maria da penha não exige morar junto (súmula 600). basta relação íntima de afeto, atual ou passada. ex-namorado entra
+banca|q|quantas formas de violência a maria da penha prevê hoje? ;; *seis ;; quatro ;; cinco ;; =física, psicológica, sexual, patrimonial, moral e, desde 2026, VICÁRIA
+banca|q|violência vicária é: ;; *contra filhos ou pessoas ligadas à mulher, para atingi-la ;; contra a mulher no trabalho ;; contra os bens dela ;; =lei 15.384/2026. o vicaricídio (matar para fazê-la sofrer) tem 20 a 40 anos
+banca|q|crime de violência doméstica contra a mulher com pena pequena admite transação penal? ;; sim, se for de menor potencial ;; só na contravenção ;; *não, a lei 9.099 não se aplica ;; =art. 41 e súmula 536 do STJ: sem transação e sem suspensão condicional do processo
+banca|q|descumprir medida protetiva da maria da penha (art. 24-A) tem pena de: ;; só multa ;; detenção de 3 meses a 2 anos ;; *reclusão de 2 a 5 anos ;; =lei 14.994/2024. no flagrante, só o juiz concede fiança
+banca|q|a vítima pode se retratar da representação: ;; na delegacia, quando quiser ;; nunca ;; *só perante o juiz, em audiência, antes do recebimento da denúncia ;; =art. 16. e lesão corporal doméstica nem depende de representação
+banca|q|município sem comarca, sem delegado disponível. quem pode afastar o agressor do lar na hora? ;; ninguém ;; *o policial ;; só o conselho tutelar ;; =art. 12-C: juiz, delegado se não for sede de comarca, policial se também não houver delegado. o juiz é comunicado em 24 horas
+banca|q|pena de cesta básica em violência doméstica contra a mulher: ;; só para primário ;; *é vedada ;; cabe ;; =art. 17: nem cesta básica, nem prestação pecuniária, nem multa isolada
+banca|q|flagrado com pequena quantidade de droga para consumo próprio: ;; *não é preso, lavra-se termo circunstanciado ;; é liberado sem registro ;; preso em flagrante ;; =art. 28 e art. 48 da lei de drogas. as penas são advertência, serviço comunitário e medida educativa
+banca|q|tráfico privilegiado (primário, bons antecedentes, sem organização) reduz a pena de: ;; metade ;; 1/3 a 1/2 ;; *1/6 a 2/3 ;; =art. 33, § 4º. e não conta como hediondo
+banca|q|associação para o tráfico exige: ;; 4 pessoas ;; 3 pessoas ;; *2 ou mais pessoas ;; =art. 35. 3 a 10 anos
+banca|q|oferecer droga, sem lucro, a alguém do seu relacionamento para consumirem juntos: ;; *art. 33, § 3º, detenção de 6 meses a 1 ano ;; fato atípico ;; tráfico, 5 a 15 ;; =o "uso compartilhado" tem pena bem menor
+delegado|th|maria da penha, o que não existe // transação penal: não // suspensão condicional do processo: não // cesta básica ou multa isolada: não // retirar a queixa na delegacia: não, só perante o juiz e antes do recebimento da denúncia // exigir que morem juntos: não (súmula 600)
+# w11-4
+delegado|t|posse: arma dentro de casa ou do trabalho de que você é o responsável. porte: fora disso. posse de uso permitido é detenção 1 a 3. porte é reclusão 2 a 4
+banca|q|arma de uso permitido, sem registro, guardada em casa: ;; fato atípico ;; *posse irregular, detenção de 1 a 3 anos ;; porte ilegal ;; =art. 12. levou para a rua, vira porte, art. 14
+banca|q|posse ou porte de arma de uso PROIBIDO: ;; detenção de 1 a 3 anos ;; reclusão de 3 a 6 anos ;; *reclusão de 4 a 12 anos ;; =art. 16, § 2º. uso restrito é 3 a 6
+banca|q|arma com numeração raspada, mesmo de uso permitido: ;; *art. 16, § 1º, 3 a 6 anos ;; art. 14 ;; art. 12 ;; =suprimir ou portar arma com numeração raspada vai para o regime do uso restrito
+banca|q|disparar arma em via pública, sem ser meio para outro crime: ;; fato atípico ;; contravenção ;; *crime, reclusão de 2 a 4 anos ;; =art. 15 do estatuto do desarmamento
+banca|q|deixar o filho de 12 anos pegar a arma de casa: ;; porte ilegal ;; *omissão de cautela, detenção de 1 a 2 anos ;; nada ;; =art. 13
+banca|q|a ação penal nos crimes ambientais é: ;; condicionada ;; *pública incondicionada ;; privada ;; =lei 9.605, art. 26
+banca|q|maus-tratos a cão ou gato: ;; só multa ;; *reclusão de 2 a 5 anos, multa e proibição da guarda ;; detenção de 3 meses a 1 ano ;; =§ 1º-A. contra outros animais, a regra é detenção de 3 meses a 1 ano
+banca|q|a pessoa jurídica pode responder por crime ambiental? ;; não, só a pessoa física ;; só civilmente ;; *sim, e a dos dirigentes não fica excluída ;; =CF, art. 225, § 3º, e lei 9.605, art. 3º. o STF admitiu a ação só contra a empresa
+banca|q|grafite autorizado pelo dono do muro é crime? ;; sim, é pichação ;; *não ;; só em bem tombado ;; =art. 65, § 2º. pichação: detenção de 3 meses a 1 ano
+banca|q|pesca com explosivo: ;; detenção de 1 a 3 anos ;; *reclusão de 1 a 5 anos ;; contravenção ;; =art. 35. pescar em local ou período proibido é o art. 34
+banca|q|o estatuto da juventude considera jovem quem tem: ;; *15 a 29 anos ;; 12 a 18 anos ;; 18 a 24 anos ;; =lei 12.852/2013. de 15 a 18 aplica-se o ECA e, excepcionalmente, o estatuto
+banca|q|servidor concede, por descuido, licença ambiental em desacordo com a lei. hoje: ;; reclusão de 2 a 4 anos ;; detenção de 1 a 3 anos ;; *não é crime, a forma culposa foi revogada ;; =lei 15.190/2025. o art. 67 só pune quem concede dolosamente, sabendo da irregularidade
+futura|t|o estatuto da juventude diz que sou jovem até os 29. o meu joelho, no TAF, discorda
