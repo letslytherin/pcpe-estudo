@@ -81,3 +81,98 @@ banca|q|expediente oficial para um ministro de estado. endereçamento, vocativo 
 banca|q|a remoção por conveniência da disciplina depende de claro de lotação? ;; sim, como toda remoção ;; *não: é a exceção à exigência de claro ;; não, porque nenhuma remoção depende de claro ;; =art. 15 do estatuto do policial civil: a remoção exige claro de lotação, salvo a do artigo anterior, que é a disciplinar. ela ainda precisa de justificativa expressa do chefe do serviço e faz perder as vantagens das outras formas
 #! w3-3
 banca|q|a convalidação do ato administrativo produz efeitos: ;; só a partir da data da convalidação ;; *retroativos à data em que o ato foi praticado ;; só depois de confirmada pelo judiciário ;; =convalidar tem efeito ex tunc. e não troque os institutos: anular é por ilegalidade, revogar é por conveniência. a anulação de ato favorável de boa-fé tem prazo de 5 anos
+#! w3-1
+banca|q|qual crime a CF diz ser inafiançável, imprescritível e punido com reclusão? ;; tortura ;; *racismo ;; tráfico de drogas ;; =imprescritível só tem dois: RAcismo e AÇÃO de grupos armados (RAÇÃO). tortura, tráfico, terrorismo e hediondos (3T+H) não têm fiança, graça nem anistia, mas prescrevem
+banca|q|"racismo é crime inafiançável e imprescritível, sujeito à pena de detenção." certo ou errado? ;; certo ;; *errado ;; =é RECLUSÃO. a cebraspe escreve a frase inteira certinha e troca uma palavra. você caiu nessa, agora não cai mais
+cf88|q|a prisão de alguém é comunicada imediatamente: ;; ao juiz ou à família ;; *ao juiz e à família, ou à pessoa indicada pelo preso ;; só ao ministério público ;; =é "E". trocar e por ou é a pegadinha mais barata da prova, e funciona
+delegado|t|prisão ilegal eu RELAXO. prisão preventiva desnecessária eu REVOGO. flagrante legal sem motivo pra preventiva, LIBERDADE PROVISÓRIA. três portas de saída, três nomes. não troca
+banca|q|racismo e tortura são os dois imprescritíveis? ;; sim ;; *não, só o racismo ;; não, só a tortura ;; =tortura é inafiançável e não tem graça nem anistia, mas prescreve. imprescritível é RAÇÃO: racismo e ação de grupos armados
+#! w8-0
+banca|q|incapacidade civil absoluta gera: ;; perda dos direitos políticos ;; *suspensão dos direitos políticos ;; cassação dos direitos políticos ;; =suspensão é o que pode passar. perda: naturalização cancelada por sentença definitiva. cassação nunca: a CF proíbe
+banca|q|naturalização cancelada por sentença transitada em julgado: ;; suspende os direitos políticos ;; *perde os direitos políticos ;; cassa os direitos políticos ;; =art. 15, I. viu "cassado" na alternativa? risca na hora e economiza tempo
+banca|q|pra ter acesso gratuito a rádio e tv, o partido precisa: ;; só de registro na justiça eleitoral ;; *cumprir a cláusula de desempenho ;; de autorização do congresso ;; =art. 17, § 3º. e pra nascer o partido não precisa de autorização de ninguém: a criação é livre
+delegado|q|militar da ATIVA que quer ser candidato precisa se filiar a partido? ;; sim, senão o registro é indeferido ;; *não: ele é proibido de se filiar e basta a escolha em convenção ;; só se tiver mais de 10 anos de serviço ;; =militar da ativa não se filia. o da RESERVA, sim, precisa, como qualquer civil
+banca|q|o voto é facultativo para maiores de: ;; 60 anos ;; 65 anos ;; *70 anos ;; =facultativo: analfabeto, maior de 70, e 16 a 18. o 65 é isca: é a idade do passe livre no transporte
+#! w3-0
+cf88|q|direitos fundamentais valem entre particulares, como clube e sócio? ;; não, só contra o estado ;; *sim: é a eficácia horizontal ;; sim: é a imprescritibilidade ;; =vertical é estado x você. horizontal é você x outro particular. caiu na prova de delegado da pc-pe em 2024
+banca|q|o rol de direitos do art. 5º é taxativo? ;; sim, são só aqueles ;; *não: há outros, vindos do regime, dos princípios e dos tratados ;; sim, por ser cláusula pétrea ;; =art. 5º, § 2º. o rol é aberto
+banca|q|preso em operação famosa pode ser obrigado a posar pra foto da imprensa? ;; sim, interesse público ;; *não: a imagem e a integridade moral dele são protegidas ;; sim, se o crime for hediondo ;; =art. 5º, X e XLIX. repercussão não apaga direito fundamental
+banca|q|SUSPENDER as atividades de uma associação exige: ;; *decisão judicial ;; decisão judicial com trânsito em julgado ;; ato administrativo ;; =suspender: decisão judicial. DISSOLVER: decisão judicial com trânsito em julgado. o mais grave pede o mais definitivo
+banca|q|sobre racismo no brasil, o STF: ;; declarou o estado de coisas inconstitucional ;; *reconheceu o racismo estrutural, mas afastou o estado de coisas inconstitucional ;; negou que exista racismo estrutural ;; =afastou porque já há políticas públicas em curso, e mesmo assim mandou adotar medidas
+cf88|t|é livre a manifestação do pensamento. MAS é vedado o anonimato. o "mas" vale ponto
+#! w4-0
+banca|q|entidade de classe, pra impetrar mandado de segurança coletivo: ;; precisa de 1 ano de funcionamento ;; precisa da autorização dos associados ;; *não precisa de nenhum dos dois ;; =o 1 ano é só pra ASSOCIAÇÃO. e autorização ninguém precisa (súmula 629 do STF). essa alternativa enganou 7 mil pessoas no gran, você tá bem acompanhada
+delegado|q|bloquearam o acesso do cidadão a sites. cabe habeas corpus? ;; sim, é liberdade de locomoção virtual ;; *não: hc protege só a locomoção física ;; sim, mas só o preventivo ;; =caiu pra delegado da pc-pe em 2024. navegar na internet não é locomoção
+banca|q|habeas corpus cabe APENAS quando a liberdade já foi restringida? ;; sim ;; *não: cabe também contra ameaça (preventivo) ;; =viu "apenas", "somente", "sempre"? acende a luz vermelha. foi esse "apenas" que derrubou 12 mil pessoas
+calc|th|qual remédio? decide em 10 segundos // locomoção física: habeas corpus // informação sobre MIM: habeas data // falta norma pra eu exercer direito: mandado de injunção // patrimônio público, moralidade, meio ambiente: ação popular (só cidadão) // não coube em nenhum e o direito é líquido e certo: mandado de segurança
+#! w1-0
+banca|q|"a república é formada pela união indissolúvel da União, dos estados, dos municípios e do DF." ;; certo ;; *errado ;; =o art. 1º fala em estados, municípios e DF. a União não entra nessa frase. maldade pura
+banca|q|qual destes é fundamento da república? ;; pluripartidarismo ;; *pluralismo político ;; prevalência dos direitos humanos ;; =SO-CI-DI-VA-PLU. pluripartidarismo é sobre partidos (art. 17). prevalência dos direitos humanos é relação internacional (art. 4º)
+banca|q|"construir uma sociedade livre, justa e solidária" é: ;; fundamento ;; *objetivo fundamental ;; princípio das relações internacionais ;; =começou com verbo, é objetivo (art. 3º): construir, garantir, erradicar, promover
+#! w1-1
+banca|q|as normas de direitos e garantias fundamentais têm aplicação: ;; *imediata ;; só depois de lei complementar ;; mediata, em regra ;; =art. 5º, § 1º
+#! w3-3
+banca|q|multa administrativa NÃO tem qual atributo? ;; presunção de legitimidade ;; imperatividade ;; *autoexecutoriedade ;; =a administração impõe a multa sozinha, mas pra cobrar à força precisa do judiciário. mais da metade erra essa
+banca|q|autorização, permissão e licença são, nessa ordem: ;; vinculada, discricionária, vinculada ;; *discricionária, discricionária, vinculada ;; vinculada, vinculada, discricionária ;; =macete: tem R, é discRicionário (autoRização, peRmissão). licença não tem R: é vinculada
+banca|q|cumpri todos os requisitos da CNH. a administração: ;; pode negar por conveniência ;; *tem que conceder, porque licença é ato vinculado ;; decide livremente ;; =licença = cumpriu, levou
+banca|q|qual destes atos ainda pode ser revogado? ;; férias já gozadas ;; atestado já expedido ;; *portaria que nomeia comissão de estudo ;; =o que já se consumou não volta, e atestado só declara um fato. a portaria é discricionária e ainda produz efeito
+banca|q|tipicidade e imperatividade são: ;; elementos do ato ;; *atributos do ato ;; requisitos de validade ;; =atributos: PATI (presunção, autoexecutoriedade, tipicidade, imperatividade). elementos: COFIFOMOB (competência, finalidade, forma, motivo, objeto)
+delegado|th|você errou 5 questões de ato administrativo. resumo pra fechar a conta // ELEMENTOS: COFIFOMOB. os três primeiros são sempre vinculados // ATRIBUTOS: PATI. multa não tem o A // ANULAR: ilegal, efeito retroativo. REVOGAR: inconveniente, só dali pra frente // CONVALIDAR: conserta vício sanável, retroage // NÃO REVOGA: consumado, vinculado, direito adquirido, atestado e parecer // licença é vinculada; autorização e permissão são discricionárias
+#! w9-2
+banca|q|pela lei 9.784, pode ser delegada: ;; a edição de ato normativo ;; a decisão de recurso administrativo ;; *matéria de competência NÃO exclusiva ;; =proibido delegar: CE-NO-RA (competência exclusiva, normativo, recurso administrativo). caiu pra delegado da pc-pe em 2024
+#! w1-2
+banca|q|"critério objetivo da administração = conjunto de órgãos e agentes." ;; certo ;; *errado ;; =isso é o SUBJETIVO (quem faz). objetivo é a ATIVIDADE (o que faz)
+banca|q|administração pública em sentido estrito inclui a função política de governo? ;; sim ;; *não, só a função administrativa ;; =amplo = governo + administração. estrito = só quem executa
+#! w4-1
+banca|q|os requisitos de ingresso no serviço público são só os da lista geral? ;; sim, o rol é taxativo ;; *não: a lei pode exigir outros conforme o cargo ;; não, o edital pode criar o que quiser ;; =quem pode exigir é a LEI. edital sozinho não cria requisito
+#! w1-4
+banca|q|insignificância em crime contra a administração pública: ;; aplica sempre ;; *em regra não se aplica (súmula 599 do STJ) ;; só se for servidor concursado ;; =exceção famosa: descaminho até R$ 20 mil
+banca|q|o princípio da insignificância exclui: ;; a culpabilidade ;; a tipicidade formal ;; *a tipicidade material ;; =o fato cabe na letra da lei (formal), mas não lesa de verdade (material)
+banca|q|contrabando de 500 maços de cigarro, sem reiteração. cabe insignificância? ;; não, contrabando nunca admite ;; *sim, o STJ aceita até 1.000 maços ;; só se pagar o tributo ;; =tema 1143 do STJ. vale pra cigarro comum, sem reiteração
+cf88|q|proibir liberdade provisória de forma automática no tráfico fere: ;; a legalidade ;; *a individualização da pena e a análise do caso concreto ;; a publicidade ;; =regra automática não combina com olhar cada caso. mesma lógica do regime fechado obrigatório
+#! w1-5
+banca|q|crime em navio mercante brasileiro em ALTO-MAR: ;; extraterritorialidade ;; *territorialidade: é extensão do território ;; lei do país mais próximo ;; =o privado ou mercante leva o brasil junto no alto-mar e no espaço aéreo dele. o público leva pra qualquer lugar
+banca|q|lei mais grave entra em vigor no meio de um sequestro. aplica-se? ;; não, lei pior nunca retroage ;; *sim, o crime é permanente (súmula 711) ;; só à parte final ;; =não é retroagir: o crime ainda estava acontecendo. vale também pro continuado
+banca|q|sequestro começou aos 17 e acabou depois dos 18. ele responde: ;; pelo eca ;; *pelo código penal ;; pelos dois ;; =permanente: o crime continuava quando ele virou maior
+#! w10-3
+banca|q|adolescente só pode ser apreendido: ;; por ordem do delegado ;; *em flagrante ou por ordem escrita e fundamentada do juiz ;; por ordem do conselho tutelar ;; =e comunica na hora ao juiz e à família
+#! w4-5
+banca|q|em "muita sensibilidade", "muita" é: ;; adjetivo ;; *pronome indefinido ;; advérbio ;; =junto de substantivo e indicando quantidade, pronome indefinido. em "muito bem" vira advérbio, porque intensifica outro advérbio
+leitura|t|teste rápido do "muito": se flexiona (muitA calma, muitOS casos) é pronome. se não flexiona (muito calma, muito bem) é advérbio
+#! w4-6
+banca|q|"concluiu que a diferença é latente." a oração do "que" é: ;; adjetiva restritiva ;; *substantiva objetiva direta ;; adverbial consecutiva ;; =troca por "isso": concluiu ISSO. quem conclui, conclui algo
+banca|q|"denúncias podem ser feitas." "denúncias" é: ;; objeto direto ;; *sujeito paciente ;; agente da passiva ;; =ser + particípio = voz passiva. o sujeito sofre a ação
+#! w5-8
+banca|q|"os policiais, QUE estudaram, passaram." com as vírgulas, quem estudou? ;; só uma parte ;; *todos ;; nenhum ;; =com vírgula é explicativa: vale pra todos. sem vírgula é restritiva: só os que estudaram
+#! w11-7
+banca|q|qual está de acordo com a norma-padrão? ;; "apesar dos números serem altos" ;; *"apesar de os números serem altos" ;; as duas ;; =antes do sujeito de infinitivo, a preposição não gruda no artigo. "antes de o juiz decidir" segue igual
+#! w1-8
+leitura|q|o texto cita saúde e educação. o item diz que são "os ÚNICOS serviços afetados". ;; certo ;; *errado ;; =citar não é limitar. "único, sempre, apenas, todos" precisam estar no texto, senão é extrapolação
+#! w10-0
+cf88|q|o presidente pode delegar o indulto? ;; não, é pessoal ;; *sim: a ministro, ao pgr ou ao agu ;; só ao vice ;; =delegáveis: decreto autônomo, indulto e prover cargos. PRA QUEM: ministro, PGR, AGU
+#! w9-1
+banca|q|pra cobrar do agente o que pagou à vítima, o estado precisa provar: ;; nada, a responsabilidade é objetiva ;; *dolo ou culpa do agente ;; só o dano ;; =estado x vítima: objetiva. estado x agente: subjetiva, na ação de regresso
+#! w2-3
+banca|q|lei processual nova num processo em andamento: ;; só vale pros crimes futuros ;; *vale na hora, e os atos já feitos continuam válidos ;; anula os atos anteriores ;; =tempo rege o ato. se tiver conteúdo penal junto (mista), só retroage pra beneficiar
+#! w4-4
+banca|q|prazo do laudo pericial no cpp: ;; 5 dias ;; *10 dias ;; 30 dias ;; =prorrogável em caso excepcional, a pedido dos peritos (art. 160, parágrafo único)
+#! w9-5
+delegado|q|o juiz pode decretar preventiva de ofício? ;; sim, na ação penal ;; *não, em nenhuma fase ;; só no inquérito ;; =desde o pacote anticrime, alguém precisa pedir: mp, querelante, assistente, ou o delegado representando
+#! w8-10
+calc|q|negação de "estudei E passei": ;; não estudei e não passei ;; *não estudei ou não passei ;; se estudei, passei ;; =nega as duas e o E vira OU
+#! w5-10
+calc|q|quantos subconjuntos tem um conjunto de 5 elementos? ;; 10 ;; 25 ;; *32 ;; =2 elevado a 5. conta o vazio e o próprio conjunto
+#! w2-11
+dobradas|q|qual conta REDUZ o patrimônio líquido? ;; reserva legal ;; *ações em tesouraria ;; capital subscrito ;; =redutoras do PL, de natureza devedora: ações em tesouraria, prejuízos acumulados e capital a integralizar
+#! w4-11
+dobradas|q|paguei fornecedor com juros. o fato é: ;; permutativo ;; *misto diminutivo ;; modificativo aumentativo ;; =troca caixa por dívida (permuta) e os juros viram despesa (diminui o PL)
+#! w8-11
+dobradas|q|o balancete fecha. então não há erro? ;; certo ;; *errado ;; =lançamento esquecido, conta trocada ou débito e crédito invertidos não quebram o equilíbrio
+#! w8-12
+calc|q|some 10 a todos os dados. o desvio padrão: ;; aumenta 10 ;; *não muda ;; multiplica por 10 ;; =somar desloca, não espalha. multiplicar por k multiplica o desvio por k e a variância por k²
+#! w5-12
+calc|q|duas tentativas, chance de 1/2 cada. probabilidade de pelo menos um acerto: ;; 1/2 ;; *3/4 ;; 1 ;; ="pelo menos um" = 1 menos "nenhum": 1 - 1/4
+#! w5-9
+ativo|q|backup que copia tudo o que mudou desde o último COMPLETO: ;; incremental ;; *diferencial ;; espelho ;; =incremental: desde o último backup de qualquer tipo. diferencial: desde o último completo
+#! w9-9
+ativo|q|copiei a fórmula =A$1 uma linha pra baixo e uma coluna pra direita. virou: ;; A$1 ;; *B$1 ;; B$2 ;; =o cifrão trava o que vem DEPOIS dele: aqui só a linha 1

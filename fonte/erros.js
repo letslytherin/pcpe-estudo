@@ -81,6 +81,25 @@ const GRAN7=[['4910325',PT,'15.','Pronomes de tratamento: ministro de Estado'],[
 ['4558962',DA,'5.','Convalidação tem efeito retroativo']
 ].map(g=>({id:'g'+g[0],q:g[0],disc:g[1],ch:g[2],a:g[3],o:'Questões erradas no Gran (04/12)',url:''}));
 G.push(...GRAN7);
+const GRAN8=[['2979597',DC,'5.','Racismo é reclusão; 3T+H sem graça nem anistia'],
+['3839255',DC,'5.','Inafiançável e imprescritível: racismo'],
+['2979598',DC,'5.','Direitos do preso: juiz E família'],
+['2979599',DC,'9.','Incapacidade absoluta suspende direitos políticos'],
+['3839242',DC,'9.','Naturalização cancelada: perda'],
+['3051010',DC,'9.','Partido não precisa de autorização'],
+['3117381',DC,'9.','Filiação partidária do militar'],
+['3077975',DC,'4.','Imagem do preso e identidade de gênero'],
+['3180280',DC,'4.','Eficácia horizontal (PC-PE Delegado 2024)'],
+['3180282',DC,'6.','HC só protege locomoção física (PC-PE Delegado 2024)'],
+['3839240',DC,'6.','MS coletivo: entidade de classe x associação'],
+['2979643',DA,'5.','Multa não tem autoexecutoriedade'],
+['3077940',DA,'5.','Licença é ato vinculado'],
+['3180349',DA,'5.','Autorização, permissão e licença (PC-PE Delegado 2024)'],
+['3135843',DA,'5.','Atributos x elementos do ato'],
+['3180319',DA,'5.','Atos que não se revogam (PC-PE Delegado 2024)'],
+['3180326',DA,'11.','Delegação: o que é vedado (PC-PE Delegado 2024)']
+].map(g=>({id:'g'+g[0],q:g[0],disc:g[1],ch:g[2],a:g[3],o:'Questões erradas no Gran (11/12)',url:''}));
+G.push(...GRAN8);
 const DISCS=[DC,DA,DP,PP,LE,PT,IN,RL,CT,ES];
 const MOT=['','Não sabia o conteúdo','Confundi conceitos','Interpretei errado','Desatenção','Chutei'];
 let own={},stt={},filtro='prontas',fdisc='';

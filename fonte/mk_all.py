@@ -22,7 +22,7 @@ def feed_json():
                 else:
                     if y.startswith('*'):o['a']=len(opts);y=y[1:]
                     opts.append(y)
-            o['o']=opts;assert 'a' in o and 'e' in o and len(opts)>=3,l
+            o['o']=opts;assert 'a' in o and 'e' in o and len(opts)>=2,l
         else:raise ValueError(l)
         out.append(o)
     return json.dumps(out,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
