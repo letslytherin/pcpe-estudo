@@ -5,14 +5,14 @@ DISC=[('Penal','penal'),('Processo Penal','processo-penal'),('Constitucional','c
 rd=lambda f:open(f,encoding='utf-8').read()
 def feed_json():
     import json
-    out=[];ch=None;n=0;er=False
+    out=[];ch=None;n=0;er=False;cont={}
     for l in (rd('feed.txt')+chr(10)+rd('feed_erros.txt')).splitlines():
         l=l.strip()
         if not l:continue
-        if l.startswith('#! '):ch=l[3:].strip();er=True;n=0;continue
+        if l.startswith('#! '):ch=l[3:].strip();er=True;n=cont.get(ch,0);continue
         if l.startswith('# '):ch=l[2:].strip();er=False;n=0;continue
         p,k,x=l.split('|',2);n+=1;o={'id':ch+('.e' if er else '.')+str(n),'ch':ch,'p':p,'k':k}
-        if er:o['err']=1
+        if er:o['err']=1;cont[ch]=n
         if k=='t':o['x']=x
         elif k=='th':o['parts']=[y.strip() for y in x.split(' // ')]
         elif k=='q':
@@ -25,6 +25,7 @@ def feed_json():
             o['o']=opts;assert 'a' in o and 'e' in o and len(opts)>=2,l
         else:raise ValueError(l)
         out.append(o)
+    assert len({o['id'] for o in out})==len(out),'id de post repetido'
     return json.dumps(out,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
 def folhas_json():
     import json,glob
