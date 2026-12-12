@@ -1,0 +1,49 @@
+{
+"id":"w1-0","area":"Direito Constitucional","conferido":"12/12/2026",
+"titulo":"Constituição e **princípios fundamentais**",
+"lead":"Arts. 1º a 4º da Constituição Federal: fundamentos, separação dos Poderes, objetivos e princípios das relações internacionais. A banca troca um item de lista pelo de outra.",
+"trilha":[["Fundamentos","art. 1º"],["Poderes","art. 2º"],["Objetivos","art. 3º"],["Relações internacionais","art. 4º"]],
+"nums":[["5","fundamentos da República (art. 1º)"],["4","objetivos fundamentais (art. 3º)"],["10","princípios nas relações internacionais (art. 4º)"],["3","Poderes, independentes e harmônicos (art. 2º)"]],
+"mudou":[],
+"mudou_nota":"Os arts. 1º a 4º valem com o texto original de 1988. As emendas de 2026, como a EC 142, não alteraram esses artigos.",
+"cards":[
+ {"t":"República Federativa","ctx":"Frase de abertura do art. 1º.","key":"União **indissolúvel** dos Estados, Municípios e Distrito Federal.","pts":["Constitui-se em Estado Democrático de Direito.","Não existe direito de separação (secessão).","Territórios não aparecem nessa lista."],"fonte":"CF, art. 1º, caput."},
+ {"t":"Os quatro rótulos","ctx":"Como classificar o Estado brasileiro.","key":"Forma de Estado: **federação**. Forma de governo: **república**.","pts":["Sistema de governo: presidencialismo.","Regime: democrático.","Só a forma federativa está entre as cláusulas pétreas, não a república."],"mac":"Fe-re-pre-de: Federação, República, Presidencialismo, Democracia.","fonte":"CF, arts. 1º e 60, § 4º."},
+ {"t":"Fundamentos","ctx":"São a base do Estado.","key":"**Soberania, cidadania, dignidade**, valores do **trabalho e da livre iniciativa**, **pluralismo político**.","pts":["São substantivos.","Valores sociais do trabalho e da livre iniciativa vêm no mesmo inciso."],"mac":"SO-CI-DI-VA-PLU.","fonte":"CF, art. 1º, I a V."},
+ {"t":"Poder do povo","ctx":"Parágrafo único do art. 1º.","key":"Todo o poder emana do povo, exercido por **representantes eleitos ou diretamente**.","pts":["É a democracia semidireta.","Diretamente: plebiscito, referendo e iniciativa popular."],"fonte":"CF, arts. 1º, parágrafo único, e 14."},
+ {"t":"Separação dos Poderes","ctx":"Poderes da União.","key":"Legislativo, Executivo e Judiciário, **independentes e harmônicos**.","pts":["O Ministério Público não aparece como Poder.","Há controles recíprocos (freios e contrapesos).","É cláusula pétrea."],"fonte":"CF, arts. 2º e 60, § 4º, III."},
+ {"t":"Objetivos fundamentais","ctx":"São metas a alcançar; começam com verbo.","key":"**Construir, garantir, erradicar e reduzir, promover**.","pts":["Construir sociedade livre, justa e solidária.","Garantir o desenvolvimento nacional.","Erradicar pobreza e marginalização; reduzir desigualdades sociais e regionais.","Promover o bem de todos, sem preconceitos."],"mac":"Objetivo tem verbo; fundamento é substantivo.","fonte":"CF, art. 3º."},
+ {"t":"Relações internacionais","ctx":"Os dez princípios do art. 4º.","key":"Independência, direitos humanos, autodeterminação, **não intervenção**, igualdade entre os Estados.","pts":["Defesa da paz; solução pacífica dos conflitos.","Repúdio ao terrorismo e ao racismo.","Cooperação entre os povos; concessão de asilo político."],"fonte":"CF, art. 4º, I a X."},
+ {"t":"América Latina","ctx":"Parágrafo único do art. 4º.","key":"Buscar a integração para formar uma **comunidade latino-americana de nações**.","pts":["Integração econômica, política, social e cultural.","Fala em América Latina, não em América do Sul."],"fonte":"CF, art. 4º, parágrafo único."},
+ {"t":"Princípios sensíveis","ctx":"Se o Estado violar, pode haver intervenção federal.","key":"**Forma republicana**, sistema representativo e regime democrático.","pts":["Direitos da pessoa humana e autonomia municipal.","Prestação de contas da administração.","Mínimo de receita em ensino e saúde."],"fonte":"CF, art. 34, VII."}
+],
+"avancado":[
+ ["Cidadania x soberania popular","“Soberania” do art. 1º é a do Estado. A soberania popular aparece no art. 14, exercida pelo sufrágio universal e pelo voto direto e secreto."],
+ ["República e cláusula pétrea","A república não está no art. 60, § 4º. Ela é princípio sensível do art. 34, VII. São pétreas: forma federativa, voto direto, secreto, universal e periódico, separação dos Poderes e direitos e garantias individuais."],
+ ["Autodeterminação x integração","Buscar a integração latino-americana não dá ao Brasil poder de intervir em outro país. O art. 4º afirma a não intervenção e a autodeterminação dos povos."]
+],
+"miolo":[
+ {"tipo":"tabela","t":"Três listas que se misturam","cab":["Lista","Artigo","Como reconhecer"],"lin":[["Fundamentos","1º","substantivos: soberania, cidadania"],["Objetivos","3º","verbos: construir, garantir"],["Relações internacionais","4º","assuntos entre países: paz, asilo"]]},
+ {"tipo":"fluxo","t":"De que lista é?","q":"A expressão começa com verbo no infinitivo?","ramos":[{"r":"Sim: objetivo","ok":1,"txt":"É do art. 3º.","pts":["Exemplo: erradicar a pobreza."]},{"r":"Não: olhe o assunto","txt":"Base do Estado é art. 1º; relação entre países é art. 4º.","pts":["Pluralismo político: fundamento.","Defesa da paz: relações internacionais."]}]}
+],
+"peg":[
+ ["A independência nacional é fundamento da República.","É princípio das **relações internacionais** (art. 4º, I)."],
+ ["Garantir o desenvolvimento nacional é fundamento da República.","É **objetivo** fundamental (art. 3º, II)."],
+ ["O pluripartidarismo é um dos fundamentos do art. 1º.","O fundamento é o **pluralismo político**, que é mais amplo."],
+ ["Todo o poder emana do povo, que o exerce somente por representantes eleitos.","Também o exerce **diretamente**."],
+ ["A forma republicana é cláusula pétrea expressa.","A expressa é a **forma federativa** (art. 60, § 4º, I)."],
+ ["O Brasil buscará formar uma comunidade sul-americana de nações.","É comunidade **latino-americana**."],
+ ["A concessão de asilo político é objetivo fundamental.","É princípio do **art. 4º**."]
+],
+"fecho":["Fundamentos: **SO-CI-DI-VA-PLU**.","Objetivos: construir, garantir, erradicar/reduzir, promover.","Art. 4º: paz, não intervenção, asilo, repúdio ao terrorismo e ao racismo.","Federação é pétrea; república é princípio sensível.","Poder do povo: representantes **ou** diretamente.","Poderes: independentes e harmônicos."],
+"sim":[
+ {"e":"Constitui fundamento da República Federativa do Brasil","alts":["a independência nacional.","a erradicação da pobreza.","a defesa da paz.","o pluralismo político.","a prevalência dos direitos humanos."],"g":3,"com":"O pluralismo político é o art. 1º, V. A independência nacional é do art. 4º e costuma ser confundida com soberania.","card":"03"},
+ {"e":"Assinale a opção que apresenta um objetivo fundamental da República Federativa do Brasil.","alts":["Reduzir as desigualdades sociais e regionais.","Repudiar o terrorismo e o racismo.","Assegurar a soberania.","Conceder asilo político.","Buscar a solução pacífica dos conflitos."],"g":0,"com":"Art. 3º, III. As demais são fundamento ou princípio das relações internacionais.","card":"06"},
+ {"e":"Nas suas relações internacionais, o Brasil rege-se, entre outros, pelo princípio da","alts":["cidadania.","dignidade da pessoa humana.","livre iniciativa.","promoção do bem de todos.","não intervenção."],"g":4,"com":"Art. 4º, IV. Cidadania, dignidade e livre iniciativa são fundamentos; promover o bem de todos é objetivo.","card":"07"},
+ {"e":"Acerca do parágrafo único do art. 1º da Constituição Federal, todo o poder emana do povo, que o exerce","alts":["exclusivamente por meio de representantes eleitos.","por meio de representantes eleitos ou diretamente, nos termos da Constituição.","somente por plebiscito e referendo.","por meio dos três Poderes, sem participação direta.","diretamente, sendo vedada a representação."],"g":1,"com":"É a democracia semidireta. A alternativa A esquece o exercício direto.","card":"04"},
+ {"e":"Sobre a organização do Estado brasileiro, assinale a opção correta.","alts":["A república é a forma de Estado.","O presidencialismo é o regime político.","A federação é a forma de Estado, e a união dos entes é indissolúvel.","A federação é a forma de governo.","Os Estados podem separar-se da União por plebiscito."],"g":2,"com":"Federação é forma de Estado; república, forma de governo; presidencialismo, sistema de governo.","card":"02"},
+ {"e":"A Constituição determina que o Brasil buscará a integração econômica, política, social e cultural dos povos","alts":["da América do Sul.","do Mercosul.","da América Latina.","de língua portuguesa.","das Américas."],"g":2,"com":"Art. 4º, parágrafo único: América Latina, visando à comunidade latino-americana de nações.","card":"08"}
+],
+"conferir":[],
+"fontes":[["NORMA","Constituição Federal, arts. 1º a 4º, 14, 34 e 60, texto compilado","https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"]]
+}
