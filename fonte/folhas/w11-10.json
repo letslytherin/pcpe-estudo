@@ -1,0 +1,54 @@
+{
+"id":"w11-10","area":"Raciocínio Lógico","conferido":"12/12/2026",
+"titulo":"Problemas **aritméticos, geométricos e matriciais**",
+"lead":"Regra de três, divisão proporcional, porcentagem e média; áreas, volumes e escalas; operações com matrizes e determinantes. Todas as contas foram refeitas.",
+"trilha":[["Proporção","regra de três e partilha"],["Porcentagem","aumentos, descontos e médias"],["Geometria","áreas, volumes e escalas"],["Matrizes","produto e determinante"]],
+"nums":[["1.000 L","cabem em **1 m³**; 1 L é 1 dm³"],["−4%","é o saldo de subir 20% e depois baixar 20%"],["k² e k³","fator da área e do volume quando o comprimento é multiplicado por k"],["ad − bc","determinante da matriz 2×2"]],
+"mudou":[],
+"mudou_nota":"Matemática: não há norma que altere o conteúdo.",
+"cards":[
+ {"t":"Regra de três simples","ctx":"Duas grandezas.","key":"Direta: **razões iguais**. Inversa: **produtos iguais**.","pts":["Direta: dobra uma, dobra a outra.","Inversa: dobra uma, cai a outra à metade.","Ex.: 4 pessoas fazem em 6 dias; 8 pessoas, em 3 dias."],"fonte":"Proporcionalidade."},
+ {"t":"Regra de três composta","ctx":"Três ou mais grandezas.","key":"Ache quanto **1 pessoa faz em 1 dia** e depois responda.","pts":["4 agentes, 6 dias, 120 processos: 120 ÷ (4 × 6) = 5.","6 agentes e 270 processos: 270 ÷ (6 × 5) = 9 dias."],"mac":"Reduza à unidade antes de multiplicar.","fonte":"Proporcionalidade composta."},
+ {"t":"Trabalho em conjunto","ctx":"Somam-se as velocidades, não os tempos.","key":"**1/t = 1/a + 1/b**","pts":["A faz em 12 h e B em 6 h: juntos, 4 h.","Para duas pessoas: a × b ÷ (a + b).","O tempo conjunto é sempre menor que o menor dos dois."],"fonte":"Razões de trabalho."},
+ {"t":"Divisão proporcional","ctx":"Repartir um total.","key":"Direta: partes como os números. Inversa: como os **inversos**.","pts":["1.200 direto a 2, 3 e 5: 240, 360 e 600.","1.200 inverso a 2 e 3: 720 e 480.","Inverso de 2 e 3: 1/2 e 1/3, ou seja, 3 e 2."],"fonte":"Partilha proporcional."},
+ {"t":"Porcentagem em cadeia","ctx":"Aumentos e descontos sucessivos.","key":"Multiplique os **fatores**, nunca some as taxas.","pts":["+10% e depois +20%: 1,1 × 1,2 = 1,32, ou seja, +32%.","+25% e depois −20%: 1,25 × 0,8 = 1, volta ao início.","Desfazer +25% pede desconto de 20%."],"fonte":"Fatores de variação."},
+ {"t":"Médias","ctx":"Qual média usar.","key":"Ida e volta na mesma distância: média **harmônica**.","pts":["60 km/h na ida e 40 na volta: média 48 km/h, não 50.","Ponderada: soma de valor × peso ÷ soma dos pesos.","Velocidade média = distância total ÷ tempo total."],"fonte":"Médias."},
+ {"t":"Áreas planas","ctx":"As fórmulas que mais aparecem.","key":"Triângulo **b × h ÷ 2**; trapézio **(B + b) × h ÷ 2**; círculo **πr²**.","pts":["Retângulo: b × h. Losango: D × d ÷ 2.","Triângulo equilátero de lado L: L²√3 ÷ 4.","Comprimento da circunferência: 2πr."],"fonte":"Geometria plana."},
+ {"t":"Triângulos e polígonos","ctx":"Ângulos, lados e diagonais.","key":"Pitágoras: **a² = b² + c²**.","pts":["Ternos úteis: 3-4-5 e 5-12-13, e seus múltiplos.","Soma dos ângulos internos: (n − 2) × 180°.","Diagonais: n × (n − 3) ÷ 2."],"fonte":"Geometria plana."},
+ {"t":"Volumes","ctx":"Sólidos comuns.","key":"Prisma e cilindro: **área da base × altura**. Pirâmide e cone: **um terço** disso.","pts":["Esfera: 4πr³ ÷ 3.","Caixa de 2 m × 1,5 m × 1 m: 3 m³ = 3.000 L.","Converta as unidades antes da conta."],"fonte":"Geometria espacial."},
+ {"t":"Escala","ctx":"Mapa, planta e realidade.","key":"Escala **1:500**: 1 cm no papel vale **5 m**.","pts":["4 cm na planta: 20 m.","4 cm² na planta: 100 m², porque a escala entra ao quadrado."],"fonte":"Semelhança."},
+ {"t":"Matrizes e produto","ctx":"Linhas × colunas.","key":"(m×n)·(n×p) dá **m×p**.","pts":["Só existe se as colunas da 1ª igualam as linhas da 2ª.","Elemento: linha da 1ª vezes coluna da 2ª, somando.","Em geral, A·B é diferente de B·A.","Transposta troca linhas por colunas."],"fonte":"Álgebra matricial."},
+ {"t":"Determinante","ctx":"Só para matriz quadrada.","key":"2×2: **ad − bc**. 3×3: regra de **Sarrus**.","pts":["det(kA) = kⁿ · det A, em matriz n×n.","det(A·B) = det A · det B; det da transposta é igual.","Trocar duas linhas muda o sinal.","Linha nula ou linhas proporcionais: det = 0."],"fonte":"Álgebra matricial."},
+ {"t":"Inversa e sistemas","ctx":"Quando há solução única.","key":"A tem inversa só se **det A ≠ 0**.","pts":["det(A⁻¹) = 1 ÷ det A.","Sistema quadrado com det ≠ 0: solução única.","Com det = 0: nenhuma ou infinitas soluções."],"fonte":"Álgebra matricial."}
+],
+"avancado":[
+ ["Direta ou inversa na composta","Compare cada grandeza com a incógnita, deixando as outras paradas. Mais gente para a mesma tarefa: menos dias (inversa). Mais processos com a mesma equipe: mais dias (direta)."],
+ ["Matriz definida por regra","Quando o enunciado dá a fórmula do elemento aᵢⱼ, i é a linha e j é a coluna. Para aᵢⱼ = 2i − j em ordem 2, a matriz tem 1 e 0 na primeira linha, 3 e 2 na segunda."],
+ ["Ampliação de figuras","Dobrar o raio de um círculo quadruplica a área. Dobrar a aresta de um cubo multiplica o volume por 8. A banca costuma oferecer “o dobro” como distrator."]
+],
+"miolo":[
+ {"tipo":"tabela","t":"Sólidos","cab":["Sólido","Volume"],"lin":[["Paralelepípedo","a × b × c"],["Cubo","a³"],["Cilindro","πr²h"],["Cone","πr²h ÷ 3"],["Pirâmide","base × h ÷ 3"],["Esfera","4πr³ ÷ 3"]]},
+ {"tipo":"passos","t":"Sarrus em matriz 3×3","lin":["Repita as duas primeiras colunas à direita.","Some os três produtos das diagonais que descem.","Some os três produtos das diagonais que sobem.","Determinante = **descem − sobem**."]},
+ {"tipo":"fluxo","t":"Regra de três","q":"Quando uma grandeza aumenta, a outra também aumenta?","ramos":[{"r":"Sim: direta","ok":1,"txt":"Iguale as razões.","pts":["a/b = c/x."]},{"r":"Não: inversa","txt":"Iguale os produtos.","pts":["a × b = c × x."]}]}
+],
+"peg":[
+ ["Um aumento de 20% seguido de desconto de 20% devolve o preço original.","O preço fica **4% menor**: 1,2 × 0,8 = 0,96."],
+ ["Se A faz um serviço em 12 h e B em 6 h, juntos levam 9 h.","Somam-se as velocidades: **4 h**."],
+ ["Quem vai a 60 km/h e volta a 40 km/h tem média de 50 km/h.","A média é **48 km/h**."],
+ ["Dobrando as medidas de um reservatório, o volume dobra.","O volume fica **8 vezes** maior."],
+ ["det(2A) = 2 · det A para uma matriz 3×3.","É 2³ · det A, ou seja, **8 · det A**."],
+ ["O produto de matrizes é comutativo.","Em geral, **A·B ≠ B·A**."]
+],
+"fecho":["Composta: ache o que **1 faz em 1 dia**.","Trabalho junto: some as frações.","Porcentagem: multiplique fatores.","Área cresce com **k²**; volume, com **k³**.","1 m³ = **1.000 L**.","det 2×2 = ad − bc; inversa só com det ≠ 0."],
+"sim":[
+ {"e":"Quatro agentes, trabalhando no mesmo ritmo, analisam 120 processos em 6 dias. Mantido o ritmo, seis agentes analisarão 270 processos em","alts":["6 dias.","8 dias.","9 dias.","10 dias.","12 dias."],"g":2,"com":"Cada agente analisa 5 processos por dia. Seis agentes fazem 30 por dia, e 270 ÷ 30 = 9. A alternativa A repete o prazo original.","card":"02"},
+ {"e":"Um equipamento teve o preço aumentado em 25% e, depois, reduzido em 20%. Em relação ao preço inicial, o preço final é","alts":["igual.","5% maior.","5% menor.","10% maior.","4% menor."],"g":0,"com":"1,25 × 0,80 = 1,00. A alternativa B vem da soma errada das taxas (25 − 20).","card":"05"},
+ {"e":"Um escrivão organiza um arquivo sozinho em 12 horas; outro, em 6 horas. Trabalhando juntos, sem mudar o ritmo, eles levarão","alts":["3 horas.","4 horas.","8 horas.","9 horas.","18 horas."],"g":1,"com":"1/12 + 1/6 = 1/4 do arquivo por hora. A alternativa D é a média dos tempos, e a E, a soma.","card":"03"},
+ {"e":"Um reservatório cilíndrico tem 1 m de raio e 2 m de altura. Considerando π = 3,14, sua capacidade é de","alts":["628 L.","2.000 L.","3.140 L.","6.280 L.","12.560 L."],"g":3,"com":"V = π × 1² × 2 = 6,28 m³ = 6.280 L. A alternativa C esquece a altura de 2 m.","card":"09"},
+ {"e":"Se A é uma matriz quadrada de ordem 3 e det A = 5, então det(2A) é igual a","alts":["5.","10.","20.","30.","40."],"g":4,"com":"det(2A) = 2³ × 5 = 40. A alternativa B multiplica o determinante só por 2.","card":"12"},
+ {"e":"Seja A a matriz 2×2 em que aᵢⱼ = 2i − j. O determinante de A é","alts":["−2.","0.","4.","2.","6."],"g":3,"com":"A tem linhas (1, 0) e (3, 2). det = 1 × 2 − 0 × 3 = 2.","card":"12"},
+ {"e":"Em uma planta na escala 1:500, uma sala ocupa 4 cm². A área real da sala é","alts":["20 m².","100 m².","200 m².","2.000 m².","10.000 m²."],"g":1,"com":"Cada 1 cm vale 5 m, então 1 cm² vale 25 m² e 4 cm² valem 100 m². A alternativa A usa o fator 5 uma só vez.","card":"10"}
+],
+"conferir":["Use o valor de π que o enunciado mandar; sem indicação, costuma-se deixar a resposta em função de π."],
+"fontes":[["CONTEÚDO","Definições e fórmulas de matemática do ensino médio, com todas as contas refeitas",""]]
+}
