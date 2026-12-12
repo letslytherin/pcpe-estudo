@@ -450,6 +450,23 @@ body:has(.pbar:not([hidden])){padding-bottom:140px}
 .rev-yes{background:#2e7a4b;color:#fff}
 .rev-sair{margin-top:8px;background:none;border:0;color:var(--muted);font:600 13px var(--f-body);text-decoration:underline;cursor:pointer;padding:6px 0}
 .rev-ok{font-weight:700;color:#2e7a4b;margin:0 0 4px}
+.cc-f{margin:0;font-size:17px;line-height:1.75;color:var(--ink);overflow-wrap:anywhere}
+.cc-w{font:600 17px/1.4 var(--f-body);color:var(--ink);background:none;border:0;border-bottom:2px dotted var(--line);padding:1px 1px;margin:0;cursor:pointer;border-radius:4px}
+.cc-w.on{background:rgba(208,71,58,.2);border-bottom:2px solid #d0473a;color:var(--ink)}
+.cc-w:disabled{cursor:default}
+.cc-b{min-height:46px;border-radius:12px;font:700 15px var(--f-body);cursor:pointer;background:var(--card);color:var(--ink);border:1px solid var(--accent)}
+.cc-q{margin:0;font-size:15px;line-height:1.45}
+.cc-conf{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.cc-conf button,.fd-conf button,.rv-conf button{min-height:44px;border-radius:12px;font:700 13.5px/1.2 var(--f-body);cursor:pointer;background:var(--card);color:var(--ink);border:1px solid var(--line);padding:6px 4px}
+.cc-conf button[data-cf="s"],.fd-conf button[data-fc="s"],.rv-conf button[data-rc="s"]{border-color:#2e7a4b}
+.cc-conf button[data-cf="c"],.fd-conf button[data-fc="c"],.rv-conf button[data-rc="c"]{border-color:#d06e3a}
+.cc-res{display:flex;flex-direction:column;gap:8px;font-size:15px;line-height:1.5}
+.cc-res>b{color:#b4532a}.cc-res.ok>b{color:#2e7a4b}.cc-res.meio>b{color:#b06d0f}
+.cc-res p{margin:0}
+.cc-s{color:#2e7a4b}.cc-c{color:#b06d0f}.cc-x{color:#b4532a}
+.fd-conf,.rv-conf{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:8px}
+.fd-cq,.rv-cq{margin:8px 0 0;font-size:14px;font-weight:600;color:var(--ink)}
+.fd-opts button.pick{background:rgba(59,111,216,.16);font-weight:700}
 /* ---------- folha de revisão (visual Bebas/Barlow, azul-marinho e dourado) ---------- */
 .rvlink{display:inline-flex;align-items:center;gap:4px;margin:6px 8px 0 0;font:700 13px var(--f-body);color:#0d1530;background:#f5b84a;border:0;border-radius:999px;padding:6px 12px;cursor:pointer}
 .rvlink:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
@@ -704,6 +721,10 @@ html.fo-aberta,html.fo-aberta body{overflow:hidden}
     <section class="card" id="rev-card">
       <h2>Revisão dos erros de hoje</h2>
       <div id="rev"></div>
+    </section>
+    <section class="card" id="caca-card">
+      <h2>Caça ao erro</h2>
+      <div id="caca"></div>
     </section>
     <section class="card">
       <h2>Treino de hoje</h2>
@@ -1803,7 +1824,7 @@ function card(e){
   if(e.f)return{f:e.a,v:e.f};
   return{f:`Refaça a questão${e.q?' Q'+e.q:''} no Gran sem olhar o gabarito: ${e.a}.`,v:'Conferiu? Leia o comentário do professor e escreva a regra numa frase em "O que fixar" quando anotar o erro.',refazer:true};
 }
-let fila=[],pos=0,virado=false,feitosHoje=0,ativo=false;
+let fila=[],pos=0,virado=false,feitosHoje=0,ativo=false,conf='s';
 function due(){
   const L=API.list(),h=hoje();
   const rev=[],novos=[];
@@ -1821,7 +1842,7 @@ function resumo(){
     $('rev').innerHTML=`<p class="rev-ok">${d.revHoje?`✓ Revisão de hoje feita: ${d.revHoje} ${d.revHoje===1?'cartão':'cartões'}.`:'Nada para revisar hoje.'}</p><p class="muted xsmall">${d.fixados} de ${d.total} erros já fixados (30 dias sem esquecer). Amanhã tem mais.</p>`;
     return;}
   $('rev').innerHTML=`<p>Hoje: <b>${nRev+nNov}</b> ${nRev+nNov===1?'cartão':'cartões'}${nRev?` · ${nRev} para revisar`:''}${nNov?` · ${nNov} ${nNov===1?'novo':'novos'}`:''}.</p>
-    <p class="muted xsmall">Você vê a pergunta, tenta lembrar e confere. Lembrou, o cartão volta em 2, 4, 7, 15 e 30 dias. Esqueceu, volta amanhã. ${d.fixados} de ${d.total} erros já fixados.</p>
+    <p class="muted xsmall">Você vê a pergunta, tenta lembrar e confere. Lembrou com certeza, o cartão volta em 2, 4, 7, 15 e 30 dias. Acertou inseguro, volta amanhã sem avançar. Esqueceu, volta amanhã. ${d.fixados} de ${d.total} erros já fixados.</p>
     <button type="button" class="rev-go" id="rev-start">Começar revisão</button>`;
   $('rev-start').addEventListener('click',()=>{fila=d.rev.slice(0,nRev).concat(d.novos.slice(0,nNov));pos=0;virado=false;feitosHoje=0;ativo=true;mostra();});
 }
@@ -1833,20 +1854,149 @@ function mostra(){
     <p class="rev-f">${esc(c.f)}</p>
     ${virado?`<div class="rev-v">${esc(c.v)}</div>
       <p class="muted xsmall">${esc(e.a)}${e.q?' · Q'+esc(e.q):''}</p>
-      <div class="rev-acts"><button type="button" class="rev-no" data-r="0">Esqueci</button><button type="button" class="rev-yes" data-r="1">${c.refazer?'Refiz e entendi':'Lembrei'}</button></div>`
-     :`<button type="button" class="rev-go" data-show="1">Ver a resposta</button>`}
+      ${conf==='c'&&!c.refazer?`<div class="rev-acts" style="grid-template-columns:1fr"><button type="button" class="rev-no" data-r="0">Entendi, volta amanhã</button></div>`
+        :`<div class="rev-acts"><button type="button" class="rev-no" data-r="0">${conf==='a'?'Errei':'Esqueci'}</button><button type="button" class="rev-yes" data-r="1">${c.refazer?'Refiz e entendi':conf==='a'?'Acertei, mas inseguro':'Lembrei'}</button></div>`}`
+     :c.refazer?`<button type="button" class="rev-go" data-show="1">Ver a resposta</button>`:`<p class="rv-cq">Tente responder de cabeça. Você sabe?</p><div class="rv-conf"><button type="button" data-rc="s">Sei responder</button><button type="button" data-rc="a">Acho que sei</button><button type="button" data-rc="c">Não lembro</button></div>`}
   </div><button type="button" class="rev-sair" id="rev-sair">Parar por hoje</button>`;
 }
 $('rev').addEventListener('click',ev=>{const t=ev.target.closest('button');if(!t||!ativo)return;
   if(t.id==='rev-sair'){ativo=false;resumo();return;}
-  if(t.dataset.show){virado=true;mostra();return;}
+  if(t.dataset.show){conf='s';virado=true;mostra();return;}
+  if(t.dataset.rc){conf=t.dataset.rc;virado=true;mostra();return;}
   if(t.dataset.r!=null){const e=fila[pos],cur=API.st(e.id),r=cur.r||{b:-1},ok=t.dataset.r==='1';
-    const b=ok?Math.min(r.b+1,5):0;const n=ok?mais(INT[b]):mais(1);
+    const firme=ok&&(conf==='s'||card(e).refazer);
+    const b=firme?Math.min(r.b+1,5):ok?Math.max(r.b,0):0;const n=firme?mais(INT[b]):mais(1);
     API.set(e.id,{r:{b,n,u:hoje()},t:(cur.t||[]).concat(ok?'v':'x')});
-    pos++;virado=false;feitosHoje++;mostra();}
+    pos++;virado=false;conf='s';feitosHoje++;mostra();}
 });
 window.__revRender=()=>{if(!ativo)resumo();};
 resumo();
+})();
+
+</script>
+<script>
+/* ---------- caça ao erro: frases no estilo da banca, certo ou errado, com confiança ---------- */
+(function(){
+const $=id=>document.getElementById(id);
+const F=window.__folhas||{};if(!$('caca'))return;
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const bold=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+const plain=s=>String(s||'').replace(/\*\*/g,'');
+const INT=[1,3,7,15,30];
+const SESSAO=12;
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const hoje=()=>iso(new Date());
+const mais=n=>{const d=new Date();d.setDate(d.getDate()+n);return iso(d);};
+const CURTO={'Direito Constitucional':'Constitucional','Direito Administrativo':'Administrativo','Direito Penal':'Penal','Direito Processual Penal':'Processo Penal','Legislação Estadual':'Leg. Estadual','Contabilidade Geral':'Contabilidade'};
+
+/* banco de frases: as pegadinhas das folhas (erradas) e as regras-chave dos cartões (certas) */
+const ITENS=[];
+for(const ch in F){const d=F[ch];
+  (d.peg||[]).forEach((p,i)=>ITENS.push({id:ch+'p'+i,ch,certo:false,x:plain(p[0]),v:p[1],area:d.area}));
+  (d.cards||[]).forEach((c,i)=>{if(!c||!c.t||!c.key)return;const k=plain(c.key).trim();if(k.length<12||k.length>220)return;
+    ITENS.push({id:ch+'c'+i,ch,certo:true,x:c.t+': '+(/^.[a-zà-ú]/.test(k)?k.charAt(0).toLowerCase()+k.slice(1):k),v:bold(c.key)+(c.fonte?' <i>('+esc(c.fonte)+')</i>':''),area:d.area,html:true});});
+}
+if(!ITENS.length){$('caca-card')&&($('caca-card').hidden=true);return;}
+const BY={};ITENS.forEach(it=>BY[it.id]=it);
+
+let fila=[],pos=0,fase='ler',marcadas=new Set(),resp=null,conf=null,feitosAgora=0,ativo=false;
+let pronto=false;
+let st={r:{},h:{}};
+const norm=v=>({r:{},h:{},...(v||{})});
+const sdoc=window.__st?window.__st.docStore('progresso/caca',v=>{st=norm(v);if(pronto&&!ativo)resumo();}):{set(o){st=norm({...st,...o});}};
+
+function chMap(){
+  const C=window.__crono,m={};if(!C)return{m,wi:0};
+  const now=new Date();now.setHours(0,0,0,0);const wi=Math.max(0,Math.floor((now-C.START)/864e5/7));
+  C.weeks.forEach((wk,i)=>wk.items.forEach(it=>{if(it.kind==='cap')m[it.id]={d:it.d,c:it.c,wi:i,done:!!C.done[it.id]};}));
+  return{m,wi};
+}
+/* hash estável pra variar a ordem sem sortear de novo a cada recarga */
+const hs=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0;};
+function sessao(){
+  const h=hoje(),{m,wi}=chMap();
+  const rev=[],nov=[];let feitos=0;
+  ITENS.forEach(it=>{const r=st.r[it.id];if(r&&r.u===h){feitos++;return;}
+    if(r){if(r.n<=h&&r.b<5)rev.push(it);return;}
+    const c=m[it.ch];if(!c)return;
+    let w=c.done?3:c.wi<wi?2:c.wi===wi?1.5:0;
+    if(window.__errChaps&&window.__errChaps.has(it.ch))w+=1.5;
+    if(w)nov.push({it,w:w+(hs(it.id+h)%1000)/1000});});
+  rev.sort((a,b)=>st.r[a.id].n.localeCompare(st.r[b.id].n));
+  nov.sort((a,b)=>b.w-a.w);
+  /* mistura: cerca de 6 erradas para 4 certas, como na prova */
+  const er=nov.filter(x=>!x.it.certo).map(x=>x.it),ce=nov.filter(x=>x.it.certo).map(x=>x.it);
+  const novos=[];while(novos.length<SESSAO&&(er.length||ce.length)){const pegaCerto=ce.length&&(!er.length||hs(novos.length+h)%10<4);novos.push(pegaCerto?ce.shift():er.shift());}
+  const livres=Math.max(0,SESSAO-feitos);
+  const nRev=Math.min(rev.length,livres),nNov=Math.min(novos.length,livres-nRev);
+  return{fila:rev.slice(0,nRev).concat(novos.slice(0,nNov)),nRev,nNov,feitos};
+}
+function stats(){
+  const L=Object.entries(st.h||{}).filter(([d])=>d>=mais(-6));
+  let sei=0,chute=0,erro=0;L.forEach(([,v])=>{sei+=v.s||0;chute+=v.c||0;erro+=v.x||0;});
+  const t=sei+chute+erro;if(!t)return '';
+  const pc=n=>Math.round(n*100/t)+'%';
+  return `<p class="muted xsmall">Últimos 7 dias, ${t} frases: <b class="cc-s">${pc(sei)} acertou sabendo explicar</b> · <b class="cc-c">${pc(chute)} acertou no feeling</b> · <b class="cc-x">${pc(erro)} errou</b>.</p>`;
+}
+function resumo(){
+  const s=sessao();
+  if(!s.fila.length){
+    $('caca').innerHTML=`<p class="rev-ok">${s.feitos?`✓ Caça de hoje feita: ${s.feitos} ${s.feitos===1?'frase':'frases'}.`:'Nada por hoje. Marque capítulos como feitos para liberar mais frases.'}</p>${stats()}`;return;}
+  $('caca').innerHTML=`<p>Hoje: <b>${s.fila.length}</b> ${s.fila.length===1?'frase':'frases'} no estilo da banca${s.nRev?` · ${s.nRev} de volta`:''}.</p>
+    <p class="muted xsmall">Leia devagar, toque na palavra que estragou a frase e diga se ela está certa ou errada. Antes do gabarito, diga se sabe explicar: acerto no feeling não conta como saber e a frase volta antes.</p>${stats()}
+    <button type="button" class="rev-go" id="cc-start">Começar a caça</button>`;
+  $('cc-start').addEventListener('click',()=>{fila=s.fila;pos=0;feitosAgora=0;ativo=true;novo();mostra();});
+}
+function novo(){fase='ler';marcadas=new Set();resp=null;conf=null;}
+function tag(it){const {m}=chMap(),c=m[it.ch];return c?`${CURTO[c.d]||c.d} · cap. ${esc(String(c.c).split(' ')[0].replace(/\.$/,''))}`:esc(it.area||'');}
+function frase(it){
+  return it.x.split(/\s+/).map((w,i)=>`<button type="button" class="cc-w${marcadas.has(i)?' on':''}" data-w="${i}"${fase==='fim'?' disabled':''}>${esc(w)}</button>`).join(' ');
+}
+function mostra(){
+  if(pos>=fila.length){ativo=false;$('caca').innerHTML=`<p class="rev-ok">✓ Caça feita: ${feitosAgora} ${feitosAgora===1?'frase':'frases'}.</p>${stats()}<p class="muted xsmall">As que você errou ou acertou no feeling voltam logo.</p>`;setTimeout(()=>{if(!ativo)resumo();},3000);return;}
+  const it=fila[pos],r=st.r[it.id];
+  let baixo='';
+  if(fase==='ler')baixo=`<p class="muted xsmall">${marcadas.size?'Marcou. Agora decida:':'Toque nas palavras que você acha que estão erradas (se achar alguma).'}</p>
+    <div class="rev-acts"><button type="button" class="cc-b" data-ce="1">Está certa</button><button type="button" class="cc-b" data-ce="0">Está errada</button></div>`;
+  else if(fase==='conf')baixo=`<p class="cc-q">Você respondeu <b>${resp?'certa':'errada'}</b>. Antes de ver: você sabe explicar por quê?</p>
+    <div class="cc-conf"><button type="button" data-cf="s">Sei explicar</button><button type="button" data-cf="a">Acho que é</button><button type="button" data-cf="c">Chutei</button></div>`;
+  else{
+    const ok=resp===it.certo;
+    const nota=!ok?'Errou.':conf==='s'?'Acertou e sabia.':'Acertou, mas no feeling.';
+    const mk=[...marcadas].sort((a,b)=>a-b).map(i=>it.x.split(/\s+/)[i]).join(' ');
+    baixo=`<div class="cc-res ${ok?(conf==='s'?'ok':'meio'):'bad'}"><b>${nota} A frase está ${it.certo?'CERTA':'ERRADA'}.</b>
+      <div class="rev-v">${it.certo?'É a regra: ':'O certo: '}${it.html?it.v:bold(it.v)}</div>
+      ${!it.certo&&mk?`<p class="xsmall">Você marcou: <b>${esc(mk)}</b>. Confira com o certo acima.</p>`:''}
+      ${!it.certo&&ok?`<p class="xsmall">Marcou o trecho que estava errado?</p><div class="rev-acts"><button type="button" class="rev-no" data-fim="0">Não acertei o ponto</button><button type="button" class="rev-yes" data-fim="1">Acertei o ponto</button></div>`
+        :`<div class="rev-acts" style="grid-template-columns:1fr"><button type="button" class="rev-go" data-fim="1">Próxima</button></div>`}
+    </div>`;
+  }
+  $('caca').innerHTML=`<div class="rev-box">
+    <div class="rev-top"><span class="er-disc">${tag(it)}</span><span class="muted xsmall">${pos+1} de ${fila.length}${r?'':' · nova'}</span></div>
+    <p class="cc-f">${frase(it)}</p>${baixo}
+    ${fase==='fim'&&F[it.ch]?`<button type="button" class="rvlink" data-folha="${it.ch}">Abrir a folha deste capítulo ▸</button>`:''}
+  </div><button type="button" class="rev-sair" id="cc-sair">Parar por hoje</button>`;
+}
+function grava(it,ponto){
+  const ok=resp===it.certo,sei=ok&&conf==='s'&&ponto;
+  const cur=st.r[it.id]||{b:-1};
+  const b=sei?Math.min(cur.b+1,4):ok?Math.max(cur.b,0):0;
+  const n=sei?mais(INT[b]):mais(1);
+  const h=hoje(),dia={...(st.h[h]||{})};const k=!ok?'x':sei?'s':'c';dia[k]=(dia[k]||0)+1;
+  const keepH={};Object.keys(st.h||{}).filter(d=>d>=mais(-30)).forEach(d=>keepH[d]=st.h[d]);keepH[h]=dia;
+  sdoc.set({r:{...st.r,[it.id]:{b,n,u:h}},h:keepH});
+}
+$('caca').addEventListener('click',ev=>{const t=ev.target.closest('button');if(!t||!ativo)return;
+  if(t.id==='cc-sair'){ativo=false;resumo();return;}
+  const it=fila[pos];
+  if(t.dataset.w!=null&&fase!=='fim'){const i=+t.dataset.w;if(marcadas.has(i))marcadas.delete(i);else marcadas.add(i);t.classList.toggle('on');
+    const p=$('caca').querySelector('.rev-box > p.muted');if(p&&fase==='ler')p.textContent=marcadas.size?'Marcou. Agora decida:':'Toque nas palavras que você acha que estão erradas (se achar alguma).';return;}
+  if(t.dataset.ce!=null){resp=t.dataset.ce==='1';fase='conf';mostra();return;}
+  if(t.dataset.cf){conf=t.dataset.cf;fase='fim';mostra();return;}
+  if(t.dataset.fim!=null){grava(it,t.dataset.fim==='1');pos++;feitosAgora++;novo();mostra();}
+});
+window.__cacaRender=()=>{if(!ativo)resumo();};
+pronto=true;resumo();
 })();
 
 </script>
@@ -1963,12 +2113,12 @@ function weight(p,M,wi){
   if(p.err)w=Math.max(w,2.5)*1.6;
   else if(window.__errChaps&&window.__errChaps.has(p.ch))w=Math.max(w,1)*1.8;
   if(!w)return 0;
-  const v=st.v[p.id];if(p.k==='q'){if(v==='x')w*=2.2;else if(v==='v')w*=.35;}
+  const v=st.v[p.id];if(p.k==='q'){if(v==='x')w*=2.2;else if(v==='c')w*=1.6;else if(v==='v')w*=.35;}
   return w/(1+(seen[p.id]||0)*1.6);
 }
 function pick(n){
   const {m,wi}=chMap();const ok=p=>view==='q'?p.k==='q':view==='e'?!!p.err:true;
-  const wt=p=>view==='e'?1/(1+(seen[p.id]||0))*(st.v[p.id]==='v'?.4:1):weight(p,m,wi);
+  const wt=p=>view==='e'?1/(1+(seen[p.id]||0))*(st.v[p.id]==='v'?.4:st.v[p.id]==='c'?1.5:1):weight(p,m,wi);
   let pool=RAW.filter(p=>ok(p)&&!shown.has(p.id)),W=pool.map(wt);
   if(!W.some(x=>x>0)){shown.clear();pool=RAW.filter(ok);W=pool.map(wt);}
   const out=[];let last='';
@@ -1990,10 +2140,10 @@ function card(p,M){
   return `<article class="fd-post" data-id="${p.id}"><div class="fd-av" style="background:${f[2]}" aria-hidden="true">${f[3]}</div><div><div class="fd-h"><b>${esc(f[0])}</b><span>@${f[1]}</span><span class="fd-tag">${tag(p,M)}</span></div>${p.err?'<div class="fd-err">🔁 você errou isso no Gran</div>':''}${body}
     <div class="fd-acts"><button type="button" class="lk" data-lk="${p.id}" aria-pressed="${lk}">${lk?'♥':'♡'} Curtir</button><button type="button" class="sv" data-sv="${p.id}" aria-pressed="${sv}">${sv?'★':'☆'} Salvar</button></div></div></article>`;
 }
-function reveal(el,p,chosen){
+function reveal(el,p,chosen,feeling){
   el.querySelectorAll('[data-q]').forEach((b,i)=>{b.disabled=true;if(i===p.a)b.classList.add('ok');else if(i===chosen)b.classList.add('bad');});
   const ok=chosen===p.a;
-  el.querySelector('.fd-r').innerHTML=`<p class="fd-res"><b>${ok?'Acertou.':'Errou. A certa está em verde.'}</b>${esc(p.e)}</p>`+
+  el.querySelector('.fd-r').innerHTML=`<p class="fd-res"><b>${!ok?'Errou. A certa está em verde.':feeling?'Acertou, mas no feeling: esse post vai voltar.':'Acertou.'}</b>${esc(p.e)}</p>`+
     (!ok&&serr?`<div class="fd-acts"><button type="button" data-cad="${p.id}">＋ Mandar pro caderno de erros</button></div>`:'');
 }
 function append(L){
@@ -2027,7 +2177,12 @@ $('fd-seg').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if
 $('fd-list').addEventListener('click',e=>{
   const t=e.target.closest('button');if(!t)return;const art=t.closest('.fd-post');
   if(t.dataset.th){const d=art.querySelector('.fd-th');d.hidden=!d.hidden;t.textContent=d.hidden?`Mostrar sequência (${d.children.length})`:'Esconder sequência';}
-  else if(t.dataset.q){const p=BY[t.dataset.q],i=+t.dataset.i;reveal(art,p,i);sdoc.set({v:{...st.v,[p.id]:i===p.a?'v':'x',[p.id+'#']:i}});}
+  else if(t.dataset.q){const p=BY[t.dataset.q],i=+t.dataset.i;art.dataset.ch=i;
+    art.querySelectorAll('[data-q]').forEach(b=>b.classList.toggle('pick',b===t));
+    art.querySelector('.fd-r').innerHTML=`<p class="fd-cq">Antes de ver: você sabe explicar por quê?</p><div class="fd-conf"><button type="button" data-fc="s">Sei explicar</button><button type="button" data-fc="a">Acho que é</button><button type="button" data-fc="c">Chutei</button></div>`;}
+  else if(t.dataset.fc){const p=BY[art.dataset.id],i=+art.dataset.ch,ok=i===p.a,sei=t.dataset.fc==='s';
+    art.querySelectorAll('[data-q]').forEach(b=>b.classList.remove('pick'));reveal(art,p,i,ok&&!sei);
+    sdoc.set({v:{...st.v,[p.id]:!ok?'x':sei?'v':'c',[p.id+'#']:i}});}
   else if(t.dataset.lk){const id=t.dataset.lk,on=!st.l[id],l={...st.l};if(on)l[id]=1;else delete l[id];sdoc.set({l});t.setAttribute('aria-pressed',on);t.textContent=(on?'♥':'♡')+' Curtir';}
   else if(t.dataset.sv){const id=t.dataset.sv,on=!st.s[id],s={...st.s};if(on)s[id]=1;else delete s[id];sdoc.set({s});t.setAttribute('aria-pressed',on);t.textContent=(on?'★':'☆')+' Salvar';}
   else if(t.dataset.cad){const p=BY[t.dataset.cad],c=chMap().m[p.ch];if(!serr||!c)return;

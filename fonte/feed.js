@@ -34,12 +34,12 @@ function weight(p,M,wi){
   if(p.err)w=Math.max(w,2.5)*1.6;
   else if(window.__errChaps&&window.__errChaps.has(p.ch))w=Math.max(w,1)*1.8;
   if(!w)return 0;
-  const v=st.v[p.id];if(p.k==='q'){if(v==='x')w*=2.2;else if(v==='v')w*=.35;}
+  const v=st.v[p.id];if(p.k==='q'){if(v==='x')w*=2.2;else if(v==='c')w*=1.6;else if(v==='v')w*=.35;}
   return w/(1+(seen[p.id]||0)*1.6);
 }
 function pick(n){
   const {m,wi}=chMap();const ok=p=>view==='q'?p.k==='q':view==='e'?!!p.err:true;
-  const wt=p=>view==='e'?1/(1+(seen[p.id]||0))*(st.v[p.id]==='v'?.4:1):weight(p,m,wi);
+  const wt=p=>view==='e'?1/(1+(seen[p.id]||0))*(st.v[p.id]==='v'?.4:st.v[p.id]==='c'?1.5:1):weight(p,m,wi);
   let pool=RAW.filter(p=>ok(p)&&!shown.has(p.id)),W=pool.map(wt);
   if(!W.some(x=>x>0)){shown.clear();pool=RAW.filter(ok);W=pool.map(wt);}
   const out=[];let last='';
@@ -61,10 +61,10 @@ function card(p,M){
   return `<article class="fd-post" data-id="${p.id}"><div class="fd-av" style="background:${f[2]}" aria-hidden="true">${f[3]}</div><div><div class="fd-h"><b>${esc(f[0])}</b><span>@${f[1]}</span><span class="fd-tag">${tag(p,M)}</span></div>${p.err?'<div class="fd-err">🔁 você errou isso no Gran</div>':''}${body}
     <div class="fd-acts"><button type="button" class="lk" data-lk="${p.id}" aria-pressed="${lk}">${lk?'♥':'♡'} Curtir</button><button type="button" class="sv" data-sv="${p.id}" aria-pressed="${sv}">${sv?'★':'☆'} Salvar</button></div></div></article>`;
 }
-function reveal(el,p,chosen){
+function reveal(el,p,chosen,feeling){
   el.querySelectorAll('[data-q]').forEach((b,i)=>{b.disabled=true;if(i===p.a)b.classList.add('ok');else if(i===chosen)b.classList.add('bad');});
   const ok=chosen===p.a;
-  el.querySelector('.fd-r').innerHTML=`<p class="fd-res"><b>${ok?'Acertou.':'Errou. A certa está em verde.'}</b>${esc(p.e)}</p>`+
+  el.querySelector('.fd-r').innerHTML=`<p class="fd-res"><b>${!ok?'Errou. A certa está em verde.':feeling?'Acertou, mas no feeling: esse post vai voltar.':'Acertou.'}</b>${esc(p.e)}</p>`+
     (!ok&&serr?`<div class="fd-acts"><button type="button" data-cad="${p.id}">＋ Mandar pro caderno de erros</button></div>`:'');
 }
 function append(L){
@@ -98,7 +98,12 @@ $('fd-seg').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if
 $('fd-list').addEventListener('click',e=>{
   const t=e.target.closest('button');if(!t)return;const art=t.closest('.fd-post');
   if(t.dataset.th){const d=art.querySelector('.fd-th');d.hidden=!d.hidden;t.textContent=d.hidden?`Mostrar sequência (${d.children.length})`:'Esconder sequência';}
-  else if(t.dataset.q){const p=BY[t.dataset.q],i=+t.dataset.i;reveal(art,p,i);sdoc.set({v:{...st.v,[p.id]:i===p.a?'v':'x',[p.id+'#']:i}});}
+  else if(t.dataset.q){const p=BY[t.dataset.q],i=+t.dataset.i;art.dataset.ch=i;
+    art.querySelectorAll('[data-q]').forEach(b=>b.classList.toggle('pick',b===t));
+    art.querySelector('.fd-r').innerHTML=`<p class="fd-cq">Antes de ver: você sabe explicar por quê?</p><div class="fd-conf"><button type="button" data-fc="s">Sei explicar</button><button type="button" data-fc="a">Acho que é</button><button type="button" data-fc="c">Chutei</button></div>`;}
+  else if(t.dataset.fc){const p=BY[art.dataset.id],i=+art.dataset.ch,ok=i===p.a,sei=t.dataset.fc==='s';
+    art.querySelectorAll('[data-q]').forEach(b=>b.classList.remove('pick'));reveal(art,p,i,ok&&!sei);
+    sdoc.set({v:{...st.v,[p.id]:!ok?'x':sei?'v':'c',[p.id+'#']:i}});}
   else if(t.dataset.lk){const id=t.dataset.lk,on=!st.l[id],l={...st.l};if(on)l[id]=1;else delete l[id];sdoc.set({l});t.setAttribute('aria-pressed',on);t.textContent=(on?'♥':'♡')+' Curtir';}
   else if(t.dataset.sv){const id=t.dataset.sv,on=!st.s[id],s={...st.s};if(on)s[id]=1;else delete s[id];sdoc.set({s});t.setAttribute('aria-pressed',on);t.textContent=(on?'★':'☆')+' Salvar';}
   else if(t.dataset.cad){const p=BY[t.dataset.cad],c=chMap().m[p.ch];if(!serr||!c)return;

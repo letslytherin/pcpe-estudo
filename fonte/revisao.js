@@ -15,7 +15,7 @@ function card(e){
   if(e.f)return{f:e.a,v:e.f};
   return{f:`Refaça a questão${e.q?' Q'+e.q:''} no Gran sem olhar o gabarito: ${e.a}.`,v:'Conferiu? Leia o comentário do professor e escreva a regra numa frase em "O que fixar" quando anotar o erro.',refazer:true};
 }
-let fila=[],pos=0,virado=false,feitosHoje=0,ativo=false;
+let fila=[],pos=0,virado=false,feitosHoje=0,ativo=false,conf='s';
 function due(){
   const L=API.list(),h=hoje();
   const rev=[],novos=[];
@@ -33,7 +33,7 @@ function resumo(){
     $('rev').innerHTML=`<p class="rev-ok">${d.revHoje?`✓ Revisão de hoje feita: ${d.revHoje} ${d.revHoje===1?'cartão':'cartões'}.`:'Nada para revisar hoje.'}</p><p class="muted xsmall">${d.fixados} de ${d.total} erros já fixados (30 dias sem esquecer). Amanhã tem mais.</p>`;
     return;}
   $('rev').innerHTML=`<p>Hoje: <b>${nRev+nNov}</b> ${nRev+nNov===1?'cartão':'cartões'}${nRev?` · ${nRev} para revisar`:''}${nNov?` · ${nNov} ${nNov===1?'novo':'novos'}`:''}.</p>
-    <p class="muted xsmall">Você vê a pergunta, tenta lembrar e confere. Lembrou, o cartão volta em 2, 4, 7, 15 e 30 dias. Esqueceu, volta amanhã. ${d.fixados} de ${d.total} erros já fixados.</p>
+    <p class="muted xsmall">Você vê a pergunta, tenta lembrar e confere. Lembrou com certeza, o cartão volta em 2, 4, 7, 15 e 30 dias. Acertou inseguro, volta amanhã sem avançar. Esqueceu, volta amanhã. ${d.fixados} de ${d.total} erros já fixados.</p>
     <button type="button" class="rev-go" id="rev-start">Começar revisão</button>`;
   $('rev-start').addEventListener('click',()=>{fila=d.rev.slice(0,nRev).concat(d.novos.slice(0,nNov));pos=0;virado=false;feitosHoje=0;ativo=true;mostra();});
 }
@@ -45,17 +45,20 @@ function mostra(){
     <p class="rev-f">${esc(c.f)}</p>
     ${virado?`<div class="rev-v">${esc(c.v)}</div>
       <p class="muted xsmall">${esc(e.a)}${e.q?' · Q'+esc(e.q):''}</p>
-      <div class="rev-acts"><button type="button" class="rev-no" data-r="0">Esqueci</button><button type="button" class="rev-yes" data-r="1">${c.refazer?'Refiz e entendi':'Lembrei'}</button></div>`
-     :`<button type="button" class="rev-go" data-show="1">Ver a resposta</button>`}
+      ${conf==='c'&&!c.refazer?`<div class="rev-acts" style="grid-template-columns:1fr"><button type="button" class="rev-no" data-r="0">Entendi, volta amanhã</button></div>`
+        :`<div class="rev-acts"><button type="button" class="rev-no" data-r="0">${conf==='a'?'Errei':'Esqueci'}</button><button type="button" class="rev-yes" data-r="1">${c.refazer?'Refiz e entendi':conf==='a'?'Acertei, mas inseguro':'Lembrei'}</button></div>`}`
+     :c.refazer?`<button type="button" class="rev-go" data-show="1">Ver a resposta</button>`:`<p class="rv-cq">Tente responder de cabeça. Você sabe?</p><div class="rv-conf"><button type="button" data-rc="s">Sei responder</button><button type="button" data-rc="a">Acho que sei</button><button type="button" data-rc="c">Não lembro</button></div>`}
   </div><button type="button" class="rev-sair" id="rev-sair">Parar por hoje</button>`;
 }
 $('rev').addEventListener('click',ev=>{const t=ev.target.closest('button');if(!t||!ativo)return;
   if(t.id==='rev-sair'){ativo=false;resumo();return;}
-  if(t.dataset.show){virado=true;mostra();return;}
+  if(t.dataset.show){conf='s';virado=true;mostra();return;}
+  if(t.dataset.rc){conf=t.dataset.rc;virado=true;mostra();return;}
   if(t.dataset.r!=null){const e=fila[pos],cur=API.st(e.id),r=cur.r||{b:-1},ok=t.dataset.r==='1';
-    const b=ok?Math.min(r.b+1,5):0;const n=ok?mais(INT[b]):mais(1);
+    const firme=ok&&(conf==='s'||card(e).refazer);
+    const b=firme?Math.min(r.b+1,5):ok?Math.max(r.b,0):0;const n=firme?mais(INT[b]):mais(1);
     API.set(e.id,{r:{b,n,u:hoje()},t:(cur.t||[]).concat(ok?'v':'x')});
-    pos++;virado=false;feitosHoje++;mostra();}
+    pos++;virado=false;conf='s';feitosHoje++;mostra();}
 });
 window.__revRender=()=>{if(!ativo)resumo();};
 resumo();
