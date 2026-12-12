@@ -1,0 +1,53 @@
+{
+"id":"w1-9","area":"Português","conferido":"12/12/2026",
+"titulo":"Texto que se sustenta: **coesão e coerência**",
+"lead":"Como as palavras retomam e ligam ideias (coesão) e o que faz o texto ter sentido (coerência). A banca pede o referente de um termo e a troca de conectivos.",
+"trilha":[["Coesão referencial","retomar e antecipar"],["Coesão sequencial","conectivos"],["Coerência","sentido do todo"],["Reescrita","o que a banca troca"]],
+"nums":[["2 direções","anáfora retoma o que já veio; catáfora antecipa o que vem"],["3 demonstrativos","este anuncia; esse retoma; aquele aponta o mais distante"],["4 regras","de coerência: repetição, progressão, não contradição e relação"],["1 teste","troque o termo pelo referente: a frase precisa continuar fazendo sentido"]],
+"mudou":[],
+"mudou_nota":"Sem norma nova. Coesão e coerência não são fixadas por lei: valem a norma-padrão e os conceitos usuais de linguística textual.",
+"cards":[
+ {"t":"Coesão x coerência","ctx":"São ligadas, mas não são a mesma coisa.","key":"Coesão é a **ligação na superfície**; coerência é o **sentido do conjunto**.","pts":["Há texto coerente com poucos conectivos.","Há texto cheio de conectivos e sem sentido."],"fonte":"Linguística textual."},
+ {"t":"Anáfora","ctx":"A retomada é o caso mais cobrado.","key":"O termo **retoma** algo que **já apareceu**.","pts":["Pronomes: ele, o, lhe, que, cujo, esse, isso.","Também advérbios (lá, aí), numerais e sinônimos."],"mac":"Anáfora olha para trás.","fonte":"Norma-padrão."},
+ {"t":"Catáfora","ctx":"A palavra chega antes da informação.","key":"O termo **antecipa** algo que **ainda virá**.","pts":["Quero só isto: silêncio.","Costuma vir com dois-pontos.","Ele chegou cedo, o delegado."],"fonte":"Norma-padrão."},
+ {"t":"Este, esse, aquele","ctx":"Uso dentro do texto.","key":"**Este** anuncia; **esse** retoma.","pts":["Entre dois citados: este é o último; aquele, o primeiro.","A banca costuma aceitar “este” retomando o termo imediatamente anterior."],"fonte":"Norma-padrão."},
+ {"t":"Elipse e zeugma","ctx":"Omitir também liga.","key":"Elipse omite termo **subentendido**; zeugma omite termo **já dito**.","pts":["O agente entrou e revistou a sala: sujeito oculto na segunda oração.","Eu estudo Direito; ela, Contabilidade. A vírgula marca o verbo omitido."],"fonte":"Norma-padrão."},
+ {"t":"Coesão lexical","ctx":"Retomar sem pronome.","key":"Sinônimo, **hiperônimo**, epíteto ou repetição.","pts":["Hiperônimo é o termo geral: arma para revólver.","Hipônimo é o específico: revólver para arma.","Epíteto: “o Velho Chico” para o rio São Francisco."],"fonte":"Semântica textual."},
+ {"t":"Que, o qual, cujo, onde","ctx":"Relativos retomam e ligam ao mesmo tempo.","key":"**Cujo** indica posse e não admite artigo depois.","pts":["Concorda com a coisa possuída: o autor cujas obras li.","**Onde** só retoma lugar.","“O qual” ajuda a desfazer ambiguidade de gênero ou número."],"fonte":"Norma-padrão."},
+ {"t":"Causa e explicação","ctx":"Conectivos que trocam entre si.","key":"**Porquanto** = porque, pois, já que, visto que.","pts":["“Como” no início da frase costuma indicar causa.","“Na medida em que” indica causa."],"fonte":"Norma-padrão."},
+ {"t":"Oposição e concessão","ctx":"Mesmo sentido geral, construção diferente.","key":"**Mas, porém, contudo** opõem; **embora, conquanto** concedem.","pts":["Concessivas pedem, em regra, subjuntivo: embora **seja**.","“Posto que” é concessivo na norma-padrão.","“Não obstante” pode ter os dois valores, conforme o verbo."],"fonte":"Norma-padrão."},
+ {"t":"Conclusão, condição e proporção","ctx":"Os outros valores mais pedidos.","key":"**Pois** depois do verbo é **conclusivo**.","pts":["Conclusão: portanto, logo, por conseguinte.","Condição: caso, contanto que, desde que (com subjuntivo).","Proporção: **à medida que**, à proporção que."],"mac":"À medida que = proporção. Na medida em que = causa.","fonte":"Norma-padrão."},
+ {"t":"Ambiguidade","ctx":"A referência mal feita quebra o sentido.","key":"Pronome com **dois possíveis referentes** gera duplo sentido.","pts":["O delegado disse ao agente que seu relatório sumiu.","Relatório de quem? Use “o relatório deste” ou reescreva."],"fonte":"Norma-padrão."},
+ {"t":"Regras de coerência","ctx":"Quatro condições clássicas.","key":"Repetir, **progredir**, **não contradizer** e relacionar.","pts":["Repetição: há um fio que volta.","Progressão: entra informação nova.","Relação: os fatos citados têm ligação no mundo do texto."],"fonte":"Modelo das metarregras (M. Charolles)."}
+],
+"avancado":[
+ ["O referente pode ser uma oração inteira","“Isso”, “o que” e “fato que” podem retomar toda a ideia anterior, e não só um substantivo. Em “Ele faltou, o que irritou a chefia”, o “que irritou” é a falta."],
+ ["Trocar conectivo exige dois testes","A troca precisa manter o sentido e a correção. “Embora” e “mas” têm ideia de oposição, mas não se trocam sem mexer no verbo e na pontuação."],
+ ["Coerência depende de contexto","Ironia, metáfora e conhecimento do mundo podem tornar coerente o que, ao pé da letra, parece contradição."]
+],
+"miolo":[
+ {"tipo":"tabela","t":"Conectivos que a banca troca","cab":["Valor","Exemplos"],"lin":[["Causa","porque, porquanto, já que, visto que, na medida em que"],["Concessão","embora, conquanto, ainda que, mesmo que, apesar de"],["Adversidade","mas, porém, contudo, todavia, no entanto, entretanto"],["Conclusão","portanto, logo, por isso, por conseguinte"],["Condição","se, caso, contanto que, desde que"],["Finalidade","para que, a fim de que"],["Proporção","à medida que, à proporção que"],["Conformidade","conforme, segundo, consoante"]]},
+ {"tipo":"fluxo","t":"Como achar o referente","q":"O pronome concorda em gênero e número com qual termo anterior?","ramos":[{"r":"Só um candidato","ok":1,"txt":"Substitua o pronome por ele e releia.","pts":["Fez sentido: é o referente."]},{"r":"Mais de um candidato","txt":"Decida pelo sentido do trecho.","pts":["O mais próximo nem sempre é o certo.","Sem como decidir: há ambiguidade."]}]},
+ {"tipo":"macete","t":"Pares parecidos","txt":"**Em vez de** = no lugar de. **Ao invés de** = ao contrário de. **A princípio** = no começo. **Em princípio** = em tese."}
+],
+"peg":[
+ ["“Porquanto” introduz uma conclusão e equivale a “portanto”.","Introduz **causa ou explicação**: equivale a porque."],
+ ["“Conquanto” equivale a “contanto que”.","Conquanto é **concessivo** (embora). Contanto que é condição."],
+ ["Na catáfora, o pronome retoma um termo já citado.","Catáfora **antecipa**. Retomar é anáfora."],
+ ["Um texto sem conectivos é necessariamente incoerente.","A coerência está no **sentido**; pode haver sem conectivos."],
+ ["O pronome sempre se refere ao substantivo mais próximo.","Vale o **sentido** e a concordância, não a distância."],
+ ["“À medida que” e “na medida em que” têm sempre o mesmo valor.","A primeira indica **proporção**; a segunda, **causa**."]
+],
+"fecho":["Coesão liga; coerência dá sentido.","Anáfora retoma; catáfora anuncia.","Este anuncia, esse retoma.","Cujo: posse, sem artigo depois.","Porquanto = porque; conquanto = embora.","Pois depois do verbo conclui."],
+"sim":[
+ {"e":"Em “A delegacia recebeu três denúncias. Todas elas foram registradas”, o termo “elas” exerce coesão por","alts":["catáfora, pois antecipa “denúncias”.","elipse, pois omite o sujeito.","hiperonímia, pois generaliza “delegacia”.","anáfora, pois retoma “denúncias”.","sequenciação, pois indica conclusão."],"g":3,"com":"“Elas” aponta para trás, para “denúncias”: é anáfora. A opção A inverte a direção.","card":"02"},
+ {"e":"Na frase “O policial explicou o plano, porquanto a equipe tinha dúvidas”, a palavra “porquanto” pode ser substituída, sem mudar o sentido, por","alts":["já que","portanto","embora","contudo","a fim de que"],"g":0,"com":"“Porquanto” indica causa ou explicação, como “já que”. A opção B é a tentadora pela semelhança, mas é conclusiva.","card":"08"},
+ {"e":"Assinale a opção em que o pronome destacado antecipa uma informação.","alts":["Li o inquérito e o arquivei.","A vítima disse que isso já tinha ocorrido.","Só peço isto: não falte à prova.","Comprei o livro, mas ele é antigo.","Visitei a cidade onde nasci."],"g":2,"com":"Em C, “isto” anuncia o que vem depois dos dois-pontos: catáfora. Nas demais há retomada.","card":"03"},
+ {"e":"Está correto o emprego do relativo em","alts":["O perito cujo o laudo li está de férias.","A reunião onde decidimos foi longa.","O agente cujas as provas sumiram foi ouvido.","O caso cujo falei é sigiloso.","O delegado cujas ordens cumpri aposentou-se."],"g":4,"com":"“Cujo” liga possuidor e possuído, concorda com o possuído e dispensa artigo. A A e a C põem artigo; a B usa “onde” sem lugar; a D pedia “de que falei”.","card":"07"},
+ {"e":"Em “O suspeito fugiu; o comparsa, não”, a vírgula indica","alts":["catáfora de um termo posterior.","omissão do verbo já expresso (zeugma).","substituição por hiperônimo.","ambiguidade de referente.","relação de causa entre as orações."],"g":1,"com":"Subentende-se “o comparsa não fugiu”: o verbo já dito foi omitido. É zeugma.","card":"05"},
+ {"e":"A frase “Embora estivesse cansada, ela estudou” mantém o sentido e a correção em","alts":["Estava cansada, portanto estudou.","Estava cansada, mas estudou.","Como estava cansada, ela estudou.","Desde que estivesse cansada, ela estudaria.","À medida que estava cansada, ela estudou."],"g":1,"com":"A concessão vira oposição com “mas”, e o verbo passa ao indicativo. A A daria conclusão e a C, causa.","card":"09"},
+ {"e":"“O chefe avisou ao servidor que sua sala seria pintada.” A respeito dessa frase, é correto afirmar que","alts":["“sua” retoma obrigatoriamente “chefe”.","“sua” retoma obrigatoriamente “servidor”.","“que” é pronome relativo e retoma “servidor”.","há elipse do sujeito “a sala”.","há ambiguidade, pois “sua” pode referir-se a dois termos."],"g":4,"com":"A sala pode ser do chefe ou do servidor. Sem contexto, há duplo sentido. O “que” é conjunção integrante, não relativo.","card":"11"}
+],
+"conferir":["Gramáticos divergem sobre “este” como retomada do termo mais próximo. Se a questão só perguntar o referente, decida pelo sentido.","“Posto que” aparece no uso comum com valor de causa. Na norma-padrão cobrada, trate como concessivo."],
+"fontes":[["CONTEÚDO","Coesão referencial e sequencial; coerência textual (conceitos de linguística textual e norma-padrão)",""],["CONFERÊNCIA","Exemplos e gabaritos próprios, revisados na elaboração",""]]
+}

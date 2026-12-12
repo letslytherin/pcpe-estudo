@@ -1,0 +1,55 @@
+{
+"id":"w1-11","area":"Raciocínio Lógico","conferido":"12/12/2026",
+"titulo":"Números que sustentam a conta: **reais, potências e raízes**",
+"lead":"Conjuntos numéricos, dízimas, propriedades das potências, raízes, racionalização e notação científica.",
+"trilha":[["Conjuntos","ℕ, ℤ, ℚ, irracionais, ℝ"],["Frações e dízimas","fração geratriz"],["Potências","sete regras"],["Raízes","simplificar e racionalizar"]],
+"nums":[["a⁰ = 1","toda base diferente de zero elevada a zero"],["a⁻ⁿ = 1/aⁿ","expoente negativo inverte a base (a ≠ 0)"],["a^(m/n) = ⁿ√(aᵐ)","o denominador do expoente vira índice da raiz (a > 0)"],["√(a²) = |a|","a raiz quadrada nunca dá resultado negativo"]],
+"mudou":[],
+"mudou_nota":"Matemática não muda por lei. A banca costuma misturar várias propriedades numa expressão e pedir o valor, ou pedir a classificação de um número.",
+"cards":[
+ {"t":"Conjuntos numéricos","ctx":"Um está dentro do outro.","key":"**ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ**.","pts":["ℕ: 0, 1, 2, 3… ℤ inclui os negativos.","ℚ: tudo que se escreve como fração de inteiros, com denominador não nulo.","ℝ: racionais mais irracionais."],"fonte":"Aritmética."},
+ {"t":"Racional x irracional","ctx":"Olhe a forma decimal.","key":"Decimal **finito ou periódico** é racional; infinito sem período é **irracional**.","pts":["Irracionais: √2, √3, π.","√9 = 3 é racional: resolva antes de classificar."],"fonte":"Aritmética."},
+ {"t":"Operações com irracionais","ctx":"O resultado pode surpreender.","key":"Racional **+ irracional = irracional**.","pts":["Irracional + irracional pode dar racional: √2 + (−√2) = 0.","Irracional × irracional pode dar racional: √2 · √8 = 4.","Racional não nulo × irracional é irracional."],"fonte":"Aritmética."},
+ {"t":"Dízima simples","ctx":"O período começa logo após a vírgula.","key":"Período sobre tantos **noves** quantos os algarismos do período.","pts":["0,777… = 7/9.","0,454545… = 45/99 = 5/11."],"fonte":"Aritmética."},
+ {"t":"Dízima composta","ctx":"Há algarismos antes do período.","key":"(**tudo − parte não periódica**) sobre noves seguidos de zeros.","pts":["0,2333… = (23 − 2)/90 = 7/30.","Um 9 por algarismo do período; um 0 por algarismo antes dele."],"fonte":"Aritmética."},
+ {"t":"Potências de mesma base","ctx":"As três primeiras regras.","key":"Multiplica: **soma** expoentes. Divide: **subtrai**.","pts":["aᵐ · aⁿ = aᵐ⁺ⁿ; aᵐ ÷ aⁿ = aᵐ⁻ⁿ (a ≠ 0).","Potência de potência: (aᵐ)ⁿ = aᵐⁿ."],"mac":"Antes de operar, escreva tudo na mesma base: 4 = 2², 8 = 2³.","fonte":"Aritmética."},
+ {"t":"Sinal e parênteses","ctx":"A armadilha mais comum.","key":"**(−3)² = 9**, mas **−3² = −9**.","pts":["Base negativa com expoente par: positivo.","Com expoente ímpar: negativo."],"fonte":"Aritmética."},
+ {"t":"Expoente negativo e fracionário","ctx":"Duas transformações.","key":"**(2/3)⁻² = 9/4**; **16^(3/4) = 8**.","pts":["Negativo: inverte a base e troca o sinal do expoente.","Fracionário: tire a raiz primeiro, depois eleve."],"fonte":"Aritmética."},
+ {"t":"Propriedades das raízes","ctx":"Valem para radicandos não negativos.","key":"√(a·b) = **√a · √b**; não vale para soma.","pts":["√(9 + 16) = 5, mas √9 + √16 = 7.","Simplifique: √50 = √(25·2) = 5√2.","Só se somam radicais iguais."],"fonte":"Aritmética."},
+ {"t":"Racionalização","ctx":"Tirar a raiz do denominador.","key":"Com soma ou diferença, multiplique pelo **conjugado**.","pts":["1/√2 = √2/2.","Conjugado de √5 − √2 é √5 + √2.","O produto vira diferença de quadrados: 5 − 2 = 3."],"fonte":"Aritmética."},
+ {"t":"Notação científica","ctx":"Números muito grandes ou pequenos.","key":"a × 10ⁿ, com **1 ≤ |a| < 10** e n inteiro.","pts":["45.000 = 4,5 × 10⁴.","0,0032 = 3,2 × 10⁻³."],"fonte":"Aritmética."},
+ {"t":"Ordem das operações","ctx":"Sem ordem, o resultado muda.","key":"Potências e raízes, depois **× e ÷**, depois **+ e −**.","pts":["Parênteses, colchetes e chaves vêm antes.","× e ÷ têm a mesma força: da esquerda para a direita."],"fonte":"Aritmética."}
+],
+"avancado":[
+ ["Raiz e equação não são a mesma pergunta","√9 vale só 3. Já a equação x² = 9 tem duas soluções: 3 e −3. A banca troca uma pela outra."],
+ ["Raiz de índice par e ímpar","No conjunto dos reais, não existe raiz quadrada de número negativo. A raiz cúbica existe: ³√(−8) = −2."],
+ ["Comparar potências","Iguale a base ou o expoente. 2³⁰ = (2³)¹⁰ = 8¹⁰ e 3²⁰ = (3²)¹⁰ = 9¹⁰. Logo 3²⁰ é maior."]
+],
+"miolo":[
+ {"tipo":"tabela","t":"Regras das potências","cab":["Regra","Exemplo"],"lin":[["aᵐ · aⁿ = aᵐ⁺ⁿ","2³ · 2² = 32"],["aᵐ ÷ aⁿ = aᵐ⁻ⁿ","5⁶ ÷ 5⁴ = 25"],["(aᵐ)ⁿ = aᵐⁿ","(3²)² = 81"],["(a·b)ⁿ = aⁿ · bⁿ","(2·5)³ = 1000"],["(a/b)ⁿ = aⁿ/bⁿ","(2/3)² = 4/9"],["a⁰ = 1","7⁰ = 1"],["a⁻ⁿ = 1/aⁿ","4⁻² = 1/16"]]},
+ {"tipo":"fluxo","t":"Racional ou irracional?","q":"Depois de simplificar, dá para escrever como fração de inteiros?","ramos":[{"r":"Sim: racional","ok":1,"txt":"Inteiros, decimais finitos e dízimas periódicas.","pts":["√0,25 = 0,5."]},{"r":"Não: irracional","txt":"Decimal infinito sem repetição.","pts":["√12 = 2√3; π."]}]},
+ {"tipo":"passos","t":"Expressão com potências, na ordem","lin":["Transforme as bases em primos.","Aplique as regras dos expoentes.","Resolva o expoente negativo ou fracionário.","Só então some e subtraia."]}
+],
+"peg":[
+ ["√(a + b) = √a + √b.","**Não vale**: √(9 + 16) = 5 e não 7."],
+ ["−3² é igual a 9.","É **−9**: o expoente só atinge o 3."],
+ ["2³ + 2⁴ = 2⁷.","Soma não junta expoentes: 8 + 16 = **24**."],
+ ["Toda raiz quadrada é um número irracional.","√49 = 7 é **racional**."],
+ ["A soma de dois irracionais é sempre irracional.","**Não**: √2 + (−√2) = 0."],
+ ["√((−5)²) = −5.","É **5**: √(a²) = |a|."],
+ ["Dízima periódica é número irracional.","É **racional**: tem fração geratriz."]
+],
+"fecho":["Finito ou periódico: racional.","Mesma base: multiplica soma, divide subtrai.","Expoente negativo inverte.","Expoente fracionário vira raiz.","Raiz não se distribui na soma.","Conjugado racionaliza soma ou diferença."],
+"sim":[
+ {"e":"Assinale a opção que apresenta um número irracional.","alts":["√16","0,121212…","√2 · √8","√12","√0,25"],"g":3,"com":"√12 = 2√3, irracional. A tentadora é a C, mas √2 · √8 = √16 = 4.","card":"02"},
+ {"e":"A fração geratriz da dízima 0,2333… é","alts":["7/30","23/99","23/100","233/999","7/33"],"g":0,"com":"Dízima composta: (23 − 2)/90 = 21/90 = 7/30. A B trata o número como se o período fosse 23.","card":"05"},
+ {"e":"O valor de (2⁵ · 4³) ÷ 8³ é","alts":["1","2","4","8","16"],"g":2,"com":"Na base 2: 2⁵ · 2⁶ ÷ 2⁹ = 2² = 4.","card":"06"},
+ {"e":"A expressão √50 + √18 − √8 é igual a","alts":["√60","10√2","4√2","8√2","6√2"],"g":4,"com":"5√2 + 3√2 − 2√2 = 6√2. A A soma os radicandos, o que não é permitido.","card":"09"},
+ {"e":"Racionalizando 6/(√5 − √2), obtém-se","alts":["2(√5 − √2)","2(√5 + √2)","6(√5 + √2)","(√5 + √2)/2","2√3"],"g":1,"com":"Multiplique pelo conjugado: 6(√5 + √2)/(5 − 2) = 2(√5 + √2). A C esquece de dividir por 3.","card":"10"},
+ {"e":"O valor de −3² + (−3)² + 2⁻² é","alts":["18,25","−17,75","4","1/4","−4"],"g":3,"com":"−9 + 9 + 1/4 = 1/4. Quem toma −3² como 9 chega a 18,25.","card":"07"},
+ {"e":"O produto (3 × 10⁵) · (4 × 10⁻²), em notação científica, é","alts":["12 × 10³","1,2 × 10⁴","1,2 × 10²","1,2 × 10⁻⁹","7 × 10³"],"g":1,"com":"12 × 10³ = 1,2 × 10⁴. A A tem o valor certo, mas não está em notação científica, pois 12 passa de 10.","card":"11"},
+ {"e":"O valor de 16^(3/4) + 27^(2/3) é","alts":["13","15","17","30","43"],"g":2,"com":"Raiz quarta de 16 = 2, e 2³ = 8. Raiz cúbica de 27 = 3, e 3² = 9. Soma 17.","card":"08"}
+],
+"conferir":["Há autores que começam os naturais em 1. O Cebraspe costuma definir o conjunto no enunciado: leia antes."],
+"fontes":[["CONTEÚDO","Cronograma do item: Números reais; Potenciação",""],["CONFERÊNCIA","Cada conta, exemplo e gabarito desta folha foi recalculado na elaboração",""]]
+}
