@@ -1,0 +1,53 @@
+{
+"id":"w2-11","area":"Contabilidade Geral","conferido":"13/12/2026",
+"titulo":"Contas e **plano de contas**",
+"lead":"Conta, razonete, teorias, natureza devedora e credora, contas retificadoras e plano de contas.",
+"trilha":[["Conta","conceito e elementos"],["Classificação","teorias das contas"],["Natureza","débito, crédito e saldo"],["Plano de contas","elenco, manual, modelos"]],
+"nums":[["D = C","nas partidas dobradas, a soma dos débitos é igual à dos créditos"],["3","teorias: personalista, materialista e patrimonialista"],["1/10","limite do grupo para agregar pequenos saldos (Lei 6.404, art. 176, § 2º)"],["2","contas de natureza devedora: ativo e despesa"]],
+"mudou":[
+ {"antes":"A apresentação das demonstrações seguia o CPC 26.","agora":"**CPC 51** (Resolução CVM 237/2025; NBC TG 51) vale para exercícios iniciados a partir de **01/01/2027** e traz categorias novas na demonstração do resultado. Isso pede revisão de planos de contas.","cobra":"Nome e vigência da norma."}
+],
+"mudou_nota":"A mecânica de débito e crédito e a ITG 2000 (R1) continuam as mesmas.",
+"cards":[
+ {"t":"O que é conta","ctx":"O nome dado a cada elemento registrado.","key":"Representa **bens, direitos, obrigações, PL, receitas e despesas**.","pts":["Elementos: título, data, histórico, débito, crédito e saldo.","O razonete em T é a forma simples da conta.","Débito fica à esquerda; crédito, à direita."],"fonte":"Doutrina contábil geral."},
+ {"t":"Teoria personalista","ctx":"Cada conta é uma pessoa.","key":"Agentes **consignatários**, **correspondentes** e **proprietários**.","pts":["Consignatários: guardam bens.","Correspondentes: terceiros (direitos e obrigações).","Proprietários: PL, receitas e despesas."],"fonte":"Doutrina contábil geral."},
+ {"t":"Teoria materialista","ctx":"A conta representa valores materiais.","key":"Contas **integrais** e **diferenciais**.","pts":["Integrais: bens, direitos e obrigações.","Diferenciais: PL, receitas e despesas."],"fonte":"Doutrina contábil geral."},
+ {"t":"Teoria patrimonialista","ctx":"A adotada no Brasil.","key":"Contas **patrimoniais** e **de resultado**.","pts":["Patrimoniais: ativo, passivo e PL.","De resultado: receitas e despesas.","As de resultado são encerradas no fim do exercício; as patrimoniais passam com saldo."],"fonte":"Doutrina contábil geral.","mac":"Patrimoniais ficam; resultado zera."},
+ {"t":"Natureza das contas","ctx":"Onde o saldo cresce.","key":"**Ativo e despesa** crescem a débito; **passivo, PL e receita**, a crédito.","pts":["Saldo devedor: débitos maiores que créditos.","Saldo credor: créditos maiores que débitos.","Conta nula: os dois lados iguais."],"fonte":"Doutrina contábil geral."},
+ {"t":"Partidas dobradas","ctx":"A regra do registro.","key":"Não há **débito sem crédito** de igual valor.","pts":["O lançamento traz data, conta devedora, conta credora, histórico e valor.","No balancete, o total dos saldos devedores é igual ao dos credores.","O balancete fechar não prova que não houve erro."],"fonte":"ITG 2000 (R1), item 6."},
+ {"t":"Retificadoras do ativo","ctx":"Reduzem o ativo e têm saldo credor.","key":"**Depreciação, amortização e exaustão acumuladas** e perdas estimadas.","pts":["Perdas estimadas com créditos de liquidação duvidosa reduzem clientes.","Ajuste a valor presente de contas a receber também reduz."],"fonte":"Doutrina contábil; Lei 6.404/1976, art. 183."},
+ {"t":"Retificadoras do passivo e do PL","ctx":"Reduzem e têm saldo devedor.","key":"**Capital a integralizar, ações em tesouraria, prejuízos acumulados**.","pts":["No passivo: juros a transcorrer e ajuste a valor presente.","Ações em tesouraria aparecem como dedução do PL."],"fonte":"Lei 6.404/1976, art. 182, caput e § 5º."},
+ {"t":"Plano de contas","ctx":"O guia da escrituração da entidade.","key":"**Elenco de contas, manual de contas** e modelos de demonstrações.","pts":["Elenco: a lista, com códigos.","Manual: função e funcionamento de cada conta.","É feito para cada entidade, conforme o porte e a atividade."],"fonte":"Doutrina contábil geral."},
+ {"t":"Não há plano padrão","ctx":"O que diz a norma de escrituração.","key":"A ITG 2000 **não impõe nem sugere** plano de contas.","pts":["O detalhamento segue a complexidade das operações.","Exceção: quando um órgão regulador exigir um padrão.","Contas de compensação só são obrigatórias se o regulador mandar."],"fonte":"ITG 2000 (R1), itens 4, 29 e 30."},
+ {"t":"Regras da Lei 6.404 para as contas","ctx":"Como agrupar nas demonstrações.","key":"Pequenos saldos podem ser somados até **1/10 do grupo**.","pts":["Indique a natureza deles.","São vedados nomes genéricos como “diversas contas”.","Contas semelhantes podem ser agrupadas."],"fonte":"Lei 6.404/1976, art. 176, § 2º."}
+],
+"avancado":[
+ ["Retificadora não muda de grupo","A depreciação acumulada tem saldo credor, mas continua no ativo, subtraindo. Não vai para o passivo. O mesmo vale para as ações em tesouraria: saldo devedor, dentro do PL."],
+ ["Balancete não pega todo erro","Lançamento em conta errada, omissão do lançamento inteiro ou registro em dobro mantêm a igualdade de débitos e créditos. O balancete só acusa a desigualdade."],
+ ["Três teorias, mesma conta","A conta Caixa é de agente consignatário (personalista), integral (materialista) e patrimonial (patrimonialista). A conta Salários é de agente proprietário, diferencial e de resultado."]
+],
+"miolo":[
+ {"tipo":"tabela","t":"Débito e crédito","cab":["Grupo","Aumenta com","Diminui com","Saldo normal"],"lin":[["Ativo","débito","crédito","devedor"],["Passivo","crédito","débito","credor"],["Patrimônio líquido","crédito","débito","credor"],["Receita","crédito","débito","credor"],["Despesa","débito","crédito","devedor"]]},
+ {"tipo":"tabela","t":"As três teorias","cab":["Teoria","Divide em"],"lin":[["Personalista","consignatários, correspondentes, proprietários"],["Materialista","integrais e diferenciais"],["Patrimonialista","patrimoniais e de resultado"]]},
+ {"tipo":"macete","t":"Saldo devedor","txt":"Pense em **ADe**: Ativo e Despesa são devedores. As retificadoras invertem."}
+],
+"peg":[
+ ["Toda conta do ativo tem saldo devedor.","As **retificadoras** do ativo têm saldo credor."],
+ ["Na teoria personalista, as contas dividem-se em integrais e diferenciais.","Essa é a **materialista**. A personalista fala em agentes."],
+ ["A ITG 2000 fixa um plano de contas obrigatório para todas as entidades.","Ela **não estabelece nem sugere** plano de contas."],
+ ["Se o balancete fecha, a escrituração está correta.","Omissão e conta trocada **não alteram** a igualdade."],
+ ["O capital a integralizar é conta do ativo.","É **retificadora do PL**, com saldo devedor."],
+ ["A receita aumenta por débito.","A receita é **credora**: aumenta por crédito."]
+],
+"fecho":["Ativo e despesa: **devedoras**.","Passivo, PL e receita: **credoras**.","Retificadora inverte o saldo e fica no mesmo grupo.","Patrimonialista: patrimoniais e de resultado.","Materialista: integrais e diferenciais.","Plano de contas: elenco, manual e modelos.","Pequenos saldos: até **um décimo** do grupo."],
+"sim":[
+ {"e":"Assinale a opção que apresenta somente contas de saldo normalmente credor.","alts":["Caixa, fornecedores e capital social.","Despesas de salários, clientes e veículos.","Fornecedores, receita de vendas e depreciação acumulada.","Ações em tesouraria, empréstimos a pagar e estoques.","Capital a integralizar, reservas de lucros e receitas."],"g":2,"com":"Passivo, receita e retificadora do ativo são credoras. Ações em tesouraria e capital a integralizar são devedoras.","card":"07"},
+ {"e":"Segundo a teoria materialista das contas, as que representam receitas e despesas são denominadas","alts":["diferenciais.","integrais.","de agentes consignatários.","de agentes correspondentes.","patrimoniais."],"g":0,"com":"Na materialista, PL, receitas e despesas são diferenciais. Integrais (B) são bens, direitos e obrigações.","card":"03"},
+ {"e":"Sobre a teoria patrimonialista, assinale a opção correta.","alts":["Divide as contas em integrais e diferenciais.","Classifica o patrimônio líquido como conta de resultado.","Considera cada conta como uma pessoa.","Trata as receitas como contas patrimoniais.","Divide as contas em patrimoniais, que incluem o PL, e de resultado."],"g":4,"com":"Patrimoniais: ativo, passivo e PL. De resultado: receitas e despesas.","card":"04"},
+ {"e":"A conta ações em tesouraria é","alts":["ativo, de saldo devedor.","retificadora do patrimônio líquido, de saldo devedor.","passivo, de saldo credor.","retificadora do ativo, de saldo credor.","conta de resultado."],"g":1,"com":"Art. 182, § 5º: é dedução do patrimônio líquido. Não é ativo, apesar do saldo devedor.","card":"08"},
+ {"e":"A respeito do plano de contas, conforme a ITG 2000 (R1), assinale a opção correta.","alts":["O CFC impõe um plano de contas único para as sociedades empresárias.","O plano de contas é opcional apenas para companhias abertas.","Contas de compensação são sempre obrigatórias.","O nível de detalhe deve acompanhar as necessidades dos usuários, sem padrão predefinido, salvo exigência de regulador.","É permitido usar a rubrica “diversas contas” para pequenos saldos."],"g":3,"com":"Item 4 da ITG 2000. A opção E contraria o art. 176, § 2º, da Lei 6.404.","card":"10"},
+ {"e":"Um lançamento de pagamento de fornecedor em dinheiro foi totalmente omitido da escrituração. Em relação ao balancete de verificação, é correto afirmar que","alts":["o total devedor ficará maior que o credor.","o total credor ficará maior que o devedor.","o balancete continuará fechando, embora haja erro.","o patrimônio líquido aparecerá a menor.","o erro aparecerá na soma dos saldos."],"g":2,"com":"Sem débito nem crédito, a igualdade se mantém. O pagamento também não mexeria no PL.","card":"06"}
+],
+"conferir":["Veja no edital se a banca cita o CPC 26 ou o CPC 51. A cobrança depende da data de corte do edital.","A ITG 2000 (R1) ainda cita os “Princípios de Contabilidade” (item 3), mas a Resolução CFC 750/1993, que os listava, foi revogada a partir de 01/01/2017."],
+"fontes":[["NORMA","ITG 2000 (R1), Escrituração Contábil","https://www1.cfc.org.br/sisweb/SRE/docs/ITG2000(R1).pdf"],["NORMA","Lei 6.404/1976, arts. 176 a 183, texto compilado","https://www.planalto.gov.br/ccivil_03/leis/l6404consol.htm"],["NORMA","NBC TG 51 (CFC)","https://www1.cfc.org.br/sisweb/SRE/docs/NBCTG51.pdf"],["NORMA","Resolução CFC 750/1993 (revogada)","https://www1.cfc.org.br/sisweb/sre/docs/RES_750.doc"],["CONTEÚDO","Doutrina contábil geral (teorias das contas e plano de contas)",""]]
+}

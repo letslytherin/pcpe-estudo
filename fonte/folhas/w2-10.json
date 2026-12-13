@@ -1,0 +1,53 @@
+{
+"id":"w2-10","area":"Contabilidade Geral","conferido":"13/12/2026",
+"titulo":"Patrimônio e **equação patrimonial**",
+"lead":"Bens, direitos e obrigações, patrimônio líquido, situações patrimoniais, origens e aplicações e os grupos do balanço (arts. 178 a 182 da Lei 6.404/1976).",
+"trilha":[["Componentes","bens, direitos, obrigações"],["Equação","A = P + PL"],["Situações","positiva, nula, negativa"],["Balanço","Lei 6.404, arts. 178 a 182"]],
+"nums":[["A = P + PL","equação fundamental do patrimônio"],["2","grupos do ativo: circulante e não circulante"],["4","subgrupos do não circulante: realizável a longo prazo, investimentos, imobilizado e intangível"],["3","grupos do outro lado: passivo circulante, não circulante e patrimônio líquido"]],
+"mudou":[
+ {"antes":"A apresentação do balanço seguia também o CPC 26.","agora":"**CPC 51** (Resolução CVM 237/2025; NBC TG 51) substitui o CPC 26 para exercícios iniciados a partir de **01/01/2027**. A separação entre circulante e não circulante continua.","cobra":"Critérios de circulante e nome da norma."}
+],
+"mudou_nota":"Os grupos do balanço na Lei 6.404/1976 (arts. 178 a 182) não mudaram.",
+"cards":[
+ {"t":"Patrimônio","ctx":"O objeto da contabilidade.","key":"Conjunto de **bens, direitos e obrigações** de uma entidade.","pts":["Bens e direitos formam o ativo.","Obrigações com terceiros formam o passivo exigível.","A diferença entre os dois é o patrimônio líquido."],"fonte":"Doutrina contábil geral."},
+ {"t":"Tipos de bens","ctx":"Classificações que a banca usa.","key":"**Tangíveis** têm corpo; **intangíveis** não têm.","pts":["Tangíveis: dinheiro, veículo, imóvel, estoque.","Intangíveis: marca, patente, software, fundo de comércio adquirido.","Móveis e imóveis é outra classificação, pela possibilidade de remoção."],"fonte":"Doutrina; Lei 6.404/1976, art. 179, VI."},
+ {"t":"Direitos e obrigações","ctx":"O nome costuma entregar o lado.","key":"**A receber** é direito; **a pagar** é obrigação.","pts":["Clientes e duplicatas a receber: ativo.","Fornecedores e salários a pagar: passivo.","Adiantamento a fornecedor: ativo. Adiantamento de cliente: passivo."],"fonte":"Doutrina contábil geral.","mac":"Quem adiantou é credor: se fui eu, é ativo."},
+ {"t":"Equação fundamental","ctx":"Os dois lados sempre fecham.","key":"**PL = Ativo − Passivo exigível**.","pts":["Ativo R$ 500 e passivo R$ 320: PL de R$ 180.","O PL é o valor residual dos ativos depois de deduzidos os passivos."],"fonte":"CPC 00 (R2), item 4.63."},
+ {"t":"Situações líquidas","ctx":"Comparar ativo com passivo exigível.","key":"A > P: **positiva**. A = P: **nula**. A < P: **negativa**.","pts":["Negativa é o passivo a descoberto.","Se P = 0, o PL é igual ao ativo.","O ativo nunca é negativo; o PL pode ser."],"fonte":"Doutrina contábil geral."},
+ {"t":"Origens e aplicações","ctx":"De onde veio o recurso e onde está.","key":"Passivo e PL são **origens**; ativo é **aplicação**.","pts":["Capital de terceiros: passivo exigível.","Capital próprio: patrimônio líquido.","Capital total à disposição: soma dos dois, igual ao ativo."],"fonte":"Doutrina contábil geral."},
+ {"t":"Vários “capitais”","ctx":"Termos parecidos, sentidos diferentes.","key":"Capital social **subscrito − a integralizar = realizado**.","pts":["Subscrito: o que os sócios prometeram.","A integralizar: o que falta entregar; reduz o PL.","Não confundir com capital de giro nem com capital de terceiros."],"fonte":"Lei 6.404/1976, art. 182, caput."},
+ {"t":"Ordem do ativo","ctx":"Como o ativo é disposto no balanço.","key":"Ordem **decrescente de liquidez**.","pts":["Primeiro o circulante: disponibilidades, direitos do exercício seguinte, despesas antecipadas.","Depois o não circulante.","Se o ciclo operacional passar de um ano, vale o ciclo."],"fonte":"Lei 6.404/1976, arts. 178, § 1º, e 179."},
+ {"t":"Ativo não circulante","ctx":"Os quatro subgrupos.","key":"Realizável a longo prazo, **investimentos, imobilizado, intangível**.","pts":["Investimentos: participações permanentes e direitos que não servem à atividade.","Imobilizado: bens corpóreos usados na atividade.","Intangível: bens incorpóreos usados na atividade."],"fonte":"Lei 6.404/1976, art. 179, II a VI."},
+ {"t":"Empréstimo a diretor ou coligada","ctx":"A exceção do prazo.","key":"Vai para o **realizável a longo prazo**, qualquer que seja o vencimento.","pts":["Vale para vendas, adiantamentos e empréstimos a coligadas, controladas, diretores, acionistas e participantes no lucro.","Só quando não for negócio usual da companhia."],"fonte":"Lei 6.404/1976, art. 179, II."},
+ {"t":"Patrimônio líquido na S.A.","ctx":"As contas do grupo.","key":"Capital, reservas de capital, ajustes, reservas de lucros, **ações em tesouraria e prejuízos acumulados**.","pts":["As duas últimas diminuem o PL.","A lista não traz “lucros acumulados” no balanço.","Reservas de lucros vêm da apropriação de lucros."],"fonte":"Lei 6.404/1976, arts. 178, § 2º, III, e 182."}
+],
+"avancado":[
+ ["Fato que só troca de lugar","Comprar um veículo à vista troca dinheiro por veículo: o ativo total e o PL não mudam. Comprar a prazo aumenta ativo e passivo no mesmo valor, e o PL também não muda."],
+ ["Passivo a descoberto","Se o passivo exigível for maior que o ativo, o PL é negativo. A equação continua válida: ativo = passivo + PL, com o PL de sinal negativo."],
+ ["Ciclo operacional longo","Numa empresa cujo ciclo dura 18 meses, um direito a receber em 15 meses é circulante. O corte de um ano só vale quando o ciclo não é maior que o exercício."]
+],
+"miolo":[
+ {"tipo":"tabela","t":"O balanço da Lei 6.404","cab":["Ativo (aplicações)","Passivo e PL (origens)"],"lin":[["Circulante","Passivo circulante"],["Não circulante: realizável a longo prazo","Passivo não circulante"],["Investimentos","Patrimônio líquido: capital social e reservas"],["Imobilizado","Ajustes de avaliação patrimonial"],["Intangível","(−) Ações em tesouraria e prejuízos acumulados"]]},
+ {"tipo":"tabela","t":"Efeito de fatos simples","cab":["Fato","Ativo","Passivo","PL"],"lin":[["Sócios integralizam R$ 100 em dinheiro","+100","0","+100"],["Compra de estoque a prazo, R$ 40","+40","+40","0"],["Pagamento de fornecedor, R$ 30","−30","−30","0"],["Compra de veículo à vista, R$ 50","+50 e −50","0","0"]]},
+ {"tipo":"regua","t":"Situação líquida","lin":[["A > P","positiva: há riqueza própria"],["A = P","nula: tudo pertence a terceiros"],["A < P","negativa: passivo a descoberto"]]}
+],
+"peg":[
+ ["O passivo a descoberto ocorre quando o ativo supera o passivo exigível.","É o contrário: o **passivo exigível supera o ativo**."],
+ ["No balanço, o ativo é disposto em ordem crescente de liquidez.","É ordem **decrescente** de liquidez."],
+ ["Empréstimo a diretor com vencimento em 3 meses é ativo circulante.","Se não for negócio usual, vai para o **realizável a longo prazo**."],
+ ["As ações em tesouraria são ativo da companhia.","São **dedução do patrimônio líquido** (art. 182, § 5º)."],
+ ["O intangível pertence ao imobilizado.","São **subgrupos diferentes** do não circulante."],
+ ["A compra de mercadoria a prazo aumenta o patrimônio líquido.","Aumenta ativo e passivo; o **PL não muda**."]
+],
+"fecho":["Patrimônio: **bens, direitos e obrigações**.","**A = P + PL**; o PL é o que sobra.","Negativo é o **passivo a descoberto**.","Passivo e PL: origens. Ativo: aplicação.","Ativo em ordem **decrescente** de liquidez.","Não circulante: RLP, investimentos, imobilizado e intangível.","Empréstimo não usual a diretor: **longo prazo** sempre."],
+"sim":[
+ {"e":"Uma entidade tem caixa de R$ 20 mil, estoques de R$ 50 mil, veículos de R$ 80 mil, duplicatas a receber de R$ 30 mil, fornecedores a pagar de R$ 60 mil e empréstimos a pagar de R$ 45 mil. O patrimônio líquido, em milhares de reais, é igual a","alts":["45.","75.","105.","180.","285."],"g":1,"com":"Ativo = 20 + 50 + 80 + 30 = 180. Passivo = 60 + 45 = 105. PL = 180 − 105 = 75. A opção D é o ativo total.","card":"04"},
+ {"e":"Quando o total das obrigações com terceiros supera o total de bens e direitos, há","alts":["situação líquida nula.","situação líquida positiva.","capital a integralizar.","excesso de capital de giro.","passivo a descoberto."],"g":4,"com":"Ativo menor que o passivo exigível gera PL negativo, chamado passivo a descoberto.","card":"05"},
+ {"e":"A compra de um computador para uso da entidade, com pagamento integral a prazo, provoca","alts":["aumento do ativo e aumento do patrimônio líquido.","redução do ativo e redução do passivo.","aumento do ativo e aumento do passivo, sem mudar o patrimônio líquido.","troca entre elementos do ativo, sem mudar o total.","aumento do passivo e redução do patrimônio líquido."],"g":2,"com":"Entra um bem e nasce uma dívida de igual valor. A opção D seria a compra à vista.","card":"04"},
+ {"e":"Uma companhia empresta dinheiro a um de seus diretores, com vencimento em seis meses, operação que não faz parte de seus negócios usuais. No balanço, o direito deve ser classificado","alts":["no ativo realizável a longo prazo.","no ativo circulante, pois vence em menos de um ano.","em investimentos.","no imobilizado.","como dedução do patrimônio líquido."],"g":0,"com":"Art. 179, II, da Lei 6.404: o empréstimo não usual a diretor vai para o realizável a longo prazo, mesmo vencendo logo.","card":"10"},
+ {"e":"Segundo a Lei 6.404/1976, os direitos que têm por objeto bens incorpóreos destinados à manutenção da companhia classificam-se","alts":["em investimentos.","no imobilizado.","no realizável a longo prazo.","no intangível.","no ativo circulante."],"g":3,"com":"Art. 179, VI. O imobilizado (B) é para bens corpóreos.","card":"09"},
+ {"e":"Os sócios subscreveram capital de R$ 200 mil e integralizaram R$ 140 mil em dinheiro. O capital realizado e o valor que reduz o capital subscrito são, respectivamente,","alts":["R$ 200 mil e R$ 60 mil.","R$ 140 mil e R$ 200 mil.","R$ 140 mil e R$ 60 mil.","R$ 60 mil e R$ 140 mil.","R$ 340 mil e R$ 0."],"g":2,"com":"Art. 182: o capital social mostra o subscrito e deduz o que ainda não foi realizado. Realizado = 200 − 60 = 140.","card":"07"}
+],
+"conferir":["Veja no edital se a banca cita o CPC 26 ou o CPC 51. A cobrança depende da data de corte do edital."],
+"fontes":[["NORMA","Lei 6.404/1976, arts. 176 a 182, texto compilado","https://www.planalto.gov.br/ccivil_03/leis/l6404consol.htm"],["NORMA","CPC 00 (R2), item 4.63","https://s3.sa-east-1.amazonaws.com/static.cpc.aatb.com.br/Documentos/573_CPC00(R2).pdf"],["NORMA","NBC TG 51, itens 96 a 102 e vigência","https://www1.cfc.org.br/sisweb/SRE/docs/NBCTG51.pdf"]]
+}
