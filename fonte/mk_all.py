@@ -100,13 +100,13 @@ acss+='''
 #anim .dchips button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--card)}
 #anim .dchips button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 #anim .hint{font-size:14px;color:var(--muted)}
-.tabs{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px;position:sticky;top:0;z-index:5}
+.tabs{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:4px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px;position:sticky;top:0;z-index:5}
 .tabs button{font:700 14px var(--f-body);border:0;border-radius:9px;padding:10px 2px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:transparent;color:var(--muted);cursor:pointer}
 .tabs button[aria-selected="true"]{background:var(--accent);color:var(--card)}
 .tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .links button{font:600 13px var(--f-body);color:var(--accent);background:var(--accent-soft);border:0;border-radius:999px;padding:6px 11px;cursor:pointer}
 [hidden]{display:none!important}
-'''+rd('abas_extra.css')+rd('redacao.css')+rd('erros.css')+rd('feed.css')+rd('questoes.css')+rd('revisao.css')+rd('caca.css')+rd('folha.css')
+'''+rd('abas_extra.css')+rd('redacao.css')+rd('erros.css')+rd('feed.css')+rd('questoes.css')+rd('revisao.css')+rd('caca.css')+rd('livros.css')+rd('folha.css')
 
 # ---------- JS: motor + cenas de cada disciplina ----------
 js=re.search(r'<script>(.*?)</script>',base,re.S).group(1)
@@ -174,6 +174,7 @@ tabs='''
     <button type="button" role="tab" id="tb-notas" aria-selected="false" aria-controls="notas">Notas</button>
     <button type="button" role="tab" id="tb-taf" aria-selected="false" aria-controls="taf">TAF</button>
     <button type="button" role="tab" id="tb-red" aria-selected="false" aria-controls="redacao">Redação</button>
+    <button type="button" role="tab" id="tb-livros" aria-selected="false" aria-controls="livros">Livros</button>
     <button type="button" role="tab" id="tb-anim" aria-selected="false" aria-controls="anim">Animações</button>
   </div>
   <div id="tab-crono" role="tabpanel" aria-labelledby="tb-crono" hidden style="display:flex;flex-direction:column;gap:20px">'''
@@ -181,6 +182,7 @@ s=s[:hdr_end]+tabs+s[hdr_end:]
 foot=s.index('  <footer>')
 anim='''  </div>
 '''+rd('abas_extra.html')+rd('redacao.html')+rd('feed.html')+rd('questoes.html')+'''
+  <div id="livros" role="tabpanel" aria-labelledby="tb-livros" hidden></div>
   <div id="anim" role="tabpanel" aria-labelledby="tb-anim" hidden>
     <p class="hint">Escolha a disciplina. Cada uma tem cinco cenas curtas com palitinhos; a cena começa sozinha quando aparece na tela, e a regra fica logo abaixo.</p>
     <div class="dchips" id="anim-disc" aria-label="Disciplinas"></div>
@@ -198,7 +200,7 @@ s=s.replace('Seu progresso fica salvo nesta página.','Seu progresso fica salvo 
 tabjs='''
 <script>
 (function(){
-const T=['hoje','feed','qst','crono','notas','taf','red','anim'],P={hoje:'hoje',feed:'feed',qst:'questoes',crono:'tab-crono',notas:'notas',taf:'taf',red:'redacao',anim:'anim'};
+const T=['hoje','feed','qst','crono','notas','taf','red','livros','anim'],P={livros:'livros',hoje:'hoje',feed:'feed',qst:'questoes',crono:'tab-crono',notas:'notas',taf:'taf',red:'redacao',anim:'anim'};
 function tab(w,disc){T.forEach(k=>{const on=k===w;document.getElementById('tb-'+k).setAttribute('aria-selected',on);document.getElementById(P[k]).hidden=!on;});
   try{localStorage.setItem('pcpe-aba',w)}catch(e){}
   if(w==='anim')requestAnimationFrame(()=>{window.__animShow&&window.__animShow(disc);});
@@ -226,6 +228,9 @@ window.__cards='''+cards_json()+''';
 '''+rd('caca.js')+'''
 </script>
 <script>
+'''+rd('livros.js')+'''
+</script>
+<script>
 '''+rd('folha.js')+'''
 </script>
 <script>
@@ -241,7 +246,7 @@ window.__feed='''+feed_json()+''';
 '''
 s=s.rstrip()+'\n'+tabjs
 _fi=s.index('<script>')
-s=s[:_fi]+'<script>window.__folhas='+folhas_json()+';</script>\n'+s[_fi:]
+s=s[:_fi]+'<script>window.__folhas='+folhas_json()+';window.__livros='+rd('livmap.json')+';</script>\n'+s[_fi:]
 s=s.replace('</head>','<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">\n</head>',1)
 open('estudo-pcpe.html','w',encoding='utf-8').write(s)
 for k,m in enumerate(re.findall(r'<script>(.*?)</script>',s,re.S)):

@@ -1,0 +1,75 @@
+/* ---------- aba Livros: guias de estudo próprios, um capítulo por vez ---------- */
+(function(){
+const IDX=(window.__livros&&window.__livros.idx)||[];
+const root=document.getElementById('livros');if(!root||!IDX.length)return;
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const PK='pcpe-livro-pref';
+let pref={fs:18,tema:'app'};try{pref={...pref,...JSON.parse(localStorage.getItem(PK)||'{}')};}catch(e){}
+const savePref=()=>{try{localStorage.setItem(PK,JSON.stringify(pref))}catch(e){}};
+const cache={};let aberto=null,cap=0,tSave=0,ultimo='',pronto=false;
+let st={p:{},last:''};
+const norm=v=>({p:{},last:'',...(v||{}),p:{...((v&&v.p)||{})}});
+const sdoc=window.__st?window.__st.docStore('progresso/livros',v=>{st=norm(v);if(pronto&&!aberto)lista();}):{set(o){st=norm({...st,...o});}};
+function carrega(id){
+  if(cache[id])return Promise.resolve(cache[id]);
+  return fetch('livros/'+id+'.json').then(r=>{if(!r.ok)throw 0;return r.json();}).then(d=>cache[id]=d);
+}
+function pct(id){const b=IDX.find(x=>x.id===id),p=st.p[id];if(!b||!p)return 0;return Math.round(((p.c||0)+(p.y||0))/b.caps.length*100);}
+function lista(){
+  aberto=null;root.classList.remove('lv-lendo');
+  const ult=st.last&&IDX.find(b=>b.id===st.last);
+  let h='<p class="hint">Os seus guias de estudo, os mesmos do Kindle. O app guarda onde você parou em cada livro, no celular, no tablet e no computador.</p>';
+  if(ult){const p=st.p[ult.id]||{};h+=`<button type="button" class="lv-cont" data-lv="${ult.id}" data-c="${p.c||0}"><small>Continuar lendo</small><b>${esc(ult.n)}</b><span>${esc(ult.caps[p.c||0]||'')}</span></button>`;}
+  h+='<div class="lv-grid">'+IDX.map(b=>{const p=st.p[b.id],v=pct(b.id);
+    return `<button type="button" class="lv-book" data-lv="${b.id}" data-c="${p?p.c||0:0}"><b>${esc(b.n)}</b><span>${p?`Capítulo ${(p.c||0)+1} de ${b.caps.length}`:`${b.caps.length} capítulos`}</span><i class="lv-bar"><i style="width:${v}%"></i></i></button>`;}).join('')+'</div>';
+  root.innerHTML=h;
+}
+function sumario(b){return `<details class="lv-sum"><summary>Sumário</summary><ol>${b.caps.map((c,i)=>`<li><button type="button" data-cap="${i}"${i===cap?' aria-current="true"':''}>${esc(c.t)}</button></li>`).join('')}</ol></details>`;}
+function abre(id,c,y){
+  root.classList.add('lv-lendo');aberto=id;
+  root.innerHTML='<p class="hint">Abrindo o livro…</p>';
+  if(window.__tab&&document.getElementById('livros').hidden)window.__tab('livros');
+  carrega(id).then(b=>{
+    if(aberto!==id)return;
+    cap=Math.max(0,Math.min(c|0,b.caps.length-1));
+    const k=b.caps[cap];
+    root.innerHTML=`<div class="lv-top"><button type="button" class="lv-x" data-acao="voltar">‹ Livros</button><span class="lv-tt">${esc(b.n)}</span>
+      <button type="button" class="lv-ic" data-acao="menos" aria-label="Diminuir letra">A−</button><button type="button" class="lv-ic" data-acao="mais" aria-label="Aumentar letra">A+</button>
+      <button type="button" class="lv-ic" data-acao="tema" aria-label="Trocar cor do fundo">${pref.tema==='papel'?'☾':'☀'}</button></div>
+      ${sumario(b)}
+      <article class="lv-txt lv-${pref.tema}" style="font-size:${pref.fs}px"><h1>${esc(k.t)}</h1>${k.h}</article>
+      <div class="lv-nav">${cap>0?`<button type="button" data-cap="${cap-1}">‹ ${esc(b.caps[cap-1].t)}</button>`:'<span></span>'}${cap<b.caps.length-1?`<button type="button" data-cap="${cap+1}">${esc(b.caps[cap+1].t)} ›</button>`:'<span></span>'}</div>`;
+    const art=root.querySelector('.lv-txt');
+    const alvo=y?art.offsetTop+(art.offsetHeight-innerHeight)*y:root.offsetTop-70;
+    window.scrollTo({top:Math.max(0,alvo)});
+    grava(true);
+  }).catch(()=>{if(aberto!==id)return;root.innerHTML='<p class="hint">Não consegui abrir o livro agora. Confira a internet e tente de novo; depois de aberto uma vez, ele fica salvo no aparelho.</p><button type="button" class="lv-x" data-acao="voltar">‹ Livros</button>';});
+}
+function posicao(){const a=root.querySelector('.lv-txt');if(!a)return 0;const h=a.offsetHeight-innerHeight;if(h<=0)return 1;
+  return Math.max(0,Math.min(1,(scrollY-a.offsetTop)/h));}
+function grava(agora){
+  if(!aberto||root.hidden)return;
+  const y=Math.round(posicao()*100)/100,ch=aberto+':'+cap+':'+y;
+  if(ch===ultimo)return;
+  const t=Date.now();if(!agora&&t-tSave<4000)return;
+  tSave=t;ultimo=ch;
+  sdoc.set({last:aberto,p:{...st.p,[aberto]:{c:cap,y,u:new Date().toISOString().slice(0,10)}}});
+}
+let rq=0;addEventListener('scroll',()=>{if(!aberto)return;clearTimeout(rq);rq=setTimeout(()=>grava(false),900);},{passive:true});
+addEventListener('pagehide',()=>grava(true));
+document.addEventListener('visibilitychange',()=>{if(document.hidden)grava(true);});
+root.addEventListener('click',ev=>{
+  const b=ev.target.closest('button');if(!b)return;
+  if(b.dataset.lv){const p=st.p[b.dataset.lv];abre(b.dataset.lv,+b.dataset.c,p&&p.c===+b.dataset.c?p.y:0);return;}
+  if(b.dataset.cap!=null){abre(aberto,+b.dataset.cap,0);return;}
+  const a=b.dataset.acao;
+  if(a==='voltar'){grava(true);lista();window.scrollTo({top:0});}
+  else if(a==='mais'||a==='menos'){pref.fs=Math.max(14,Math.min(26,pref.fs+(a==='mais'?1:-1)));savePref();const t=root.querySelector('.lv-txt');if(t)t.style.fontSize=pref.fs+'px';}
+  else if(a==='tema'){pref.tema=pref.tema==='papel'?'app':'papel';savePref();const t=root.querySelector('.lv-txt');if(t)t.className='lv-txt lv-'+pref.tema;b.textContent=pref.tema==='papel'?'☾':'☀';}
+});
+/* botão "Ler no livro" no cronograma */
+document.addEventListener('click',ev=>{const b=ev.target.closest('[data-livro]');if(!b)return;ev.preventDefault();ev.stopPropagation();
+  const [id,c]=b.dataset.livro.split(':');const p=st.p[id];abre(id,+c,p&&p.c===+c?p.y:0);},true);
+pronto=true;
+lista();
+})();

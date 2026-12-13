@@ -43,7 +43,10 @@ body=s
 sw='''<script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));</script>'''
 html=head+title+'\n</head>\n<body>\n'+body+'\n'+sw+'\n</body>\n</html>\n'
 open(os.path.join(OUT,'index.html'),'w',encoding='utf-8').write(html)
-ver=hashlib.sha1(html.encode()).hexdigest()[:10]
+import glob as _g
+_lv=sorted(_g.glob(os.path.join(OUT,'livros','*.json')))
+LIV=','.join("'livros/%s'"%os.path.basename(f) for f in _lv)
+ver=hashlib.sha1(html.encode()+b''.join(open(f,'rb').read() for f in _lv)).hexdigest()[:10]
 open(os.path.join(OUT,'manifest.webmanifest'),'w',encoding='utf-8').write(json.dumps({
  "name":"PC-PE Estudo","short_name":"PC-PE","description":"Coach diário de estudo e TAF para Agente da PC-PE",
  "start_url":"./","scope":"./","display":"standalone","orientation":"portrait","lang":"pt-BR",
@@ -51,7 +54,7 @@ open(os.path.join(OUT,'manifest.webmanifest'),'w',encoding='utf-8').write(json.d
  "icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"},
           {"src":"icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]},ensure_ascii=False,indent=1))
 open(os.path.join(OUT,'sw.js'),'w',encoding='utf-8').write('''const CACHE='pcpe-%s';
-const CORE=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png'];
+const CORE=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png',%s];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
 self.addEventListener('fetch',e=>{
@@ -62,7 +65,7 @@ self.addEventListener('fetch',e=>{
   if(u.origin===location.origin||u.hostname.endsWith('fonts.googleapis.com')||u.hostname.endsWith('fonts.gstatic.com')){
     e.respondWith(caches.match(r).then(hit=>{const net=fetch(r).then(res=>{if(res.ok||res.type==='opaque'){const cp=res.clone();caches.open(CACHE).then(c=>c.put(r,cp));}return res;}).catch(()=>hit);return hit||net;}));}
 });
-'''%ver)
+'''%(ver,LIV))
 open(os.path.join(OUT,'.nojekyll'),'w').write('')
 # ícones: palitinho com quepe sobre fundo azul
 def icon(size,pad_frac,path,round_=True):
