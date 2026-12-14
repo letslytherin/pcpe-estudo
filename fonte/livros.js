@@ -67,6 +67,23 @@ root.addEventListener('click',ev=>{
   else if(a==='mais'||a==='menos'){pref.fs=Math.max(14,Math.min(26,pref.fs+(a==='mais'?1:-1)));savePref();const t=root.querySelector('.lv-txt');if(t)t.style.fontSize=pref.fs+'px';}
   else if(a==='tema'){pref.tema=pref.tema==='papel'?'app':'papel';savePref();const t=root.querySelector('.lv-txt');if(t)t.className='lv-txt lv-'+pref.tema;b.textContent=pref.tema==='papel'?'☾':'☀';}
 });
+/* material dos erros: os pontos errados + o capítulo do livro com os trechos ligados marcados */
+window.__livroMaterial=m=>{
+  aberto=null;root.classList.add('lv-lendo');
+  if(window.__tab)window.__tab('livros');
+  const sem=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+  const pinta=html=>{const d=document.createElement('div');d.innerHTML=html;let n=0;
+    d.querySelectorAll('p,li,tr').forEach(el=>{if(el.closest('.lm-hit'))return;const t=sem(el.textContent);const k=m.palavras.filter(p=>t.includes(p)).length;if(k>=2||(k>=1&&m.palavras.length<=3)){el.classList.add('lm-hit');n++;}});
+    return{h:d.innerHTML,n};};
+  root.innerHTML=`<div class="lv-top"><button type="button" class="lv-x" data-acao="voltar">‹ Livros</button><span class="lv-tt">${esc(m.sub)}</span></div>
+    <article class="lv-txt lv-${pref.tema}" style="font-size:${pref.fs}px"><h1>${esc(m.titulo)}</h1><p class="lm-sub">${esc(m.sub)}</p>${m.pts}<div id="lm-cap"><p class="hint">Carregando o capítulo do livro…</p></div></article>`;
+  window.scrollTo({top:Math.max(0,root.offsetTop-70)});
+  const box=root.querySelector('#lm-cap');
+  if(!m.lv){box.innerHTML='';return;}
+  carrega(m.lv.id).then(b=>{const k=b.caps[m.lv.c];const r=pinta(k.h);
+    box.innerHTML=`<h2 class="lm-h">No livro: ${esc(k.t)}</h2><p class="lm-sub">${r.n?`Os ${r.n} trechos em destaque são os que tratam dos seus erros. Leia esses primeiro e depois o capítulo inteiro.`:'Releia o capítulo com atenção aos pontos acima.'}</p><button type="button" class="lvlink" data-livro="${m.lv.id}:${m.lv.c}">Abrir no leitor ▸</button>${r.h}`;})
+   .catch(()=>{box.innerHTML='<p class="hint">Não consegui abrir o livro agora.</p>';});
+};
 /* botão "Ler no livro" no cronograma */
 document.addEventListener('click',ev=>{const b=ev.target.closest('[data-livro]');if(!b)return;ev.preventDefault();ev.stopPropagation();
   const [id,c]=b.dataset.livro.split(':');const p=st.p[id];abre(id,+c,p&&p.c===+c?p.y:0);},true);

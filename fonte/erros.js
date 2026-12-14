@@ -2,6 +2,7 @@
 (function(){
 const ST=window.__st;if(!ST||!document.getElementById('err-list'))return;
 const $=id=>document.getElementById(id);
+let TEMAS=[];
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const SIM1='https://questoes.grancursosonline.com.br/aluno/simulado/30224117/resultado';
 const DC='Direito Constitucional',DA='Direito Administrativo',DP='Direito Penal',PP='Direito Processual Penal',LE='Legislação Estadual',
@@ -131,6 +132,20 @@ function row(e){
     <p class="er-a">${esc(e.a)}</p><p class="muted xsmall">${onde} · ${esc(e.o)}</p>
     <div class="er-acts">${mot}${abrir}${acts}${e.uid?`<button type="button" class="er-del" data-del="${e.uid}" aria-label="Apagar">Apagar</button>`:''}</div></div>`;
 }
+/* temas com mais erros: disciplina + capítulo */
+
+function livroDe(disc,ch){const I=(window.__livros&&window.__livros.idx)||[];const b=I.find(x=>x.n===disc);if(!b||!ch)return null;
+  const n=parseInt(ch,10);const i=b.caps.findIndex(t=>parseInt(t,10)===n&&/^\d/.test(t));return i<0?null:{id:b.id,c:i,t:b.caps[i]};}
+function temas(pend){const m={};pend.forEach(e=>{if(!e.ch)return;const k=e.disc+'|'+e.ch;(m[k]=m[k]||{disc:e.disc,ch:e.ch,es:[]}).es.push(e);});
+  return Object.values(m).filter(t=>t.es.length>=2).sort((a,b)=>b.es.length-a.es.length).slice(0,3).map(t=>({...t,lv:livroDe(t.disc,t.ch)}));}
+function alerta(){if(!TEMAS.length)return'';
+  return`<div class="er-alerta"><b>Você está errando muito nestes temas</b>${TEMAS.map((t,i)=>`<div class="er-tema"><span><b>${esc(t.disc.replace('Direito ',''))}</b> · ${esc(t.lv?t.lv.t.replace(/^\d+[ab]?\.\s*/,''):'capítulo '+t.ch)} <small>${t.es.length} erros</small></span><button type="button" data-material="${i}">Leia este material ▸</button></div>`).join('')}</div>`;}
+function material(t){
+  const pts=t.es.map(e=>{const c=(window.__cards||{})[e.q];return`<div class="lm-pt"><div class="lm-a">${esc(e.a)}${e.q?` <small>Q${esc(e.q)}</small>`:''}</div>${c?`<p class="lm-q">${esc(c[0])}</p><p class="lm-r">${esc(c[1])}</p>`:`<p class="lm-r">Ainda sem explicação pronta: refaça a questão no Gran e leia o trecho marcado abaixo.</p>`}</div>`;}).join('');
+  const palavras=[...new Set(t.es.flatMap(e=>(e.a+' '+(((window.__cards||{})[e.q]||[])[0]||'')).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').match(/[a-z]{6,}/g)||[]))];
+  window.__livroMaterial&&window.__livroMaterial({titulo:'Seus pontos de erro',sub:t.disc+' · '+(t.lv?t.lv.t:'capítulo '+t.ch),pts,palavras,lv:t.lv});
+}
+document.addEventListener('click',ev=>{const b=ev.target.closest('[data-material]');if(!b)return;const t=TEMAS[+b.dataset.material];if(t)material(t);});
 function render(){
   if(!$('err-list'))return;
   const L=all();
@@ -139,13 +154,14 @@ function render(){
   $('err-stats').innerHTML=`<div><b>${prontas.length}</b><span>prontas para refazer</span></div><div><b>${pend.length-prontas.length}</b><span>esperando o capítulo</span></div><div><b>${feitas.length}</b><span>refeitas e acertadas</span></div>`;
   const by={};pend.forEach(e=>{by[e.disc]=(by[e.disc]||0)+1;});
   $('err-top').textContent=pend.length?'Mais erros pendentes: '+Object.entries(by).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([d,n])=>d+' ('+n+')').join(', ')+'.':'';
+  TEMAS=temas(pend);$('err-alerta').innerHTML=alerta();
   let V=filtro==='prontas'?prontas:filtro==='todas'?pend:feitas;
   if(fdisc)V=V.filter(e=>e.disc===fdisc);
   V.sort((a,b)=>(a.chap?a.chap.w:99)-(b.chap?b.chap.w:99));
   $('err-list').innerHTML=V.length?V.map(row).join(''):`<p class="xempty">${filtro==='prontas'?'Nada pronto para refazer agora. Os erros entram aqui quando você marca o capítulo deles como feito no cronograma.':'Nada aqui.'}</p>`;
   document.querySelectorAll('#err-filt [data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===filtro?'true':'false'));
   const h=$('h-err');
-  if(h)h.innerHTML=prontas.length?`<p class="xsmall" style="margin-top:12px">Caderno de erros: <b>${prontas.length}</b> ${prontas.length===1?'questão pronta':'questões prontas'} para refazer. <button type="button" class="xbtn2" id="h-err-go">Abrir</button></p>`:'';
+  if(h)h.innerHTML=alerta()+(prontas.length?`<p class="xsmall" style="margin-top:12px">Caderno de erros: <b>${prontas.length}</b> ${prontas.length===1?'questão pronta':'questões prontas'} para refazer. <button type="button" class="xbtn2" id="h-err-go">Abrir</button></p>`:'');
   window.__revRender&&window.__revRender();
   const go=$('h-err-go');if(go)go.addEventListener('click',()=>{window.__tab&&window.__tab('notas');setTimeout(()=>$('err-card').scrollIntoView({block:'start'}),50);});
 }
