@@ -19,7 +19,18 @@ function gqUrl(id,pref){const g=GQ[id];if(!g)return GRAN[id]||'';const p=pref||g
   q.push('assunto='+g[0].replace(/,/g,'%2C'),'desatualizada=0','anulada=0');
   return'https://questoes.grancursosonline.com.br/aluno/filtro/concursos?'+q.join('&');}
 window.__gqUrl=gqUrl;window.__gqPref=gqPref;
-function glink(id){let rv=(window.__folhas&&window.__folhas[id])?`<button type="button" class="rvlink" data-folha="${id}">Folha de revisão ▸</button>`:'';const lm=window.__livros&&window.__livros.map[id];const lv=lm?`<button type="button" class="lvlink" data-livro="${lm[0]}:${lm[1]}">Ler no livro ▸</button>`:'';rv=lv+rv;const u=gqUrl(id);if(!u)return rv;const f=GQ[id]&&GQ[id][0][0]!=='D';return rv+`<a class="glink" href="${u}" target="_blank" rel="noopener">Questões no Gran ↗</a><span class="ghint">${f?'já filtrado: Cebraspe, 2019+':'filtre Banca: Cebraspe'}</span>`;}
+/* treino diário e revisão: filtro com os assuntos dos capítulos já marcados como feitos */
+function gqDyn(id){const C=window.__crono;if(!C)return'';const w=+id.slice(1,id.indexOf('-'));const wk=C.weeks.find(x=>x.w===w);const it=wk&&wk.items.find(x=>x.id===id);if(!it)return'';
+  const disc=/Raciocínio Lógico/.test(it.c)?'Raciocínio Lógico':/Português/.test(it.c)?'Português':'';
+  const caps=[];C.weeks.forEach(k=>k.items.forEach(x=>{if(x.kind==='cap'&&GQ[x.id]&&(!disc||x.d===disc))caps.push(x);}));
+  let usa=caps.filter(x=>C.done[x.id]);if(!usa.length)usa=caps.filter(x=>x.d===disc).slice(0,2);if(!usa.length)return'';
+  const leg=usa.every(x=>GQ[x.id][2]===1),p=gqPref();
+  const cs=new Set();for(const x of usa.slice().reverse()){const k=GQ[x.id][0].split(',');if(cs.size&&cs.size+k.length>160)continue;k.forEach(c=>cs.add(c));}const cod=[...cs].join('%2C');
+  const q=['tiposProva=1'];if(!leg)q.push('banca=27');if(p.me)q.push('tipo=multipla+escolha');
+  q.push('nivel=1','anos=2026%2C2025%2C2024%2C2023%2C2022%2C2021%2C2020%2C2019','resolucao=NAO_RESOLVI','assunto='+cod,'desatualizada=0','anulada=0');
+  return'https://questoes.grancursosonline.com.br/aluno/filtro/concursos?'+q.join('&');}
+document.addEventListener('click',ev=>{const a=ev.target.closest('[data-gqdyn]');if(!a)return;ev.preventDefault();ev.stopPropagation();const u=gqDyn(a.dataset.gqdyn);if(u)window.open(u,'_blank','noopener');},true);
+function glink(id){let rv=(window.__folhas&&window.__folhas[id])?`<button type="button" class="rvlink" data-folha="${id}">Folha de revisão ▸</button>`:'';const lm=window.__livros&&window.__livros.map[id];const lv=lm?`<button type="button" class="lvlink" data-livro="${lm[0]}:${lm[1]}">Ler no livro ▸</button>`:'';rv=lv+rv;if(/-(dia\d|rev)$/.test(id))return rv+`<a class="glink" href="#" data-gqdyn="${id}">Questões no Gran ↗</a><span class="ghint">já filtrado: só os assuntos que você já estudou, sem as resolvidas</span>`;const u=gqUrl(id);if(!u)return rv;const f=GQ[id]&&GQ[id][0][0]!=='D';return rv+`<a class="glink" href="${u}" target="_blank" rel="noopener">Questões no Gran ↗</a><span class="ghint">${f?'já filtrado: Cebraspe, 2019+':'filtre Banca: Cebraspe'}</span>`;}
 window.__glink=glink;
 '''+a,1)
 a="<span class=\"ttl\">${ttl}</span>${filt?`<div class=\"filt\">${filt}</div>`:''}</span></label>`;\n  });"
