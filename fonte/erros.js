@@ -101,6 +101,27 @@ const GRAN8=[['2979597',DC,'5.','Racismo é reclusão; 3T+H sem graça nem anist
 ['3180326',DA,'11.','Delegação: o que é vedado (PC-PE Delegado 2024)']
 ].map(g=>({id:'g'+g[0],q:g[0],disc:g[1],ch:g[2],a:g[3],o:'Questões erradas no Gran (11/12)',url:''}));
 G.push(...GRAN8);
+const GRAN9=[['2228216',DP,'12.','Homicídio simples: só em grupo de extermínio'],
+['2638163',DP,'12.','Arma de uso proibido é hedionda'],
+['3180841',DP,'12.','Furto com explosivo: sem indulto'],
+['4869696',DP,'14.','Tráfico privilegiado não é hediondo'],
+['2489280',DP,'7.','Fuga por medo não é desistência voluntária'],
+['2608177',DP,'6.','Perseguição: antes era contravenção'],
+['3002883',DP,'6.','Perseguição exige reiteração'],
+['4869680',DP,'6.','Perseguição: tentativa excepcional'],
+['2846177',DP,'6.','Truck system: servidão por dívida'],
+['2917341',DP,'6.','Trabalho escravo sem restrição física'],
+['4591862',DP,'3.','Arrependimento posterior se comunica'],
+['4869673',DP,'3.','Ordem manifestamente ilegal: não exclui culpa'],
+['4591918',PP,'11.','Inafiançável não veda liberdade provisória'],
+['4591895',DP,'14.','Medida protetiva: só o juiz revoga'],
+['4869688',PP,'6.','Reconhecimento fotográfico precisa de outras provas'],
+['4591790',DC,'14.','Chefe de polícia: delegado da classe final'],
+['4869647',DC,'3.','PEC não tramita no estado de sítio'],
+['4591769',DA,'3.','Empresa pública 100% da União'],
+['4591772',DA,'4.','Avocação é temporária']
+].map(g=>({id:'g'+g[0],q:g[0],disc:g[1],ch:g[2],a:g[3],o:'Questões erradas no Gran (14/12)',url:''}));
+G.push(...GRAN9);
 const DISCS=[DC,DA,DP,PP,LE,PT,IN,RL,CT,ES];
 const MOT=['','Não sabia o conteúdo','Confundi conceitos','Interpretei errado','Desatenção','Chutei'];
 let own={},stt={},filtro='prontas',fdisc='';

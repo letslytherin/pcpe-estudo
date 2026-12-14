@@ -176,3 +176,19 @@ calc|q|duas tentativas, chance de 1/2 cada. probabilidade de pelo menos um acert
 ativo|q|backup que copia tudo o que mudou desde o último COMPLETO: ;; incremental ;; *diferencial ;; espelho ;; =incremental: desde o último backup de qualquer tipo. diferencial: desde o último completo
 #! w9-9
 ativo|q|copiei a fórmula =A$1 uma linha pra baixo e uma coluna pra direita. virou: ;; A$1 ;; *B$1 ;; B$2 ;; =o cifrão trava o que vem DEPOIS dele: aqui só a linha 1
+#! w9-4
+banca|q|é hediondo: ;; porte de arma de uso restrito ;; *porte de arma de uso proibido ;; associação para o tráfico ;; =o restrito saiu da lista no pacote anticrime. o proibido ficou
+#! w11-3
+delegado|t|tráfico privilegiado não é hediondo. e medida protetiva da maria da penha quem revoga é o juiz, nunca o delegado, nem com a vítima concordando
+#! w4-2
+futura|q|uma única ligação gritando com a ex: ;; perseguição ;; *atípico ;; ameaça ;; =perseguição exige reiteração. ato isolado sem promessa de mal grave não fecha o tipo
+#! w4-3
+calc|t|fugiu porque ouviu gente na rua? não é desistência voluntária, é tentativa. desistência é quando você PODIA continuar e escolheu parar
+#! w2-2
+cf88|q|ordem do superior pra falsificar documento. o soldado cumpre. ele: ;; fica isento ;; *responde também ;; só o sargento responde ;; =obediência hierárquica só salva se a ordem não for manifestamente ilegal
+#! w10-5
+ativo|t|inafiançável ≠ sem liberdade provisória. hediondo pode sair sem fiança se não tiver motivo pra preventiva
+#! w2-0
+banca|q|pec durante estado de sítio: ;; tramita normal ;; *não pode emendar ;; só com 3/5 ;; =limite circunstancial: intervenção federal, defesa e sítio travam emendas
+#! w3-2
+leitura|t|avocação é sempre temporária e excepcional. "avocação permanente" na prova = errado
