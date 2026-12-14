@@ -1,0 +1,53 @@
+{
+"id":"w4-11","area":"Contabilidade Geral","conferido":"14/12/2026",
+"titulo":"Atos, fatos e **regime de competência**",
+"lead":"Atos administrativos, fatos permutativos, modificativos e mistos, e a apuração do resultado por competência e por caixa.",
+"trilha":[["Ato ou fato","mexe no patrimônio?"],["Tipos de fato","permuta, muda o PL ou ambos"],["Regimes","competência e caixa"],["Ajustes","antecipações e valores a pagar"]],
+"nums":[["3","tipos de fato: permutativo, modificativo e misto"],["art. 177","Lei 6.404: a companhia registra pelo regime de competência"],["art. 35","Lei 4.320: receita arrecadada e despesa empenhada"],["1/12","de um seguro anual vira despesa a cada mês de cobertura"]],
+"mudou":[
+ {"antes":"A regra de competência na apresentação das demonstrações estava no CPC 26 (itens 27 e 28).","agora":"**CPC 51** (NBC TG 51) revoga o CPC 26 para exercícios iniciados a partir de **01/01/2027**. A competência segue na Lei 6.404 e no CPC 00 (R2).","cobra":"Nome e vigência da norma de apresentação."}
+],
+"mudou_nota":"A classificação dos fatos contábeis é doutrinária e não mudou.",
+"cards":[
+ {"t":"Ato administrativo","ctx":"Decisão da gestão sem efeito imediato no patrimônio.","key":"**Não altera** ativo, passivo nem PL no momento.","pts":["Admitir empregado, assinar contrato, prestar aval, fazer orçamento.","Os relevantes podem ir para contas de compensação ou notas explicativas."],"fonte":"Doutrina contábil; ITG 2000 (R1), itens 29 e 30."},
+ {"t":"Fato contábil","ctx":"O que se registra.","key":"**Altera o patrimônio**, na composição ou no valor.","pts":["Pode ou não mudar o PL.","Gera lançamento no Diário."],"fonte":"Doutrina contábil geral."},
+ {"t":"Permutativo","ctx":"Troca entre elementos.","key":"**PL não muda**.","pts":["Compra de veículo à vista: ativo por ativo.","Compra a prazo: ativo e passivo sobem juntos.","Pagamento de dívida sem juros: ativo e passivo caem juntos.","Constituir reserva de lucros: PL por PL."],"fonte":"Doutrina contábil geral.","mac":"Trocou, não ganhou."},
+ {"t":"Modificativo","ctx":"Muda o valor do PL.","key":"**Aumentativo** ou **diminutivo**.","pts":["Aumentativo: receita de serviço recebida.","Diminutivo: reconhecer salários do mês.","Há uma só variação líquida no PL, sem troca junto."],"fonte":"Doutrina contábil geral."},
+ {"t":"Misto ou composto","ctx":"Permuta e mudança no mesmo fato.","key":"Há **troca** e o **PL também muda**.","pts":["Venda de mercadoria com lucro: misto aumentativo.","Pagar dívida com juros: misto diminutivo.","Pagar dívida com desconto: misto aumentativo."],"fonte":"Doutrina contábil geral."},
+ {"t":"Regime de competência","ctx":"Vale o momento do fato gerador.","key":"Receita quando **ganha**; despesa quando **incorrida**, com ou sem dinheiro.","pts":["Venda a prazo em março é receita de março.","Despesas acompanham as receitas a que se referem."],"fonte":"Lei 6.404/1976, art. 187, § 1º; CPC 00 (R2), item 1.17."},
+ {"t":"Regime de caixa","ctx":"Vale o movimento do dinheiro.","key":"Receita quando **recebe**; despesa quando **paga**.","pts":["Não é a base das demonstrações societárias.","A demonstração dos fluxos de caixa é a exceção à competência."],"fonte":"Doutrina contábil; CPC 26, item 27."},
+ {"t":"Setor público","ctx":"A regra orçamentária da Lei 4.320.","key":"Receitas **arrecadadas** e despesas **empenhadas** no exercício.","pts":["É o chamado regime misto na ótica orçamentária.","Na contabilidade patrimonial pública, usa-se a competência."],"fonte":"Lei 4.320/1964, art. 35."},
+ {"t":"Antecipações","ctx":"Dinheiro antes do fato.","key":"Despesa paga antes é **ativo**; receita recebida antes é **passivo**.","pts":["Seguro pago adiantado: direito à cobertura.","Adiantamento de cliente: obrigação de entregar.","Viram resultado conforme o serviço é prestado ou consumido."],"fonte":"CPC 00 (R2), itens 4.3 e 4.26."},
+ {"t":"A pagar e a receber","ctx":"Fato antes do dinheiro.","key":"Despesa incorrida gera **passivo**; receita ganha gera **ativo**.","pts":["Salários de dezembro pagos em janeiro: despesa de dezembro.","Juros a receber acumulados: receita do período."],"fonte":"CPC 00 (R2), itens 1.17 e 5.4."},
+ {"t":"Apuração do resultado","ctx":"Receitas menos despesas.","key":"**Lucro** se receitas > despesas.","pts":["As contas de resultado são zeradas no fim do exercício.","O saldo vai para o patrimônio líquido."],"fonte":"Doutrina contábil geral."}
+],
+"avancado":[
+ ["O pagamento nem sempre é despesa","Pagar salários já reconhecidos no mês anterior é fato permutativo: caem o caixa e o passivo. A despesa, e a redução do PL, aconteceram quando o trabalho foi feito."],
+ ["Ato que vira fato","A assinatura de um aval é ato. Se o avalista passa a ter de pagar, surge um passivo, e isso é fato contábil."],
+ ["Sinal do misto","No misto, olhe o efeito líquido no PL. Venda por R$ 80 de bem que custou R$ 100 é misto diminutivo: entra caixa, sai o bem e o PL cai R$ 20."]
+],
+"miolo":[
+ {"tipo":"fluxo","t":"Classifique em duas perguntas","q":"O patrimônio mudou? E o PL?","ramos":[{"r":"Nada mudou","txt":"**Ato administrativo**."},{"r":"Mudou, PL igual","txt":"Fato **permutativo**."},{"r":"Só o PL varia","ok":1,"txt":"Fato **modificativo**."},{"r":"Troca e PL varia","ok":1,"txt":"Fato **misto**."}]},
+ {"tipo":"tabela","t":"Março nos dois regimes","cab":["Evento em março","Competência","Caixa"],"lin":[["Venda a prazo de R$ 10.000","10.000","0"],["Venda à vista de R$ 4.000","4.000","4.000"],["Recebido R$ 2.000 por serviço de abril","0","2.000"],["Salários de março, pagos em abril: R$ 3.000","−3.000","0"],["Pago em março o salário de fevereiro: R$ 2.500","0","−2.500"],["**Resultado de março**","**11.000**","**3.500**"]]},
+ {"tipo":"passos","t":"Seguro anual pago em outubro","lin":["1º/10: paga R$ 12.000 e registra **seguro a apropriar** (ativo).","Cada mês: despesa de **R$ 1.000** e baixa do ativo.","31/12: despesa no ano de **R$ 3.000**; ativo de **R$ 9.000**."]}
+],
+"peg":[
+ ["A contratação de um empregado é fato permutativo.","É **ato administrativo**: não altera o patrimônio."],
+ ["Todo pagamento é fato modificativo diminutivo.","Pagar dívida já registrada é **permutativo**."],
+ ["Pelo regime de competência, a venda a prazo só é receita no recebimento.","É receita quando **ganha**, na venda."],
+ ["O aluguel recebido antecipadamente é receita do mês do recebimento.","Pela competência, é **passivo** até o uso."],
+ ["O pagamento de dívida com juros é fato permutativo.","É **misto diminutivo**."],
+ ["Na Lei 4.320, pertencem ao exercício as despesas nele pagas.","São as **legalmente empenhadas**."]
+],
+"fecho":["Ato não mexe no patrimônio.","Permuta: PL **igual**.","Modificativo: PL muda. Misto: troca **e** muda.","Competência: fato gerador. Caixa: dinheiro.","Pago antes: **ativo**. Recebido antes: **passivo**.","Público: arrecadada e **empenhada**."],
+"sim":[
+ {"e":"O pagamento, com juros de mora, de uma duplicata já registrada no passivo constitui fato contábil","alts":["permutativo.","modificativo aumentativo.","misto aumentativo.","misto diminutivo.","modificativo diminutivo."],"g":3,"com":"Há a permuta (caixa por duplicata) e a despesa de juros, que reduz o PL. Não é só modificativo, porque há troca.","card":"05"},
+ {"e":"Assinale a opção que apresenta um fato permutativo.","alts":["Reconhecimento dos salários do mês.","Venda de mercadoria com lucro.","Recebimento de receita de serviços prestados no ato.","Perdão de uma dívida pelo credor.","Compra de mercadorias a prazo."],"g":4,"com":"Estoque e fornecedores sobem juntos, e o PL não muda. A opção B é mista; A, C e D são modificativas.","card":"03"},
+ {"e":"Em março, uma empresa vendeu à vista R$ 5.000, vendeu a prazo R$ 8.000 (para receber em abril), incorreu em despesas de R$ 6.000, das quais pagou R$ 2.000 no mês, e não houve outros pagamentos. O resultado de março pelos regimes de competência e de caixa é, respectivamente,","alts":["R$ 13.000 e R$ 5.000.","R$ 7.000 e R$ 3.000.","R$ 3.000 e R$ 7.000.","R$ 7.000 e R$ 1.000.","R$ 11.000 e R$ 3.000."],"g":1,"com":"Competência: 13.000 − 6.000 = 7.000. Caixa: 5.000 − 2.000 = 3.000.","card":"06"},
+ {"e":"O valor recebido de um cliente por serviço que será prestado no exercício seguinte deve ser registrado, pelo regime de competência, como","alts":["receita do exercício do recebimento.","ativo, em despesa antecipada.","passivo, até a prestação do serviço.","aumento do capital social.","conta de compensação."],"g":2,"com":"Há obrigação de prestar o serviço: é passivo. A receita vem quando o serviço for feito.","card":"09"},
+ {"e":"É exemplo de ato administrativo que, em regra, não altera o patrimônio no momento em que ocorre:","alts":["a assinatura de um contrato de prestação de serviços ainda não executado.","o pagamento de um fornecedor.","a depreciação de um veículo.","a integralização de capital em dinheiro.","a venda de um bem pelo custo."],"g":0,"com":"Sem execução, não há ativo nem passivo a registrar. As demais são fatos; a venda pelo custo é permutativa.","card":"01"},
+ {"e":"Segundo o art. 35 da Lei 4.320/1964, pertencem ao exercício financeiro","alts":["as receitas lançadas e as despesas pagas.","as receitas arrecadadas e as despesas legalmente empenhadas.","as receitas previstas e as despesas fixadas.","as receitas empenhadas e as despesas arrecadadas.","as receitas liquidadas e as despesas pagas."],"g":1,"com":"É o texto do art. 35: receitas arrecadadas e despesas empenhadas.","card":"08"}
+],
+"conferir":["Veja no edital a data de corte das normas: a partir de 01/01/2027 o CPC 26 é substituído pelo CPC 51. O Princípio da Competência da antiga Resolução CFC 750/1993 foi revogado, mas o regime continua exigido por lei e pelos CPCs."],
+"fontes":[["NORMA","Lei 6.404/1976, arts. 177 e 187, § 1º","https://www.planalto.gov.br/ccivil_03/leis/l6404consol.htm"],["NORMA","Lei 4.320/1964, art. 35","https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"],["NORMA","CPC 00 (R2), NBC TG Estrutura Conceitual","https://www1.cfc.org.br/sisweb/SRE/docs/NBCTGEC.pdf"],["NORMA","CPC 26 (NBC TG 26), item 27","https://www1.cfc.org.br/sisweb/SRE/docs/NBCTG26(R5).pdf"],["NORMA","ITG 2000 (R1), itens 29 e 30","https://www1.cfc.org.br/sisweb/SRE/docs/ITG2000(R1).pdf"],["CONTEÚDO","Doutrina contábil geral (classificação dos fatos)",""]]
+}

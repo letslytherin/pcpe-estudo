@@ -1,0 +1,56 @@
+{
+"id":"w5-11","area":"Contabilidade Geral","conferido":"14/12/2026",
+"titulo":"Operações diversas: **mercadorias e depreciação**",
+"lead":"Custo de aquisição, inventário, CMV, PEPS e média, tributos sobre compras e vendas, depreciação e baixa do imobilizado (CPC 16 e CPC 27).",
+"trilha":[["Compras","o que entra no custo"],["CMV","inventário, PEPS e média"],["Vendas","deduções e lucro bruto"],["Imobilizado","depreciação e baixa"]],
+"nums":[["EI + C − EF","CMV no inventário periódico"],["2","critérios gerais do CPC 16: PEPS e custo médio ponderado"],["custo − residual","é o valor depreciável do bem"],["1 vez/ano","no mínimo, revisar vida útil, valor residual e método"]],
+"mudou":[
+ {"antes":"PIS e Cofins incidem sobre as vendas.","agora":"**EC 132/2023**, com a redação da **EC 143/2026** (11/12/2026): a partir de **2027** cobra-se a **CBS** e extinguem-se PIS e Cofins, desde que a CBS esteja instituída.","cobra":"Nome do tributo novo e ano da troca."}
+],
+"mudou_nota":"Os critérios de estoque (CPC 16) e de depreciação (CPC 27) desta folha não mudaram.",
+"cards":[
+ {"t":"Custo de aquisição","ctx":"O que vai para o estoque.","key":"Preço + tributos **não recuperáveis** + frete + seguro + manuseio.","pts":["Saem descontos comerciais e abatimentos.","Tributo recuperável vira ativo, não custo.","Gasto para vender e entregar é despesa."],"fonte":"CPC 16 (R1), itens 11 e 16."},
+ {"t":"Menor valor","ctx":"Quanto o estoque pode valer no balanço.","key":"**Custo ou valor realizável líquido**, o menor.","pts":["Valor realizável líquido: o que se espera obter na venda, já tirados os gastos.","A perda é despesa; a reversão reduz essa despesa."],"fonte":"CPC 16 (R1), itens 9 e 34; Lei 6.404/1976, art. 183, II."},
+ {"t":"Inventário e CMV","ctx":"Duas formas de controlar.","key":"Periódico: **CMV = EI + compras líquidas − EF**.","pts":["Periódico: conta o estoque no fim do período.","Permanente: baixa o custo a cada venda.","O CMV vira despesa junto com a receita."],"fonte":"Doutrina contábil; CPC 16 (R1), item 34.","mac":"Tinha, comprou, sobrou."},
+ {"t":"PEPS","ctx":"Primeiro a entrar, primeiro a sair.","key":"Estoque final com os **preços mais recentes**.","pts":["Preços em alta: CMV menor e lucro maior.","Preços em queda: o efeito se inverte."],"fonte":"CPC 16 (R1), itens 25 e 27."},
+ {"t":"Média ponderada e UEPS","ctx":"Os outros critérios da prova.","key":"Média: custo total ÷ quantidade. **UEPS não é aceito** pelo CPC 16.","pts":["A média pode ser periódica ou a cada lote.","Item não intercambiável: identificação específica.","Mesmo critério para estoques de natureza e uso semelhantes."],"fonte":"CPC 16 (R1), itens 23 a 27."},
+ {"t":"Da receita ao lucro bruto","ctx":"A escada da DRE.","key":"**Lucro bruto = receita líquida − CMV**.","pts":["Receita líquida: bruta menos devoluções, abatimentos, descontos incondicionais e tributos sobre vendas.","Desconto financeiro por pagamento antecipado não é dedução: é despesa financeira."],"fonte":"Lei 6.404/1976, art. 187, I e II."},
+ {"t":"ICMS na compra e na venda","ctx":"Tributo não cumulativo, incluído no preço.","key":"Compra: **ICMS a recuperar**. Venda: **ICMS sobre vendas**.","pts":["Compra de R$ 10.000 com 18%: estoque 8.200 e 1.800 a recuperar.","Apuração: o a recolher compensa o a recuperar.","IPI na compra de comércio não recuperável entra no custo."],"fonte":"Doutrina contábil; CPC 16 (R1), item 11."},
+ {"t":"O que é depreciar","ctx":"Desgaste de bem físico.","key":"Alocação **sistemática** do valor depreciável pela **vida útil**.","pts":["Depreciação: bens físicos.","Amortização: direitos e intangíveis de duração limitada.","Exaustão: recursos minerais e florestais."],"fonte":"CPC 27; Lei 6.404/1976, art. 183, § 2º."},
+ {"t":"Começo, fim e terreno","ctx":"Quando se deprecia.","key":"Começa quando o bem está **disponível para uso**.","pts":["Cessa na baixa ou na classificação como mantido para venda, o que vier primeiro.","Não cessa só porque o bem está ocioso, salvo método por produção.","Terreno, em regra, não se deprecia; edifício, sim."],"fonte":"CPC 27, itens 55 e 58."},
+ {"t":"Métodos","ctx":"O que melhor reflete o consumo do bem.","key":"**Linear**, saldos decrescentes e unidades produzidas.","pts":["Linear: cota igual = valor depreciável ÷ vida útil.","Soma dos dígitos: forma de cota decrescente.","Método baseado na receita gerada não é aceito."],"fonte":"CPC 27, itens 62 e 62A."},
+ {"t":"Custo do imobilizado","ctx":"O que se soma ao bem.","key":"Entram **frete, instalação, montagem** e testes.","pts":["Mais tributos não recuperáveis; menos descontos.","Manutenção periódica é despesa."],"fonte":"CPC 27, itens 12, 16 e 17."},
+ {"t":"Venda ou baixa do bem","ctx":"Ganho ou perda.","key":"**Valor líquido da venda − valor contábil**.","pts":["Valor contábil: custo menos depreciação acumulada e perdas.","O ganho não é receita de venda."],"fonte":"CPC 27, itens 68 e 71."}
+],
+"avancado":[
+ ["Valor residual","Deduz-se antes de calcular a cota. Bem de R$ 60.000, residual de R$ 6.000 e 5 anos: R$ 10.800 por ano. Quem divide 60.000 por 5 erra."],
+ ["Ano incompleto","O mesmo bem, disponível em 1º de abril, tem 9 meses no primeiro ano: 10.800 × 9/12 = R$ 8.100."],
+ ["Revisão da estimativa","Mudar vida útil, valor residual ou método é mudança de estimativa: vale dali para a frente, sem refazer os anos anteriores."]
+],
+"miolo":[
+ {"tipo":"tabela","t":"Mesmas compras, três resultados","cab":["Critério","CMV","Estoque final","Lucro bruto"],"lin":[["PEPS","170","70","130"],["Média","180","60","120"],["UEPS (não aceito)","190","50","110"]]},
+ {"tipo":"macete","t":"Dados da tabela","txt":"Compra de 10 unidades a R$ 10 e depois 10 a R$ 14; venda de **15** a R$ 20 cada (R$ 300)."},
+ {"tipo":"tabela","t":"Soma dos dígitos (60.000; residual 6.000; 5 anos)","cab":["Ano","Fração","Depreciação"],"lin":[["1","5/15","18.000"],["2","4/15","14.400"],["3","3/15","10.800"],["4","2/15","7.200"],["5","1/15","3.600"]]},
+ {"tipo":"passos","t":"Venda do bem após 2 anos (linear)","lin":["Depreciação acumulada: 2 × 10.800 = **21.600**.","Valor contábil: 60.000 − 21.600 = **38.400**.","Venda por 40.000: **ganho de 1.600**, em outras receitas."]}
+],
+"peg":[
+ ["O UEPS é um dos critérios aceitos pelo CPC 16.","Aceitos: **PEPS** e média ponderada (além da identificação específica)."],
+ ["O ICMS recuperável integra o custo do estoque.","Fica **fora**: é ativo a recuperar."],
+ ["O frete pago na venda das mercadorias integra o CMV.","É **despesa com vendas**."],
+ ["A depreciação cessa sempre que o bem fica ocioso.","Não cessa, salvo método por produção sem produção."],
+ ["A depreciação começa na data da compra do bem.","Começa quando está **disponível para uso**."],
+ ["Em período de preços em alta, o PEPS produz o maior CMV.","Produz o **menor** CMV e o maior lucro."],
+ ["Terrenos e edifícios comprados juntos são depreciados como um só bem.","São **separados**; o terreno, em regra, não se deprecia."]
+],
+"fecho":["Custo: preço + frete + tributo **não recuperável**.","CMV = EI + C − EF.","PEPS em inflação: lucro **maior**. UEPS não vale.","Lucro bruto: receita líquida menos CMV.","Depreciar: (custo − residual) ÷ vida útil.","Começa disponível; terreno fica de fora.","Ganho na baixa: venda menos valor contábil."],
+"sim":[
+ {"e":"Em um período, o estoque inicial foi de R$ 5.000, as compras de R$ 20.000, o frete sobre compras de R$ 1.000, as devoluções de compras de R$ 2.000 e o estoque final de R$ 6.000. Desconsiderados os tributos, o CMV é de","alts":["R$ 19.000.","R$ 20.000.","R$ 17.000.","R$ 24.000.","R$ 18.000."],"g":4,"com":"Compras líquidas: 20.000 + 1.000 − 2.000 = 19.000. CMV: 5.000 + 19.000 − 6.000 = 18.000. A opção C esquece o frete.","card":"03"},
+ {"e":"Uma empresa comercial comprou mercadorias por R$ 10.000, com ICMS recuperável de 18% incluído, e vendeu todas por R$ 20.000, com ICMS de 18% incluído. O lucro bruto foi de","alts":["R$ 10.000.","R$ 6.400.","R$ 8.200.","R$ 8.400.","R$ 6.600."],"g":2,"com":"Receita líquida: 20.000 − 3.600 = 16.400. CMV: 10.000 − 1.800 = 8.200. Lucro: 8.200. A opção B deixa o ICMS recuperável no custo.","card":"07"},
+ {"e":"Foram compradas 100 unidades a R$ 20 e depois 100 unidades a R$ 30, sem estoque anterior. Vendidas 120 unidades, o CMV pelo critério PEPS é de","alts":["R$ 3.000.","R$ 2.600.","R$ 3.400.","R$ 2.400.","R$ 3.600."],"g":1,"com":"100 × 20 + 20 × 30 = 2.600. A média daria 120 × 25 = 3.000, e o UEPS, 3.400.","card":"04"},
+ {"e":"Máquina adquirida por R$ 120.000, com valor residual de R$ 20.000 e vida útil de 10 anos, ficou disponível para uso em 1º de julho. Pelo método linear, a depreciação nesse primeiro ano é de","alts":["R$ 5.000.","R$ 6.000.","R$ 10.000.","R$ 12.000.","R$ 4.000."],"g":0,"com":"(120.000 − 20.000) ÷ 10 = 10.000 por ano; 6 meses = 5.000. A opção B ignora o valor residual.","card":"10"},
+ {"e":"Um veículo de custo R$ 80.000, com depreciação acumulada de R$ 50.000, foi vendido por R$ 25.000 líquidos. A operação gera","alts":["ganho de R$ 25.000.","perda de R$ 55.000.","ganho de R$ 5.000.","perda de R$ 5.000.","nenhum resultado."],"g":3,"com":"Valor contábil: 30.000. 25.000 − 30.000 = perda de 5.000. A opção B compara com o custo, sem tirar a depreciação.","card":"12"},
+ {"e":"Segundo o CPC 27, assinale a opção correta.","alts":["A depreciação é suspensa enquanto o ativo estiver ocioso, qualquer que seja o método.","O método baseado na receita gerada pelo ativo é o preferencial.","O valor residual e a vida útil devem ser revisados pelo menos ao final de cada exercício.","Os gastos de manutenção periódica aumentam o valor contábil do bem.","A depreciação deixa de ser reconhecida se o valor justo superar o valor contábil."],"g":2,"com":"Item 51. A depreciação continua mesmo que o valor justo exceda o contábil (item 52), e a manutenção é despesa.","card":"09"}
+],
+"conferir":["As taxas fiscais de depreciação (IN RFB 1.700/2017, Anexo III) não foram conferidas no texto oficial e ficaram fora desta folha. Na prova, use a vida útil ou a taxa que o enunciado der.","A transição para a CBS começa em 2027. Os exemplos desta folha usam o ICMS, que segue em vigor. Confira no edital a data de corte das normas."],
+"fontes":[["NORMA","CPC 16 (R1), NBC TG 16 (R2), Estoques","https://www1.cfc.org.br/sisweb/SRE/docs/NBCTG16(R2).pdf"],["NORMA","CPC 27, NBC TG 27 (R4), Ativo Imobilizado","https://www1.cfc.org.br/sisweb/SRE/docs/NBCTG27(R4).pdf"],["NORMA","Lei 6.404/1976, arts. 183 e 187","https://www.planalto.gov.br/ccivil_03/leis/l6404consol.htm"],["NORMA","EC 143/2026 (art. 126 do ADCT)","https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm"],["CONTEÚDO","Doutrina contábil geral; exemplos recalculados",""]]
+}

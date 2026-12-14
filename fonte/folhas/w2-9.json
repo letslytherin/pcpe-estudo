@@ -1,0 +1,52 @@
+{
+"id":"w2-9","area":"Raciocínio Lógico","conferido":"14/12/2026",
+"titulo":"Fatores que resolvem: **porcentagem**",
+"lead":"Cálculo de porcentagem, aumentos e descontos sucessivos, variação percentual, pontos percentuais e lucro sobre custo ou sobre venda.",
+"trilha":[["Base","forma decimal e fração"],["Fatores","aumento e desconto"],["Sucessivos","multiplicar, não somar"],["Problemas","lucro, mistura, volta"]],
+"nums":[["1 + i","fator de aumento: +30% é multiplicar por 1,30"],["1 − i","fator de desconto: −30% é multiplicar por 0,70"],["−4%","resultado de subir 20% e depois descer 20%"],["25% e 20%","subir 25% se desfaz descendo 20%"]],
+"mudou":[],
+"mudou_nota":"Matéria de matemática: não há lei nem norma que mude o conteúdo.",
+"cards":[
+ {"t":"O que é por cento","ctx":"Uma fração com denominador 100.","key":"**p% = p/100**.","pts":["35% = 0,35 = 7/20.","3/8 = 0,375 = 37,5%.","“De” vira multiplicação: 20% de 350 é 0,20 × 350 = 70."],"fonte":"Matemática básica."},
+ {"t":"Atalhos de cabeça","ctx":"Frações que valem decorar.","key":"50% = **1/2**; 25% = **1/4**; 20% = **1/5**; 10% = **1/10**.","pts":["12,5% = 1/8.","15% = 10% + metade de 10%.","x% de y é igual a y% de x: 16% de 25 = 25% de 16 = 4."],"fonte":"Matemática básica."},
+ {"t":"Parte, todo e taxa","ctx":"As três perguntas possíveis.","key":"**Parte = taxa × todo**.","pts":["Taxa: parte ÷ todo.","Todo: parte ÷ taxa.","18 é 45% de quanto? 18 ÷ 0,45 = 40."],"fonte":"Matemática básica."},
+ {"t":"Aumento e desconto","ctx":"Uma só multiplicação.","key":"Final = inicial × **(1 ± i)**.","pts":["R$ 200 com aumento de 15%: 200 × 1,15 = R$ 230.","R$ 200 com desconto de 15%: 200 × 0,85 = R$ 170."],"fonte":"Matemática básica.","mac":"Subiu, soma ao 1; desceu, tira do 1."},
+ {"t":"Voltar ao valor original","ctx":"Quando a questão dá o preço final.","key":"Inicial = final **÷** fator.","pts":["Pagou R$ 180 com 40% de desconto: 180 ÷ 0,60 = R$ 300.","Não some 40% a 180: daria R$ 252, errado."],"fonte":"Matemática básica."},
+ {"t":"Variação percentual","ctx":"Quanto mudou em relação ao começo.","key":"**(final − inicial) ÷ inicial**.","pts":["De 80 para 100: 20 ÷ 80 = +25%.","De 100 para 80: −20 ÷ 100 = −20%.","A base é sempre o valor inicial."],"fonte":"Matemática básica."},
+ {"t":"Sucessivos","ctx":"Várias mudanças em sequência.","key":"**Multiplique os fatores**; não some as taxas.","pts":["+10% e +10%: 1,1 × 1,1 = 1,21, ou +21%.","Descontos de 10% e 20%: 0,9 × 0,8 = 0,72, ou 28%.","A ordem não muda o resultado."],"fonte":"Matemática básica."},
+ {"t":"Pontos percentuais","ctx":"Diferença entre duas taxas.","key":"De 10% para 12%: **2 pontos percentuais**, alta de **20%**.","pts":["Ponto percentual: subtraia as taxas.","Percentual: divida a diferença pela taxa inicial."],"fonte":"Matemática básica."},
+ {"t":"Lucro sobre custo ou sobre venda","ctx":"O mesmo lucro, duas bases.","key":"Custo 80, venda 100: **25% sobre o custo** e **20% sobre a venda**.","pts":["Sobre o custo: lucro ÷ custo.","Sobre a venda: lucro ÷ venda.","Lucro de 30% sobre a venda: venda = custo ÷ 0,70."],"fonte":"Matemática básica."},
+ {"t":"Média ponderada de taxas","ctx":"Grupos de tamanhos diferentes.","key":"Some **peso × taxa** de cada grupo.","pts":["40% mulheres, 30% delas casadas; 60% homens, 50% casados.","0,4 × 30 + 0,6 × 50 = 42% casados."],"fonte":"Matemática básica."},
+ {"t":"O que não muda","ctx":"Problemas de secagem e mistura.","key":"Calcule a parte que **fica constante**.","pts":["100 kg de fruta com 90% de água têm 10 kg de massa seca.","Com 80% de água, os 10 kg são 20% do total.","Novo peso: 10 ÷ 0,20 = 50 kg."],"fonte":"Matemática básica."}
+],
+"avancado":[
+ ["Subir e descer a mesma taxa","+x% seguido de −x% sempre dá perda, porque 1 − x² é menor que 1. Com 20%: 1,2 × 0,8 = 0,96, perda de 4%. Com 50%: perda de 25%."],
+ ["A taxa que desfaz","Para anular um aumento i, o desconto é i ÷ (1 + i). Para anular um desconto d, o aumento é d ÷ (1 − d). Depois de cair 20%, é preciso subir 25%."],
+ ["Julgue pela base","“A é 25% maior que B” não quer dizer “B é 25% menor que A”. Se B = 80 e A = 100, B é 20% menor que A."]
+],
+"miolo":[
+ {"tipo":"tabela","t":"Fatores prontos","cab":["Mudança","Fator"],"lin":[["+5%","1,05"],["+30%","1,30"],["+100%","2"],["−5%","0,95"],["−30%","0,70"],["três altas de 10%","1,331 (+33,1%)"]]},
+ {"tipo":"passos","t":"Roteiro de resolução","lin":["Ache a **base**: sobre qual valor está a taxa?","Troque cada taxa por um **fator** ou decimal.","Monte uma conta só: inicial × fatores = final.","Confira a pergunta: valor, taxa ou pontos percentuais?"]},
+ {"tipo":"macete","t":"Comece com 100","txt":"Sem valor inicial na questão, use **100**. O resultado final já mostra a variação em porcentagem."}
+],
+"peg":[
+ ["Um aumento de 20% seguido de um desconto de 20% devolve o preço original.","O preço fica **4% menor**: 1,2 × 0,8 = 0,96."],
+ ["Descontos sucessivos de 10% e 20% equivalem a um desconto de 30%.","Equivalem a **28%**."],
+ ["Uma taxa que passa de 10% para 12% subiu 2%.","Subiu **2 pontos percentuais**, ou 20%."],
+ ["Quem paga R$ 180 com 40% de desconto viu um preço cheio de R$ 252.","O preço cheio é 180 ÷ 0,60 = **R$ 300**."],
+ ["Lucro de 25% sobre o custo é o mesmo que 25% sobre a venda.","Corresponde a **20%** sobre a venda."],
+ ["Três aumentos de 10% somam 30%.","São **33,1%**."]
+],
+"fecho":["“De” é vezes.","Aumento: **1 + i**. Desconto: **1 − i**.","Preço original: **divida** pelo fator.","Sucessivos: multiplique.","Taxa menos taxa: pontos percentuais.","Lucro: veja se é sobre custo ou venda.","Sem valor inicial, use 100."],
+"sim":[
+ {"e":"O preço de um produto sofreu um aumento de 30% e, depois, um desconto de 30%. Em relação ao preço inicial, o preço final é","alts":["9% maior.","igual.","9% menor.","6% menor.","3% menor."],"g":2,"com":"1,30 × 0,70 = 0,91, ou seja, 9% menor. A opção B soma as taxas, que têm bases diferentes.","card":"07"},
+ {"e":"Após um desconto de 15%, um colete foi vendido por R$ 340. O preço antes do desconto era de","alts":["R$ 391.","R$ 400.","R$ 355.","R$ 425.","R$ 289."],"g":1,"com":"340 ÷ 0,85 = 400. A opção A aumenta 15% sobre 340, usando a base errada.","card":"05"},
+ {"e":"O índice de ocorrências solucionadas em uma delegacia passou de 40% para 50%. É correto afirmar que o índice aumentou","alts":["10%.","10 pontos percentuais, o que representa alta de 25%.","25 pontos percentuais.","10 pontos percentuais, o que representa alta de 20%.","20%."],"g":1,"com":"50 − 40 = 10 pontos percentuais; 10 ÷ 40 = 25%. A opção D divide pela taxa final.","card":"08"},
+ {"e":"Um comerciante compra um item por R$ 140 e quer lucro de 30% sobre o preço de venda. O preço de venda deve ser de","alts":["R$ 200.","R$ 182.","R$ 170.","R$ 210.","R$ 196."],"g":0,"com":"O custo é 70% da venda: 140 ÷ 0,70 = 200. A opção B aplica 30% sobre o custo.","card":"09"},
+ {"e":"Em um concurso interno, 60% dos inscritos são do sexo masculino. Foram aprovados 20% dos homens e 30% das mulheres. A porcentagem de aprovados no total de inscritos é","alts":["25%.","50%.","26%.","23%.","24%."],"g":4,"com":"0,6 × 20 + 0,4 × 30 = 12 + 12 = 24%. A opção A é a média simples, que ignora o tamanho dos grupos.","card":"10"},
+ {"e":"O valor de um equipamento caiu 20%. Para voltar ao valor anterior, o novo valor precisa aumentar","alts":["20%.","22,5%.","30%.","25%.","80%."],"g":3,"com":"1 ÷ 0,8 = 1,25, ou seja, alta de 25%. Repetir 20% só leva a 96% do valor original.","card":"07"},
+ {"e":"Uma carga de 200 kg de um produto tem 95% de água. Após a secagem, a água passa a ser 90% do total. A nova massa da carga é de","alts":["190 kg.","180 kg.","100 kg.","110 kg.","50 kg."],"g":2,"com":"A massa seca é 5% de 200 = 10 kg e não muda. Agora ela é 10% do total: 100 kg. A opção A apenas tira 5% de 200.","card":"11"}
+],
+"conferir":["O edital pode cobrar porcentagem junto com juros ou dentro de problemas aritméticos. Confira o texto do item no edital."],
+"fontes":[["CONTEÚDO","Matemática básica (porcentagem); todos os exemplos foram recalculados",""]]
+}
