@@ -66,7 +66,7 @@
 .hitem.done .ttl{text-decoration:line-through;color:var(--muted)}
 .glink{display:inline-block;margin:6px 8px 0 0;padding:5px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent) !important;border:1px solid var(--accent);font:600 12.5px/1.2 var(--f-body,system-ui);text-decoration:none}
 .glink:hover{filter:brightness(1.1)}
-.ghint{font-size:11.5px;color:var(--muted,#888);white-space:nowrap}
+.ghint{font-size:11.5px;color:var(--muted,#888);white-space:normal}
 .xsp{display:flex;gap:8px;align-items:center;margin:10px 0 4px;font-size:14px;cursor:pointer}
 .xsp input{width:18px;height:18px;accent-color:var(--accent)}
 .xbtn{display:block;width:100%;margin-top:10px;font:600 14px var(--f-body);color:var(--accent);background:var(--accent-soft);border:1px dashed var(--accent);border-radius:10px;padding:10px;cursor:pointer}
@@ -86,3 +86,8 @@
 .pbar .pa button,.pbar .pa a{font:600 13px var(--f-body);color:var(--accent);background:transparent;border:1px solid var(--line);border-radius:8px;padding:4px 10px;cursor:pointer;text-decoration:none}
 body{padding-bottom:0}
 body:has(.pbar:not([hidden])){padding-bottom:140px}
+
+.aulas{display:block;font-size:13px;line-height:1.45;margin:5px 0 2px;color:var(--muted,#777)}
+.aulas b{color:inherit;font-weight:700}
+.aulas i{font-style:normal}
+.aulas a{color:var(--accent);white-space:nowrap;display:inline-block;padding:3px 0}
