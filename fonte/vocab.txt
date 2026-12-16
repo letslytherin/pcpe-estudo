@@ -304,3 +304,13 @@ dado que|sabendo que algo já aconteceu|Dado que choveu, qual a chance de trâns
 aleatório|escolhido por sorteio, com chance igual ou conhecida|A amostra aleatória foi feita por sorteio.
 amostragem|jeito de escolher uma parte para estudar o todo|A amostragem ouviu 500 eleitores.
 conglomerado|grupo inteiro usado como unidade do sorteio|Cada cela sorteada é um conglomerado.
+vacatio legis|tempo de espera entre publicar a lei e ela começar a valer|A lei foi publicada, mas ainda estava em vacatio legis.
+passivo a descoberto|quando as dívidas são maiores que os bens|Com mais dívidas que bens, a empresa ficou com passivo a descoberto.
+módulo|o tamanho do número, sem olhar o sinal|O módulo de -20 é 20.
+situação líquida|o que sobra dos bens depois de tirar as dívidas|A situação líquida da loja ficou negativa.
+valor justo|preço que o mercado pagaria hoje|O terreno foi avaliado pelo valor justo.
+propriedade para investimento|imóvel que a empresa tem para alugar ou valorizar|A sala alugada é propriedade para investimento.
+malware|qualquer programa feito para causar dano|O anexo do e-mail trazia um malware.
+interseção|o que está nos dois grupos ao mesmo tempo|A interseção reúne quem fala inglês e também espanhol.
+argumento válido|conclusão que sai obrigatoriamente das frases dadas|Se as frases garantem o fim, é argumento válido.
+elíptico|que está escondido, mas dá para entender|Em "comprei pão, e ela, leite", o verbo "comprou" está elíptico.

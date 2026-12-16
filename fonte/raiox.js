@@ -55,6 +55,7 @@ function mostra(){
     <div class="rx-b"><b>A pista</b><p>${esc(q.c)}</p></div>
     <p class="rx-h">${fim?(ok?'✓ Você acertou.':'Veja o porquê de cada uma:'):item?'O que cada frase diz. Certo ou errado?':'O que cada alternativa diz. Qual você marca?'}</p>
     ${ops}
+    ${fim&&q.x?`<div class="rx-b kid"><b>Explicando como para uma criança</b><p>${esc(q.x)}</p></div>`:''}
     ${fim?`<div class="rx-b prox"><b>Na próxima vez</b><p>${esc(q.n)}</p></div>
       <div class="rx-b"><b>Palavras desta questão</b><ul class="rx-v">${q.v.map(v=>`<li><b>${esc(v)}</b>: ${esc(SIG[v])}</li>`).join('')}</ul></div>
       ${url?`<div class="rx-b pratica"><b>Agora pratique</b><p>Faça 5 questões de ${esc(it.c.replace(/^\d+\.\s*/,''))}. Em cada uma, diga em voz alta o que ela pede antes de ler as alternativas.</p><a class="gq-go" href="${esc(url)}" target="_blank" rel="noopener">Praticar no Gran ↗</a><p class="xsmall muted">A lista só traz questões que você ainda não resolveu. Para a próxima vez ser diferente, clique em Responder em cada uma.${mais?` Se vier vazia ou curta, <a href="${esc(mais)}" target="_blank" rel="noopener">inclua as de Certo ou Errado ↗</a>.`:''}</p></div>`:''}
@@ -62,6 +63,7 @@ function mostra(){
   </div><button type="button" class="rev-sair" data-volta="1">Voltar à lista</button>`;
 }
 function termina(q,ok){fase='fim';sdoc.set({[q.q]:{d:hoje(),ok}});mostra();atalho();}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-rxgo]');if(b)abre(b.dataset.rxgo);});
 $('raiox').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;const q=RX.find(x=>x.q===rid);
   if(t.dataset.rx)return abre(t.dataset.rx);
   if(t.dataset.volta)return lista();

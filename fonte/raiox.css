@@ -21,3 +21,5 @@ button.rx-op{cursor:pointer}
 #rx-disc,#vo-b{width:100%;min-height:44px;margin-top:8px;box-sizing:border-box;font:400 16px var(--f-body);color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px}
 #raiox-card,#vocab-card{scroll-margin-top:145px}
 #raiox .gq-go,#raiox .rev-go,#vocab .rev-go{color:var(--card) !important}
+.rx-b.kid{border-color:var(--accent);background:var(--accent-soft,transparent)}
+.rx-pad>li{margin-bottom:14px}.rx-pad .rx-ir{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.rx-pad button{font:inherit;font-size:13px;min-height:36px;padding:4px 10px;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--accent);cursor:pointer}

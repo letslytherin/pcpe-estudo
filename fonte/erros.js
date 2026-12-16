@@ -155,6 +155,24 @@ const GRAN10=[['4418339',DP,'1.','Princípios penais: o que cada nome quer dizer
 ['4307613',CT,'7.','O que o balancete não enxerga']
 ].map(g=>({id:'g'+g[0],q:g[0],disc:g[1],ch:g[2],a:g[3],o:'Questões erradas no Gran (15/12)',url:''}));
 G.push(...GRAN10);
+const GRAN11=[['2638119',DP,'2.','Lei penal no tempo: ação ou resultado?'],
+['2605553',DP,'2.','Lei que morre antes de nascer'],
+['2512975',DP,'2.','Crime lá fora, lei daqui'],
+['2638116',DP,'1.','Os filhos da legalidade'],
+['2604675',DP,'1.','Contravenção: a irmã menor do crime'],
+['3323407',DP,'7.','Chantagem no trabalho (PC-PE Escrivão 2024)'],
+['2509501',CT,'2.','Passivo a descoberto'],
+['2677972',CT,'2.','Quanto sobra se pagar tudo?'],
+['1141384',CT,'10.','Por quanto cada bem entra no livro'],
+['2599492',IN,'5.','O vírus que pede resgate'],
+['3175873',ES,'9.','Achar P(E1) com a fórmula da união (PC-PE 2024)'],
+['3175876',ES,'9.','Tudo junto: multiplica (PC-PE 2024)'],
+['3323505',RL,'11.','A letra esquecida da senha (PC-PE Escrivão 2024)'],
+['3323507',RL,'8.','Triplica todo mês: o total (PC-PE Escrivão 2024)'],
+['3444746',RL,'10.','A fila de dominós'],
+['3323469',PT,'7.','O pai, o gibão e o poder (PC-PE Escrivão 2024)']
+].map(g=>({id:'g'+g[0],q:g[0],disc:g[1],ch:g[2],a:g[3],o:'Questões erradas no Gran (16/12)',url:''}));
+G.push(...GRAN11);
 const DISCS=[DC,DA,DP,PP,LE,PT,IN,RL,CT,ES];
 const MOT=['','Não sabia o conteúdo','Confundi conceitos','Interpretei errado','Desatenção','Chutei'];
 let own={},stt={},filtro='prontas',fdisc='';

@@ -207,3 +207,30 @@ banca|q|agrediu, e a vítima morreu de um aneurisma que ninguém conhecia. respo
 leitura|t|"afasta a possibilidade" = proíbe. "dispensa" = não precisa. "prescinde" = não precisa também. metade da questão é traduzir o verbo
 #! w5-11
 calc|q|compra de 200 com icms recuperável de 36. custo do estoque: ;; 200 ;; 236 ;; *164 ;; =recuperável volta pra empresa, então sai do custo e vira crédito no ativo
+#! w1-5
+delegado|t|tempo do crime = dia em que a pessoa FEZ. lugar do crime = onde fez e onde deu resultado. um olha o relógio, o outro olha o mapa
+delegado|q|uma lei penal pode ser revogada antes de começar a valer? ;; *pode ;; não pode ;; =na vacatio ela já existe, só está na fila. dá pra cancelar
+delegado|t|crime lá fora que a lei brasileira pune sempre: bem de município brasileiro entra nessa lista, mesmo com absolvição no estrangeiro
+#! w1-4
+banca|q|qual NÃO é filho da legalidade? ;; reserva legal ;; anterioridade ;; taxatividade ;; *culpabilidade ;; =escrita, antes e clara. culpabilidade fala da pessoa, não da lei
+banca|t|os 3 "não" da contravenção: não pune tentativa, não alcança o exterior, não troca multa por prisão
+#! w4-3
+delegado|q|ameaçou contar um segredo pra ganhar um cargo. é extorsão: ;; qualificada pela ameaça ;; *comum ;; tentada ;; =ameaça já vem na receita de toda extorsão
+#! w2-10
+calc|q|tem 80, deve 100. passivo a descoberto de: ;; 180 ;; *20 ;; 100 ;; =o buraco. bens + buraco = dívidas
+calc|t|antes de calcular a situação líquida, pergunte: deve mais ou tem mais? só isso já decide o sinal
+#! w10-11
+calc|t|bicicleta gasta porque você pedala, não porque vendeu limonada. por isso não se deprecia pela receita
+#! w4-8
+ativo|t|resgate = ransom. espião = spy. porta = door. tela = screen. o nome do malware já conta o que ele faz
+#! w5-12
+calc|t|no símbolo ∩ leia "e": multiplica e encolhe. no ∪ leia "ou": soma e tira os repetidos
+calc|q|0,4 x 0,3 x 0,2 x 0,1: ;; 0,24 ;; 0,024 ;; *0,0024 ;; =4x3x2x1 é 24, e são quatro casas
+#! w10-8
+calc|t|achou a chance de 1 tentativa e a questão deu 4? ainda falta multiplicar por 4
+#! w8-9
+calc|q|triplica todo mês e pergunta "ao todo". você quer: ;; o último mês ;; *a soma de todos ;; =é o cofrinho inteiro, não a moeda de hoje
+#! w9-10
+ativo|t|se empurrar o primeiro dominó, o último cai. ok. mas alguém empurrou? se a questão não disse, você não pode dizer que caiu
+#! w4-6
+leitura|t|pronome é fantasia. troque pelo nome e leia de novo: se fizer sentido, achou quem está dentro

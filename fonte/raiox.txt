@@ -1,6 +1,206 @@
 # Raio-X da questão: texto próprio, nada copiado do Gran.
 # === código|disciplina|capítulo|título  S: história  P: o que pede  C: pista  A: alternativa traduzida (* = certa) >> por quê
+# E: explicação como para uma criança (opcional)
 # I: item de julgar (* = certo) >> por quê  N: na próxima  K: cartão pergunta|resposta  V: palavras do vocab.txt
+# --- erros do Gran 16/12 ---
+=== 2638119|DP|2.|Lei penal no tempo: ação ou resultado?
+P: Qual frase sobre a aplicação da lei penal está certa.
+C: Procure a palavra a mais que estraga cada frase: "combinada", "ainda que", "ou depois", "salvo".
+A: O juiz pode juntar a parte boa de duas leis. >> Não pode montar uma terceira lei. Ele escolhe uma lei inteira, a melhor para o réu.
+A: *Para saber qual lei vale, olhe o momento da ação, não o do resultado. >> É a teoria da atividade, art. 4º do Código Penal.
+A: Se o fato deixa de ser crime, a pena para, mas os outros efeitos penais ficam. >> Somem a pena E os efeitos penais. Só os efeitos civis ficam, como pagar o dano.
+A: A lei temporária vale para fatos de antes ou de depois da vigência dela. >> Ela vale para o que foi feito DURANTE a vigência, mesmo que o julgamento venha depois.
+A: A lei melhor volta no tempo, menos se já houver condenação definitiva. >> Volta mesmo com condenação definitiva. Art. 2º, parágrafo único.
+E: João atirou a bola na segunda, e a janela só quebrou na quarta. Na terça a regra da casa mudou. Qual regra vale? A de segunda, o dia em que ele atirou. O que conta é o dia em que a pessoa FEZ, não o dia em que quebrou.
+N: Quando a frase parece certa, leia só o final dela. Nesta questão, o erro de C, D e E está na segunda metade.
+K: Para o tempo do crime, vale o momento da ação ou o do resultado?|O da ação ou omissão (art. 4º do CP, teoria da atividade). No LUGAR do crime é diferente: valem os dois.
+V: salvo; trânsito em julgado; vigente
+=== 2605553|DP|2.|Lei que morre antes de nascer
+P: Qual frase sobre a lei penal no tempo está certa.
+C: Vacatio legis é a espera entre publicar a lei e ela começar a valer. Cuidado com "somente".
+A: Crime que continua acontecendo, com duas leis no caminho: vale só a mais leve. >> Vale a lei que estiver em vigor quando o crime acabar, mesmo que seja mais dura. Súmula 711 do STF.
+A: *A lei pode ser revogada enquanto ainda está na espera para valer. >> Ela já existe, só não começou a valer. Outra lei pode cancelá-la. Foi assim com o Código Penal de 1969.
+A: Lei nova e melhor não ajuda quem já está cumprindo pena. >> Ajuda, sim. O juiz da execução aplica.
+A: Pode usar a analogia para prejudicar o réu. >> Só para ajudar. Para prejudicar, nunca.
+A: A lei do meio, entre a antiga e a nova, só age para trás. >> Se for a melhor das três, ela age para trás e também continua valendo para a frente, depois de revogada.
+E: A mãe avisa: "a partir de sábado, celular só até as 20h". Na sexta ela muda de ideia e cancela. A regra foi cancelada antes de começar. Com a lei é igual: enquanto espera para valer, ela pode ser cancelada.
+N: Crime permanente é exceção à ideia de que sempre vale a lei mais leve. Pense: a pessoa continuou fazendo depois que a regra mudou.
+K: Uma lei penal pode ser revogada durante a vacatio legis?|Pode. Ela já foi publicada, só não começou a valer.
+V: vacatio legis; revogar; crime permanente; analogia
+=== 2512975|DP|2.|Crime lá fora, lei daqui
+P: Em qual caso a lei brasileira pune um crime feito em outro país.
+C: Alguns crimes são tão importantes para o Brasil que a lei daqui vale de qualquer jeito. Os outros têm condições.
+A: Crime em avião ou barco brasileiro particular, no estrangeiro, quando já foi julgado lá. >> É quando NÃO foi julgado lá. Trocaram o sentido.
+A: Genocídio, seja quem for o autor. >> Falta a condição: o autor tem de ser brasileiro ou morar no Brasil.
+A: Crime de brasileiro, mesmo que lá não seja crime. >> Precisa ser crime nos dois países, além de outras condições.
+A: Crime contra a administração pública, feito por quem não trabalha para ela. >> A lei exige que o autor esteja a serviço dela.
+A: *Crime contra o patrimônio de município brasileiro, mesmo que o autor tenha sido absolvido lá fora. >> Bem público brasileiro está na lista que vale sempre. Art. 7º, I e § 1º.
+E: Se alguém de fora quebra o portão da SUA casa, a sua família resolve, mesmo que o vizinho diga "não foi nada". Portão da casa é bem do Brasil, como o dinheiro do município. Já se seu irmão apronta na casa do vizinho, primeiro a gente pergunta: lá isso também é proibido?
+N: Decore a lista do "vale sempre": vida ou liberdade do Presidente; patrimônio e fé pública do poder público; administração pública por quem está a seu serviço; genocídio por brasileiro ou morador do Brasil.
+K: Crime no exterior contra o patrimônio de município brasileiro: a absolvição lá fora impede a punição aqui?|Não. É extraterritorialidade incondicionada: vale a lei brasileira mesmo com absolvição ou condenação no estrangeiro.
+V: extraterritorialidade; incondicionada; domiciliado
+=== 2638116|DP|1.|Os filhos da legalidade
+P: Quais princípios nascem de dentro do princípio da legalidade.
+C: Legalidade é sobre a LEI. Fique com as palavras que falam de lei. Corte as que falam da pessoa ou da pena.
+A: Reserva legal, culpabilidade e anterioridade. >> Culpabilidade fala da pessoa, se ela teve dolo ou culpa. Não é filha da legalidade.
+A: Reserva legal, culpabilidade e retributividade. >> Duas intrusas: culpabilidade e retributividade.
+A: Reserva legal, retributividade e anterioridade. >> Retributividade fala do castigo, da pena.
+A: Culpabilidade, retributividade e taxatividade. >> Só taxatividade serve.
+A: *Reserva legal, anterioridade e taxatividade. >> Só a lei cria crime, a lei vem antes e a lei tem de ser clara.
+E: Toda regra de um jogo justo precisa de três coisas: estar ESCRITA no manual (reserva legal), ser escrita ANTES de jogar (anterioridade) e ser CLARA, sem "não faça coisa feia" (taxatividade). Se o jogador fez de propósito ou sem querer, isso já é outro assunto: culpabilidade.
+N: Use a eliminação. Achou "retributividade", corta três alternativas de uma vez. Achou "culpabilidade", corta a A.
+K: Quais são os três desdobramentos da legalidade que a banca cobra?|Reserva legal (só lei cria crime), anterioridade (lei antes do fato) e taxatividade (lei clara). Macete: escrita, antes e clara.
+V: taxatividade; anterioridade; postulado
+=== 2604675|DP|1.|Contravenção: a irmã menor do crime
+P: Qual frase sobre as contravenções penais está certa.
+C: A Lei das Contravenções tem regras próprias, mais simples que as do Código Penal.
+A: A lei brasileira alcança contravenção feita em outro país. >> Só a praticada no Brasil. Art. 2º da Lei das Contravenções.
+A: Em regra, exige-se dolo ou culpa na contravenção. >> A lei diz que basta a ação ou omissão voluntária. Dolo ou culpa só quando a lei pedir. Muitos autores criticam, mas a banca seguiu o texto.
+A: *A subsidiariedade vale para as contravenções. >> O direito penal só entra quando os outros ramos não resolvem, e contravenção faz parte do direito penal.
+A: Pune-se a contravenção tentada e a consumada. >> Tentativa de contravenção não é punida. Art. 4º.
+A: Multa não paga pode virar prisão simples. >> Hoje não. Multa não paga é cobrada como dívida.
+E: Crime é a bagunça grande, contravenção é a bagunça pequena. Para bagunça pequena a casa é mais leve: se você só TENTOU, ninguém castiga; se foi na casa dos outros, não é com a gente. E a mãe só é chamada quando os irmãos não conseguiram resolver: isso é subsidiariedade.
+N: Só 41% acertaram esta. Guarde os três "não" da contravenção: não pune tentativa, não alcança o exterior, não troca multa por prisão.
+K: A tentativa de contravenção penal é punida?|Não (art. 4º da Lei das Contravenções). A lei brasileira também só vale para a contravenção praticada no Brasil.
+V: contravenção; subsidiariedade; dolo
+=== 3323407|DP|7.|Chantagem no trabalho (PC-PE Escrivão 2024)
+S: Diana ameaça contar segredos da vida de Bruno, que é chefe. Para ficar quieta, ela quer um cargo melhor.
+P: Que crime Diana cometeu.
+C: Ameaça para ganhar vantagem é extorsão. Agora veja se existe alguma coisa a MAIS que mude o nome.
+A: Extorsão qualificada por ter usado grave ameaça. >> A ameaça já faz parte de toda extorsão. Não pode contar duas vezes.
+A: Extorsão privilegiada por vingança. >> Não existe isso na lei. Vingança também não alivia.
+A: *Extorsão comum. >> Constranger com grave ameaça para ter vantagem econômica indevida. É a forma simples, do art. 158.
+A: Extorsão mediante sequestro. >> Ninguém foi preso nem levado.
+A: Extorsão tentada. >> O crime se completa com a exigência. Não precisa receber a vantagem. Súmula 96 do STJ.
+E: "Me dá seu lanche, senão eu conto seu segredo." Pronto, já fez a coisa errada, mesmo que você não tenha entregado o lanche. E ameaçar não deixa o caso "mais especial", porque toda chantagem tem ameaça. Bolo com farinha não é bolo especial: todo bolo tem farinha.
+N: Só marque "qualificada" se achar no texto algo que a lei lista como extra. O que já está na receita do crime não conta de novo.
+K: Extorsão precisa que a vantagem seja recebida para se consumar?|Não. Consuma-se com o constrangimento (Súmula 96 do STJ). E a grave ameaça é parte do crime, não é qualificadora.
+V: qualificadora; compelir; tipificado
+=== 2509501|CT|2.|Passivo a descoberto
+P: O que acontece quando a empresa deve mais do que tem.
+C: Passivo a descoberto = dívida maior que os bens. O patrimônio líquido fica negativo. Teste com números: tem 80, deve 100.
+A: As dívidas não bastam para pagar todos os bens. >> É o contrário. As dívidas passam dos bens.
+A: *Bens mais o tamanho do buraco dão o total das dívidas. >> 80 + 20 = 100. "Soma modular" é somar sem o sinal de menos.
+A: O patrimônio líquido é maior que as dívidas. >> Ele está negativo. Não pode ser maior.
+A: Bens menos dívidas dá zero. >> Dá 80 - 100 = -20. Se desse zero, seria situação nula.
+E: Você tem 80 balas e deve 100 para o amigo. Faltam 20. Balas que tenho (80) + balas que faltam (20) = balas que devo (100). O "buraco" de 20 é o passivo a descoberto.
+N: Frase de contabilidade difícil? Invente números pequenos e teste cada alternativa. Leva 30 segundos.
+K: No passivo a descoberto, como se relacionam ativo, passivo e patrimônio líquido?|Passivo é maior que o ativo e o PL é negativo. Ativo + tamanho do buraco = Passivo. Exemplo: 80 + 20 = 100.
+V: passivo a descoberto; módulo
+=== 2677972|CT|2.|Quanto sobra se pagar tudo?
+S: Imobilizado 36.000, caixa 12.000, estoques 27.000, depreciação 3.600. Dívidas: fornecedores 38.000 e empréstimos 44.000.
+P: O valor da situação líquida: bens menos dívidas.
+C: Separe em dois montes, o que tem e o que deve. A depreciação diminui o monte do que tem.
+A: Negativa em 82.000. >> 82.000 é só o total das dívidas. A conta parou antes do fim.
+A: *Negativa em 10.600. >> Tem: 36.000 + 12.000 + 27.000 - 3.600 = 71.400. Deve: 82.000. Falta 10.600.
+A: Zero. >> Só se os dois montes fossem iguais.
+A: Positiva em 10.600. >> O número está certo, o sinal está trocado. A empresa deve mais do que tem.
+A: Positiva em 71.400. >> 71.400 é só o total dos bens. A conta parou antes do fim.
+E: Junte num prato tudo o que é seu e no outro tudo o que você deve. O carrinho de brinquedo já gastou um pouco, então vale menos: é a depreciação. Agora compare os pratos. O prato da dívida é mais pesado, então o resultado é NEGATIVO.
+N: Antes de calcular, pergunte: deve mais ou tem mais? Isso já decide o sinal e corta metade das alternativas.
+K: Como entra a depreciação acumulada na situação líquida?|Diminui o ativo, porque é conta redutora. Situação líquida = (ativo - depreciação) - passivo. Se o passivo for maior, é negativa.
+V: situação líquida; conta redutora
+=== 1141384|CT|10.|Por quanto cada bem entra no livro
+P: Quais frases sobre o valor dos bens estão certas.
+C: Cada tipo de bem tem seu jeito de medir. Desconfie de "devem" e "o mais apropriado".
+I: Todo valor a receber tem de ser atualizado sempre pelo preço de mercado. >> Conta a receber comum, que a empresa só quer cobrar, fica pelo custo amortizado.
+I: *Estoque fica pelo custo, desde que não passe do valor realizável líquido. >> Vale o menor dos dois.
+I: *Imóvel para renda pode ficar pelo valor justo. Se não der para medir bem, usa o custo. >> É o que manda a norma de propriedade para investimento.
+I: O melhor jeito de depreciar a máquina é pela receita que ela ajuda a gerar. >> A norma não aceita. A receita muda por preço e venda, não pelo gasto da máquina.
+E: Sua bicicleta fica velha porque você PEDALA, não porque você vendeu limonada. Por isso não se mede o desgaste pela limonada vendida (receita). E se você comprou figurinhas por 10, mas hoje só vendem por 7, anote 7: sempre o menor.
+N: Em questão de itens, julgue o mais fácil primeiro. Sabendo que o II está certo, sobram só D e E. Basta decidir o III ou o IV.
+K: Pode depreciar um bem com base na receita que ele gera?|Não. A norma não aceita, porque a receita depende de preço e vendas, e não do desgaste do bem.
+V: valor justo; valor realizável líquido; propriedade para investimento
+=== 2599492|IN|5.|O vírus que pede resgate
+P: Que programa malvado tranca os arquivos e cobra para devolver.
+C: A palavra do enunciado é "resgate". Em inglês, resgate é ransom.
+A: Backdoor. >> É a porta dos fundos: deixa o invasor voltar quando quiser.
+A: Rootkit. >> É o que esconde o invasor dentro do computador.
+A: Screenlogger. >> Tira fotos da tela para roubar senha.
+A: *Ransomware. >> Ransom = resgate. Tranca e cobra.
+A: Spyware. >> É o espião: só observa e manda informações.
+E: Alguém entra no seu quarto, tranca seus brinquedos num baú e diz: "só abro se você pagar". Isso é ransomware. Se a pessoa só ficasse olhando escondida, seria spyware, o espião. Se deixasse a janela aberta para voltar, seria backdoor.
+N: 88% acertam esta. Ligue a palavra do enunciado ao nome em inglês: resgate = ransom, espião = spy, porta = door, tela = screen.
+K: Qual malware criptografa arquivos e pede resgate?|Ransomware (ransom = resgate). Spyware espiona, backdoor abre porta, rootkit esconde, screenlogger fotografa a tela.
+V: malware; privilégio
+=== 3175873|ES|9.|Achar P(E1) com a fórmula da união (PC-PE 2024)
+S: A chance de E2, sabendo que E1 aconteceu, é 0,3. A de E1, sabendo E2, é 0,4. A de acontecer pelo menos um é 0,87.
+P: A chance de E1 acontecer.
+C: A barra | quer dizer "sabendo que". Os dois juntos = chance de um x chance do outro sabendo o primeiro.
+A: 0,3 >> Só repete um número do enunciado.
+A: 0,4 >> Também só repete um número do enunciado.
+A: *0,6 >> Juntos = 0,3 de E1 e também 0,4 de E2. Então E2 = 0,75 de E1. União: E1 + 0,75 E1 - 0,3 E1 = 1,45 E1 = 0,87. E1 = 0,6.
+A: 0,7 >> Testando: 1,45 x 0,7 = 1,015. Passa de 0,87.
+A: 0,9 >> Testando: 1,45 x 0,9 = 1,305. Chance nem passa de 1.
+E: Na sala há crianças que gostam de futebol e crianças que gostam de dança. Se você soma as duas listas, quem gosta dos dois foi contado DUAS vezes. Por isso a gente tira os repetidos uma vez. É só isso que a fórmula da união faz: soma os dois e tira os repetidos.
+N: Não achou o caminho? Teste as alternativas. Com E1 = 0,6: juntos = 0,18; E2 = 0,18 / 0,4 = 0,45; união = 0,6 + 0,45 - 0,18 = 0,87. Bateu.
+K: Como achar a união de dois eventos?|P(A ou B) = P(A) + P(B) - P(A e B). E P(A e B) = P(A) x P(B sabendo A).
+V: dado que; interseção
+=== 3175876|ES|9.|Tudo junto: multiplica (PC-PE 2024)
+S: Quatro eventos que não mexem um com o outro. Chances: 0,4; 0,3; 0,2 e 0,1.
+P: A chance de acontecerem os quatro juntos.
+C: O símbolo ∩ quer dizer "e". Eventos independentes com "e": multiplique.
+A: 0. >> Zero seria se fosse impossível acontecerem juntos. Independente não é impossível.
+A: *0,0024. >> 4 x 3 x 2 x 1 = 24. São quatro casas depois da vírgula: 0,0024.
+A: 0,0128. >> Não vem dessa multiplicação.
+A: 0,0256. >> É 0,4 x 0,4 x 0,4 x 0,4. Repetiu o primeiro número.
+A: 0,2500. >> É a média dos quatro. Aqui não se tira média.
+E: Para ganhar o prêmio, você tem de acertar a argola em QUATRO garrafas seguidas. Cada garrafa a mais deixa mais difícil. Por isso a chance fica bem pequenininha: multiplicar números menores que 1 encolhe o resultado.
+N: "E" = multiplica e encolhe. "Ou" = soma e cresce. Multiplique sem vírgula e depois conte as casas.
+K: Eventos independentes, todos juntos: soma ou multiplica?|Multiplica. 0,4 x 0,3 x 0,2 x 0,1 = 0,0024. Independente é diferente de impossível juntos.
+V: interseção; respectivamente
+=== 3323505|RL|11.|A letra esquecida da senha (PC-PE Escrivão 2024)
+S: Falta uma letra da senha. Pode ser maiúscula ou minúscula, e o sistema percebe a diferença. Ele tem quatro tentativas.
+P: A chance de acertar em até quatro tentativas.
+C: Conte as letras possíveis e veja quantas ele consegue testar.
+A: 1 em 13 e mais 3/4 (número misto). >> Passa de 1. Chance nunca é maior que 1.
+A: 1 em 52. >> É a chance com UMA tentativa só. Ele tem quatro.
+A: 1 em 26. >> Seria com duas tentativas.
+A: *1 em 13. >> 26 minúsculas + 26 maiúsculas = 52. Quatro tentativas: 4/52 = 1/13.
+A: 2 em 13. >> Seria 4/26, esquecendo que maiúscula e minúscula são diferentes.
+E: São 52 caixinhas fechadas e só uma tem o doce. Se você abre uma, tem 1 chance em 52. Se deixam você abrir QUATRO, tem 4 chances em 52. Dividindo tudo por 4, dá 1 em 13.
+N: Achou 1/52? Volte e leia a pergunta de novo: faltou usar "até quatro tentativas". Todo número do enunciado costuma ter serviço.
+K: Uma letra perdida (maiúscula ou minúscula) e quatro tentativas. Qual a chance?|4/52 = 1/13. São 26 + 26 = 52 opções, e ele testa quatro diferentes.
+V: hipotético; remanescer
+=== 3323507|RL|8.|Triplica todo mês: o total (PC-PE Escrivão 2024)
+S: Em janeiro são 50 documentos. Cada mês faz o triplo do mês anterior, até julho.
+P: Quantos foram feitos AO TODO, de janeiro a julho.
+C: "Ao todo" manda somar os sete meses. Não é só o último.
+A: 18.200. >> É o total até junho. Faltou julho.
+A: 36.450. >> É só o mês de julho. Faltou somar os outros.
+A: *54.650. >> 50 + 150 + 450 + 1.350 + 4.050 + 12.150 + 36.450.
+A: 109.350. >> É só o mês de agosto, que nem entra.
+A: 164.000. >> É o total até agosto. Contou um mês a mais.
+E: Você guarda moedas no cofrinho e cada dia põe o triplo do dia anterior. Se eu pergunto "quanto tem no cofrinho?", não vale dizer só o que você pôs HOJE. Tem de contar tudo o que já estava lá dentro.
+N: Circule "ao todo" antes de calcular. E conte os meses nos dedos: janeiro a julho são 7.
+K: Sequência que triplica: "ao todo" pede o último termo ou a soma?|A soma. Atalho: primeiro x (3 elevado ao número de termos - 1) / 2. Aqui: 50 x (2.187 - 1) / 2 = 54.650.
+V: montante; hipotético
+=== 3444746|RL|10.|A fila de dominós
+S: Se há crise, a demanda cai. Se a demanda cai, preço e quantidade caem. Se preço ou quantidade cai, o faturamento cai. Se o faturamento cai, o lucro sofre, o investidor fica com medo e a ação oscila.
+P: Qual conclusão sai, com certeza, dessas quatro frases.
+C: Todas as frases começam com "se". Ninguém disse que a crise aconteceu mesmo.
+A: *Se há crise, a ação oscila. >> Liga o primeiro dominó ao último. Continua sendo "se".
+A: Se a demanda não cai, o faturamento não cai. >> Negou os dois lados. O faturamento pode cair por outro motivo.
+A: O lucro é afetado. >> Afirma como fato. Ninguém disse que a crise aconteceu.
+A: O investidor fica com medo. >> Mesma coisa: virou fato sem prova.
+A: A ação oscila. >> Também virou fato. Falta o "se há crise".
+E: Dominós em fila. Se eu empurrar o primeiro, o último cai. Isso eu SEI. Mas alguém empurrou? Ninguém falou! Então não posso dizer "o último caiu". Só posso dizer "SE empurrar o primeiro, o último cai".
+N: Se as frases são todas "se... então", a conclusão também começa com "se". E negar o começo não deixa negar o fim.
+K: De "se A, então B" e "se B, então C", o que dá para concluir?|Se A, então C. Não dá para afirmar C sozinho, nem dizer "se não A, então não C".
+V: premissa; argumento válido
+=== 3323469|PT|7.|O pai, o gibão e o poder (PC-PE Escrivão 2024)
+S: Um menino compara as roupas das pessoas e fala do pai, que ele acha muito poderoso.
+P: Qual comentário de gramática sobre o trecho está certo.
+C: Para cada palavrinha, pergunte: ela está no lugar de quê?
+A: "Os indivíduos" é o sujeito de "sentavam" e de "acocoravam". >> O sujeito de cada verbo é o "que". E são dois grupos: os que sentavam e OS que se acocoravam.
+A: *O "me" de "pareciam-me" pode sair sem erro. >> "As roupas pareciam luxuosas" continua certo. O "me" só diz para quem pareciam.
+A: Em "no de Amaro", a palavra escondida é "pai". >> É "gibão": no gibão de Amaro.
+A: A crase em "à chita" existe porque "sinhá Leopoldina" é feminino. >> É por causa de "chita", que é feminina, junto com "comparadas a".
+A: Em "o abandonasse", o "o" é o poder. >> O "o" é o pai. O poder é que abandonaria o pai.
+E: Pronome é fantasia: ele se veste de outra palavra. Para descobrir quem está dentro, tire a fantasia e ponha o nome. "O poder abandonasse o PAI": faz sentido. "O poder abandonasse o PODER": não faz. Então quem está na fantasia é o pai.
+N: Só 31% acertaram. "Pode tirar sem prejudicar a correção" só pergunta se a frase continua certa, não se o sentido fica igualzinho.
+K: Em "o poder o abandonasse", como descobrir quem é o "o"?|Troque pelo nome e leia. O poder abandonasse o pai: faz sentido. Em "no de Amaro", a palavra escondida é "gibão".
+V: elíptico; anafórico; oração
 === 4418339|DP|1.|Princípios penais: o que cada nome quer dizer
 P: Cada alternativa dá o nome de um princípio e uma definição. Só uma definição combina com o nome.
 C: Leia o nome e pergunte: a definição diz a mesma coisa ou o contrário?

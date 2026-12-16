@@ -195,3 +195,20 @@
 3599833|"Tom categórico" quer dizer o quê?|Tom de CERTEZA absoluta, sem dúvida. Palavras que criam esse tom: sempre, nunca, todos, jamais.
 3139049|Para que serve o Slide Mestre?|Para mudar o VISUAL de todos os slides de uma vez: fonte, cores, logotipo, posição. Fica na guia Exibir.
 3175864|Custo de oportunidade entra na DRE?|Não. É o que se deixou de ganhar com outra escolha; a contabilidade não registra. Já as operações descontinuadas aparecem, e separadas.
+# --- erros do Gran 16/12 ---
+2638119|Para o tempo do crime, vale o momento da ação ou o do resultado?|O da ação ou omissão (art. 4º do CP, teoria da atividade). No LUGAR do crime é diferente: valem os dois.
+2605553|Uma lei penal pode ser revogada durante a vacatio legis?|Pode. Ela já foi publicada, só não começou a valer.
+2512975|Crime no exterior contra o patrimônio de município brasileiro: a absolvição lá fora impede a punição aqui?|Não. É extraterritorialidade incondicionada: vale a lei brasileira mesmo com absolvição ou condenação no estrangeiro.
+2638116|Quais são os três desdobramentos da legalidade que a banca cobra?|Reserva legal (só lei cria crime), anterioridade (lei antes do fato) e taxatividade (lei clara). Macete: escrita, antes e clara.
+2604675|A tentativa de contravenção penal é punida?|Não (art. 4º da Lei das Contravenções). A lei brasileira também só vale para a contravenção praticada no Brasil.
+3323407|Extorsão precisa que a vantagem seja recebida para se consumar?|Não. Consuma-se com o constrangimento (Súmula 96 do STJ). E a grave ameaça é parte do crime, não é qualificadora.
+2509501|No passivo a descoberto, como se relacionam ativo, passivo e patrimônio líquido?|Passivo é maior que o ativo e o PL é negativo. Ativo + tamanho do buraco = Passivo. Exemplo: 80 + 20 = 100.
+2677972|Como entra a depreciação acumulada na situação líquida?|Diminui o ativo, porque é conta redutora. Situação líquida = (ativo - depreciação) - passivo. Se o passivo for maior, é negativa.
+1141384|Pode depreciar um bem com base na receita que ele gera?|Não. A norma não aceita, porque a receita depende de preço e vendas, e não do desgaste do bem.
+2599492|Qual malware criptografa arquivos e pede resgate?|Ransomware (ransom = resgate). Spyware espiona, backdoor abre porta, rootkit esconde, screenlogger fotografa a tela.
+3175873|Como achar a união de dois eventos?|P(A ou B) = P(A) + P(B) - P(A e B). E P(A e B) = P(A) x P(B sabendo A).
+3175876|Eventos independentes, todos juntos: soma ou multiplica?|Multiplica. 0,4 x 0,3 x 0,2 x 0,1 = 0,0024. Independente é diferente de impossível juntos.
+3323505|Uma letra perdida (maiúscula ou minúscula) e quatro tentativas. Qual a chance?|4/52 = 1/13. São 26 + 26 = 52 opções, e ele testa quatro diferentes.
+3323507|Sequência que triplica: "ao todo" pede o último termo ou a soma?|A soma. Atalho: primeiro x (3 elevado ao número de termos - 1) / 2. Aqui: 50 x (2.187 - 1) / 2 = 54.650.
+3444746|De "se A, então B" e "se B, então C", o que dá para concluir?|Se A, então C. Não dá para afirmar C sozinho, nem dizer "se não A, então não C".
+3323469|Em "o poder o abandonasse", como descobrir quem é o "o"?|Troque pelo nome e leia. O poder abandonasse o pai: faz sentido. Em "no de Amaro", a palavra escondida é "gibão".

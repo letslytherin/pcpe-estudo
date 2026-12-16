@@ -68,6 +68,7 @@ def raiox_json():
             if k in 'AI':
                 a,w=x.split(' >> ',1);o['tipo']='i' if k=='I' else 'a';o['o'].append({'t':a.lstrip('*'),'w':w,'k':a.startswith('*')})
             elif k=='V':o['v']=[y.strip() for y in x.split(';')]
+            elif k=='E':o['x']=x
             elif k in 'SPCN':o[k.lower()]=x
             else:assert k=='K',l
         assert all(o.get(k) for k in 'pcn') and o['v'],q
