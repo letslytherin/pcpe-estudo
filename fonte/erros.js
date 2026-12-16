@@ -122,6 +122,39 @@ const GRAN9=[['2228216',DP,'12.','Homicídio simples: só em grupo de extermíni
 ['4591772',DA,'4.','Avocação é temporária']
 ].map(g=>({id:'g'+g[0],q:g[0],disc:g[1],ch:g[2],a:g[3],o:'Questões erradas no Gran (14/12)',url:''}));
 G.push(...GRAN9);
+const GRAN10=[['4418339',DP,'1.','Princípios penais: o que cada nome quer dizer'],
+['2719820',DP,'2.','Lei penal no tempo'],
+['3051015',DP,'2.','Aplicação da lei penal'],
+['2754194',DP,'2.','Crime fora do Brasil'],
+['3323406',DP,'2.','Brasileiro que comete crime no exterior (PC-PE Escrivão 2024)'],
+['2939630',DP,'1.','Legalidade e norma penal em branco'],
+['3180353',DP,'1.','Insignificância e seus postulados (PC-PE Delegado 2024)'],
+['3839287',DP,'1.','Quando a insignificância não vale'],
+['4869669',DP,'1.','Analogia contra o réu'],
+['3072125',DP,'3.','Legítima defesa'],
+['3180355',DP,'4.','Homicídio qualificado (PC-PE Delegado 2024)'],
+['3334727',DP,'4.','Homicídio: aumento, qualificadora e privilégio'],
+['4869677',DP,'4.','Feminicídio'],
+['3180486',DP,'5.','Morte que ninguém podia prever (PC-PE Delegado 2024)'],
+['2719821',DP,'5.','Violência doméstica: itens'],
+['4869698',DP,'13.','Vender bebida a adolescente (ECA)'],
+['4869682',PP,'4.','Indiciamento e troca de delegado'],
+['4869685',PP,'6.','Reconhecimento por foto feito errado'],
+['4154512',DA,'3.','Organização administrativa: itens'],
+['4869644',DA,'9.','Improbidade e Lei Anticorrupção'],
+['4154146',DC,'8.','Brasileiro nascido no exterior'],
+['4418254',DC,'9.','Idade mínima para cargos'],
+['4558784',PT,'7.','"Mas também" não é oposição'],
+['3135807',RL,'9.','Tabela-verdade: P e (Q se e somente se não R)'],
+['3445074',CT,'6.','ICMS na compra de mercadoria para revenda'],
+['4621428',CT,'6.','ICMS recuperável não entra no custo'],
+['3445276',CT,'6.','Custo médio com IPI e ICMS'],
+['3794037',CT,'10.','Menor entre custo e valor realizável líquido'],
+['3416435',CT,'1.','O que é um ativo'],
+['4153819',CT,'1.','Verificabilidade'],
+['4307613',CT,'7.','O que o balancete não enxerga']
+].map(g=>({id:'g'+g[0],q:g[0],disc:g[1],ch:g[2],a:g[3],o:'Questões erradas no Gran (15/12)',url:''}));
+G.push(...GRAN10);
 const DISCS=[DC,DA,DP,PP,LE,PT,IN,RL,CT,ES];
 const MOT=['','Não sabia o conteúdo','Confundi conceitos','Interpretei errado','Desatenção','Chutei'];
 let own={},stt={},filtro='prontas',fdisc='';

@@ -1,0 +1,350 @@
+# Raio-X da questão: texto próprio, nada copiado do Gran.
+# === código|disciplina|capítulo|título  S: história  P: o que pede  C: pista  A: alternativa traduzida (* = certa) >> por quê
+# I: item de julgar (* = certo) >> por quê  N: na próxima  K: cartão pergunta|resposta  V: palavras do vocab.txt
+=== 4418339|DP|1.|Princípios penais: o que cada nome quer dizer
+P: Cada alternativa dá o nome de um princípio e uma definição. Só uma definição combina com o nome.
+C: Leia o nome e pergunte: a definição diz a mesma coisa ou o contrário?
+A: Intervenção mínima: usar o direito penal antes de tudo. >> É o contrário. Mínima = último recurso.
+A: Culpabilidade: punir só porque deu resultado ruim, mesmo sem dolo nem culpa. >> É o contrário. Sem dolo ou culpa, não há punição.
+A: Insignificância: punir tudo, até o que quase não causou dano. >> É o contrário. Dano mínimo deixa de ser crime.
+A: Legalidade: costume do povo pode criar crime. >> Só lei cria crime.
+A: *Anterioridade: ninguém é punido por algo que ainda não era crime quando fez. >> A lei tem de vir ANTES do fato.
+N: 94% acertam esta. O erro aqui costuma ser de leitura, não de matéria: três alternativas só invertem o sentido do próprio nome.
+K: O que diz o princípio da anterioridade penal?|A lei que cria o crime tem de existir ANTES do fato. Pista no nome: anterior. Intervenção mínima = direito penal por último; insignificância = dano ínfimo não é crime.
+V: anterioridade; intervenção mínima; conduta típica
+=== 2719820|DP|2.|Lei penal no tempo
+P: Qual frase sobre "qual lei vale para o crime" está certa.
+C: Procure o que falta. Lei nova só volta no tempo se for MELHOR para o réu.
+A: O fato deixou de ser crime, mas a condenação antiga continua valendo na área penal. >> Se deixou de ser crime, os efeitos penais acabam.
+A: *Lei temporária continua valendo para quem cometeu o fato enquanto ela existia, mesmo depois que ela acabou. >> É a chamada ultratividade.
+A: Lei excepcional só vale se o réu for julgado enquanto ela existe. >> Vale depois também, para fatos daquele período.
+A: Basta o fato ser crime; a pena pode ser definida depois. >> A pena também tem de existir antes.
+A: Saiu lei nova, ela se aplica na hora até a quem já foi condenado. >> Só se a lei nova for melhor para o réu. A frase escondeu essa condição.
+N: "Ainda que" quer dizer "mesmo que". Troque na frase e ela fica mais fácil de ler.
+K: Lei temporária que já acabou ainda pune?|Sim, quem cometeu o fato durante a vigência dela (ultratividade, art. 3º do CP). Lei nova só retroage se for mais benéfica.
+V: ainda que; vigente; cominação; trânsito em julgado
+=== 3051015|DP|2.|Aplicação da lei penal
+P: Qual frase sobre a aplicação da lei penal está certa.
+C: Há um detalhe trocado em cada frase errada. Ache o detalhe.
+A: O juiz da execução aplica a lei mais benéfica mesmo antes de o processo terminar. >> Antes do fim, é o juiz do processo. O da execução só depois do trânsito em julgado (Súmula 611 do STF).
+A: *Avião particular estrangeiro voando sobre o Brasil: crime ali dentro segue a lei brasileira, respeitados os tratados. >> Está no espaço aéreo do Brasil, que é território nacional.
+A: Lei temporária, depois que acaba, não alcança mais o que foi feito durante ela. >> Alcança, sim.
+A: Para o LUGAR do crime vale só onde a pessoa agiu. >> Lugar = ubiquidade: onde agiu ou onde deu resultado. Atividade é para o TEMPO.
+A: Prazo penal: não conta o primeiro dia, conta o último. >> Esse é o prazo do processo. No Código Penal, o primeiro dia conta.
+N: Macete LUTA: Lugar = Ubiquidade, Tempo = Atividade.
+K: Qual teoria vale para o lugar e qual vale para o tempo do crime?|LUTA: Lugar = Ubiquidade (onde agiu ou onde deu resultado); Tempo = Atividade (momento da ação). Prazo penal inclui o dia do começo.
+V: ubiquidade; sem prejuízo de; trânsito em julgado
+=== 2754194|DP|2.|Crime fora do Brasil
+P: Em qual caso a lei brasileira pode ser aplicada.
+C: Separe em dois grupos: os que valem sem condição (inciso I do art. 7º) e os que dependem de condições (inciso II).
+A: Crime em navio estrangeiro na zona econômica exclusiva. >> Essa faixa de mar não é território brasileiro para a lei penal.
+A: Navio particular brasileiro parado em outro país, e a pessoa já foi condenada lá. >> Só valeria se NÃO tivesse sido julgada lá.
+A: Ofender a honra do presidente do Brasil estando no exterior. >> O grupo sem condição só cita VIDA e LIBERDADE do presidente. Honra não.
+A: Navio particular brasileiro em mar de outro país do MERCOSUL. >> MERCOSUL não muda nada. Depende de condições.
+A: *Genocídio, mesmo que a pessoa tenha sido absolvida lá fora e more no Brasil. >> Está no grupo sem condição: vale até com absolvição no estrangeiro.
+N: Decore o grupo sem condição: vida e liberdade do presidente; patrimônio e fé pública; administração pública, por quem serve a ela; e genocídio.
+K: Crime contra a HONRA do presidente no exterior: extraterritorialidade incondicionada?|Não. Só contra a VIDA ou a LIBERDADE dele. Também são incondicionados: patrimônio e fé pública, administração pública por quem está a seu serviço, e genocídio (agente brasileiro ou domiciliado aqui). Nesses, pune-se mesmo se absolvido lá fora.
+V: extraterritorialidade; domiciliado; incondicionada
+=== 3323406|DP|2.|Brasileiro que comete crime no exterior (PC-PE Escrivão 2024)
+S: Uma brasileira é acusada, nos Estados Unidos, de algo que é crime lá e aqui.
+P: Se ela pode responder no Brasil.
+C: Dois dados decidem: ela é brasileira e o fato é crime nos dois países.
+A: A lei brasileira não alcança esse caso. >> Alcança: é crime praticado por brasileiro no exterior.
+A: A lei brasileira só alcança estrangeiros que cometem crime lá fora. >> Alcança brasileiros também.
+A: Basta existir tratado de extradição entre os dois países. >> "Basta" é a armadilha. O que a lei exige é outra lista de condições.
+A: *Ela pode ser processada no Brasil, e isso não depende da vontade dos Estados Unidos. >> Cumpridas as condições da nossa lei, o interesse do outro país não conta.
+A: Só vale para crimes que não prescrevem e não têm fiança. >> Não existe essa exigência.
+N: "Só" e "basta" aparecem em três das erradas. Quando vir essas palavras, desconfie e procure a exceção.
+K: Brasileiro comete crime no exterior: quais condições para a lei brasileira valer?|Entrar no Brasil; ser crime também lá; ser crime que admite extradição; não ter sido absolvido nem cumprido pena lá; não ter sido perdoado nem ter a punibilidade extinta. Todas juntas. Não depende do interesse do outro país.
+V: extradição; tipificado; em apreço
+=== 2939630|DP|1.|Legalidade e norma penal em branco
+P: Qual frase sobre o princípio da legalidade está certa. Prova de Promotor: 74% erraram.
+C: Veja se o nome do princípio bate com a definição.
+A: A legalidade serve para criar penas ilegais e garantir as legais. >> Está invertido: ela impede as ilegais.
+A: Reserva legal proíbe crime descrito de forma vaga. >> Proibir texto vago é TAXATIVIDADE. Reserva legal = só lei cria crime. O nome está trocado.
+A: Na hora de fixar a pena, o juiz não precisa seguir a lei. >> Precisa.
+A: *Norma em branco "invertida" é aceita, desde que o complemento também seja uma lei. >> Na invertida falta a PENA, e pena só pode vir de lei.
+A: O Código Penal não tem norma em branco. >> Tem.
+N: A mais marcada foi a B, porque a definição é verdadeira, só que pertence a outro princípio. Confira o par nome + definição.
+K: Reserva legal ou taxatividade: qual proíbe crime descrito de forma vaga?|Taxatividade. Reserva legal diz que só LEI cria crime e pena. Norma penal em branco invertida (falta a pena) só pode ser completada por outra lei.
+V: norma penal em branco; taxatividade; consectário
+=== 3180353|DP|1.|Insignificância e seus postulados (PC-PE Delegado 2024)
+P: Com quais dois princípios o STF liga a insignificância.
+C: É memória de jurisprudência: uma dupla certa, as outras parecidas.
+A: *Fragmentariedade e intervenção mínima. >> O direito penal protege só uma parte dos bens e entra por último.
+A: Controle social e fragmentariedade. >> "Controle social" não entra nessa dupla.
+A: Controle social e subsidiariedade. >> Mesmo motivo.
+A: Subsidiariedade e intervenção mínima. >> Quase: a dupla do STF usa fragmentariedade.
+A: Controle social e intervenção mínima. >> Mesmo motivo da B.
+N: Elimine primeiro "controle social": três alternativas caem. Sobram duas e você decide só entre elas.
+K: O STF liga a insignificância a quais dois postulados?|Fragmentariedade e intervenção mínima. Vetores: MARI (mínima ofensividade, ausência de periculosidade, reduzida reprovabilidade, inexpressiva lesão).
+V: fragmentariedade; subsidiariedade; postulado
+=== 3839287|DP|1.|Quando a insignificância não vale
+P: Qual frase sobre insignificância (dano tão pequeno que não é crime) está certa.
+C: Marque as palavras absolutas: "sempre", "irrestrita", "inaplicável".
+A: Nunca vale para crime de imposto federal. >> Vale, até o limite de R$ 20 mil.
+A: Vale sem limite nos crimes contra a administração pública. >> A regra é não valer (Súmula 599 do STJ).
+A: Sempre retira a culpabilidade. >> Retira a TIPICIDADE: o fato deixa de ser crime.
+A: *Não vale para crime ou contravenção contra a mulher no ambiente doméstico. >> Súmula 589 do STJ.
+A: Nunca vale para crime ambiental. >> Os tribunais admitem em casos excepcionais.
+N: "Inaplicável" = não se aplica. Traduza antes de julgar.
+K: Insignificância exclui o quê: tipicidade, ilicitude ou culpabilidade?|Tipicidade (material): o fato deixa de ser crime. Não vale na violência doméstica contra a mulher (Súmula 589/STJ) e, em regra, nem contra a administração pública (Súmula 599/STJ).
+V: irrestrito; inaplicável; jurisprudência
+=== 4869669|DP|1.|Analogia contra o réu
+S: A lei nova pune mais quem furta coisa DE hospital público. José furtou, dentro do hospital, uma coisa que era de EMPRESA PARTICULAR.
+P: Se dá para usar a lei mais dura contra José.
+C: De quem era a coisa furtada? A lei diz "de hospital público". A coisa não era.
+A: Lei penal só pode ser lida ao pé da letra, sem interpretação nenhuma. >> Interpretar pode. O que não pode é criar punição por semelhança.
+A: *Não dá para esticar a lei a um caso parecido se isso piora a situação do réu. >> Analogia contra o réu é proibida.
+A: Dá para esticar, porque a intenção da lei era proteger hospitais. >> Intenção boa não autoriza criar punição.
+A: O caso de José é igual ao da lei. >> Não é: o dono é outro.
+A: "Hospital público" inclui tudo o que está dentro do prédio. >> Isso é esticar a lei com nome bonito.
+N: Em questão com história, compare palavra por palavra o que a lei exige e o que aconteceu. A diferença é a resposta.
+K: Pode usar analogia para punir caso parecido com o da lei?|Não, se prejudica o réu (in malam partem). Só é aceita para beneficiar (in bonam partem).
+V: analogia; gravoso; teleológico; vedado
+=== 3072125|DP|3.|Legítima defesa
+S: João ataca Carlos com uma faca. Carlos reage na hora e João morre.
+P: Quando a reação de Carlos é legítima defesa.
+C: Três exigências: agressão INJUSTA, acontecendo AGORA (ou prestes a acontecer), e reação MODERADA.
+A: Não é, porque o resultado foi pior que o ataque. >> Resultado mais grave, sozinho, não exclui a defesa.
+A: É, mesmo se o ataque de João fosse justo. >> Tem de ser injusto. "Ainda que justa" derruba a frase.
+A: Só é se Carlos provar que João estava armado ou queria matá-lo. >> Não se exige isso.
+A: É, mesmo se Carlos reagir muito depois. >> Depois vira vingança.
+A: *É, se o ataque era injusto e Carlos usou o necessário, com moderação. >> Tem os requisitos.
+N: B e E são quase iguais. A diferença está em "ainda que justa" contra "desde que injusta". Compare as gêmeas antes de marcar.
+K: Quais os requisitos da legítima defesa?|Agressão INJUSTA, atual ou iminente, a direito próprio ou de outra pessoa, repelida com os meios necessários usados MODERADAMENTE (art. 25 do CP). Reação tardia é vingança.
+V: repelir; iminente; desde que; excludente de ilicitude
+=== 3180355|DP|4.|Homicídio qualificado (PC-PE Delegado 2024)
+P: Qual situação SEMPRE torna o homicídio qualificado (pena maior).
+C: A palavra que manda é "obrigatoriamente": se puder não qualificar, está errada.
+A: Vítima menor de 14 anos, só no homicídio sem intenção. >> É o contrário: a qualificadora é do homicídio com intenção.
+A: Matar por vingança. >> Vingança nem sempre é motivo torpe. Depende do caso.
+A: Matar mulher, apenas por desprezo ao gênero. >> "Apenas" erra: violência doméstica também conta. E hoje feminicídio é crime próprio (art. 121-A).
+A: *Usar arma de fogo de uso restrito. >> Está na lista da lei, sem depender de avaliação.
+A: Matar primo de policial por causa da função dele. >> Primo é parente de 4º grau. A lei vai até o 3º.
+N: "Obrigatoriamente" e "apenas" mudam tudo. Circule antes de ler as alternativas.
+K: Matar primo de policial por causa da função qualifica o homicídio?|Não por esse motivo. A lei protege cônjuge, companheiro e parente até o 3º grau; primo é 4º. Já arma de fogo de uso restrito ou proibido qualifica sempre. Vingança nem sempre é motivo torpe.
+V: qualificadora; motivo torpe; modalidade culposa
+=== 3334727|DP|4.|Homicídio: aumento, qualificadora e privilégio
+P: Julgar quatro frases, uma por uma.
+C: Pergunte em cada uma: é qualificadora (muda a pena base) ou aumento (soma uma fração)?
+I: Homicídio SEM intenção contra maior de 60 anos tem pena aumentada. >> Esse aumento é do homicídio COM intenção.
+I: Homicídio por milícia privada é QUALIFICADO. >> É causa de AUMENTO (1/3 até a metade), não qualificadora.
+I: *Feminicídio contra grávida, ou com o pai ou a mãe da vítima vendo por vídeo, tem pena aumentada. >> A lei fala em presença física ou virtual.
+I: *Pode existir homicídio privilegiado e por emboscada ao mesmo tempo. >> Pode, porque emboscada é modo de agir (objetiva).
+N: "Não há óbice" = não há impedimento = pode. É dupla negação: traduza para "pode".
+K: Homicídio por milícia privada: qualificadora ou aumento de pena?|Causa de AUMENTO, de 1/3 até a metade (art. 121, § 6º). Privilégio combina com qualificadora OBJETIVA (emboscada, veneno), não com subjetiva (motivo torpe ou fútil).
+V: óbice; ascendente; causa de aumento; qualificadora
+=== 4869677|DP|4.|Feminicídio
+P: Qual frase sobre feminicídio (matar mulher por ela ser mulher) está certa.
+C: Desde 2024 feminicídio é crime próprio, no art. 121-A. Frase que o chama de qualificadora está velha.
+A: *Matar uma mulher porque ela ganhou destaque na política pode ser feminicídio, o "feminicídio político". >> O STJ admitiu essa ideia.
+A: Feminicídio é qualificadora e pode ser "privilegiado" se houve provocação da vítima. >> Hoje é crime autônomo, não qualificadora.
+A: Matar a esposa para fazer os filhos sofrerem é feminicídio junto com vicaricídio. >> Vicaricídio é o inverso: matar o filho ou parente para fazer a MULHER sofrer.
+A: A lei aumenta a pena do feminicídio por motivo torpe ou fútil. >> O aumento cita meio cruel, emboscada e arma de uso restrito. Motivo, não.
+A: Se havia medida protetiva, responde por dois crimes somados. >> O descumprimento já aumenta a pena do feminicídio. Somar seria punir duas vezes.
+N: Palavra desconhecida na alternativa? Pergunte: quem morre e quem o autor quer atingir.
+K: Vicaricídio: quem morre e quem o autor quer atingir?|Morre filho, pai, mãe, enteado ou dependente; o alvo do sofrimento é a MULHER, em violência doméstica (art. 121-B do CP, Lei 15.384/2026). Feminicídio é matar a própria mulher (art. 121-A).
+V: vicaricídio; autônomo; concurso material; majorado
+=== 3180486|DP|5.|Morte que ninguém podia prever (PC-PE Delegado 2024)
+S: Alberto dá chutes em Bruno. Bruno cai, bate a cabeça e morre porque tinha um aneurisma de nascença. Ninguém sabia do aneurisma, nem o próprio Bruno.
+P: Por qual crime Alberto responde, segundo o STJ.
+C: O dado escondido é "ninguém sabia". Está na história para dizer: a morte não era previsível.
+A: Nenhum crime. >> Ele agrediu, então há crime.
+A: Lesão grave. >> Nada na história mostra lesão grave causada pelos golpes.
+A: Lesão corporal seguida de morte. >> Só se a morte pudesse ser prevista. Não podia.
+A: Homicídio qualificado. >> Ele não quis matar.
+A: *Lesão corporal simples. >> Responde só pelo que quis e podia prever: a agressão.
+N: A maioria marcou a C porque viu "bateu e morreu". Em história, detalhe estranho está ali por um motivo.
+K: Agressão e morte por doença que ninguém conhecia: lesão seguida de morte?|Não. O resultado mais grave só é cobrado se era ao menos PREVISÍVEL (art. 19 do CP). Sem previsibilidade, sobra a lesão simples.
+V: congênito; preterdoloso; hipotético
+=== 2719821|DP|5.|Violência doméstica: itens
+P: Julgar três frases sobre violência doméstica contra a mulher.
+C: Três temas: morar junto, juizado especial e necessidade de representação.
+I: Só existe violência doméstica se autor e vítima moram juntos. >> Não precisa (Súmula 600 do STJ).
+I: *A lei dos Juizados (9.099) não se aplica. >> Nada de transação penal nem suspensão do processo.
+I: Lesão leve contra a mulher só vira processo se a vítima autorizar. >> Não precisa de autorização: é pública incondicionada (Súmula 542 do STJ).
+N: "Coabitação" = morar na mesma casa. "Condicionada à representação" = só anda se a vítima autorizar.
+K: Lesão leve em violência doméstica contra a mulher depende de representação?|Não. Ação pública INCONDICIONADA (Súmula 542/STJ). Não precisa coabitar (Súmula 600/STJ), e a Lei 9.099 não se aplica.
+V: coabitação; representação; incondicionada
+=== 4869698|DP|13.|Vender bebida a adolescente (ECA)
+S: O dono de um bar vende bebida alcoólica a um adolescente de 16 anos.
+P: O que ele cometeu, segundo o ECA.
+C: "Segundo o ECA": a resposta tem de sair dessa lei, não de outra.
+A: Contravenção, pela lei antiga de 1941. >> Hoje é crime do ECA.
+A: *Crime, com detenção e multa. >> Art. 243: detenção de 2 a 4 anos e multa.
+A: Corrupção de menores, dentro da Lei de Drogas. >> Álcool não é droga dessa lei.
+A: Só infração administrativa com multa. >> É crime.
+A: Crime, com aumento de 2/3 se o adolescente beber. >> Há aumento, mas é de 1/3 até a metade.
+N: A letra E parece completa e erra só no número. Fração em alternativa pede conferência.
+K: Vender bebida alcoólica a adolescente é crime ou infração administrativa?|Crime do art. 243 do ECA: detenção de 2 a 4 anos e multa. Se ele consumir, a pena aumenta de 1/3 até a metade (Lei 15.234/2025).
+V: contravenção; detenção; absorvido
+=== 4869682|PP|4.|Indiciamento e troca de delegado
+P: Qual frase sobre indiciamento e inquérito segue a Lei 12.830/2013.
+C: A lei exige uma coisa em todos esses atos: FUNDAMENTAR (explicar o motivo por escrito).
+A: Como só o delegado indicia, o chefe nunca pode tirar o inquérito dele. >> Pode, com motivo escrito.
+A: Se trocar o delegado, quem indicia é o Ministério Público. >> Indiciar é sempre do delegado.
+A: *O delegado indicia explicando os motivos, e o chefe pode puxar o inquérito para si com despacho fundamentado e por interesse público. >> É o que diz a lei.
+A: Com laudo pericial pronto, o delegado indicia sem explicar. >> Sempre precisa explicar.
+A: Se ainda não houve indiciamento, dá para trocar o delegado sem explicar. >> Sempre precisa explicar.
+N: "Afasta a possibilidade" = proíbe. "Dispensa" = não precisa. Traduza esses verbos e a frase se resolve.
+K: O superior pode tirar o inquérito do delegado?|Pode avocar ou redistribuir, por despacho FUNDAMENTADO, por interesse público ou por descumprimento de procedimento que prejudique a investigação (Lei 12.830, art. 2º, § 4º). Indiciar é privativo do delegado e também exige fundamentação.
+V: avocar; indiciamento; privativo; dispensar; despacho fundamentado
+=== 4869685|PP|6.|Reconhecimento por foto feito errado
+S: Mostraram à vítima uma foto só do suspeito, sem seguir a lei. Depois fizeram o reconhecimento presencial certinho. E existem outras provas, sem ligação com a foto.
+P: O que se aproveita e o que se perde.
+C: A história separa três coisas: a foto (errada), o presencial (contaminado pela foto) e as outras provas (independentes).
+A: A foto vale, porque no inquérito a regra é mais solta e depois foi confirmada. >> O inquérito também segue a lei.
+A: O presencial consertou o erro da foto. >> Não conserta: a memória da vítima já foi influenciada.
+A: *O presencial não conserta a foto, mas as outras provas independentes continuam valendo. >> Só cai o que nasceu do erro.
+A: O presencial feito direito salva a foto. >> Quase igual à B, com outras palavras.
+A: Todas as provas caem, até as independentes. >> Independente não cai.
+N: "Convalidar" = consertar um ato com defeito. A, B e D dizem, no fundo, a mesma coisa: "o segundo salvou o primeiro". Corte as três.
+K: Reconhecimento presencial correto conserta o reconhecimento por foto irregular?|Não. O primeiro contamina o segundo. Mas a autoria pode ser provada por outras provas INDEPENDENTES, sem ligação com o ato viciado.
+V: convalidar; vício; nexo causal; inobservância
+=== 4154512|DA|3.|Organização administrativa: itens
+P: Julgar quatro frases sobre como a administração se organiza.
+C: Orgânico = QUEM faz. Funcional = O QUE é feito.
+I: Administração no sentido orgânico é a atividade, o serviço. >> Orgânico é quem faz: órgãos, entidades e agentes.
+I: *Descentralizar pode ser por território ou por serviço, entre outras formas. >> São tipos aceitos.
+I: *Criar subsidiária não exige lei nova se a lei que criou a empresa-mãe já previu isso. >> É o entendimento do STF.
+I: Recurso hierárquico próprio só existe se a lei previr. >> O PRÓPRIO decorre da hierarquia. Quem precisa de lei é o IMPRÓPRIO.
+N: "É dispensável" = não precisa. O item III diz: não precisa de lei nova, se já estava previsto.
+K: Recurso hierárquico próprio depende de previsão em lei?|Não, vem da hierarquia dentro da mesma estrutura. O IMPRÓPRIO, julgado por quem não é superior hierárquico, é que exige lei. Sentido orgânico = quem faz; funcional = a atividade.
+V: sentido orgânico; dispensável; subsidiária; tutela administrativa
+=== 4869644|DA|9.|Improbidade e Lei Anticorrupção
+S: Há indícios de que uma empresa ofereceu vantagem indevida a um agente público num contrato.
+P: Qual frase segue as duas leis: Anticorrupção (pune a EMPRESA) e Improbidade (pune o AGENTE).
+C: Pergunte em cada frase: precisa de dolo ou não? Empresa não precisa; agente precisa.
+A: *A empresa responde mesmo sem provar dolo ou culpa. >> Responsabilidade objetiva.
+A: Fez acordo de leniência, acabam as sanções e o agente também escapa. >> O acordo reduz sanções da empresa e não salva o agente.
+A: Improbidade sempre exige que o agente tenha enriquecido. >> Há também dano ao erário e violação de princípios.
+A: A empresa só responde se provarem dolo ou culpa dos diretores. >> Não precisa.
+A: Se houve prejuízo, há improbidade mesmo sem intenção. >> Desde 2021, improbidade exige dolo sempre.
+N: "Objetivamente" = sem precisar provar dolo ou culpa. Essa palavra sozinha resolvia a questão.
+K: Quem responde sem dolo: a empresa na Lei Anticorrupção ou o agente na improbidade?|A empresa (responsabilidade OBJETIVA, Lei 12.846). O agente só responde por improbidade com DOLO, até no dano ao erário (Lei 14.230/2021).
+V: responsabilidade objetiva; acordo de leniência; erário; dolo
+=== 4154146|DC|8.|Brasileiro nascido no exterior
+S: Mike nasceu nos EUA. O pai é brasileiro e estava lá A SERVIÇO DO BRASIL. Mike tem 25 anos.
+P: A que cargo Mike pode concorrer.
+C: São duas perguntas: ele é nato? (sim, pelo pai a serviço do Brasil) e tem idade? (25 anos).
+A: Não pode ser prefeito, mas pode ser deputado estadual. >> Os dois cargos pedem 21 anos. Pode os dois.
+A: Pode ser senador, mas não presidir o Senado. >> Senador exige 35 anos. E ele é nato.
+A: Não pode ser deputado federal por não ser nato. >> É nato. E deputado nem precisa ser nato.
+A: Pode ser governador. >> Exige 30 anos.
+A: *Pode ser deputado federal e até presidir a Câmara. >> Tem mais de 21 e é nato.
+N: Nome e cidade estrangeiros são distração. Em questão de nacionalidade, procure "a serviço do Brasil".
+K: Nasceu no exterior, pai brasileiro a serviço do Brasil: nato ou naturalizado?|NATO, sem precisar de registro ou opção (art. 12, I, b). Pode ocupar até cargo privativo de nato, como presidente da Câmara.
+V: nato; elegibilidade; pares
+=== 4418254|DC|9.|Idade mínima para cargos
+P: Qual par "cargo e idade" está certo.
+C: Monte a escada antes de ler: 18, 21, 30, 35.
+A: Prefeito com 18. >> É 21.
+A: Deputado federal com 30. >> É 21.
+A: *Juiz de paz com 21. >> Certo.
+A: Governador com 35. >> É 30.
+A: Vereador com 21. >> É 18.
+N: Escreva a escada no rascunho da prova e confira cada linha. Não tente de cabeça.
+K: Quais as idades mínimas para cada cargo eletivo?|18 vereador; 21 deputados, prefeito, vice e juiz de paz; 30 governador e vice; 35 presidente, vice e senador.
+V: elegibilidade; capacidade eleitoral passiva
+=== 4558784|PT|7.|"Mas também" não é oposição
+P: Que ideia a expressão "mas também" acrescenta à frase.
+C: Não olhe só o "mas". Leia a expressão inteira e pergunte: somou ou contrariou?
+A: *Adição: soma mais uma informação. >> Faz uma coisa E TAMBÉM faz outra.
+A: Oposição: contraria o que veio antes. >> Seria com "mas" sozinho.
+A: Explicação: justifica o que foi dito. >> Seria "pois", "porque".
+A: Conclusão: tira um resultado. >> Seria "portanto", "logo".
+A: Causa: mostra a origem. >> Seria "já que", "como".
+N: Troque por "e também". Se a frase continuar com o mesmo sentido, é adição.
+K: "Mas também" indica oposição?|Não, indica ADIÇÃO (não só... mas também = e também). "Mas" sozinho é que costuma indicar oposição. Teste: troque por "e também".
+V: adição; oposição
+=== 3135807|RL|9.|Tabela-verdade: P e (Q se e somente se não R)
+P: Achar a última coluna da tabela, linha por linha.
+C: O conectivo de fora é um "e" (∧): se P é falso, tudo é falso. Só trabalhe nas linhas em que P é V.
+A: *F V V F, e as quatro últimas F. >> Com P verdadeiro, dá V quando Q e "não R" são iguais.
+A: F V F V F V V F. >> As quatro últimas têm P falso, não pode haver V.
+A: V V F F F V F F. >> Há V em linha com P falso.
+A: V V F F V V F F. >> Há V em linha com P falso.
+A: V V V V V F F V. >> Há V em linha com P falso.
+N: Só de ver que as quatro últimas linhas têm de ser F, quatro alternativas caem, sem montar a tabela.
+K: Em P ∧ (Q ↔ ¬R), o que acontece nas linhas em que P é falso?|Tudo F, porque o "e" exige os dois verdadeiros. Nas linhas com P verdadeiro, dá V quando Q e ¬R têm o MESMO valor.
+V: proposição; se e somente se
+=== 3445074|CT|6.|ICMS na compra de mercadoria para revenda
+P: Como a empresa registra o ICMS pago na compra de algo que vai revender.
+C: Esse ICMS volta para a empresa: ela vai descontar do imposto da venda.
+A: Uma dívida (passivo). >> Dívida é o ICMS da VENDA.
+A: Outros resultados abrangentes. >> Não tem relação.
+A: Uma despesa. >> Não é gasto perdido, ela recupera.
+A: Um ativo, dentro do estoque. >> O imposto recuperável sai do custo do estoque.
+A: *Um ativo, como direito. >> É o ICMS a recuperar.
+N: D e E são parecidas: as duas dizem ativo. A diferença é estoque (coisa) ou direito (crédito).
+K: ICMS na compra para revenda: entra no estoque ou vira direito?|Vira DIREITO: ICMS a recuperar, no ativo. Não entra no custo do estoque. O ICMS da venda é que gera passivo (ICMS a recolher).
+V: incidir; ativo; recuperável
+=== 4621428|CT|6.|ICMS recuperável não entra no custo
+S: Compra de R$ 200 mil, com R$ 36 mil de ICMS que a empresa recupera. Tudo foi vendido.
+P: Onde fica esse ICMS de R$ 36 mil.
+C: A palavra que resolve é "recuperável": volta para a empresa.
+A: É despesa no resultado. >> Se recupera, não é despesa.
+A: Entra no custo do que foi vendido. >> O custo é 164 mil, sem o ICMS.
+A: É receita e ativo ao mesmo tempo. >> Não é receita.
+A: Vai direto para o patrimônio líquido. >> Não vai.
+A: *É um crédito no ativo e fica fora do custo. >> 200 - 36 = 164 mil de custo.
+N: É a mesma regra da questão anterior de ICMS, agora com números. Aprendeu uma, ganhou as duas.
+K: Compra de 200 mil com ICMS recuperável de 36 mil: qual o custo do estoque?|164 mil. Imposto recuperável sai do custo e vira crédito no ativo. Imposto NÃO recuperável entra no custo.
+V: recuperável; crédito tributário; ativo
+=== 3445276|CT|6.|Custo médio com IPI e ICMS
+S: Havia 10 calças por 1.600. A loja comprou mais 10, nota de 2.090, já com IPI de 10%. ICMS de 18%. Sobraram 8 calças.
+P: Dois valores: o estoque que sobrou e o custo do que foi vendido.
+C: Em loja, IPI entra no custo e ICMS sai. O total da nota já tem o IPI dentro.
+A: 1.263,20 e 1.894,80. >> Tirou também o IPI do custo.
+A: 1.324,00 e 1.986,00. >> Não fecha com a conta.
+A: *1.339,20 e 2.008,80. >> 2.090 / 1,10 = 1.900. ICMS = 342. Custo = 1.748. Soma 3.348 / 20 = 167,40 cada. Vezes 8 e vezes 12.
+A: 1.400,00 e 2.100,00. >> Usou o preço sem IPI (1.900) e esqueceu de tirar o ICMS.
+A: 1.460,00 e 2.191,20. >> Não fecha com a conta.
+N: No rascunho: tire o IPI para achar o preço, calcule o ICMS sobre o preço, custo = nota menos ICMS, depois a média.
+K: Comércio compra com IPI e ICMS: o que entra no custo?|IPI entra (a loja não recupera); ICMS sai (recupera). O ICMS é calculado sobre o preço sem IPI: nota 2.090 com IPI de 10% = preço 1.900.
+V: alíquota; inventário; incidir
+=== 3794037|CT|10.|Menor entre custo e valor realizável líquido
+P: O estoque é avaliado pelo menor de dois valores. Um é o custo. Qual é o outro?
+C: Pense: quanto realmente sobra se eu vender?
+A: Custo de produção. >> Também é custo.
+A: Valor contábil. >> É o que já está registrado.
+A: Custo de reposição. >> É o preço para comprar de novo.
+A: Valor de venda. >> Falta descontar os gastos para vender.
+A: *Valor realizável líquido. >> Preço de venda menos os gastos para concluir e vender.
+N: "Líquido" = já com os descontos. D é a pegadinha: venda cheia, sem desconto.
+K: Estoque é avaliado pelo menor entre o custo e o quê?|Valor realizável líquido: preço de venda menos os gastos para terminar e vender. Não é o valor de venda cheio.
+V: valor realizável líquido
+=== 3416435|CT|1.|O que é um ativo
+P: A palavra que falta na definição de ativo.
+C: A definição atual fala em quem MANDA no recurso, não em quem é dono.
+A: De uso da entidade. >> Usar não basta.
+A: De propriedade da entidade. >> Não precisa ser dona.
+A: *Controlado pela entidade. >> É a palavra da norma.
+A: De posse da entidade. >> Posse não é o critério.
+A: De domínio da entidade. >> Aqui, domínio tem o sentido de propriedade.
+N: Uso, propriedade, posse e domínio são palavras do direito. A contabilidade usa CONTROLE.
+K: Para ser ativo, a entidade precisa ser dona do recurso?|Não, precisa CONTROLAR. Ativo é recurso econômico presente, controlado pela entidade, resultado de eventos passados.
+V: entidade; ativo
+=== 4153819|CT|1.|Verificabilidade
+P: O nome da qualidade em que pessoas diferentes, olhando a mesma informação, chegam a um consenso.
+C: Não se prenda à expressão do fim do enunciado. O centro é: observadores diferentes concordam.
+A: Relevância. >> É a informação que faz diferença na decisão.
+A: *Capacidade de verificação. >> Outros conferem e concordam.
+A: Comparabilidade. >> É comparar empresas ou anos.
+A: Tempestividade. >> É chegar a tempo.
+A: Representação fidedigna. >> É retratar a realidade. A expressão aparece no enunciado e atrai você.
+N: Cuidado com alternativa que repete palavras do enunciado. Muitas vezes é isca.
+K: Observadores independentes chegam a um consenso: qual característica contábil?|Verificabilidade (capacidade de verificação), uma das de MELHORIA: comparabilidade, verificabilidade, tempestividade e compreensibilidade. As fundamentais são relevância e representação fidedigna.
+V: fidedigno; tempestividade; consenso
+=== 4307613|CT|7.|O que o balancete não enxerga
+P: Qual erro o balancete NÃO consegue mostrar.
+C: "Incapaz de detectar" = não vê. O balancete só compara total de débito e total de crédito.
+A: *Esquecer um lançamento inteiro. >> Faltou o débito e o crédito: os totais continuam iguais.
+A: Débito com um valor e crédito com outro. >> Os totais ficam diferentes, ele mostra.
+A: Lançar só um lado. >> Os totais ficam diferentes, ele mostra.
+A: Erro de soma. >> Ele mostra.
+A: Trocar a natureza de uma conta. >> A banca considerou que o balancete mostra.
+N: Pergunta com "incapaz", "não" ou "exceto" inverte o jogo: você procura o que NÃO funciona. Escreva NÃO ao lado.
+K: Qual erro o balancete não detecta?|O que mantém débito = crédito, como um lançamento inteiro esquecido ou duplicado. Ele só pega diferença entre os totais.
+V: omissão; detectar

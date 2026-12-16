@@ -48,6 +48,33 @@ def cards_json():
         k,f,v=l.split('|',2);assert k.isdigit() and f and v,l
         o[k]=[f,v]
     return json.dumps(o,ensure_ascii=False).replace('</','<\\/')
+def raiox_json():
+    import json
+    N={'DC':'Direito Constitucional','DA':'Direito Administrativo','DP':'Direito Penal','PP':'Direito Processual Penal','LE':'Legislação Estadual','PT':'Português','IN':'Informática','RL':'Raciocínio Lógico','CT':'Contabilidade Geral','ES':'Estatística'}
+    vo=[]
+    for l in rd('vocab.txt').splitlines():
+        if l.strip() and not l.startswith('#'):
+            x=l.strip().split('|');assert len(x)==3,l
+            vo.append(x)
+    T={v[0] for v in vo};assert len(T)==len(vo),'palavra repetida'
+    assert len({v[1] for v in vo})==len(vo),'significado repetido'
+    out=[]
+    for b in re.split(r'(?m)^=== ',rd('raiox.txt'))[1:]:
+        L=b.strip().splitlines();q,d,ch,t=L[0].split('|',3)
+        o={'q':q,'d':N[d],'ch':ch,'t':t,'o':[],'v':[]}
+        for l in L[1:]:
+            k,x=l.split(': ',1)
+            if k in 'AI':
+                a,w=x.split(' >> ',1);o['tipo']='i' if k=='I' else 'a';o['o'].append({'t':a.lstrip('*'),'w':w,'k':a.startswith('*')})
+            elif k=='V':o['v']=[y.strip() for y in x.split(';')]
+            elif k in 'SPCN':o[k.lower()]=x
+            else:assert k=='K',l
+        assert all(o.get(k) for k in 'pcn') and o['v'],q
+        assert not set(o['v'])-T,(q,set(o['v'])-T)
+        assert o['tipo']=='i' or (len(o['o'])==5 and sum(y['k'] for y in o['o'])==1),q
+        out.append(o)
+    j=lambda z:json.dumps(z,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
+    return 'window.__raiox='+j(out)+';window.__vocab='+j(vo)+';'
 def red_json():
     import json
     out=[]
@@ -106,7 +133,7 @@ acss+='''
 .tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .links button{font:600 13px var(--f-body);color:var(--accent);background:var(--accent-soft);border:0;border-radius:999px;padding:6px 11px;cursor:pointer}
 [hidden]{display:none!important}
-'''+rd('abas_extra.css')+rd('redacao.css')+rd('erros.css')+rd('feed.css')+rd('questoes.css')+rd('revisao.css')+rd('caca.css')+rd('livros.css')+rd('folha.css')
+'''+rd('abas_extra.css')+rd('redacao.css')+rd('erros.css')+rd('feed.css')+rd('questoes.css')+rd('revisao.css')+rd('caca.css')+rd('livros.css')+rd('folha.css')+rd('raiox.css')
 
 # ---------- JS: motor + cenas de cada disciplina ----------
 js=re.search(r'<script>(.*?)</script>',base,re.S).group(1)
@@ -239,6 +266,10 @@ window.__feed='''+feed_json()+''';
 </script>
 <script>
 '''+rd('questoes.js')+'''
+</script>
+<script>
+'''+raiox_json()+'''
+'''+rd('raiox.js')+'''
 </script>
 <script>
 '''+ajs+'''

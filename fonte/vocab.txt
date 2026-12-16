@@ -1,0 +1,96 @@
+# Vocabulário da prova: palavra|em português simples|frase de exemplo (própria)
+anterioridade|a lei tem de existir antes do fato|Pela anterioridade, ninguém responde por algo que só virou crime depois.
+intervenção mínima|o direito penal só entra em último caso|A intervenção mínima pede que se tente resolver sem cadeia primeiro.
+conduta típica|ação que se encaixa na descrição de um crime|Subtrair o celular de alguém é conduta típica de furto.
+ainda que|mesmo que|O acordo é válido, ainda que feito por telefone.
+vigente|que está valendo agora|A norma vigente na data do fato é a que se aplica.
+cominação|a pena prevista na lei para o crime|A cominação do homicídio simples é de 6 a 20 anos.
+trânsito em julgado|quando não cabe mais recurso, a decisão é definitiva|Só depois do trânsito em julgado a pessoa é considerada culpada.
+ubiquidade|estar em mais de um lugar: vale onde agiu e onde deu resultado|Pela ubiquidade, o crime ocorreu nas duas cidades.
+sem prejuízo de|sem deixar de valer também outra coisa|Será multado, sem prejuízo de responder pelo crime.
+extraterritorialidade|aplicar a lei brasileira a crime cometido fora do país|A extraterritorialidade permite punir aqui o que ele fez no exterior.
+domiciliado|que mora de forma fixa em um lugar|O estrangeiro domiciliado no Recife foi intimado.
+incondicionada|que não depende de nenhuma condição ou autorização|Na ação pública incondicionada, o MP age mesmo sem a vítima pedir.
+extradição|entregar alguém a outro país que quer processá-lo ou puni-lo|O governo italiano pediu a extradição do foragido.
+tipificado|descrito na lei como crime|O stalking está tipificado no Código Penal desde 2021.
+em apreço|que está sendo analisado agora|No caso em apreço, não houve violência.
+norma penal em branco|lei penal incompleta, que precisa de outra norma para completar|A Lei de Drogas é norma penal em branco: a lista está numa portaria.
+taxatividade|a lei tem de descrever o crime de forma clara e exata|Um crime descrito como "agir mal" fere a taxatividade.
+consectário|consequência, resultado natural|A perda do cargo foi consectário da condenação.
+fragmentariedade|o direito penal protege só uma parte dos bens, os mais importantes|Pela fragmentariedade, nem todo erro é crime.
+subsidiariedade|ser usado só quando o resto não resolve|A subsidiariedade faz do direito penal um reserva.
+postulado|ideia básica que serve de ponto de partida|A boa-fé é um postulado dos contratos.
+irrestrito|sem nenhum limite|O acesso irrestrito ao cofre foi um erro.
+inaplicável|que não se aplica|A regra é inaplicável aos menores de 18 anos.
+jurisprudência|conjunto de decisões repetidas dos tribunais|A jurisprudência do STJ não aceita essa prova.
+analogia|usar, num caso sem lei, a regra de um caso parecido|A analogia só é aceita quando ajuda o réu.
+gravoso|que pesa mais, que prejudica mais|O regime fechado é o mais gravoso.
+teleológico|que olha a finalidade, para que a regra serve|Na leitura teleológica, pergunta-se por que a lei foi criada.
+vedado|proibido|É vedado o ingresso com arma no fórum.
+repelir|afastar, rebater um ataque|O policial repeliu a agressão com um empurrão.
+iminente|que está prestes a acontecer|Com o ataque iminente, ela já podia se defender.
+desde que|só se, com a condição de que|Pode sair mais cedo, desde que avise o chefe.
+excludente de ilicitude|situação em que o fato deixa de ser ilegal|A legítima defesa é uma excludente de ilicitude.
+qualificadora|circunstância que cria uma pena base maior|O veneno é uma qualificadora do homicídio.
+motivo torpe|motivo repugnante, que causa nojo moral|Matar para receber herança é motivo torpe.
+modalidade culposa|sem intenção, por descuido|Atropelar por distração é homicídio na modalidade culposa.
+óbice|impedimento, obstáculo|Não há óbice ao pedido: ele pode ser feito.
+ascendente|pai, mãe, avós: quem vem antes na família|O crime contra ascendente pode ter pena agravada.
+causa de aumento|soma uma fração à pena, como 1/3|O repouso noturno é causa de aumento no furto.
+vicaricídio|matar parente ou dependente da mulher para fazê-la sofrer|Ele matou o enteado para atingir a ex: vicaricídio.
+autônomo|que existe sozinho, independente|Hoje o feminicídio é crime autônomo.
+concurso material|vários crimes em várias ações: as penas se somam|Roubou e depois atirou em outro: concurso material.
+majorado|com a pena aumentada|O roubo com arma de fogo é roubo majorado.
+congênito|que a pessoa tem desde o nascimento|O problema no coração era congênito.
+preterdoloso|quis um resultado menor e causou um pior sem querer|Quis bater e acabou matando: crime preterdoloso.
+hipotético|inventado para servir de exemplo|No caso hipotético, João encontra uma carteira.
+coabitação|morar na mesma casa|O namoro sem coabitação também é protegido pela lei.
+representação|autorização da vítima para o processo andar|Sem representação, a ameaça não vira processo.
+contravenção|infração menor que o crime|Jogo do bicho é contravenção.
+detenção|pena de prisão mais leve, que não começa no fechado|A pena era de detenção, então começou no semiaberto.
+absorvido|engolido por um crime maior, não é punido separado|O porte da arma foi absorvido pelo homicídio.
+avocar|puxar para si a tarefa de um subordinado|O chefe avocou o inquérito por interesse público.
+indiciamento|ato do delegado que aponta alguém como provável autor|O indiciamento foi feito com base em três provas.
+privativo|que só aquela pessoa ou cargo pode fazer|O indiciamento é ato privativo do delegado.
+dispensar|não exigir, não precisar|A lei dispensa a testemunha nesse caso.
+despacho fundamentado|decisão escrita que explica os motivos|A troca do delegado exige despacho fundamentado.
+convalidar|consertar um ato que nasceu com defeito|A autoridade competente convalidou o ato.
+vício|defeito que pode anular o ato|A busca sem mandado tinha vício.
+nexo causal|ligação entre a ação e o resultado|Sem nexo causal, ele não responde pela morte.
+inobservância|não seguir uma regra|A inobservância do prazo gerou nulidade.
+sentido orgânico|quem faz: órgãos, entidades e agentes|No sentido orgânico, o INSS é administração pública.
+dispensável|que não é necessário|O inquérito é dispensável se já há provas.
+subsidiária|empresa controlada por outra maior|A subsidiária pertence à estatal.
+tutela administrativa|controle da entidade indireta pelo ministério ou secretaria|A tutela administrativa não é hierarquia.
+responsabilidade objetiva|responder sem precisar provar dolo ou culpa|O Estado tem responsabilidade objetiva pelos danos de seus agentes.
+acordo de leniência|empresa colabora com a investigação e tem punição menor|A construtora fez acordo de leniência e entregou documentos.
+erário|dinheiro público, os cofres públicos|O desvio causou dano ao erário.
+dolo|vontade de fazer|Agiu com dolo: queria mesmo enganar.
+nato|brasileiro desde o nascimento|Só brasileiro nato pode ser presidente.
+elegibilidade|poder ser eleito|Filiação a partido é condição de elegibilidade.
+pares|colegas do mesmo cargo|O presidente da Câmara é eleito por seus pares.
+capacidade eleitoral passiva|direito de receber votos|O analfabeto vota, mas não tem capacidade eleitoral passiva.
+adição|soma de informações|"E" e "mas também" indicam adição.
+oposição|ideia contrária|"Porém" indica oposição.
+proposição|frase que pode ser verdadeira ou falsa|"O Recife é capital" é uma proposição.
+se e somente se|os dois lados têm sempre o mesmo valor|Passa se e somente se tirar 5: com 5 passa, sem 5 não passa.
+incidir|recair sobre, atingir|O imposto incide sobre a venda.
+ativo|bens e direitos que a empresa controla|O dinheiro em caixa é ativo.
+recuperável|que a empresa consegue de volta|O imposto recuperável não entra no custo.
+crédito tributário|no enunciado de contabilidade: imposto que a empresa vai abater depois|O crédito tributário do ICMS fica no ativo.
+alíquota|porcentagem do imposto|A alíquota do ICMS era de 18%.
+inventário|contagem do que há no estoque|O inventário mostrou 8 peças.
+valor realizável líquido|o que sobra da venda depois dos gastos para vender|Vende por 100, gasta 10: valor realizável líquido de 90.
+entidade|a empresa ou organização da qual se fala|O carro do sócio não pertence à entidade.
+fidedigno|fiel à realidade|O relatório fidedigno mostra o que aconteceu.
+tempestividade|estar pronto a tempo|Sem tempestividade, a informação chega tarde demais.
+consenso|acordo entre as pessoas|Os peritos chegaram a um consenso.
+omissão|deixar de fazer ou de registrar|A omissão do guarda permitiu a fuga.
+detectar|descobrir, perceber|O exame detectou a droga.
+prescindir|não precisar de|O crime prescinde de violência: existe sem ela.
+imprescindível|que não pode faltar|O mandado é imprescindível nesse caso.
+salvo|menos, com exceção de|É proibido entrar, salvo com mandado.
+obstar|impedir|A falta de laudo não obsta a denúncia.
+facultado|permitido, mas não obrigatório|É facultado ao preso ficar em silêncio.
+elidir|eliminar, afastar|O pagamento não elide o crime.
+precípuo|principal|A função precípua da polícia civil é investigar.

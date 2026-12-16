@@ -1,4 +1,4 @@
-const CACHE='pcpe-b236305d2f';
+const CACHE='pcpe-0ce36147b4';
 const CORE=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','livros/contabilidade-geral.json','livros/direito-administrativo.json','livros/direito-constitucional.json','livros/direito-penal.json','livros/direito-processual-penal.json','livros/estatistica.json','livros/informatica.json','livros/legislacao-estadual.json','livros/portugues.json','livros/raciocinio-logico.json'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});

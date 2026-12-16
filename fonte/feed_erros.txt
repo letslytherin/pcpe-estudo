@@ -192,3 +192,18 @@ ativo|t|inafiançável ≠ sem liberdade provisória. hediondo pode sair sem fia
 banca|q|pec durante estado de sítio: ;; tramita normal ;; *não pode emendar ;; só com 3/5 ;; =limite circunstancial: intervenção federal, defesa e sítio travam emendas
 #! w3-2
 leitura|t|avocação é sempre temporária e excepcional. "avocação permanente" na prova = errado
+#! w1-4
+banca|q|"não há óbice ao reconhecimento" quer dizer: ;; *pode reconhecer ;; não pode reconhecer ;; só com autorização ;; =óbice é impedimento. não há impedimento = pode. dupla negação se resolve traduzindo
+delegado|t|reserva legal: só LEI cria crime. taxatividade: a lei tem que ser CLARA. a banca pega a definição de uma e cola o nome da outra
+#! w1-5
+futura|q|brasileiro comete crime no exterior. "basta haver tratado de extradição" pra punir aqui: ;; certo ;; *errado ;; =a palavra "basta" derruba: a lei exige outra lista de condições, todas juntas
+#! w2-2
+delegado|q|legítima defesa contra agressão "ainda que justa": ;; existe ;; *não existe ;; =ainda que = mesmo que. a agressão tem que ser INJUSTA
+#! w3-4
+futura|t|vicaricídio: mata o filho ou parente pra fazer a MULHER sofrer. feminicídio: mata a própria mulher. pergunte sempre quem morre e quem ele quer atingir
+#! w3-5
+banca|q|agrediu, e a vítima morreu de um aneurisma que ninguém conhecia. responde por: ;; lesão seguida de morte ;; *lesão corporal simples ;; homicídio ;; =sem previsibilidade, o resultado morte não entra na conta dele
+#! w3-6
+leitura|t|"afasta a possibilidade" = proíbe. "dispensa" = não precisa. "prescinde" = não precisa também. metade da questão é traduzir o verbo
+#! w5-11
+calc|q|compra de 200 com icms recuperável de 36. custo do estoque: ;; 200 ;; 236 ;; *164 ;; =recuperável volta pra empresa, então sai do custo e vira crédito no ativo
