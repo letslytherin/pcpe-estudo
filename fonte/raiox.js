@@ -14,6 +14,9 @@ const SIG={};VO.forEach(v=>SIG[v[0]]=v[1]);
 let st={},rid=null,resp=null,marc={},fase='ler',pronto=false;
 const sdoc=window.__st.docStore('progresso/raiox',v=>{st=v||{};if(pronto&&!rid)lista();});
 let disc='';
+function atalho(){const a=$('rx-atalho');if(!a)return;const f=RX.filter(q=>st[q.q]).length,h=RX.filter(q=>st[q.q]&&st[q.q].d===hoje()).length;
+  a.innerHTML=`<p><b>${f}</b> de ${RX.length} feitas. Hoje: <b>${h}</b> de 3.</p><button type="button" class="rev-go">Abrir o Raio-X</button>`;
+  a.querySelector('button').addEventListener('click',()=>window.__tab('raiox'));}
 function chap(q){const C=window.__crono;if(!C)return null;for(const w of C.weeks)for(const it of w.items)if(it.kind==='cap'&&it.d===q.d&&String(it.c).startsWith(q.ch+' '))return it;return null;}
 function lista(){
   rid=null;
@@ -31,6 +34,7 @@ function lista(){
       <li><b>Circule a palavra que manda:</b> sempre, apenas, salvo, desde que, ainda que, dispensa, incapaz.</li>
       <li><b>Traduza cada alternativa</b> em uma frase curta, do jeito que você contaria a uma amiga.</li>
       <li><b>Compare as gêmeas.</b> Quando duas são quase iguais, a resposta costuma depender do detalhe que muda entre elas.</li></ol></details>`;
+  atalho();
   $('rx-disc').addEventListener('change',e=>{disc=e.target.value;lista();const d=$('raiox').querySelector('details');if(d)d.open=true;});
 }
 function abre(id){rid=id;resp=null;marc={};fase='ler';mostra();$('raiox-card').scrollIntoView({block:'start'});}
@@ -57,7 +61,7 @@ function mostra(){
       <button type="button" class="rev-go" data-prox="1">Próxima questão</button>`:''}
   </div><button type="button" class="rev-sair" data-volta="1">Voltar à lista</button>`;
 }
-function termina(q,ok){fase='fim';sdoc.set({[q.q]:{d:hoje(),ok}});mostra();}
+function termina(q,ok){fase='fim';sdoc.set({[q.q]:{d:hoje(),ok}});mostra();atalho();}
 $('raiox').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;const q=RX.find(x=>x.q===rid);
   if(t.dataset.rx)return abre(t.dataset.rx);
   if(t.dataset.volta)return lista();
@@ -67,8 +71,8 @@ $('raiox').addEventListener('click',e=>{const t=e.target.closest('button');if(!t
   if(t.dataset.prox){const i=RX.indexOf(q),r=RX.slice(i+1).concat(RX.slice(0,i)).find(x=>!st[x.q]);return r?abre(r.q):lista();}
 });
 
-/* ===== Vocabulário: 6 palavras por dia, com repetição espaçada ===== */
-const INT=[1,3,7,15,30],DIA=6;
+/* ===== Vocabulário: 10 palavras por dia, com repetição espaçada ===== */
+const INT=[1,3,7,15,30],DIA=10;
 let vs={},fila=[],pos=0,ops=[],esc1=null,ativo=false,certas=0;
 const vdoc=window.__st.docStore('progresso/vocab',v=>{vs=v||{};if(pronto&&!ativo)vres();});
 const emb=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};

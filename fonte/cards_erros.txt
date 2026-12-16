@@ -7,7 +7,7 @@
 3138407|Como funciona a responsabilidade civil do Estado (art. 37, § 6º)?|É objetiva (risco administrativo): basta conduta, dano e nexo, sem provar culpa. Afastam ou reduzem: culpa exclusiva da vítima, caso fortuito ou força maior, fato de terceiro. O Estado cobra o agente em ação de regresso, só se ele agiu com dolo ou culpa.
 3138985|Estupro x estupro de vulnerável: o que muda?|Estupro (art. 213): constranger alguém, com violência ou grave ameaça, a conjunção carnal ou outro ato libidinoso. Estupro de vulnerável (art. 217-A): ato com menor de 14 anos ou com quem não pode oferecer resistência; consentimento e experiência anterior da vítima não importam (Súmula 593 do STJ).
 3138989|Lei processual penal nova vale para processo em andamento?|Sim, aplicação imediata (art. 2º do CPP, tempo rege o ato), e os atos já praticados continuam válidos. No espaço vale a territorialidade (art. 1º). Norma mista (processual com efeito penal) só retroage se for benéfica.
-3138991|Qual o prazo para o laudo pericial no CPP?|10 dias. Em casos excepcionais pode ser prorrogado, a pedido dos peritos (art. 160, parágrafo único).
+3138991|Autópsia: quantas horas depois da morte?|Pelo menos SEIS horas (art. 162 do CPP), salvo se os sinais de morte forem evidentes. Não confunda com o laudo: 10 dias.
 3138993|Quem pode pedir a prisão preventiva e quais os requisitos?|O juiz NÃO decreta de ofício (Pacote Anticrime): precisa de requerimento do MP, do querelante ou do assistente, ou de representação do delegado. Requisitos: prova do crime e indício de autoria + perigo da liberdade (ordem pública ou econômica, instrução, aplicação da lei penal). Regra geral: crime doloso com pena máxima acima de 4 anos. Revisão a cada 90 dias.
 3139039|Como reconhecer o tipo textual?|Narrativo: fatos em sequência no tempo, com personagens. Descritivo: características, como uma foto. Dissertativo-argumentativo: tese defendida com argumentos. Expositivo: explica sem defender tese. Injuntivo: instrui, com verbos no imperativo.
 3139040|Quais conjunções formam a oração subordinada adverbial conformativa?|Conforme, consoante, segundo e como (no sentido de conforme). Indicam acordo com o que se diz: "Conforme o delegado explicou, o prazo acabou."
@@ -45,7 +45,7 @@
 3175852|"Se P, então Q" equivale a quê?|~P ou Q, e também ~Q → ~P (contrapositiva). A negação é P e ~Q. Q → P e ~P → ~Q NÃO são equivalentes.
 3175858|Compra a prazo com ICMS recuperável e juros embutidos: quantas contas em cada lado?|Três devedoras (mercadorias, ICMS a recuperar, juros a transcorrer) e uma credora (fornecedores). Juros a transcorrer é redutora do passivo, de natureza devedora.
 3175730|Responsabilidade por dano nuclear depende de culpa?|Não: independe de culpa (art. 21, XXIII, d, da CF).
-3175751|O delegado precisa de ordem judicial para os dados cadastrais do investigado por organização criminosa?|Não. Lei 12.850/2013, art. 15: delegado e MP acessam direto qualificação, filiação e endereço. O conteúdo das comunicações precisa de juiz.
+3175751|Tráfico de pessoas: delegado pede dados cadastrais à empresa. Precisa de juiz? Qual o prazo?|Não precisa. Delegado ou MP requisitam direto, e a empresa responde em 24 HORAS (art. 13-A do CPP).
 3175719|Brasileiro que pede a perda da nacionalidade perde?|Perde, salvo se ficar apátrida (EC 131/2023). E pode readquirir depois, na forma da lei.
 4452136|Liberdade de manifestação do pensamento tem limite na CF?|É livre, mas é vedado o anonimato (art. 5º, IV). Garante-se direito de resposta proporcional ao agravo, além de indenização (inciso V).
 3545179|Administração extroversa x introversa|Extroversa: relação com o cidadão (fomento, poder de polícia, serviço público, intervenção). Introversa: atividade-meio, de organização interna.
@@ -185,3 +185,13 @@
 3416435|Para ser ativo, a entidade precisa ser dona do recurso?|Não, precisa CONTROLAR. Ativo é recurso econômico presente, controlado pela entidade, resultado de eventos passados.
 4153819|Observadores independentes chegam a um consenso: qual característica contábil?|Verificabilidade (capacidade de verificação), uma das de MELHORIA: comparabilidade, verificabilidade, tempestividade e compreensibilidade. As fundamentais são relevância e representação fidedigna.
 4307613|Qual erro o balancete não detecta?|O que mantém débito = crédito, como um lançamento inteiro esquecido ou duplicado. Ele só pega diferença entre os totais.
+# --- cartões que faltavam (Raio-X dos antigos) ---
+3138399|Quem pode propor ação popular?|O CIDADÃO (quem está em dia com a Justiça Eleitoral), não "qualquer pessoa". Serve para anular ato que prejudica o patrimônio público, a moralidade, o meio ambiente ou o patrimônio histórico.
+3138392|Município é obrigado a criar guarda municipal?|Não. Ele PODERÁ criar. Trocar "poderá" por "deverá" é uma pegadinha clássica de Cebraspe.
+3138394|Diária x ajuda de custo|DIÁRIA: comida e hospedagem em viagem a serviço. AJUDA DE CUSTO: despesa de mudar de sede ou de missão, até no exterior.
+3138395|Estatuto do Policial Civil: repreensão e suspensão|Repreensão: por ESCRITO, falta LEVE (art. 36). Suspensão: até 30 DIAS, falta GRAVE ou reincidência (art. 37). Preventiva: até 30 dias, e não é pena.
+3139036|Alternativa com as palavras do texto está certa?|Não por isso. A banca usa as mesmas palavras e troca a relação entre elas. Confira quem faz o quê e o que é maior ou menor.
+3139043|Inadvertidamente x deliberadamente|Inadvertidamente: SEM perceber. Deliberadamente: DE PROPÓSITO. São opostos.
+3599833|"Tom categórico" quer dizer o quê?|Tom de CERTEZA absoluta, sem dúvida. Palavras que criam esse tom: sempre, nunca, todos, jamais.
+3139049|Para que serve o Slide Mestre?|Para mudar o VISUAL de todos os slides de uma vez: fonte, cores, logotipo, posição. Fica na guia Exibir.
+3175864|Custo de oportunidade entra na DRE?|Não. É o que se deixou de ganhar com outra escolha; a contabilidade não registra. Já as operações descontinuadas aparecem, e separadas.

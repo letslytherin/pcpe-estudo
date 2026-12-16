@@ -94,3 +94,213 @@ obstar|impedir|A falta de laudo não obsta a denúncia.
 facultado|permitido, mas não obrigatório|É facultado ao preso ficar em silêncio.
 elidir|eliminar, afastar|O pagamento não elide o crime.
 precípuo|principal|A função precípua da polícia civil é investigar.
+# --- palavras do Raio-X dos erros antigos ---
+pluralismo político|convivência de ideias diferentes|O pluralismo político é fundamento da República.
+pluripartidarismo|existência de vários partidos|O pluripartidarismo permite que haja muitos partidos no país.
+erradicar|acabar de vez com algo|É objetivo da República erradicar a pobreza.
+soberania|poder máximo, que não obedece a outro|A soberania é do Estado brasileiro, não da prefeitura.
+autonomia|liberdade para se organizar dentro de limites|Os municípios têm autonomia para fazer suas leis.
+asilo político|proteção a quem é perseguido por suas ideias em outro país|O jornalista perseguido pediu asilo político ao Brasil.
+prevalência|vir em primeiro lugar|O Brasil segue a prevalência dos direitos humanos.
+anonimato|esconder quem é o autor|A opinião é livre, mas o anonimato é proibido.
+ação popular|processo que o cidadão abre para anular ato que prejudica o bem público|O eleitor entrou com ação popular contra a venda do prédio.
+indulto|perdão da pena dado pelo Presidente a um grupo|O indulto de Natal não alcança quem cometeu crime hediondo.
+anistia|perdão dado por lei, que apaga o crime|A anistia é concedida pelo Congresso.
+comutar|trocar a pena por outra mais leve|O Presidente pode comutar penas.
+delegar|passar uma tarefa para outra pessoa|O diretor pode delegar a assinatura dos ofícios.
+apátrida|pessoa sem nacionalidade|Quem perde a única pátria que tem vira apátrida.
+nacionalidade derivada|a que se ganha depois, por naturalização|O estrangeiro naturalizado tem nacionalidade derivada.
+eficácia contida|norma que já vale, mas a lei pode reduzir|A liberdade de profissão tem eficácia contida.
+autoaplicável|que vale sozinho, sem esperar lei|A norma autoaplicável produz efeito desde a Constituição.
+vincular|obrigar a seguir|O parecer do conselho não vincula o Presidente.
+estado de sítio|medida extrema em crise grave, com autorização do Congresso|No estado de sítio, alguns direitos podem ser limitados.
+alistável|que pode tirar o título e votar|O jovem de 16 anos já é alistável.
+conscrito|quem está no serviço militar obrigatório|O conscrito não vota nem se candidata.
+capacidade eleitoral ativa|poder votar|Aos 16 anos a pessoa já pode ter capacidade eleitoral ativa.
+diplomação|ato em que a Justiça Eleitoral confirma o eleito|A diplomação acontece em dezembro, antes da posse.
+cassar|tirar à força um direito ou mandato|A Constituição proíbe cassar direitos políticos.
+indeferir|negar um pedido|O juiz pode indeferir o pedido de liberdade.
+cláusula de desempenho|mínimo de votos que o partido precisa para ter certos benefícios|Sem cumprir a cláusula de desempenho, o partido fica sem tempo de TV.
+inafiançável|que não aceita pagamento para soltar|O racismo é crime inafiançável.
+imprescritível|que pode ser punido a qualquer tempo|O crime imprescritível não some com os anos.
+reclusão|pena de prisão mais dura, que pode começar em regime fechado|O roubo é punido com reclusão.
+insuscetível|que não pode receber|Tortura é crime insuscetível de graça.
+individualização da pena|ajustar a pena a cada pessoa e a cada caso|A individualização da pena impede regras iguais para todos.
+estado de coisas inconstitucional|violação enorme e repetida de direitos por falha de vários órgãos|O STF viu um estado de coisas inconstitucional nos presídios.
+impetrar|entrar com habeas corpus ou mandado de segurança|A defesa vai impetrar habeas corpus.
+dissolver|acabar com uma associação ou grupo|Só decisão definitiva pode dissolver a associação.
+compelir|forçar alguém a fazer algo|Ninguém pode compelir o preso a falar.
+supremacia do interesse público|o interesse de todos pesa mais que o de um só|A desapropriação se apoia na supremacia do interesse público.
+eficácia horizontal|direito fundamental valendo entre particulares|Pela eficácia horizontal, o clube deve ouvir o sócio antes de expulsar.
+acessório|que depende de outra coisa principal|A garantia tem papel acessório em relação ao direito.
+relaxar a prisão|soltar porque a prisão foi ilegal|O juiz deve relaxar a prisão feita sem flagrante e sem ordem.
+liberdade provisória|responder ao processo solto|O juiz concedeu liberdade provisória sem fiança.
+inescusável|sem desculpa aceitável|O atraso inescusável da pensão pode dar prisão.
+revogar|retirar um ato que é legal, mas não convém mais|A administração pode revogar a portaria.
+habeas data|ação para conhecer ou corrigir dados sobre si mesmo|Ele usou habeas data para ver sua ficha no órgão público.
+mandado de injunção|ação usada quando falta lei para exercer um direito|Sem a lei, o grupo entrou com mandado de injunção.
+writ|outro nome para habeas corpus ou mandado de segurança|O tribunal não conheceu do writ.
+direito líquido e certo|direito que já se prova com documentos, na hora|O mandado de segurança protege direito líquido e certo.
+norma regulamentadora|lei que explica como usar um direito|O direito existe, mas falta a norma regulamentadora.
+locomoção|ir, vir e ficar|O habeas corpus protege a locomoção.
+entidade de classe|organização que representa uma profissão|A entidade de classe defendeu os médicos em juízo.
+parâmetro|medida usada para comparar|A Constituição é o parâmetro para julgar uma lei.
+infraconstitucional|que está abaixo da Constituição|O Código Penal é norma infraconstitucional.
+maioria absoluta|mais da metade de todos os membros|A lei complementar exige maioria absoluta.
+sessão legislativa|o ano de trabalho do Congresso|A proposta rejeitada não volta na mesma sessão legislativa.
+recair sobre|ser dado a alguém; cair em alguém|A escolha deve recair sobre delegado de carreira.
+cargo em comissão|cargo de confiança, sem concurso próprio|A chefia é um cargo em comissão.
+competência|quem tem poder para fazer o ato|O ato foi anulado por falta de competência.
+finalidade|o objetivo, o para quê|A finalidade do ato é sempre o interesse público.
+comissiva|por ação, fazendo algo|Bater em alguém é conduta comissiva.
+regresso|cobrar depois de quem causou o dano|O Estado paga e tem direito de regresso contra o agente.
+órgão|parte do Estado, sem personalidade própria|A delegacia é um órgão; quem responde é o Estado.
+personalidade jurídica|poder ter direitos e deveres em nome próprio|A autarquia tem personalidade jurídica.
+culpa concorrente|quando os dois lados tiveram culpa|Houve culpa concorrente: o motorista e o pedestre erraram.
+extroversa|voltada para fora, para o cidadão|O serviço público faz parte da administração extroversa.
+fomento|incentivo do Estado a uma atividade privada|O desconto de imposto é uma forma de fomento.
+incumbir|caber a alguém como tarefa|À Polícia Civil incumbe investigar.
+rol|lista|O rol de crimes hediondos está na lei.
+patrimônio próprio|bens que são da própria entidade|A autarquia tem patrimônio próprio.
+excepcional|que acontece só em caso raro|A medida tem caráter excepcional.
+autoexecutoriedade|poder de executar sozinho, sem pedir ao juiz|Pela autoexecutoriedade, a fiscalização apreende comida estragada.
+imperatividade|o ato se impõe mesmo sem a pessoa concordar|Pela imperatividade, a multa vale mesmo que o motorista reclame.
+presunção de legitimidade|o ato é tido como legal até prova em contrário|Pela presunção de legitimidade, quem contesta a multa é que prova.
+discricionário|em que a administração pode escolher|O ato discricionário permite avaliar a conveniência.
+autotutela|poder de a administração corrigir os próprios atos|Pela autotutela, o órgão anulou a portaria ilegal.
+respectivamente|na mesma ordem em que foi citado|Ana e Bia têm, respectivamente, 20 e 30 anos.
+usufruir|aproveitar um direito|O servidor vai usufruir as férias em janeiro.
+ato normativo|ato que cria regra geral, como um regulamento|A edição de ato normativo não pode ser delegada.
+tipicidade material|o fato causou dano de verdade|A insignificância afasta a tipicidade material.
+iludir o tributo|deixar de pagar imposto com fraude|Quem esconde a mercadoria quer iludir o tributo.
+descaminho|trazer mercadoria permitida sem pagar o imposto|Trazer celulares sem pagar a taxa é descaminho.
+contrabando|trazer ou levar mercadoria proibida|Cigarro proibido na mala é contrabando.
+alteridade|só se pune quem prejudica outra pessoa|Pela alteridade, machucar a si mesmo não é crime.
+mercante|navio de comércio|O navio mercante levava soja.
+crime permanente|crime que dura enquanto a situação continua|O sequestro é crime permanente.
+continuidade delitiva|vários crimes iguais em sequência, tratados como um só|Os furtos seguidos formaram continuidade delitiva.
+imputável|que pode responder pelo crime|A pessoa de 18 anos completos é imputável.
+cessar|parar, acabar|O crime só vai cessar quando a vítima for solta.
+concussão|crime do servidor que exige vantagem|O fiscal que ameaça e exige dinheiro pratica concussão.
+corrupção passiva|crime do servidor que pede ou recebe vantagem|O policial que pede propina pratica corrupção passiva.
+prevaricação|deixar de cumprir o dever por interesse ou sentimento pessoal|Não multar o amigo pode ser prevaricação.
+ato infracional|o crime ou contravenção praticado por menor de 18 anos|O adolescente respondeu por ato infracional.
+materialidade|prova de que o fato aconteceu|O laudo prova a materialidade.
+indício|sinal que aponta para algo, sem certeza|A digital na porta é indício de autoria.
+incontinenti|imediatamente, na hora|A apreensão foi comunicada incontinenti ao juiz.
+compulsório|obrigatório por regra, sem opção|O serviço militar é compulsório para os homens.
+legitimidade ativa|direito de entrar com a ação|O MP tem legitimidade ativa para pedir alimentos.
+poder familiar|direitos e deveres dos pais sobre os filhos|A mãe exerce o poder familiar.
+congênere|do mesmo tipo, parecido|Bares, boates e estabelecimentos congêneres foram fiscalizados.
+agremiação|clube, associação, grupo organizado|A escola de samba é uma agremiação.
+desmantelar|desmontar um grupo criminoso|A delação ajudou a desmantelar a quadrilha.
+reincidente|quem comete novo crime depois de condenação definitiva|O réu reincidente recebe pena mais dura.
+equiparado|tratado como igual|O tráfico é equiparado a hediondo.
+desclassificar|mudar para outro crime, em geral mais leve|O juiz decidiu desclassificar o fato para uso próprio.
+superveniente|que apareceu depois|Um fato superveniente mudou a investigação.
+desistência voluntária|parar o crime no meio porque quis|Houve desistência voluntária: ele podia continuar e parou.
+atípico|que não se encaixa em nenhum crime|O fato é atípico, então o inquérito foi arquivado.
+crime habitual|crime que só existe com repetição|A perseguição é crime habitual.
+acinte|provocação de propósito|Ele ligou só por acinte.
+servidão por dívida|trabalhador preso ao patrão porque deve|O armazém da fazenda criava servidão por dívida.
+preposto|quem age em nome do patrão|O preposto da empresa assinou o acordo.
+degradante|que humilha e tira a dignidade|O alojamento sem água era uma condição degradante.
+análogo|parecido, equivalente|É crime manter alguém em condição análoga à de escravo.
+cerceamento|limitação de uma liberdade ou direito|Negar a prova foi cerceamento de defesa.
+arrependimento posterior|reparar o dano antes do recebimento da denúncia|Devolver o dinheiro a tempo é arrependimento posterior.
+minorante|circunstância que diminui a pena|O arrependimento posterior é uma minorante.
+corréu|outro acusado no mesmo processo|O corréu devolveu os objetos.
+manifestamente|de forma clara, evidente|A ordem era manifestamente ilegal.
+culpável|que merece reprovação e pena|Quem sabia do erro e fez é culpável.
+coação|pressão ou ameaça para alguém agir|Ele assinou sob coação.
+interpretação extensiva|ampliar o alcance das palavras da lei|A lei processual admite interpretação extensiva.
+autópsia|exame do corpo para saber a causa da morte|A autópsia é feita pelo menos seis horas depois da morte.
+de ofício|por conta própria, sem ninguém pedir|O juiz pode revogar a prisão de ofício.
+subsistir|continuar existindo|Se o motivo não subsistir, a prisão é revogada.
+requisitar|pedir com força de ordem|O delegado pode requisitar dados cadastrais.
+diligência|ação feita para investigar ou cumprir ordem|A equipe saiu em diligência para achar a testemunha.
+segregação cautelar|prisão antes da condenação final|A segregação cautelar precisa de motivo concreto.
+corroborar|confirmar, reforçar|As câmeras vieram corroborar o depoimento.
+dilação probatória|tempo e atos para produzir mais provas|O habeas corpus não admite dilação probatória.
+polícia judiciária|a que investiga crimes e ajuda a Justiça|A Polícia Civil é polícia judiciária.
+ressalvado|deixando de fora, com exceção|É vedado acumular cargos, ressalvado o de professor.
+acumulação|ter dois cargos ao mesmo tempo|A acumulação exige horários compatíveis.
+vantagem|valor que o servidor recebe além do vencimento|A diária é uma vantagem.
+repreensão|punição mais leve, dada por escrito|O atraso rendeu uma repreensão.
+ex officio|por decisão da própria administração|A remoção ex officio não depende de pedido.
+claro de lotação|vaga aberta em uma unidade|Só há remoção comum se houver claro de lotação.
+acarretar|causar, trazer como resultado|A falta grave pode acarretar suspensão.
+reintegração|volta de quem foi demitido ilegalmente|A Justiça determinou a reintegração do servidor.
+reversão|volta do aposentado ao trabalho|Com a saúde recuperada, houve reversão do servidor.
+recondução|volta ao cargo que ocupava antes|Reprovado no estágio, ele teve recondução ao cargo antigo.
+fazer jus|ter direito a|O servidor vai fazer jus ao pagamento.
+inferir|concluir a partir de pistas do texto|Pelo tom, dá para inferir que o autor discorda.
+prudente|cuidadoso, que pensa antes|O uso prudente da força evita abusos.
+predominar|aparecer mais, ser mais forte|No texto vai predominar a argumentação.
+injuntivo|texto que dá instruções ou ordens|A receita de bolo é um texto injuntivo.
+tese|opinião principal que o autor defende|A tese do autor aparece no primeiro parágrafo.
+concessão|ideia de obstáculo que não impede|"Embora chovesse, saiu" tem ideia de concessão.
+conjugar|mudar o verbo conforme pessoa, tempo e modo|É preciso conjugar o verbo no futuro.
+inadvertidamente|sem perceber|Ele apagou o arquivo inadvertidamente.
+deliberadamente|de propósito|Ela mentiu deliberadamente.
+regência|qual preposição a palavra pede|A regência de "obedecer" pede "a".
+norma padrão|regras da escrita formal|O ofício segue a norma padrão.
+anafórico|que retoma algo já dito|O pronome "ele" tem papel anafórico.
+vocativo|chamamento da pessoa com quem se fala|Em "Senhor Diretor, envio...", há um vocativo.
+conectivo|palavra que liga ideias|"Porém" é um conectivo.
+conquanto|embora|Conquanto cansado, ele terminou o plantão.
+todavia|mas, porém|O réu confessou; todavia, faltavam provas.
+não obstante|apesar de|Não obstante a chuva, a operação ocorreu.
+impessoalidade|agir sem favorecer nem marcar pessoas|Pela impessoalidade, quem fala no ofício é o órgão.
+atributo|característica própria de algo|A clareza é atributo do texto oficial.
+expediente|documento oficial, como o ofício|O expediente foi enviado à Secretaria.
+deslocado|fora da posição normal na frase|O adjunto deslocado pede vírgula.
+voz passiva|quando o sujeito recebe a ação|"O suspeito foi preso" está na voz passiva.
+sujeito paciente|aquele que recebe a ação do verbo|Em "a casa foi vendida", a casa é sujeito paciente.
+preservar|manter como está|O policial deve preservar o local do crime.
+locução|grupo de palavras que vale por uma|"Apesar de" é uma locução.
+categórico|com certeza total, sem dúvida|A testemunha foi categórica ao apontar o autor.
+pronome indefinido|palavra de quantidade ou pessoa vaga: muito, algum, ninguém|Em "alguns presos", há um pronome indefinido.
+intensificar|aumentar a força|"Muito" serve para intensificar "bonito".
+denotar|mostrar, indicar|O silêncio pode denotar medo.
+oração|parte da frase que tem um verbo|"Quando ele chegou" é uma oração.
+latente|que existe, mas está escondido|O conflito estava latente na família.
+delimitar|marcar até onde vai|O mandado deve delimitar o lugar da busca.
+contração|junção de duas palavras, como de + os = dos|"Pelo" é contração de "por" e "o".
+benesse|vantagem, favor|O cargo trazia muitas benesses.
+conjunção|palavra que liga orações ou termos|"E", "mas" e "porque" são conjunções.
+contumaz|que repete o erro, teimoso|O devedor contumaz nunca paga no prazo.
+predicativo|termo que diz como o sujeito é ou é visto|Em "ele está ferido", "ferido" é predicativo.
+coesão|ligação entre as partes do texto|Os pronomes ajudam na coesão.
+privilégio|permissão ou vantagem especial|A conta de administrador tem mais privilégios.
+mediana|valor do meio, com os números em ordem|Em 2, 5 e 9, a mediana é 5.
+moda|valor que mais se repete|Em 3, 3 e 7, a moda é 3.
+variância|quanto os valores se afastam da média, ao quadrado|A variância é 9, então o desvio padrão é 3.
+global|de tudo de uma vez|A mudança no slide mestre é global.
+incremental|que acrescenta só o que é novo|O backup incremental copia só as mudanças.
+operador|símbolo ou comando que muda a busca ou a conta|O operador "site:" limita a pesquisa.
+conjunto|grupo em que a ordem não importa|O conjunto {A, B} é igual a {B, A}.
+premissa|informação dada como verdadeira no começo do raciocínio|A conclusão tem de sair das premissas.
+condição necessária|o que precisa existir para a outra coisa acontecer|Ter 18 anos é condição necessária para dirigir.
+negação|frase que diz o contrário exato|A negação de "todos passaram" é "alguém não passou".
+em virtude de|por causa de|Em virtude da greve, a prova foi adiada.
+demanda|quantidade pedida ou necessária|A demanda por perícias aumentou.
+mutirão|trabalho de muita gente junta para terminar logo|O mutirão zerou os processos parados.
+remanescer|sobrar, restar|Dos 90 casos, vão remanescer 70.
+equivalente|que tem o mesmo valor ou sentido|As duas frases são equivalentes.
+montante|o valor aplicado mais os juros|O montante final foi de R$ 5.600.
+ações em tesouraria|ações da empresa que ela mesma comprou de volta|As ações em tesouraria diminuem o patrimônio líquido.
+conta redutora|conta que diminui o valor do grupo onde está|A depreciação acumulada é conta redutora do ativo.
+permutativo|fato que só troca uma coisa por outra, sem ganho nem perda|Comprar um carro à vista é fato permutativo.
+duplicata|título de cobrança de uma venda a prazo|A empresa pagou a duplicata no vencimento.
+balancete|lista de saldos para conferir se débito e crédito fecham|O balancete do mês não fechou.
+realizável a longo prazo|o que a empresa vai receber depois de um ano|O empréstimo ao sócio fica no realizável a longo prazo.
+escrituração|registro dos fatos nos livros contábeis|A escrituração segue a ordem das datas.
+livro razão|livro que separa os registros por conta|O livro razão mostra todo o movimento do caixa.
+resultado abrangente|lucro do período mais outras mudanças no patrimônio|O resultado abrangente inclui ajustes que não passam pelo lucro.
+custo de oportunidade|o que se deixou de ganhar ao escolher outra coisa|Guardar dinheiro parado tem custo de oportunidade.
+percentual|parte de cem|O percentual de acertos foi de 70%.
+dado que|sabendo que algo já aconteceu|Dado que choveu, qual a chance de trânsito?
+aleatório|escolhido por sorteio, com chance igual ou conhecida|A amostra aleatória foi feita por sorteio.
+amostragem|jeito de escolher uma parte para estudar o todo|A amostragem ouviu 500 eleitores.
+conglomerado|grupo inteiro usado como unidade do sorteio|Cada cela sorteada é um conglomerado.

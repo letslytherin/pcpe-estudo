@@ -63,6 +63,7 @@ def raiox_json():
         L=b.strip().splitlines();q,d,ch,t=L[0].split('|',3)
         o={'q':q,'d':N[d],'ch':ch,'t':t,'o':[],'v':[]}
         for l in L[1:]:
+            if not l.strip() or l.startswith('#'):continue
             k,x=l.split(': ',1)
             if k in 'AI':
                 a,w=x.split(' >> ',1);o['tipo']='i' if k=='I' else 'a';o['o'].append({'t':a.lstrip('*'),'w':w,'k':a.startswith('*')})
@@ -71,7 +72,7 @@ def raiox_json():
             else:assert k=='K',l
         assert all(o.get(k) for k in 'pcn') and o['v'],q
         assert not set(o['v'])-T,(q,set(o['v'])-T)
-        assert o['tipo']=='i' or (len(o['o'])==5 and sum(y['k'] for y in o['o'])==1),q
+        assert o['tipo']=='i' or (len(o['o']) in (4,5) and sum(y['k'] for y in o['o'])==1),q
         out.append(o)
     j=lambda z:json.dumps(z,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
     return 'window.__raiox='+j(out)+';window.__vocab='+j(vo)+';'
@@ -127,7 +128,7 @@ acss+='''
 #anim .dchips button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--card)}
 #anim .dchips button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 #anim .hint{font-size:14px;color:var(--muted)}
-.tabs{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:4px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px;position:sticky;top:0;z-index:5}
+.tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px;position:sticky;top:0;z-index:5}
 .tabs button{font:700 14px var(--f-body);border:0;border-radius:9px;padding:10px 2px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:transparent;color:var(--muted);cursor:pointer}
 .tabs button[aria-selected="true"]{background:var(--accent);color:var(--card)}
 .tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
@@ -197,6 +198,7 @@ tabs='''
     <button type="button" role="tab" id="tb-hoje" aria-selected="true" aria-controls="hoje">Hoje</button>
     <button type="button" role="tab" id="tb-feed" aria-selected="false" aria-controls="feed">Feed</button>
     <button type="button" role="tab" id="tb-qst" aria-selected="false" aria-controls="questoes">Questões</button>
+    <button type="button" role="tab" id="tb-raiox" aria-selected="false" aria-controls="aba-raiox">Raio-X</button>
     <button type="button" role="tab" id="tb-crono" aria-selected="false" aria-controls="tab-crono">Cronograma</button>
     <button type="button" role="tab" id="tb-notas" aria-selected="false" aria-controls="notas">Notas</button>
     <button type="button" role="tab" id="tb-taf" aria-selected="false" aria-controls="taf">TAF</button>
@@ -227,7 +229,7 @@ s=s.replace('Seu progresso fica salvo nesta página.','Seu progresso fica salvo 
 tabjs='''
 <script>
 (function(){
-const T=['hoje','feed','qst','crono','notas','taf','red','livros','anim'],P={livros:'livros',hoje:'hoje',feed:'feed',qst:'questoes',crono:'tab-crono',notas:'notas',taf:'taf',red:'redacao',anim:'anim'};
+const T=['hoje','feed','qst','raiox','crono','notas','taf','red','livros','anim'],P={livros:'livros',hoje:'hoje',feed:'feed',qst:'questoes',raiox:'aba-raiox',crono:'tab-crono',notas:'notas',taf:'taf',red:'redacao',anim:'anim'};
 function tab(w,disc){T.forEach(k=>{const on=k===w;document.getElementById('tb-'+k).setAttribute('aria-selected',on);document.getElementById(P[k]).hidden=!on;});
   try{localStorage.setItem('pcpe-aba',w)}catch(e){}
   if(w==='anim')requestAnimationFrame(()=>{window.__animShow&&window.__animShow(disc);});

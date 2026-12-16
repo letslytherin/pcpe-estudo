@@ -348,3 +348,1485 @@ A: Trocar a natureza de uma conta. >> A banca considerou que o balancete mostra.
 N: Pergunta com "incapaz", "não" ou "exceto" inverte o jogo: você procura o que NÃO funciona. Escreva NÃO ao lado.
 K: Qual erro o balancete não detecta?|O que mantém débito = crédito, como um lançamento inteiro esquecido ou duplicado. Ele só pega diferença entre os totais.
 V: omissão; detectar
+# --- erros antigos (até 14/12) ---
+=== 3138398|DC|1.|Objetivos da República
+P: Qual das frases é um OBJETIVO fundamental do Brasil (art. 3º).
+C: Objetivo é meta, coisa a fazer. Mas cuidado: a banca põe verbo na frente dos fundamentos para confundir.
+A: Garantir a cooperação entre os povos. >> É princípio das relações internacionais (art. 4º).
+A: Promover os valores do trabalho e da livre iniciativa. >> É fundamento (art. 1º) disfarçado com um verbo.
+A: Promover o pluralismo político. >> Também é fundamento com verbo na frente.
+A: Construir a igualdade entre os Estados. >> Igualdade entre os Estados é do art. 4º.
+A: *Construir uma sociedade livre, justa e solidária. >> Está no art. 3º.
+N: Não confie só no verbo. Decore as quatro metas: sociedade justa, desenvolvimento, fim da pobreza, bem de todos.
+K: "Promover o pluralismo político" é objetivo da República?|Não. Pluralismo político é FUNDAMENTO (art. 1º); a banca só colocou um verbo na frente. Objetivos: sociedade livre, justa e solidária; desenvolvimento; erradicar a pobreza; bem de todos.
+V: pluralismo político; erradicar
+=== 3138399|DC|4.|Direitos do art. 5º: uma palavra trocada
+P: Qual frase repete o art. 5º sem nenhuma troca.
+C: Quatro frases são quase iguais à Constituição. Procure a palavra que sobra ou que foi trocada.
+A: Qualquer PESSOA pode propor ação popular. >> É qualquer CIDADÃO, ou seja, quem vota.
+A: *A proteção dos dados pessoais é garantida, até nos meios digitais. >> Art. 5º, LXXIX.
+A: O direito de resposta vem com indenização por dano material, ESTÉTICO, moral ou à imagem. >> A CF fala só em material, moral ou à imagem.
+A: O Estado pode interferir no funcionamento das associações. >> É proibido interferir.
+A: Não se extradita por crime político, só por crime de opinião. >> Não se extradita por nenhum dos dois.
+N: Em ação popular, troque na cabeça "cidadão" por "eleitor". Pessoa jurídica e estrangeiro não podem.
+K: Quem pode propor ação popular?|O CIDADÃO (quem está em dia com a Justiça Eleitoral), não "qualquer pessoa". Serve para anular ato que prejudica o patrimônio público, a moralidade, o meio ambiente ou o patrimônio histórico.
+V: ação popular; extradição; vedado
+=== 3138400|DC|12.|O que o Presidente pode delegar
+P: Qual tarefa do Presidente pode ser passada para ministro, PGR ou AGU.
+C: Só três tarefas podem. As outras são só dele.
+A: Escolher e demitir ministros. >> Só o Presidente.
+A: Sancionar leis e fazer decretos para cumpri-las. >> Só o Presidente.
+A: *Dar indulto e diminuir penas. >> Art. 84, XII, pode ser delegado.
+A: Manter relações com outros países. >> Só o Presidente.
+A: Organizar a administração federal mediante LEI. >> A tarefa que se delega é a feita por DECRETO. Trocaram a palavra.
+N: Decore as três: decreto autônomo, indulto e prover cargos.
+K: Organizar a administração "mediante lei" é delegável?|Não. O delegável é organizar mediante DECRETO (art. 84, VI), dar indulto e comutar penas (XII) e prover cargos (XXV, primeira parte). A troca de "decreto" por "lei" derruba a alternativa.
+V: indulto; comutar; delegar; privativo
+=== 3175721|DC|14.|Federação, aposentadoria e greve na polícia (PC-PE 2024)
+P: Julgar três frases sobre Constituição e STF.
+C: A palavra "vedado" na segunda frase quer dizer proibido. O Estado é mesmo proibido?
+I: *União, estados, DF e municípios formam o Brasil e têm autonomia. >> Art. 18 da CF.
+I: Pernambuco é proibido de fixar idade e tempo diferentes para aposentar agente e escrivão. >> Pode, por lei complementar (art. 40, § 4º-B).
+I: *Policial civil e quem atua direto na segurança pública não pode fazer greve. >> Decisão do STF.
+N: Autonomia é para todos os entes. Soberania é só da República.
+K: O Estado pode ter idade diferente para aposentar policial civil?|Pode, por lei complementar do próprio ente (art. 40, § 4º-B, da CF). E greve é proibida a todos que atuam diretamente na segurança pública (STF).
+V: vedado; autonomia; soberania
+=== 3175719|DC|8.|Cinco frases de Constitucional (PC-PE 2024)
+P: Julgar cinco frases de temas diferentes.
+C: Resolva uma por vez e risque. Só de saber que a quarta é errada, já caem várias opções.
+I: *Dignidade da pessoa e promover o bem de todos são princípios fundamentais. >> Os arts. 1º a 4º formam o título "princípios fundamentais".
+I: O poder que cria a Constituição acaba depois que ela fica pronta. >> Ele é permanente: não se esgota.
+I: A regra sobre identificação criminal de quem já tem documento só vale depois de uma lei. >> Vale já; a lei apenas pode reduzir o alcance (eficácia contida).
+I: A CF proíbe totalmente que a lei penal volte no tempo. >> Ela volta quando beneficia o réu.
+I: *Perde a nacionalidade o brasileiro que pede isso por escrito, salvo se ficar sem pátria. >> EC 131/2023.
+N: "Integralmente", "expressa e totalmente": quando a frase é absoluta, procure a exceção.
+K: O poder constituinte originário se esgota quando a Constituição fica pronta?|Não. Ele é permanente: fica em repouso e pode aparecer de novo. Também é inicial, ilimitado juridicamente e incondicionado.
+V: apátrida; nacionalidade derivada; eficácia contida
+=== 4452136|DC|4.|Opinião sim, anonimato não
+P: Dizer se a CF garante falar o que pensa, mas proíbe esconder quem falou.
+C: "Veda" quer dizer proíbe.
+I: *A Constituição garante a livre opinião e proíbe o anonimato. >> Art. 5º, IV.
+N: 90% acertam. Se errou, provavelmente leu "veda" como "permite". Troque veda por proíbe.
+K: "A CF veda o anonimato" quer dizer o quê?|Que ela PROÍBE falar sem se identificar. Assim, quem for ofendido sabe de quem cobrar (art. 5º, IV e V).
+V: vedado; anonimato
+=== 1881931|DC|14.|Estado de sítio: quem decide
+P: Dizer se a opinião dos Conselhos obriga o Presidente.
+C: "Vincular" é obrigar. Conselho dá conselho ou dá ordem?
+I: O Presidente é obrigado a seguir a decisão dos Conselhos sobre o estado de sítio. >> Eles só opinam. Quem autoriza é o Congresso.
+N: Conselho aconselha. O nome já responde.
+K: No estado de sítio, quem só opina e quem autoriza?|Os Conselhos da República e de Defesa Nacional OPINAM. O Congresso AUTORIZA antes. O Presidente DECRETA.
+V: vincular; estado de sítio
+=== 1881928|DC|9.|Militar pode ser eleito?
+P: Dizer se o militar que pode votar também pode ser candidato.
+C: Alistável é quem pode votar. Elegível é quem pode ser votado.
+I: *O militar que pode se alistar como eleitor pode ser candidato, cumpridas as condições. >> Art. 14, § 8º.
+N: Quem não pode é o conscrito, o jovem no serviço militar obrigatório.
+K: Alistável e elegível: qual a diferença?|Alistável PODE VOTAR. Elegível PODE SER VOTADO. O militar alistável é elegível; o conscrito não é nem um nem outro.
+V: alistável; elegibilidade; conscrito
+=== 4380830|DC|1.|Quem forma a República
+P: Dizer se a lista de quem se une para formar a República está certa.
+C: Conte quem está na lista. Entrou alguém a mais.
+I: A República é formada pela união da UNIÃO, dos Estados, dos Municípios e do DF. >> O art. 1º cita só Estados, Municípios e DF.
+N: A União aparece no art. 18 (organização), não no art. 1º (formação).
+K: Art. 1º x art. 18: quem aparece em cada um?|Art. 1º (forma a República): Estados, Municípios e DF. Art. 18 (organização político-administrativa): União, Estados, DF e Municípios.
+V: autonomia; soberania
+=== 4598797|DC|1.|O fundamento com nome trocado
+P: Dizer qual item NÃO combina com os fundamentos do art. 1º. O gabarito deu como resposta a alternativa do pluripartidarismo.
+C: O enunciado está mal feito: ele pede os fundamentos e quatro opções são fundamentos. A diferente é a resposta.
+A: Soberania. >> É fundamento de verdade.
+A: Cidadania. >> É fundamento de verdade.
+A: Dignidade da pessoa humana. >> É fundamento de verdade.
+A: Valores do trabalho e da livre iniciativa. >> É fundamento de verdade.
+A: *Pluripartidarismo político. >> É a intrusa: o fundamento se chama PLURALISMO político.
+N: Pluralismo = respeito a muitas ideias. Pluripartidarismo = muitos partidos. Um é fundamento, o outro é regra dos partidos (art. 17).
+K: Pluralismo político x pluripartidarismo|Pluralismo político é fundamento da República (art. 1º, V): convivência de ideias diferentes. Pluripartidarismo é a existência de vários partidos (art. 17).
+V: pluralismo político; pluripartidarismo
+=== 4855068|DC|1.|Fundamento, objetivo ou relação internacional?
+P: Qual frase põe cada item na gaveta certa.
+C: São três gavetas: fundamentos (art. 1º), objetivos (art. 3º) e relações com outros países (art. 4º).
+A: Acabar com a pobreza é fundamento. >> É objetivo.
+A: Asilo político e defesa da paz são objetivos. >> São das relações internacionais.
+A: Soberania e cidadania regem as relações internacionais. >> São fundamentos.
+A: *Desenvolvimento nacional e sociedade livre, justa e solidária são objetivos. >> As duas estão no art. 3º.
+A: Dignidade e valores do trabalho são objetivos. >> São fundamentos.
+N: Pergunte: é a base (fundamento), é a meta (objetivo) ou é o trato com outros países?
+K: Asilo político e defesa da paz: em que gaveta ficam?|Princípios das relações internacionais (art. 4º). Base do Brasil = fundamentos; metas = objetivos; trato com outros países = art. 4º.
+V: erradicar; asilo político
+=== 4383573|DC|1.|Prevalência dos direitos humanos
+P: Dizer em qual gaveta está a "prevalência dos direitos humanos".
+C: Prevalência é "vir em primeiro lugar". Não confunda com dignidade da pessoa humana.
+A: *Princípio que rege o Brasil nas relações internacionais. >> Art. 4º, II.
+A: Fundamento da República. >> O fundamento parecido é DIGNIDADE da pessoa humana.
+A: Direito social. >> Direitos sociais são saúde, educação, trabalho etc.
+A: Direito econômico. >> Não existe essa lista para isso.
+A: Objetivo da República. >> Os objetivos são as quatro metas do art. 3º.
+N: Dignidade = fundamento. Prevalência dos direitos humanos = relações internacionais.
+K: Dignidade da pessoa humana x prevalência dos direitos humanos|Dignidade: fundamento (art. 1º, III). Prevalência: princípio das relações internacionais (art. 4º, II).
+V: prevalência
+=== 1881929|DC|2.|Direitos fundamentais valem já?
+P: Dizer se os direitos fundamentais valem na hora.
+C: A regra está no art. 5º, § 1º: aplicação imediata. A banca deu o item como certo, mesmo com a palavra "integral".
+I: *Os direitos e garantias fundamentais valem de forma direta, imediata e integral. >> O gabarito segue a regra do art. 5º, § 1º.
+N: Esta pede a REGRA geral. Se a questão falar de um direito específico que depende de lei, aí a resposta muda.
+K: Os direitos fundamentais precisam de lei para valer?|A regra é aplicação IMEDIATA (art. 5º, § 1º). Alguns podem ser reduzidos por lei (eficácia contida) e outros dependem dela para ter efeito completo (limitada).
+V: eficácia contida; autoaplicável
+=== 4371171|DC|5.|Constituição e penas
+P: Qual frase sobre crimes e penas combina com a CF.
+C: Na primeira, veja se os DOIS crimes têm as DUAS características.
+A: Racismo e tortura são inafiançáveis e não prescrevem. >> A tortura é inafiançável, mas prescreve.
+A: *Existe pena de morte no Brasil, em caso excepcional. >> Em guerra declarada (art. 5º, XLVII).
+A: Individualizar a pena não está na CF, veio dos tribunais. >> Está no art. 5º, XLVI.
+A: Só a pena de prisão está na CF. >> Há também multa, perda de bens, serviço à comunidade e suspensão de direitos.
+A: Reparar o dano e perder bens nunca passa do condenado. >> Passa aos herdeiros, até o valor da herança.
+N: Quando a frase junta dois crimes, teste cada um separado.
+K: Qual dívida do condenado pode alcançar os herdeiros?|Reparar o dano e a perda de bens, até o limite da herança (art. 5º, XLV). A pena e a multa nunca passam da pessoa do condenado.
+V: inafiançável; imprescritível; individualização da pena
+=== 4428847|DC|4.|STF e racismo estrutural
+P: Dizer se o resumo da decisão do STF está certo.
+C: São três pedaços: reconheceu o racismo? afastou o "estado de coisas inconstitucional"? mandou fazer plano? Confira um por um.
+I: *O STF reconheceu o racismo estrutural, não declarou o estado de coisas inconstitucional, porque o Estado não está totalmente parado, e mandou criar medidas, como um plano nacional. >> Os três pedaços estão certos.
+N: Frase longa é só uma fila de frases curtas. Corte nas vírgulas e julgue cada pedaço.
+K: O que é "estado de coisas inconstitucional"?|Uma violação enorme e repetida de direitos, com falha de vários órgãos (ex.: presídios). No racismo, o STF reconheceu o problema, mas não usou esse rótulo, porque já existem medidas em andamento.
+V: omissão; estado de coisas inconstitucional
+=== 4576452|DC|4.|Suspender associação e mandado coletivo
+P: Julgar duas regras sobre associações numa frase só.
+C: Para PARAR basta ordem do juiz. Para ACABAR, a decisão tem de ser definitiva.
+I: *Suspender a associação precisa de juiz, mas não de decisão final; e associação com menos de um ano não pode entrar com mandado de segurança coletivo. >> Art. 5º, XIX e LXX.
+N: Suspender é mais leve, então exige menos. Dissolver é mais grave, então exige trânsito em julgado.
+K: Associação: suspender x dissolver|Suspender: decisão judicial. Dissolver à força: decisão judicial com TRÂNSITO EM JULGADO. Quanto mais grave, mais exigência.
+V: trânsito em julgado; impetrar; dissolver
+=== 3077975|DC|4.|Gênero, arte e imagem do preso
+P: Julgar três frases sobre direitos individuais.
+C: "Compelida" é obrigada. Alguém pode ser obrigado a posar para a imprensa?
+I: *Se o gênero de nascimento e o gênero com que a pessoa se identifica são diferentes, vale o segundo. >> Entendimento do STF.
+I: *Arte, ciência e comunicação são livres, sem censura nem licença. >> Art. 5º, IX.
+I: Quem foi preso em caso famoso pode ser obrigado a ser fotografado, para informar o público. >> A imagem e a honra do preso são protegidas.
+N: "Supremacia do interesse público" não é passe livre. A banca usa essa expressão bonita para esconder abuso.
+K: "Compelir" o preso a ser fotografado para a imprensa é permitido?|Não. Compelir é obrigar. O preso mantém o direito à imagem, à honra e à integridade moral (art. 5º, X e XLIX).
+V: compelir; supremacia do interesse público
+=== 3180280|DC|4.|Características dos direitos fundamentais
+P: Qual frase explica certo os direitos fundamentais.
+C: Compare o nome com a explicação. Em uma delas o nome é de uma característica e a explicação é de outra.
+A: Todos estão no art. 5º, em lista fechada. >> Há outros na CF e em tratados (art. 5º, § 2º).
+A: Direitos, como as garantias, só servem de apoio a outros direitos. >> Quem serve de apoio é a GARANTIA. O direito é o bem principal.
+A: Imprescritibilidade quer dizer que são de todas as pessoas. >> Isso é universalidade. Imprescritível é o que não se perde com o tempo.
+A: Só protegem brasileiros e quem mora aqui. >> O STF protege também o estrangeiro de passagem.
+A: *Alguns valem também entre particulares. >> É a eficácia horizontal.
+N: Vertical: Estado e pessoa. Horizontal: pessoa e pessoa.
+K: O que é eficácia horizontal dos direitos fundamentais?|Eles valem também entre particulares (ex.: um clube não pode expulsar sócio sem defesa). Vertical é a relação entre Estado e pessoa.
+V: eficácia horizontal; taxatividade; acessório
+=== 4869649|DC|5.|Prisão: quem decide o quê
+P: Qual frase sobre prisão segue a Constituição.
+C: Quem pode soltar por prisão ilegal? Só o juiz.
+A: O delegado decide, em 72 horas, se relaxa a prisão ilegal. >> Quem relaxa é o JUIZ, imediatamente.
+A: Fora do flagrante, o juiz pode mandar prender só de boca, se for urgente. >> A ordem tem de ser escrita e fundamentada.
+A: A prisão é avisada ao juiz, mas não à família, por sigilo. >> Avisa o juiz E a família.
+A: Nunca há prisão por dívida, nem de pensão alimentícia. >> Quem deixa de pagar pensão porque quer pode ser preso.
+A: *Se a lei permite liberdade provisória, a pessoa não vai nem fica presa. >> Art. 5º, LXVI.
+N: "Inescusável" é sem desculpa. Dever pensão sem desculpa dá prisão.
+K: Prisão ilegal: quem desfaz e como se chama?|O juiz RELAXA a prisão ilegal, na hora (art. 5º, LXV). Delegado não relaxa. Prisão legal, mas desnecessária: cabe liberdade provisória ou revogação.
+V: relaxar a prisão; liberdade provisória; inescusável
+=== 2979597|DC|5.|Direitos e crimes na CF
+P: Qual frase sobre lei penal na CF está certa.
+C: Uma palavra trocada derruba a alternativa do racismo: detenção.
+A: Lei que cria crime vale para o que foi feito antes dela. >> Nunca. A lei tem de ser anterior.
+A: Racismo é inafiançável, não prescreve e dá pena de DETENÇÃO. >> É RECLUSÃO.
+A: Em caso excepcional, medida provisória pode criar crime. >> Nunca pode.
+A: *Tortura, tráfico, terrorismo e hediondos não têm fiança, graça nem anistia. >> Art. 5º, XLIII.
+A: A multa penal pode ser cobrada dos herdeiros. >> Pena de multa não passa para ninguém.
+N: "Insuscetível de" quer dizer "não pode receber".
+K: "Insuscetível de graça ou anistia" quer dizer o quê?|Que NÃO pode receber esses perdões. Vale para tortura, tráfico, terrorismo e crimes hediondos (3T + H).
+V: insuscetível; anistia; inafiançável; detenção
+=== 3839255|DC|5.|Crime que nunca prescreve e dá reclusão
+P: Para qual crime a CF escreve as três coisas: sem fiança, sem prescrição e com reclusão.
+C: Grupos armados também não prescreve. Mas a palavra "reclusão" só aparece em um inciso.
+A: Ação de grupos armados. >> Sem fiança e sem prescrição, mas a CF não fala em reclusão aqui.
+A: Tráfico de drogas. >> Prescreve.
+A: *Racismo. >> Art. 5º, XLII, com as três coisas.
+A: Terrorismo. >> Prescreve.
+A: Tortura. >> Prescreve.
+N: Quando duas parecem servir, volte ao enunciado e use o detalhe que sobrou: "sujeito à reclusão".
+K: Racismo x grupos armados: o que só o racismo tem no texto da CF?|A expressão "sujeito à pena de RECLUSÃO" (art. 5º, XLII). Os dois são inafiançáveis e imprescritíveis.
+V: imprescritível; reclusão
+=== 2979598|DC|5.|Direitos de quem é preso
+P: Qual frase sobre o preso está certa.
+C: Olhe as palavras pequenas: "ou", "apenas", "revogada".
+A: Quem é preso em flagrante não pode ser identificado criminalmente. >> Pode, se não tiver identificação civil ou nos casos da lei.
+A: A prisão é avisada ao juiz OU à família. >> É ao juiz E à família.
+A: O juiz REVOGA a prisão ilegal. >> Prisão ilegal se RELAXA.
+A: Pode prender depositário infiel, se o depósito foi voluntário. >> Nunca pode (Súmula Vinculante 25).
+A: *O preso tem direito de saber quem o prendeu. >> Art. 5º, LXIV.
+N: Ilegal = relaxa. Legal mas desnecessária = revoga.
+K: Relaxar x revogar a prisão|Relaxa-se a prisão ILEGAL. Revoga-se a prisão que era legal, mas deixou de ser necessária.
+V: relaxar a prisão; revogar
+=== 4316355|DC|6.|Qual remédio usar
+P: Qual frase sobre os remédios constitucionais está certa.
+C: Pergunte a cada uma: o dado é MEU ou é de todos?
+A: Não cabe mandado de segurança para ver informação de interesse coletivo em banco público. >> Cabe. O habeas data é só para dado sobre a própria pessoa.
+A: O MP pode entrar com mandado de injunção, de segurança e habeas corpus coletivos. >> A banca não aceitou: para mandado de segurança coletivo, o MP não está na lista do art. 5º, LXX.
+A: Se o parto acontece durante o julgamento, o habeas corpus para abortar continua. >> Perde o sentido: não há mais o que julgar.
+A: No mandado de segurança, nunca se pode pedir documento depois. >> Se o documento está com o poder público, o juiz manda entregar.
+A: *Habeas data serve para o contribuinte pegar seus dados de pagamento de impostos. >> Decisão do STF.
+N: "Writ" é só outro nome para habeas corpus ou mandado de segurança. Não se assuste.
+K: "Writ" na prova quer dizer o quê?|É a palavra inglesa usada para remédios como habeas corpus e mandado de segurança. Trocou por "esse pedido", a frase fica clara.
+V: habeas data; writ; impetrar; direito líquido e certo
+=== 4558956|DC|6.|Falta a lei, e agora?
+P: Qual ação usar quando a falta de uma lei impede o uso do direito.
+C: "Falta de norma regulamentadora" = o Congresso não fez a lei.
+A: Mandado de segurança individual. >> Serve contra abuso de autoridade.
+A: Mandado de segurança coletivo. >> Mesmo uso, para um grupo.
+A: *Mandado de injunção. >> Feito para a falta de lei (art. 5º, LXXI).
+A: Habeas corpus. >> Serve para o direito de ir e vir.
+A: Habeas data. >> Serve para dados sobre mim.
+N: Faltou norma, injunção. Só isso.
+K: Falta de norma regulamentadora: qual remédio?|Mandado de INJUNÇÃO. Abuso contra direito certo: mandado de segurança. Dados sobre mim: habeas data. Ir e vir: habeas corpus.
+V: mandado de injunção; norma regulamentadora
+=== 3180282|DC|6.|Remédios: até onde vão
+P: Qual frase sobre habeas corpus, habeas data e mandado de segurança está certa.
+C: Desconfie de "apenas" e "não mais cabe".
+A: Habeas corpus só cabe depois que a pessoa já foi presa. >> Cabe também contra ameaça de prisão (preventivo).
+A: *Habeas corpus não serve para garantir acesso a sites, porque protege o corpo, não a navegação. >> A locomoção protegida é física.
+A: Depois da LGPD, não cabe habeas data contra empresa privada. >> Cabe, se o banco de dados for de caráter público.
+A: Não cabe mandado de segurança contra sociedade de economia mista. >> Cabe em ato de poder público, como licitação.
+A: Não cabe mandado de segurança contra o Legislativo. >> Cabe contra atos concretos dele.
+N: HC = corpo. Se não há risco ao ir e vir físico, não é HC.
+K: Habeas corpus cabe antes da prisão?|Sim, é o HC preventivo, contra ameaça à liberdade de ir e vir. Ele só não serve para o que não é locomoção física, como acesso a sites.
+V: habeas data; locomoção
+=== 3839240|DC|6.|Mandado de segurança coletivo
+P: O que a entidade de classe precisa para entrar com mandado de segurança coletivo.
+C: A exigência de um ano é para quem? Leia o art. 5º, LXX, b: só a associação.
+A: Precisa defender interesse da categoria INTEIRA. >> Pode ser de só uma parte (Súmula 630).
+A: *Não precisa de autorização dos associados. >> Súmula 629 do STF.
+A: Precisa ter um ano de funcionamento. >> Isso é só para ASSOCIAÇÃO.
+A: Precisa de autorização de 2/3. >> Não precisa de nenhuma.
+A: Precisa de autorização da maioria. >> Não precisa de nenhuma.
+N: Entidade de classe e sindicato: sem prazo. Associação: um ano.
+K: Quem precisa de 1 ano para o mandado de segurança coletivo?|Só a ASSOCIAÇÃO. Sindicato, entidade de classe e partido não têm essa exigência. Ninguém ali precisa de autorização dos membros (Súmula 629).
+V: entidade de classe; prescindir
+=== 4316162|DC|7.|Licença-paternidade
+P: Qual frase explica como vale o direito à licença-paternidade.
+C: Há uma regra que fixa a duração enquanto a lei não vem: o ADCT.
+A: Só vale para servidor público se houver lei. >> A CF já estende aos servidores (art. 39, § 3º).
+A: *A duração vale sozinha, sem esperar lei. >> O art. 10 do ADCT já marcou 5 dias.
+A: Não pode servir de parâmetro para julgar leis. >> Pode: é norma constitucional.
+A: É norma de eficácia contida. >> O texto manda fixar "nos termos da lei", o que é típico da limitada.
+A: É direito individual, porque cada pai usa o seu. >> É direito SOCIAL, mesmo usado por um de cada vez.
+N: O prazo em dias pode mudar por lei nova. O que a questão cobra é a lógica: a duração já tinha regra pronta.
+K: Direito social pode ser usado por uma pessoa só?|Sim, e continua sendo social. O tipo do direito vem do lugar dele na CF (art. 7º = social), não de quantas pessoas usam.
+V: autoaplicável; eficácia contida; parâmetro
+=== 4869646|DC|8.|Nato e naturalizado
+P: Qual frase sobre nacionalidade está certa.
+C: Procure quem pode criar diferença entre nato e naturalizado: só a Constituição.
+A: Governador e juiz de paz têm de ser natos. >> Não estão na lista do art. 12, § 3º.
+A: *A lei não pode diferenciar nato de naturalizado; só a própria CF pode. >> Art. 12, § 2º.
+A: Quem pega outra nacionalidade perde a brasileira automaticamente. >> Só perde se pedir (EC 131/2023).
+A: Filho de mãe brasileira nascido fora é brasileiro automático, sem registro. >> Precisa de registro no consulado ou de opção depois, se a mãe não estava a serviço do Brasil.
+A: Um ano de residência basta para qualquer estrangeiro. >> Só para quem vem de país de língua portuguesa.
+N: "Legislador infraconstitucional" é só o Congresso fazendo lei comum.
+K: "Legislador infraconstitucional" quer dizer quem?|Quem faz as leis abaixo da Constituição. Ele não pode criar diferença entre nato e naturalizado; só a CF pode (art. 12, § 2º).
+V: nato; infraconstitucional
+=== 2979599|DC|9.|Direitos políticos
+P: Qual frase sobre votar e ser votado está certa.
+C: Guarde: perda é mais definitiva, suspensão é por um tempo.
+A: O voto é opcional a partir dos 65 anos. >> É acima de 70.
+A: *Incapacidade civil absoluta suspende os direitos políticos. >> Art. 15, II.
+A: Morar (ter domicílio eleitoral) no lugar da candidatura é opcional. >> É obrigatório.
+A: Estrangeiro pode votar no Brasil. >> Não pode se alistar.
+A: Condenação só à multa faz PERDER os direitos políticos. >> Condenação penal definitiva SUSPENDE.
+N: Quase tudo é suspensão. Perda mesmo é a naturalização cancelada.
+K: "Capacidade eleitoral ativa" quer dizer o quê?|Poder VOTAR. Passiva é poder SER VOTADO. Estrangeiro não tem nenhuma das duas.
+V: facultado; capacidade eleitoral ativa; capacidade eleitoral passiva
+=== 3839242|DC|9.|Perde, suspende ou cassa?
+S: Ana é idosa e ficou incapaz para os atos da vida civil. Maria, 21 anos, também. Lúcio era chileno, virou brasileiro, e a Justiça cancelou a naturalização em decisão final.
+P: O que aconteceu com os direitos políticos de cada um.
+C: "Cassados" nunca. Só por isso, duas alternativas já caem.
+A: Ana e Lúcio foram cassados. >> Cassação é proibida.
+A: Lúcio teve suspensão. >> Para naturalização cancelada é PERDA.
+A: Ana e Lúcio tiveram suspensão. >> Ana sim, Lúcio não.
+A: *Lúcio perdeu. >> Art. 15, I.
+A: Maria e Lúcio foram cassados. >> Cassação é proibida.
+N: Elimine primeiro as que falam em cassar. Depois decida entre perda e suspensão.
+K: Incapacidade absoluta e naturalização cancelada: o que cada uma causa?|Incapacidade civil absoluta: SUSPENSÃO. Naturalização cancelada por sentença final: PERDA. Cassação: sempre proibida.
+V: cassar; trânsito em julgado
+=== 3051010|DC|9.|Partidos políticos
+P: Qual frase sobre partidos está certa.
+C: A palavra-chave é liberdade para criar.
+A: Todo partido registrado tem rádio e TV grátis. >> Precisa também de um mínimo de votos (cláusula de desempenho).
+A: A democracia funciona sem partidos. >> Aqui, ninguém se candidata sem partido.
+A: *Não precisam de licença do Estado para nascer. >> Criação livre (art. 17).
+A: Fazem parte da administração pública. >> São pessoas jurídicas de direito privado.
+A: Podem ter qualquer objetivo e dinheiro de qualquer origem. >> Dinheiro de fora do país é proibido.
+N: Liberdade de criar não é liberdade total: há limites no art. 17.
+K: O partido político é pessoa jurídica de que tipo?|De direito PRIVADO. Nasce livremente, sem licença, e depois registra o estatuto no TSE. Não pode receber dinheiro de governo ou entidade estrangeira.
+V: prescindir; cláusula de desempenho
+=== 3117381|DC|9.|Militar e filiação a partido
+P: Julgar três frases sobre militar que quer ser candidato.
+C: Separe sempre: militar da ATIVA e militar da RESERVA.
+I: O militar da ativa com mais de 10 anos, se eleito, passa à inatividade em até 180 dias. >> É no ato da diplomação, sem prazo de 180 dias.
+I: *Todo militar da reserva precisa estar filiado para ser candidato. >> Ele segue a regra dos civis.
+I: O militar da ativa tem de se filiar, senão a candidatura é negada. >> Ele é proibido de se filiar; basta ser escolhido em convenção.
+N: Ativa: não filia. Reserva: filia.
+K: Militar da ativa precisa de filiação para se candidatar?|Não, ele nem pode se filiar. Basta ser escolhido em convenção partidária. O da RESERVA precisa, como qualquer civil.
+V: diplomação; indeferir; elegibilidade
+=== 4869647|DC|3.|Como se muda a Constituição
+P: Qual frase sobre emenda à Constituição está certa.
+C: Confira os números: 2 turnos, 3/5, 1/3.
+A: Proposta rejeitada só volta em outro governo. >> Volta na próxima SESSÃO LEGISLATIVA, ou seja, no ano seguinte.
+A: *Durante o estado de sítio, a proposta de emenda fica parada. >> Art. 60, § 1º.
+A: Basta um turno e maioria absoluta. >> São dois turnos e três quintos.
+A: Assembleias podem propor, com maioria ABSOLUTA em cada uma. >> É maioria RELATIVA em cada uma.
+A: Um deputado sozinho pode propor, se for líder. >> Precisa de um terço da Casa.
+N: Absoluta = metade de TODOS mais um. Relativa = metade dos que foram votar.
+K: Maioria absoluta x relativa|Absoluta: mais da metade de TODOS os membros. Relativa (simples): mais da metade dos PRESENTES. Emenda exige 3/5 de todos, em 2 turnos, em cada Casa.
+V: maioria absoluta; estado de sítio; sessão legislativa
+=== 4591790|DC|14.|Quem pode ser chefe de polícia
+P: Dizer se a lei estadual pode exigir que o chefe seja delegado da classe mais alta.
+C: A CF exige delegado DE CARREIRA. A lei do Estado pode apertar um pouco mais?
+I: *Pode: é válida a lei que reserva a chefia para o delegado do topo da carreira. >> Respeita a CF e organiza a carreira.
+N: "Recaia sobre" quer dizer "seja dado a".
+K: "A nomeação deve recair sobre delegado da classe final": traduza.|O cargo deve ser DADO a um delegado do último nível da carreira. Lei estadual pode exigir isso; a CF já exige delegado de carreira (art. 144, § 4º).
+V: recair sobre; cargo em comissão
+=== 3138404|DA|5.|O que é ato administrativo
+P: Julgar três frases sobre o ato administrativo. A questão original pede a combinação certa.
+C: Nenhuma frase tem armadilha. Às vezes "todas certas" é mesmo a resposta.
+I: *É a forma de a Administração mostrar suas decisões, e ele cria, muda ou acaba com direitos. >> É a ideia básica do conceito.
+I: *Tem de respeitar a lei. >> Princípio da legalidade.
+I: *Precisa de quem pode fazer, forma certa, objeto, motivo e finalidade. >> São os cinco elementos.
+N: 84% marcaram "todas". Você escolheu uma só. Se não achou erro em nenhuma, confie.
+K: Quais os 5 elementos do ato administrativo, em palavras simples?|QUEM faz (competência), PARA QUÊ (finalidade), COMO (forma), POR QUÊ (motivo) e O QUÊ (objeto).
+V: competência; finalidade
+=== 3138407|DA|10.|Responsabilidade do Estado: ache a errada
+P: ATENÇÃO: pede a INCORRETA, a frase errada.
+C: Aqui a resposta é a mentira. Escreva "quero a errada" no canto da prova.
+A: A regra está no art. 37, § 6º, da CF. >> Verdade, então não é a resposta.
+A: Órgãos públicos e empresas privadas que prestam serviço público pagam pelo dano e depois cobram do agente culpado. >> Verdade.
+A: Só há indenização se houve dano, em dinheiro ou moral. >> Verdade.
+A: *O Estado só responde quando AGE. >> É a errada: ele responde também quando deixa de agir.
+A: Tem de haver ligação entre o dano e o que o agente fez ou deixou de fazer. >> Verdade.
+N: Comissiva é por ação. Omissiva é por falta de ação.
+K: Conduta comissiva x omissiva|Comissiva: FAZER algo. Omissiva: DEIXAR de fazer. O Estado pode responder pelas duas.
+V: comissiva; omissão; regresso; nexo causal
+=== 3175730|DA|10.|Quem responde pelo dano do policial (PC-PE 2024)
+P: Julgar três frases sobre responsabilidade civil.
+C: A polícia civil é um ÓRGÃO, não é uma pessoa. Quem paga é o Estado.
+I: As polícias civis respondem pelos danos dos seus agentes. >> Quem responde é o Estado de Pernambuco. Órgão não tem personalidade jurídica.
+I: *O Estado pode cobrar do agente se ele agiu com dolo ou culpa. >> Ação de regresso.
+I: *Dano nuclear se indeniza mesmo sem culpa. >> Art. 21, XXIII, da CF.
+N: Órgão (polícia, secretaria, ministério) não vai a juízo pagar indenização. O ente é que vai.
+K: A Polícia Civil pode ser condenada a indenizar?|Não ela: é órgão, sem personalidade jurídica. Quem responde é o ESTADO, que depois cobra do policial se houve dolo ou culpa.
+V: órgão; regresso; personalidade jurídica
+=== 1881915|DA|10.|Os dois tiveram culpa
+P: Dizer se a culpa dos dois lados é levada em conta.
+C: "Concorrente" aqui é "junto", não é "rival".
+I: *Quando o Estado e o particular tiveram culpa juntos, a culpa de um desconta da do outro. >> A indenização diminui.
+N: Culpa concorrente diminui o valor. Culpa exclusiva da vítima zera.
+K: "Culpa concorrente" quer dizer o quê?|Que os DOIS tiveram culpa. A indenização cai na proporção. Se a culpa foi só da vítima (exclusiva), o Estado não paga.
+V: culpa concorrente
+=== 3545179|DA|1.|Administração extroversa
+P: Dizer se esses quatro serviços são para o público de fora.
+C: Extroversa lembra "extrovertida": virada para fora.
+I: *Incentivar, intervir, prestar serviço e fiscalizar são atividades voltadas para a sociedade. >> São as quatro atividades-fim.
+N: Extroversa = para fora, o cidadão. Introversa = para dentro, a organização da casa.
+K: Extroversa x introversa, sem decorar|Extroversa: para FORA (serviço público, polícia, fomento, intervenção). Introversa: para DENTRO (compras, pessoal, organização).
+V: extroversa; fomento
+=== 3615873|DA|1.|Administração tem soberania?
+P: Dizer se a comparação entre Estado e administração está certa.
+C: Soberania é poder máximo. Quem tem: o país ou o setor que executa?
+I: *A administração não é soberana, como o Estado é; ela executa políticas e cuida dos serviços. >> Correto.
+N: Estado manda em si mesmo. Governo decide. Administração executa.
+K: Estado, governo e administração em uma palavra cada|Estado: SOBERANIA. Governo: DECISÃO. Administração: EXECUÇÃO.
+V: soberania
+=== 3633205|DA|1.|Estado, governo e administração
+P: Julgar três frases com os conceitos.
+C: Na segunda, o erro está na palavra "necessariamente" e na mistura de governo com administração.
+I: *O Estado é soberano e tem povo, território e governo. >> São os três elementos.
+I: O governo é feito de órgãos e só funciona pela administração pública. >> Governo é direção política; não depende "necessariamente" da administração.
+I: *A administração tem órgãos, agentes e atividades para o interesse coletivo, e pode ser direta ou indireta. >> Correto.
+N: "Necessariamente" e "sempre" pedem desconfiança.
+K: Quais os elementos do Estado?|POVO, TERRITÓRIO e GOVERNO soberano. Governo é quem decide; administração é quem executa.
+V: soberania; incumbir
+=== 3777520|DA|1.|Sentidos da administração pública
+P: Qual definição combina com o nome do sentido.
+C: Subjetivo, formal e orgânico = QUEM faz. Objetivo, material e funcional = O QUE faz.
+A: Subjetivo é só a administração direta. >> Inclui a indireta.
+A: *Estrito é só a atividade administrativa, sem fazer leis e sem julgar. >> Correto.
+A: Objetivo são os entes, mais empresas concessionárias. >> Entes é o subjetivo. Objetivo é atividade.
+A: Amplo inclui os Poderes só na função típica. >> Amplo inclui também as funções políticas do governo.
+A: Formal são os órgãos de controle. >> Formal é o conjunto de todos os órgãos e entidades.
+N: Se a definição fala de pessoas e órgãos, é subjetivo. Se fala de atividade, é objetivo.
+K: Administração pública: amplo x estrito|Amplo: governo (decisão política) + administração (execução). Estrito: só a execução administrativa.
+V: sentido orgânico; incumbir
+=== 3858203|DA|1.|Conceito formal
+P: Dizer se a definição dada é mesmo a do conceito FORMAL.
+C: A definição fala de atividades. Formal fala de órgãos.
+I: Conceito formal é o conjunto de atividades do Estado, não importa o órgão. >> Essa é a definição do sentido MATERIAL.
+N: A banca troca as definições. Sublinhe "atividades" ou "órgãos" e resolva por aí.
+K: "Conjunto de atividades do Estado": formal ou material?|MATERIAL (também chamado objetivo ou funcional). Formal, subjetivo ou orgânico é o conjunto de ÓRGÃOS, entidades e agentes.
+V: sentido orgânico
+=== 4427121|DA|1.|Critério objetivo
+P: Dizer se a definição dada é a do critério OBJETIVO.
+C: É a mesma troca da questão anterior, ao contrário.
+I: No critério objetivo, administração é o conjunto de entes, órgãos e agentes. >> Isso é o SUBJETIVO.
+N: Sujeito é quem faz: subjetivo = quem. Objeto é a coisa feita: objetivo = o quê.
+K: Como lembrar de subjetivo e objetivo na administração?|SUJEITO = quem faz (órgãos, entes, agentes). OBJETO = o que se faz (serviço, polícia, fomento, intervenção).
+V: sentido orgânico; fomento
+=== 2070387|DA|6.|Exigências para entrar no serviço público
+P: Dizer se a lista de exigências é fechada.
+C: Taxativo é lista fechada. O policial precisa de exame físico, e o contador não. Então...
+I: A lista de requisitos é fechada e o cargo não pode ter exigência própria. >> A lei pode exigir mais, conforme o cargo.
+N: Taxativo = fechado. Exemplificativo = aberto.
+K: Rol taxativo x exemplificativo|Taxativo: lista FECHADA, só vale o que está lá. Exemplificativo: lista ABERTA, cabe mais. Requisitos de cargo podem aumentar por lei, conforme a função.
+V: taxatividade; rol
+=== 4591769|DA|3.|Empresa pública
+P: Dizer se a União pode ter uma empresa com todo o capital dela.
+C: "Exclusivamente" costuma assustar. Aqui ele combina com o conceito.
+I: *Lei federal pode permitir empresa pública, de direito privado, com capital só da União. >> É o próprio conceito, como a Caixa.
+N: Empresa pública: capital todo público. Economia mista: tem sócio privado.
+K: Empresa pública x sociedade de economia mista: o capital|Empresa pública: 100% público (Caixa). Economia mista: público + privado, com maioria do voto na mão do poder público (Banco do Brasil).
+V: patrimônio próprio; personalidade jurídica
+=== 4591772|DA|4.|Avocar para sempre?
+P: Dizer se o chefe pode puxar para si, de forma permanente, a tarefa do subordinado.
+C: Há uma contradição dentro da frase: "excepcional" e "permanente" não combinam.
+I: Em caso excepcional e justificado, o chefe pode avocar a tarefa permanentemente. >> Avocação é sempre TEMPORÁRIA.
+N: Quando duas palavras da mesma frase brigam, uma delas foi trocada pela banca.
+K: Avocação pode ser permanente?|Não. Avocar é o chefe puxar a tarefa do subordinado por um tempo, com motivo justificado (Lei 9.784, art. 15).
+V: avocar; excepcional
+=== 4558962|DA|5.|Atos administrativos: anular, revogar, convalidar
+P: Qual frase usa certo os nomes dos institutos.
+C: Três trocam o nome: a explicação é de uma coisa e o nome é de outra.
+A: Presunção de legitimidade permite executar direto, sem juiz. >> Isso é AUTOEXECUTORIEDADE.
+A: *Convalidar conserta o defeito e vale desde o começo. >> Efeito retroativo.
+A: A administração ANULA ato legal por conveniência. >> Por conveniência se REVOGA.
+A: Pode anular a qualquer tempo, sem prazo. >> Há prazo de 5 anos, se o beneficiado estava de boa-fé.
+A: No ato VINCULADO há liberdade de escolha. >> Isso é ato DISCRICIONÁRIO.
+N: Legal e inconveniente = revoga. Ilegal = anula. Ilegal com defeito pequeno = convalida.
+K: Anular, revogar ou convalidar?|ANULA o ilegal (volta no tempo). REVOGA o legal que não convém mais (daqui para frente). CONVALIDA o que tem defeito consertável (volta no tempo).
+V: convalidar; revogar; autoexecutoriedade; discricionário
+=== 2979643|DA|5.|A multa tem quais poderes?
+P: Quais atributos existem quando a administração aplica multa.
+C: Aplicar a multa é uma coisa. Cobrar à força é outra.
+I: *Presunção de legitimidade. >> Presume-se que a multa é legal.
+I: *Imperatividade. >> Ela é imposta, queira a pessoa ou não.
+I: Autoexecutoriedade. >> Se não pagar, a cobrança vai para a Justiça.
+N: O guarda multa sozinho, mas não pode tirar o dinheiro do seu bolso.
+K: Por que a multa não é autoexecutória?|Porque a administração pode APLICAR sozinha, mas não pode TOMAR o dinheiro. Para cobrar à força, precisa da Justiça.
+V: autoexecutoriedade; imperatividade; presunção de legitimidade
+=== 3077940|DA|5.|Qual é o ato vinculado
+P: Dois filtros: o ato é VINCULADO e libera uma ATIVIDADE ao particular.
+C: Vinculado = a administração é obrigada a dar, se você cumpriu os requisitos.
+A: Aprovação. >> É controle de um ato, não liberação de atividade.
+A: Autorização. >> Discricionária: ela pode negar.
+A: Permissão. >> Discricionária.
+A: Admissão. >> É vinculada, mas é para ENTRAR em um serviço público, como uma escola.
+A: *Licença. >> Vinculada e libera atividade, como a carteira de motorista.
+N: Com dois filtros, confira os dois. Admissão passa no primeiro e cai no segundo.
+K: Licença x admissão: as duas são vinculadas. Qual a diferença?|Licença libera uma ATIVIDADE (dirigir, construir). Admissão permite ENTRAR em serviço público (matrícula em escola, hospital).
+V: vincular; discricionário
+=== 3180349|DA|5.|Autorização, permissão e licença
+P: Dizer, NESTA ORDEM, se cada uma é vinculada ou discricionária.
+C: "Respectivamente" = na mesma ordem. Escreva V ou D em cima de cada nome.
+A: Vinculada, discricionária, discricionária. >> A licença é vinculada.
+A: Vinculada, vinculada, discricionária. >> É tudo ao contrário.
+A: Vinculada, discricionária, vinculada. >> Autorização é discricionária.
+A: *Discricionária, discricionária, vinculada. >> Correto.
+A: Discricionária, vinculada, discricionária. >> Permissão é discricionária e licença é vinculada.
+N: Macete: autoRização e peRmissão têm R, de discRicionária.
+K: "Respectivamente" na prova pede o quê?|Que você responda NA MESMA ORDEM do enunciado. Autorização, permissão e licença = discricionária, discricionária, vinculada.
+V: respectivamente; discricionário
+=== 3135843|DA|5.|Atributo ou elemento?
+P: Julgar três frases sobre atos administrativos.
+C: Elemento é a PARTE de que o ato é feito. Atributo é a FORÇA que ele tem.
+I: *A administração anula o ilegal e revoga o inconveniente, e a Justiça pode examinar. >> Súmula 473 do STF.
+I: *Imperatividade, tipicidade, autoexecutoriedade e presunção de legitimidade são atributos. >> São as quatro forças.
+I: *Competência, finalidade, forma, motivo e objeto são elementos. >> São as cinco partes.
+N: Todas certas. Não invente erro quando a frase está igual ao que você estudou.
+K: Elemento x atributo do ato administrativo|Elementos são as PARTES (competência, finalidade, forma, motivo, objeto). Atributos são as FORÇAS (presunção de legitimidade, imperatividade, autoexecutoriedade, tipicidade).
+V: autotutela; imperatividade
+=== 3180319|DA|5.|O que ainda dá para revogar
+P: Julgar quais atos a administração ainda pode revogar.
+C: Revogar é parar o efeito daqui para frente. Se o efeito já acabou, não há o que parar.
+I: Férias já tiradas até o fim. >> Já acabaram. Não dá para desfazer.
+I: Atestados e pareceres já entregues. >> Só declaram algo; não há vontade a desfazer.
+I: *Portaria que nomeou uma comissão. >> Pode mudar de ideia e revogar.
+N: Pergunte: ainda está produzindo efeito? Se não está, não se revoga.
+K: Por que férias já gozadas não podem ser revogadas?|Porque o efeito já se esgotou. Revogar só vale daqui para frente, e não há mais nada à frente.
+V: revogar; usufruir
+=== 3180326|DA|11.|O que não se pode delegar
+P: Julgar quais tarefas podem ser passadas a outro órgão (Lei 9.784).
+C: Três coisas nunca: atos normativos, recursos e competência exclusiva.
+I: Fazer normas. >> Proibido delegar.
+I: Decidir recurso administrativo. >> Proibido delegar.
+I: *Decidir assunto que NÃO é exclusivo do órgão. >> Pode. Leu o "não"?
+N: Macete CE-NO-RA: Competência Exclusiva, atos NOrmativos, RecursosAdministrativos.
+K: O que a Lei 9.784 proíbe delegar?|CE-NO-RA: Competência Exclusiva, atos NOrmativos e Recursos Administrativos (art. 13). O resto, em regra, pode.
+V: delegar; ato normativo
+=== 4177893|DP|1.|Insignificância: onde vale
+P: Qual frase sobre o princípio da insignificância está certa.
+C: "Como regra" deixa espaço para exceção. Frase assim costuma ser mais segura que "é pacífico".
+A: Está escrito em lei. >> Não está. Veio dos tribunais e da doutrina.
+A: *Em regra, não vale para crimes contra a administração pública. >> Súmula 599 do STJ.
+A: Vale para contrabando de até mil maços, inclusive cigarro eletrônico. >> O eletrônico não entra.
+A: Exclui a tipicidade formal E a material. >> Só a material. O fato continua descrito na lei.
+A: É aceito sem discussão nos crimes contra o interesse de todos. >> Não é pacífico.
+N: Formal = está escrito na lei. Material = causou dano de verdade.
+K: Tipicidade formal x material|Formal: a conduta ENCAIXA no texto da lei. Material: a conduta causou DANO relevante. A insignificância tira só a material.
+V: conduta típica; tipicidade material
+=== 4775384|DP|1.|Insignificância: tributo, furto e ambiente
+P: Qual frase repete o que os tribunais decidem sobre insignificância.
+C: Quatro frases são radicais demais ou trocam a regra.
+A: *No crime tributário, olha-se o valor TOTAL da dívida já definida, sem juros e multa, mesmo com várias condutas seguidas. >> Correto.
+A: Vale para corrupção passiva, se o valor for pequeno. >> Não vale em crime contra a administração.
+A: Nunca vale em tributo federal. >> Vale até R$ 20 mil.
+A: Em regra vale para furto qualificado, porque não há violência. >> Em regra NÃO vale.
+A: Nunca vale em crime ambiental. >> Pode valer, se o dano for mínimo.
+N: "Montante total objeto da constituição definitiva" = valor final da dívida. Traduza em pedaços.
+K: "Constituição definitiva do crédito tributário" quer dizer o quê?|O momento em que a Receita fecha a conta e não cabe mais recurso nela: a dívida está definida. É esse valor, sem juros e multa, que se compara com os R$ 20 mil.
+V: crédito tributário; iludir o tributo; majorado
+=== 4380778|DP|1.|Dois homens na fronteira
+S: Tácio trouxe mercadoria sem pagar R$ 18.500 de imposto. Nélson trouxe 50 pacotes de cigarro estrangeiro proibido. Nenhum sinal de que vivam disso.
+P: Dizer se a insignificância serve para o primeiro e NÃO serve para o segundo.
+C: Faça a conta: 50 pacotes x 10 maços = 500 maços. O limite do STJ é mil.
+I: Para Tácio cabe; para Nélson é inviável. >> Para Nélson também cabe: são menos de mil maços.
+N: "Inviável" é "impossível". Uma frase com duas partes é errada se uma delas falha.
+K: Descaminho x contrabando|Descaminho: mercadoria PERMITIDA, sem pagar imposto. Contrabando: mercadoria PROIBIDA. Insignificância: até R$ 20 mil no descaminho e até mil maços no cigarro, sem repetição.
+V: descaminho; contrabando; iludir o tributo
+=== 4333674|DP|1.|Por que o regime fechado automático caiu
+P: Qual princípio explica por que o STF derrubou regras iguais para todo preso.
+C: As regras derrubadas eram AUTOMÁTICAS. Qual princípio manda olhar cada pessoa?
+A: Subsidiariedade. >> Direito penal só quando o resto falha.
+A: Taxatividade. >> A lei tem de ser clara.
+A: Alteridade. >> Só se pune quem prejudica OUTRA pessoa.
+A: *Individualização da pena. >> Cada caso tem a sua pena.
+A: Humanização das penas. >> Proíbe pena cruel.
+N: "Automático" e "com base exclusivamente na lei" apontam para individualização.
+K: Vedação automática fere qual princípio?|INDIVIDUALIZAÇÃO da pena: o juiz tem de olhar o caso concreto. Por isso caíram o regime inicial fechado obrigatório e a proibição automática de liberdade provisória.
+V: individualização da pena; taxatividade; alteridade
+=== 4775385|DP|2.|Crime em navio no alto-mar
+S: Uma brasileira feriu um alemão a facadas dentro de um navio particular brasileiro, no alto-mar. Ela foi presa quando o navio chegou ao Brasil.
+P: Qual lei vale: a brasileira, a alemã ou a do porto?
+C: Navio brasileiro particular no alto-mar é tratado como um pedaço do Brasil.
+A: *Lei brasileira, porque o navio no alto-mar conta como território do Brasil. >> Art. 5º, § 1º, do CP.
+A: Lei alemã, porque a vítima é alemã. >> A nacionalidade da vítima não decide aqui.
+A: Lei do primeiro porto. >> Não existe essa regra.
+A: Não vale a brasileira, porque navio particular só conta em águas do Brasil. >> Em alto-mar também conta.
+A: Lei brasileira, por extraterritorialidade. >> Chegou na lei certa pelo motivo errado: é TERRITORIALIDADE.
+N: Duas dão a mesma resposta ("lei brasileira"). A diferença está depois da palavra "pois".
+K: Navio brasileiro particular no alto-mar: territorialidade ou extraterritorialidade?|TERRITORIALIDADE: o navio é extensão do território. Extraterritorialidade é para crime cometido de fato no estrangeiro.
+V: extraterritorialidade; mercante
+=== 4380921|DP|2.|Lei mais dura no meio do crime
+S: Uma quadrilha vinha aplicando golpes pela internet. No meio do período, surgiu uma lei que aumenta a pena. Alguns golpes foram antes dela e outros depois.
+P: Dizer se o aumento vale para tudo, até para a parte anterior.
+C: Os crimes continuaram DEPOIS da lei nova. Eles escolheram continuar.
+I: *O aumento pode valer para toda a sequência, mesmo com parte dela antes da lei. >> Súmula 711 do STF.
+N: A regra "lei pior não volta" protege quem PAROU antes. Quem continuou, recebe a lei nova.
+K: Súmula 711 em palavras simples|Se o crime continuado ou permanente ainda estava acontecendo quando a lei mais dura chegou, ela vale para tudo.
+V: crime permanente; continuidade delitiva; causa de aumento
+=== 3796111|DP|2.|Sequestro que atravessa o aniversário
+S: Faltando dois dias para fazer 18 anos, Renato prendeu um comerciante e pediu resgate. A polícia libertou a vítima quatro dias depois, quando ele já tinha 18.
+P: Ele responde como adulto?
+C: Compare as datas: quando o crime ACABOU, ele tinha quantos anos?
+A: Não, porque era menor quando começou. >> O crime ainda estava acontecendo quando ele fez 18.
+A: Lei mais dura só valeria antes da sentença final. >> Lei mais dura não volta no tempo, em nenhuma fase.
+A: *Sim, porque o crime terminou quando ele já tinha 18. >> Sequestro é crime permanente.
+A: O tempo do crime é a ação E o resultado. >> No tempo do crime vale só a AÇÃO.
+A: Não há crime. >> Houve extorsão mediante sequestro.
+N: Em crime permanente, desenhe uma linha do tempo com início, aniversário e fim.
+K: Quem faz 18 anos durante o sequestro responde como adulto?|Sim. O crime é permanente: dura enquanto a vítima está presa. Se ele completa 18 antes de acabar, é imputável.
+V: crime permanente; imputável; cessar
+=== 3138985|DP|9.|Crimes sexuais
+P: Qual frase sobre crimes sexuais está certa.
+C: Cuidado com "apenas" e "imprescindível" (indispensável).
+A: Só a conjunção carnal é estupro. >> Outros atos libidinosos também são.
+A: É indispensável haver contato físico. >> Não é: pode haver estupro sem toque, até pela internet.
+A: *A pena aumenta se a vítima é cônjuge do autor. >> Art. 226, II, do CP: aumenta da metade.
+A: Fingir que está armado não é grave ameaça. >> É: a vítima sente medo real.
+A: Divulgar cena íntima por vingança não tem crime próprio. >> Tem: art. 218-C do CP.
+N: "Não encontra tipificação própria" = não existe crime com esse nome na lei. Aqui existe.
+K: Estupro exige contato físico?|Não. Basta obrigar a vítima a praticar ou permitir ato libidinoso (até a distância). E se o autor é cônjuge, a pena aumenta da metade (art. 226, II).
+V: imprescindível; tipificado; causa de aumento
+=== 3175747|DP|10.|O policial que pediu dinheiro (PC-PE 2024)
+S: Júlio, policial, pediu dinheiro a um suspeito. Em troca, deixaria o nome dele fora do relatório.
+P: Qual crime Júlio cometeu.
+C: Circule o verbo da história: SOLICITOU.
+A: Concussão. >> Precisa EXIGIR, com tom de ameaça.
+A: *Corrupção passiva. >> Solicitar, receber ou aceitar promessa.
+A: Peculato. >> É ficar com dinheiro ou coisa que está sob seu cuidado.
+A: Prevaricação. >> É deixar de agir por interesse ou sentimento PESSOAL, sem pedir dinheiro.
+A: Usar mal verba pública. >> É gastar a verba fora do destino legal.
+N: Pediu = corrupção. Exigiu = concussão. Por pena ou raiva = prevaricação.
+K: Solicitar x exigir vantagem|SOLICITAR: corrupção passiva (art. 317). EXIGIR: concussão (art. 316). O verbo da história decide.
+V: concussão; corrupção passiva; prevaricação
+=== 3235156|DP|13.|Quem é adolescente
+P: Dizer se adolescente é quem tem entre 12 e 18 anos.
+C: Pense no dia do aniversário de 12 anos: a pessoa deixa de ser criança.
+I: *Adolescente é quem está entre doze e dezoito anos. >> Art. 2º do ECA.
+N: Até 12 INCOMPLETOS é criança. "Incompletos" = ainda não fez.
+K: "Doze anos incompletos" quer dizer o quê?|Que a pessoa ainda NÃO fez 12 anos: é criança. Completou 12, é adolescente, até os 18.
+V: ato infracional
+=== 2485767|DP|13.|Medida com prova mais fraca
+P: Qual medida pode ser aplicada só com prova do fato e INDÍCIOS de quem fez.
+C: Prova mais fraca combina com a medida mais leve.
+A: Reparar o dano. >> Exige prova de quem fez.
+A: Liberdade assistida. >> Exige prova de quem fez.
+A: Serviço à comunidade. >> Exige prova de quem fez.
+A: Internação. >> É a mais grave; exige muito mais.
+A: *Advertência. >> Art. 114, parágrafo único, do ECA.
+N: Materialidade = o fato aconteceu. Autoria = quem fez. Indício = sinal, ainda não é prova.
+K: Materialidade x autoria x indício|Materialidade: prova de que o fato ACONTECEU. Autoria: QUEM fez. Indício: sinal que aponta, sem certeza.
+V: materialidade; indício; ato infracional
+=== 2653213|DP|13.|Direitos do adolescente apreendido
+P: Qual frase sobre as garantias do adolescente está certa.
+C: A primeira começa certinha e estraga no fim. Leia até o ponto final.
+A: Só perde a liberdade em flagrante, por ordem do juiz ou para AVERIGUAÇÃO do delegado. >> Apreender para averiguar é proibido.
+A: A apreensão é avisada à autoridade POLICIAL. >> É avisada ao JUIZ e à família.
+A: Se já tem documento, NUNCA é identificado pela polícia. >> Pode ser, se houver dúvida fundada.
+A: Não tem direito de saber quem o apreendeu. >> Tem (art. 106, parágrafo único).
+A: *Tem direito de saber exatamente do que é acusado, por citação ou meio parecido. >> Art. 111 do ECA.
+N: "Incontinenti" = imediatamente, na hora. É uma palavra só.
+K: "Incontinenti" quer dizer o quê?|IMEDIATAMENTE. A apreensão do adolescente é avisada na hora ao juiz e à família (art. 107 do ECA).
+V: incontinenti; compulsório; ato infracional
+=== 2719265|DP|13.|MP e a pensão do Tiago
+S: Tiago mora com a mãe, que cuida bem dele. Não corre risco. A Defensoria da cidade funciona bem.
+P: O Ministério Público pode entrar com ação de alimentos por ele?
+C: A história dá três desculpas para dizer "não". Nenhuma delas importa.
+A: *Pode, e nada disso importa. >> Súmula 594 do STJ.
+A: Não pode, porque a mãe cuida dele. >> Não impede.
+A: Não pode, porque ele não está em risco. >> Não impede.
+A: Não pode, porque a Defensoria funciona bem. >> Não impede.
+A: Só pode se a Defensoria falhar. >> Não há essa condição.
+N: "Legitimidade ativa" = ter o direito de entrar com a ação.
+K: "Legitimidade ativa" quer dizer o quê?|Ter o direito de ENTRAR com a ação. O MP tem, para pedir alimentos de criança ou adolescente, em qualquer situação (Súmula 594 do STJ).
+V: legitimidade ativa; poder familiar
+=== 1954163|DP|13.|Prevenção às drogas
+P: Dizer se o dever de prevenir é da escola e também de clubes e parecidos.
+C: "Congêneres" = do mesmo tipo.
+I: *Escolas, clubes, agremiações e lugares parecidos devem conscientizar e prevenir o uso de drogas. >> Art. 53-A do ECA.
+N: Palavra difícil não torna a frase errada. Traduza antes de julgar.
+K: "Estabelecimentos congêneres" são quais?|Os do MESMO TIPO, parecidos. No art. 53-A do ECA, escola, clube, agremiação e congêneres devem prevenir o uso de drogas.
+V: congênere; agremiação
+=== 2228216|DP|12.|Lei dos crimes hediondos
+P: Qual frase sobre crimes hediondos está certa.
+C: Em três delas há uma palavra a mais ou um número errado.
+A: *Roubo com lesão grave está na lista; homicídio simples só em atividade de grupo de extermínio. >> Art. 1º da Lei 8.072.
+A: A lista está na Constituição e a lei não pode aumentar. >> A lista está na LEI.
+A: Não cabe anistia, graça, indulto, fiança nem LIBERDADE PROVISÓRIA. >> Liberdade provisória sem fiança cabe.
+A: Prisão temporária de 30 dias, sem prorrogar. >> Pode prorrogar por mais 30.
+A: Quem entrega a quadrilha ganha PERDÃO. >> Ganha diminuição da pena, de 1/3 a 2/3.
+N: "Não dispondo de liberdade para" = não pode.
+K: Hediondo: cabe liberdade provisória?|Cabe, SEM fiança. O que não cabe é fiança, anistia, graça e indulto. Temporária: 30 dias + 30.
+V: rol; insuscetível; desmantelar; liberdade provisória
+=== 2638163|DP|12.|O que é hediondo
+P: Qual frase sobre crimes hediondos está certa.
+C: Proibido e restrito são categorias diferentes de arma.
+A: Estupro de vulnerável não é hediondo. >> É.
+A: A pena é toda cumprida em regime fechado. >> O STF derrubou essa regra.
+A: *Ter ou portar arma de uso PROIBIDO é hediondo. >> Está na lista.
+A: Quem entrega os comparsas tem redução, se não for reincidente. >> A lei não fala em reincidência: acrescentaram a condição.
+A: Associação para o tráfico é hedionda. >> Não é.
+N: "Desde que" acrescenta condição. Pergunte: a lei pede isso mesmo?
+K: Arma de uso proibido x restrito: qual é hediondo?|O porte ou a posse de arma de uso PROIBIDO. A de uso restrito saiu da lista com o Pacote Anticrime.
+V: desde que; reincidente; desmantelar
+=== 3180841|DP|12.|Furto com explosivo
+P: Qual frase sobre a Lei de Crimes Hediondos está certa.
+C: "Em qualquer de suas modalidades" e "de forma automática" são exageros.
+A: Todo roubo com aumento de pena é hediondo. >> Só alguns, como com arma de fogo ou vítima presa.
+A: *Furto com explosivo não pode receber indulto. >> Ele é hediondo.
+A: Extorsão com arma de fogo é inafiançável. >> Só a hedionda: com restrição da liberdade, lesão grave ou morte.
+A: Prisão temporária se prorroga sozinha. >> Precisa de nova decisão do juiz, com motivo.
+A: Quem cumpre pena só por importunação sexual precisa de mais de 2/3 para o livramento. >> Esse prazo é de crime hediondo, e importunação não é.
+N: Indulto é perdão da pena dado pelo Presidente. Hediondo não recebe.
+K: "Insuscetível de indulto" quer dizer o quê?|Que NÃO pode receber o perdão da pena. É o caso dos hediondos, como o furto com explosivo que cause perigo comum.
+V: indulto; insuscetível; majorado
+=== 4869696|DP|14.|Tráfico privilegiado
+S: Um homem foi preso com 500 g de cocaína. É primário, tem bons antecedentes, não é de quadrilha e não vive do crime.
+P: O que muda quando o tráfico é "privilegiado".
+C: Duas alternativas falam em hediondo: uma diz que sai, a outra diz que fica.
+A: Troca a prisão por advertência. >> Advertência é para quem usa, não para quem vende.
+A: *O crime deixa de ser tratado como hediondo. >> Decisão dos tribunais, hoje também na lei.
+A: Diminui a pena, mas continua hediondo em qualquer caso. >> A redução existe, mas o resto da frase é errado.
+A: O delegado dá liberdade com fiança. >> Tráfico é inafiançável.
+A: Vira crime de uso próprio. >> Continua sendo tráfico, com pena menor.
+N: A terceira engana porque começa certa. Leia até o fim.
+K: O que é tráfico privilegiado?|Tráfico com pena reduzida de 1/6 a 2/3 para quem é primário, tem bons antecedentes, não vive do crime e não é de organização. Não é hediondo.
+V: equiparado; reincidente; desclassificar
+=== 4591895|DP|14.|Quem revoga a medida protetiva
+P: Dizer se só o juiz pode retirar a medida protetiva.
+C: A frase é longa, mas só diz uma coisa: juiz sim, delegado não.
+I: *Só decisão justificada do juiz revoga a medida. O delegado não pode, nem com fatos novos, nem se a vítima concordar. >> Quem decide é o juiz.
+N: Corte os pedaços entre vírgulas: "sendo vedado ao delegado promover a cessação". Essa é a frase.
+K: "Vedado ao delegado promover a cessação dos efeitos": traduza.|O delegado NÃO PODE encerrar a medida protetiva. Só o juiz, em decisão fundamentada.
+V: cessar; superveniente; vedado
+=== 2489280|DP|7.|O ladrão que fugiu do barulho
+S: Um homem pulou o muro de uma casa e separou objetos para levar. Ouviu gente desconfiada na calçada e fugiu, sem levar nada, para não ser preso.
+P: Qual crime é o dele.
+C: Duas perguntas: ele DESISTIU porque quis ou por medo? E pular o muro muda o crime?
+A: *Furto qualificado tentado. >> Escalada qualifica, e ele parou por medo: é tentativa.
+A: Nenhum crime, porque desistiu. >> Desistência tem de ser por vontade própria.
+A: Furto SIMPLES tentado. >> Pular o muro é escalada: qualificado.
+A: Só invasão da casa. >> Invadir era o caminho para furtar.
+A: Furto simples tentado mais invasão. >> A invasão é absorvida pelo furto.
+N: "Posso continuar, mas não quero" = desistência. "Quero, mas não posso" = tentativa.
+K: Tentativa x desistência voluntária: a frase que resolve|"Quero, mas não posso": TENTATIVA. "Posso, mas não quero": DESISTÊNCIA voluntária, e só responde pelo que já fez.
+V: desistência voluntária; qualificadora; absorvido
+=== 2608177|DP|6.|Perseguição (stalking)
+P: Qual frase sobre o crime de perseguição está certa.
+C: Uma delas fala do PASSADO: "era considerada".
+A: Não é crime no Brasil. >> É, desde 2021 (art. 147-A).
+A: Só há crime se a vítima não consegue se mover. >> Basta ameaçar, limitar a liberdade ou invadir a privacidade.
+A: *Antes, era uma contravenção penal. >> Contravenção é infração menor que crime.
+A: A pena só aumenta por idade ou sexo. >> Aumenta também com arma ou em grupo.
+A: A ação não depende da vítima. >> Depende: ela precisa representar.
+N: Veja o tempo do verbo. "Era" fala de antes da lei.
+K: O que é "representação" da vítima?|A autorização para que o Estado processe o autor. Sem ela, não há ação. Perseguição (art. 147-A) depende de representação.
+V: contravenção; representação; incondicionada
+=== 3002883|DP|6.|Uma ligação só
+S: Bruno ligou UMA vez para o trabalho da ex, gritou e cobrou coisas do filho. Ela ficou nervosa e com medo de ter problema no emprego.
+P: Qual crime ele cometeu, se houve algum.
+C: A história destaca: "uma única ligação". Esse é o detalhe que resolve.
+A: Violência psicológica. >> A banca entendeu que não houve dano emocional desse tipo.
+A: *Conduta atípica, ou seja, não é crime. >> Perseguição exige repetição, e não houve ameaça.
+A: Ameaça. >> Ele não prometeu fazer mal a ela.
+A: Perseguição. >> Faltou repetir.
+A: Contravenção de perturbação. >> Ela deixou de existir em 2021.
+N: Ser errado ou feio não é o mesmo que ser crime. Procure o que a lei exige.
+K: "Conduta atípica" quer dizer o quê?|Que o fato NÃO é crime, porque não encaixa em nenhuma lei penal. Ex.: perseguição com uma única ligação, sem repetição.
+V: atípico; crime habitual; acinte
+=== 4869680|DP|6.|Crimes contra a liberdade pessoal
+P: Qual frase sobre ameaça, perseguição e constrangimento está certa.
+C: As frases são longas. Em cada uma, sublinhe só a regra e ignore a explicação depois do "por ser".
+A: Ameaça simples não depende da vontade da vítima. >> Depende: ela tem de representar.
+A: Violência psicológica só existe se repetir. >> Um ato só pode bastar.
+A: No constrangimento ilegal, a pena aumenta com 3 pessoas, e não conta menor. >> São MAIS de 3 pessoas, e o menor conta.
+A: *Perseguição, em caso raro, admite tentativa: por exemplo, mensagens repetidas que ficaram no lixo eletrônico sem a vítima ver. >> É o que parte da doutrina aceita.
+A: A pena da perseguição soma com a da violência e também com a da grave ameaça. >> A lei manda somar só com a VIOLÊNCIA.
+N: "Em caráter excepcional" costuma indicar frase certa: a banca reconhece a exceção.
+K: Crime habitual: o que é?|O que só existe com REPETIÇÃO (ex.: perseguição). Um ato isolado não basta. Violência psicológica contra a mulher não é habitual.
+V: crime habitual; representação; excepcional
+=== 2846177|DP|6.|Sistema de barracão
+P: O que é o truck system, ou sistema de barracão.
+C: Barracão é a "vendinha" da fazenda: o trabalhador compra ali e nunca termina de pagar.
+A: Trabalho forçado. >> É outra forma do crime.
+A: Jornada exaustiva. >> É outra forma.
+A: *Impedir a pessoa de sair por causa de DÍVIDA com o patrão. >> É o barracão.
+A: Condições degradantes. >> É outra forma.
+A: Vigiar para não deixar sair. >> É outra forma, sem dívida.
+N: Todas são trabalho escravo. A questão pede só a que tem dívida.
+K: "Truck system" é o quê?|Servidão por dívida: o trabalhador compra do patrão, fica devendo e não pode ir embora. É uma das formas do art. 149 do CP.
+V: servidão por dívida; preposto; degradante
+=== 2917341|DP|6.|Trabalho escravo sem corrente
+P: Julgar três frases sobre trabalho análogo ao de escravo, segundo o STF.
+C: A primeira e a segunda brigam. Se a primeira é certa, a segunda cai.
+I: *Jornada exaustiva e condição degradante já configuram o crime. >> Art. 149 do CP.
+I: É necessário impedir o trabalhador de ir e vir. >> Não é necessário.
+I: *A pessoa pode ficar presa por pressão econômica, não só física. >> Entendimento do STF.
+N: "Análogo" = parecido, equivalente. Não precisa de corrente nem de cadeado.
+K: "Condição análoga à de escravo" exige cárcere?|Não. Análoga é PARECIDA. Basta jornada exaustiva, condição degradante, trabalho forçado ou dívida.
+V: análogo; degradante; cerceamento
+=== 4591862|DP|3.|Um devolveu, todos ganham
+P: Dizer se a devolução feita por um dos comparsas ajuda os outros.
+C: "Corréu" é o outro acusado. "Minorante" é o que diminui a pena.
+I: *O arrependimento posterior diminui a pena e, como é um fato objetivo, vale para todos os que participaram. >> Uma reparação beneficia todos.
+N: Objetivo = ligado ao FATO, passa para todos. Subjetivo = ligado à PESSOA, não passa.
+K: Arrependimento posterior: quando e para quem?|Devolver ou reparar antes do recebimento da denúncia, em crime sem violência. Diminui de 1/3 a 2/3 e vale para TODOS os participantes.
+V: arrependimento posterior; minorante; corréu
+=== 4869673|DP|3.|A ordem do sargento
+S: Um sargento mandou um soldado escrever uma mentira no registro da ocorrência e ameaçou abrir processo contra ele. O soldado sabia que era mentira e escreveu.
+P: O soldado tem culpa?
+C: Mandar escrever mentira é claramente ilegal? Se sim, ele não podia obedecer.
+A: Ele não é imputável. >> Imputabilidade é idade e saúde mental, não ordem.
+A: Não tem culpa: ordem de chefe basta. >> Só se a ordem PARECER legal.
+A: Não tem culpa: foi ameaçado. >> Processo disciplinar não é coação que ninguém aguentaria.
+A: *Tem culpa, porque a ordem era claramente ilegal. >> Art. 22 do CP.
+A: Não tem culpa: errou sobre a lei. >> Ele sabia que era falso.
+N: "Manifestamente" = claramente, na cara.
+K: "Ordem manifestamente ilegal" é o quê?|Ordem CLARAMENTE ilegal, que qualquer um percebe. Quem obedece também responde (art. 22 do CP). Se a ordem parecia legal, só o chefe responde.
+V: manifestamente; culpável; imputável; coação
+=== 3138989|PP|2.|Lei processual nova
+P: Qual frase sobre a aplicação da lei processual penal está certa.
+C: Lei de processo vale na hora e não desfaz o que já foi feito.
+A: O CPP vale para crimes de imprensa, segundo os tribunais. >> A banca não aceitou essa redação.
+A: *Vale desde logo, sem estragar os atos já feitos. >> Art. 2º do CPP.
+A: Não admite interpretação extensiva. >> Admite (art. 3º).
+A: Admite interpretação extensiva, mas não analogia. >> Admite as duas.
+A: O CPP vale em todo o Brasil, até nos casos de tratados. >> Tratados são exceção (art. 1º).
+N: "Sem prejuízo da validade" = continua valendo. Não é prejuízo de dinheiro.
+K: "Sem prejuízo da validade dos atos" quer dizer o quê?|Que os atos já feitos CONTINUAM valendo. A lei processual nova vale na hora, mas só daqui para frente (art. 2º do CPP).
+V: sem prejuízo de; interpretação extensiva; analogia
+=== 3138991|PP|5.|Quanto tempo esperar para a autópsia
+P: Quantas horas, em regra, depois da morte se faz a autópsia.
+C: "Via de regra" = normalmente. Pergunta número puro.
+A: Oito. >> Não.
+A: *Seis. >> Art. 162 do CPP.
+A: Doze. >> Não.
+A: Vinte e quatro. >> Não.
+A: Não há prazo. >> Há, sim.
+N: Os peritos podem fazer antes, se os sinais de morte forem claros e isso ficar escrito.
+K: Autópsia: quantas horas depois da morte?|Pelo menos SEIS horas (art. 162 do CPP), salvo se os sinais de morte forem evidentes. Não confunda com o laudo: 10 dias.
+V: autópsia; salvo
+=== 3138993|PP|9.|Regras da prisão preventiva
+P: Qual frase sobre prisão preventiva está certa.
+C: DECRETAR de ofício o juiz não pode. REVOGAR de ofício, pode.
+A: Só cabe durante a ação penal. >> Cabe também na investigação.
+A: Só cabe em crime doloso com pena acima de 4 anos. >> Há outros casos, como reincidente e violência doméstica.
+A: Revisa-se a cada 180 dias. >> São 90 dias.
+A: *O juiz pode revogar por conta própria, se não há mais motivo. >> Art. 316 do CPP.
+A: Precisa de motivo escrito, salvo urgência. >> Precisa sempre.
+N: "De ofício" = por conta própria, sem ninguém pedir.
+K: De ofício, o juiz pode decretar ou revogar a preventiva?|REVOGAR pode, por conta própria. DECRETAR não: precisa de pedido do MP, do delegado ou da vítima habilitada. Revisão a cada 90 dias.
+V: de ofício; revogar; subsistir
+=== 3175751|PP|4.|Dados do investigado por tráfico de pessoas (PC-PE 2024)
+P: Quem pode pedir dados cadastrais à empresa e se precisa do juiz.
+C: Cadastro é nome, endereço, filiação. Não é conversa. E o crime é tráfico de pessoas: há vítima em risco e pressa.
+A: Só o MP, com ordem do juiz. >> O delegado também pode, e sem juiz.
+A: *Delegado e MP, direto à empresa, que responde em 24 horas. >> Art. 13-A do CPP.
+A: Só o delegado, com ordem do juiz. >> O MP também pode, e sem juiz.
+A: Os dois, com ordem do juiz. >> Para cadastro não precisa.
+A: Os dois, mas com regra diferente para o delegado. >> A lei trata os dois igual.
+N: Dados de cadastro: sem juiz. Conteúdo de conversa: com juiz.
+K: Tráfico de pessoas: delegado pede dados cadastrais à empresa. Precisa de juiz? Qual o prazo?|Não precisa. Delegado ou MP requisitam direto, e a empresa responde em 24 HORAS (art. 13-A do CPP).
+V: requisitar; diligência
+=== 4591918|PP|11.|Sem fiança não é sem liberdade
+P: Dizer se crime sem fiança pode ter liberdade provisória.
+C: São duas coisas: FIANÇA é pagar. LIBERDADE PROVISÓRIA é responder solto.
+I: *Não caber fiança não quer dizer que a pessoa tenha de ficar presa, nem em crime hediondo. >> O juiz tem de olhar o caso.
+N: "Por si só" = sozinho. "Segregação cautelar" = prisão antes do fim do processo.
+K: "Segregação cautelar" quer dizer o quê?|PRISÃO antes da condenação final. A gravidade do crime, por si só, não basta para ela: precisa de motivo concreto.
+V: segregação cautelar; liberdade provisória; inafiançável
+=== 4869688|PP|6.|Reconhecimento por foto
+P: Qual frase sobre reconhecimento, habeas corpus e defesa está certa.
+C: Uma das frases é só bom senso: a foto sozinha não condena.
+A: *O reconhecimento por foto segue o CPP e precisa de outras provas em juízo. >> Art. 226 do CPP e STJ.
+A: Nunca cabe habeas corpus depois da condenação final, nem quando ainda não houve revisão. >> O STJ admite em alguns casos.
+A: Escritório-escola de faculdade não tem prazo em dobro. >> A banca deu como errada: esses núcleos têm.
+A: Prova que viola a vítima de crime sexual vale, se ajudar a defesa. >> Não vale.
+A: Advogado de núcleo de faculdade não é intimado pessoalmente como a Defensoria. >> A banca deu como errada.
+N: "Corroborado" = confirmado. "Dilação probatória" = tempo para produzir prova.
+K: "Corroborado por outras provas" quer dizer o quê?|CONFIRMADO por outras provas. O reconhecimento por foto na delegacia, sozinho, não condena ninguém.
+V: corroborar; dilação probatória; trânsito em julgado
+=== 3138392|LE|4.|Constituição de Pernambuco e segurança
+P: Qual frase sobre segurança pública está na Constituição do Estado.
+C: Nas erradas há uma palavra a mais ou trocada. Ache em cada uma.
+A: O SECRETÁRIO define a política de defesa social, com um Conselho. >> A direção é do Governador, não do secretário.
+A: A Polícia Civil faz polícia ADMINISTRATIVA e apura crimes. >> Ela é polícia JUDICIÁRIA.
+A: O cargo de delegado fica na "Administração Superior" do Executivo. >> Não é assim que a Constituição classifica.
+A: *A Polícia Penal cuida da segurança dos presídios. >> Correto.
+A: Os municípios DEVERÃO criar guardas. >> PODERÃO. É escolha de cada um.
+N: "Deverá" obriga. "Poderá" permite. Essa troca cai muito.
+K: Município é obrigado a criar guarda municipal?|Não. Ele PODERÁ criar. Trocar "poderá" por "deverá" é uma pegadinha clássica de Cebraspe.
+V: polícia judiciária; incumbir; facultado
+=== 3138394|LE|2.|Estatuto do Policial: outro emprego e vantagens
+P: Qual frase repete o Estatuto do Policial Civil.
+C: A certa é a mais comprida. O tamanho assusta, mas as outras trocam o nome da vantagem.
+A: *Policial não pode ter outro trabalho, salvo casos como professor e saúde, com horário compatível e no máximo dois vínculos. >> Está no Estatuto.
+A: É proibido juntar cargos policiais, salvo se uma lei disser o contrário. >> O Estatuto não traz essa abertura para outra lei.
+A: Ajuda de custo não vale para missão no exterior. >> Vale também no exterior.
+A: Quem viaja a serviço recebe GRATIFICAÇÃO por deslocamento. >> Recebe DIÁRIA.
+A: Quem se acidenta recebe auxílio-DOENÇA. >> O nome é auxílio-ACIDENTE.
+N: Viagem curta = diária. Mudança de cidade = ajuda de custo. Acidente = auxílio-acidente.
+K: Diária x ajuda de custo|DIÁRIA: comida e hospedagem em viagem a serviço. AJUDA DE CUSTO: despesa de mudar de sede ou de missão, até no exterior.
+V: ressalvado; acumulação; vantagem
+=== 3138395|LE|2.|Estatuto do Policial: punições
+P: Qual frase repete o Estatuto do Policial Civil.
+C: Confira números e adjetivos: 30 ou 90 dias? leve, média ou grave?
+A: Na remoção, o transporte inclui também alimentação e ESTADIA. >> A banca deu como errada: acrescentaram despesas.
+A: O policial responde nas áreas civil, TRABALHISTA, penal e administrativa. >> Trabalhista não existe aqui: ele é estatutário.
+A: Repreensão pode ser VERBAL e é para falta MÉDIA. >> É por escrito e para falta LEVE (art. 36).
+A: Suspensão de até 90 dias para falta GRAVÍSSIMA. >> Até 30 dias, falta GRAVE (art. 37).
+A: *Se o policial pode atrapalhar a apuração, cabe afastamento de até 30 dias. >> Suspensão preventiva.
+N: Suspensão preventiva não é castigo: é para proteger a apuração.
+K: Estatuto do Policial Civil: repreensão e suspensão|Repreensão: por ESCRITO, falta LEVE (art. 36). Suspensão: até 30 DIAS, falta GRAVE ou reincidência (art. 37). Preventiva: até 30 dias, e não é pena.
+V: repreensão; reincidente; ex officio
+=== 4910295|LE|2.|Remoção do policial
+P: Julgar três frases sobre remoção (mudar o local de trabalho).
+C: "Claro de lotação" = vaga aberta no outro lugar. Para punir, precisa de vaga?
+I: *Não dá para remover o policial para órgão fora da Secretaria. >> Art. 12.
+I: Sem vaga, não há remoção, nem por disciplina. >> Por disciplina, pode sem vaga (art. 15).
+I: *Remover por disciplina exige justificativa do chefe e tira as vantagens das outras remoções. >> Correto.
+N: "Inclusive" na segunda frase é a armadilha: incluiu justamente a exceção.
+K: "Claro de lotação" quer dizer o quê?|VAGA aberta na unidade de destino. A remoção comum precisa dela; a remoção por conveniência da disciplina não.
+V: claro de lotação; acarretar
+=== 3175715|LE|1a.|Demitido sem motivo e de volta (PC-PE 2024)
+S: Um servidor foi demitido ilegalmente. A Justiça mandou que ele voltasse.
+P: Duas perguntas: como se chama essa volta e se ele recebe o que perdeu.
+C: Se a demissão foi errada, o justo é voltar E receber.
+A: Reversão, recebendo. >> Reversão é volta de APOSENTADO.
+A: Reversão, sem receber. >> Reversão é volta de aposentado.
+A: Reintegração, SEM receber. >> O nome está certo, mas ele recebe.
+A: *Reintegração, recebendo. >> Correto.
+A: Recondução, sem receber. >> É voltar ao cargo antigo, por exemplo por não passar no estágio.
+N: "Fazer jus a" = ter direito a.
+K: "Fazer jus ao ressarcimento" quer dizer o quê?|TER DIREITO a receber o que perdeu. O reintegrado (demitido ilegalmente) faz jus; a reversão é do aposentado que volta.
+V: reintegração; reversão; recondução; fazer jus
+=== 3139036|PT|1.|Inventar é fácil, usar bem é difícil
+P: O que o texto sugere sobre as invenções humanas e as consequências delas.
+C: "Sugere" = o texto não diz com as mesmas letras, mas aponta. Desconfie de "sempre" e "integralmente".
+A: Os humanos sempre previram todas as consequências. >> "Sempre" e "todas" exageram; o texto diz o contrário.
+A: Criar ferramentas foi mais COMPLEXO do que entender os efeitos. >> Está invertido: entender os efeitos é que é mais difícil.
+A: As invenções sempre vieram com entendimento completo. >> O texto diz o contrário.
+A: Mexer no mundo de fora sempre foi igual a entender o de dentro. >> O texto mostra que não é igual.
+A: *O maior limite é usar com prudência, não é inventar. >> É a ideia central.
+N: A segunda engana porque usa as palavras do texto na ordem trocada. Confira QUEM é mais difícil que QUEM.
+K: Alternativa com as palavras do texto está certa?|Não por isso. A banca usa as mesmas palavras e troca a relação entre elas. Confira quem faz o quê e o que é maior ou menor.
+V: inferir; prudente
+=== 3139039|PT|1.|Que tipo de texto é este?
+P: Qual tipo predomina no texto, e qual aparece em segundo lugar.
+C: Pergunta-chave: o autor quer CONVENCER ou só EXPLICAR?
+A: Descritivo, com trechos narrativos. >> Descrever é dizer como algo é.
+A: Injuntivo, com trechos descritivos. >> Injuntivo dá instrução, como receita.
+A: *Argumentativo, com trechos expositivos. >> Ele defende uma opinião e usa informações para isso.
+A: Expositivo, com trechos argumentativos. >> Se há opinião defendida, ela manda.
+A: Narrativo, com trechos expositivos. >> Narrar é contar uma história.
+N: "Predomina" = aparece mais, manda. Achou tese, é argumentativo, mesmo cheio de dados.
+K: Expositivo x argumentativo|Expositivo EXPLICA, sem tomar lado. Argumentativo DEFENDE uma opinião e usa dados para convencer.
+V: predominar; injuntivo; tese
+=== 3139040|PT|7.|Duas orações, duas ideias
+P: Que ideia cada trecho passa, na ordem.
+C: O primeiro "que" vem depois de "tão": tão... que. Isso é resultado.
+A: Explicação e condição. >> O "que" depois de "tão" não explica: mostra resultado.
+A: *Consequência e tempo. >> Tão difícil QUE poucos entendem (resultado). "Se" ali vale "quando os mosquitos zumbiam".
+A: Condição e causa. >> Nenhuma das duas serve.
+A: Causa e condição. >> O primeiro é efeito, não causa.
+A: Concessão e conformidade. >> Nenhuma das duas serve.
+N: Nem todo "se" é condição. Troque por "quando": se fizer sentido, é tempo.
+K: "Tão... que" passa qual ideia?|CONSEQUÊNCIA: "era tão difícil que desisti". E o "se" que pode virar "quando" indica TEMPO, não condição.
+V: respectivamente; concessão
+=== 3139042|PT|6.|Mesmo tempo e mesmo modo
+P: Em qual par os dois verbos estão no mesmo tempo E no mesmo modo.
+C: Ponha "talvez" antes. Se combinar, é subjuntivo.
+A: *Cheguemos e aprove. >> Talvez cheguemos, talvez aprove: presente do subjuntivo nos dois.
+A: Poderão e tenham. >> Futuro do indicativo e presente do subjuntivo.
+A: Poderiam e aprendemos. >> Futuro do pretérito e presente ou passado.
+A: Sabíamos e vamos. >> Passado e presente.
+A: Foram e compreendemos. >> "Foram" é passado; "compreendemos", no texto, não é o mesmo tempo.
+N: Teste rápido: "talvez" = subjuntivo; "eu sei que" = indicativo.
+K: Como achar o presente do subjuntivo?|Use TALVEZ antes: talvez eu chegue, talvez ele aprove, talvez tenhamos. Se combina, é subjuntivo.
+V: conjugar
+=== 3139043|PT|3.|O que é "inadvertidamente"
+P: Qual palavra pode entrar no lugar de "inadvertidamente".
+C: Advertir é avisar. Inadvertido é quem não foi avisado, não percebeu.
+A: Irresponsavelmente. >> Irresponsável sabe e não liga.
+A: Despropositadamente. >> É "de forma absurda", sem cabimento.
+A: Fatalmente. >> É "sem poder evitar".
+A: Deliberadamente. >> É o contrário: de propósito.
+A: *Impensadamente. >> Sem perceber, sem pensar.
+N: Quebre a palavra: in (não) + advertido (avisado) + mente.
+K: Inadvertidamente x deliberadamente|Inadvertidamente: SEM perceber. Deliberadamente: DE PROPÓSITO. São opostos.
+V: inadvertidamente; deliberadamente
+=== 3139044|PT|9.|A troca que estraga a frase
+P: ATENÇÃO: qual troca deixaria a frase com ERRO.
+C: "Não seria mantida a correção" = ficaria errado. Quatro trocas são aceitas.
+A: *Cheguemos A um ponto por chegasse EM um ponto. >> Quem chega, chega A. E o verbo deixou de combinar com "nós".
+A: Vai envolver por vão envolver. >> A banca aceitou a troca.
+A: Controle SOBRE por controle DE. >> As duas são aceitas.
+A: Trará PARA o sistema por trará AO sistema. >> As duas são aceitas.
+A: Do que por que. >> "Maior do que" e "maior que" são iguais.
+N: Na norma padrão, "cheguei em casa" vira "cheguei a casa".
+K: "Cheguei em casa" ou "cheguei a casa"?|Na norma padrão, quem chega, chega A: "chegar a um ponto", "chegar ao local". "Em" é da fala do dia a dia.
+V: regência; norma padrão
+=== 3139045|PT|15.|Como se escreve um texto oficial
+P: Qual regra de redação oficial está certa.
+C: Três frases mandam evitar coisas que são normais no texto oficial.
+A: Evitar "portanto" e "contudo", porque são pessoais. >> Conectivos não são pessoais: ajudam a ligar ideias.
+A: Usar muito "Vossa Excelência". >> Usa-se quando precisa, sem exagero.
+A: Evitar vocativo (o chamamento "Senhor Diretor,"). >> O padrão pede vocativo.
+A: *Seguir a norma culta, sem gírias nem regionalismos. >> Correto.
+A: Usar muitas retomadas para mostrar cultura. >> Retomar serve para clareza, não para se exibir.
+N: "Anafórica" é a palavra que retoma algo já dito: ele, isso, tal.
+K: "Expressão anafórica" quer dizer o quê?|A que RETOMA algo dito antes (ele, isso, tal documento). É permitida no texto oficial para dar clareza, não para enfeitar.
+V: anafórico; vocativo; conectivo
+=== 3175767|PT|2.|Trocar "no entanto" (PC-PE 2024)
+P: Qual palavra cabe no lugar de "no entanto" sem mudar o sentido.
+C: "No entanto" = mas. Procure outra que seja "mas".
+A: Conquanto. >> É "embora": também é contraste, mas muda a construção da frase.
+A: Sobretudo. >> É "principalmente".
+A: Portanto. >> É conclusão.
+A: *Todavia. >> É "mas".
+A: Dessa forma. >> É conclusão.
+N: Grupo do MAS: porém, contudo, todavia, entretanto, no entanto. Decore os cinco.
+K: "Conquanto" quer dizer o quê?|EMBORA. Não confunda com "contanto que" (desde que) nem com "contudo" (mas).
+V: conquanto; todavia
+=== 3175781|PT|15.|Em nome do serviço público (PC-PE 2024)
+P: Qual é o nome do atributo: escrever em nome do serviço e para o bem de todos.
+C: Quem escreve não é a pessoa, é o órgão.
+A: Coerência. >> Ideias que combinam entre si.
+A: Objetividade. >> Ir direto ao assunto.
+A: Formalidade. >> Tratamento e linguagem adequados.
+A: *Impessoalidade. >> Sem marca pessoal de quem assina.
+A: Padronização. >> Mesmo formato para todos.
+N: Impessoal = sem a pessoa. O nome já explica.
+K: Impessoalidade na redação oficial: traduza|Quem fala é o ÓRGÃO, não a pessoa. Sem opinião, sem elogio, sem "eu".
+V: impessoalidade; atributo
+=== 3175791|PT|15.|Padrão ofício (PC-PE 2024)
+P: Julgar três frases sobre o formato do ofício.
+C: Na segunda, há um "não" escondido: "quando NÃO seja só para encaminhar".
+I: *O cabeçalho aparece só na primeira página, no centro. >> Manual de Redação.
+I: *Se o ofício não é só para encaminhar documento, ele tem introdução, desenvolvimento e conclusão. >> Correto.
+I: *Endereço, telefone e e-mail do órgão podem ir no rodapé. >> Correto.
+N: Todas certas. Frases que descrevem a rotina, sem "sempre" nem "nunca", costumam estar certas.
+K: Ofício que só encaminha documento precisa de três partes?|Não. Ele pode ser curto, dizendo só o que está enviando. Introdução, desenvolvimento e conclusão são para os demais.
+V: expediente; facultado
+=== 4910325|PT|15.|Escrevendo para um ministro
+P: Três respostas em ordem: endereço, chamamento e abreviatura.
+C: Use um filtro por vez. Ministro é Excelência? Então toda opção com "V. Sa." cai.
+A: Sua Senhoria; Senhor Ministro; V. Sa. >> Ministro não é Senhoria.
+A: *A Sua Excelência o Senhor; Senhor Ministro; V. Exa. >> Correto.
+A: Sua Excelência; Excelentíssimo Ministro; V. Sa. >> A abreviatura está errada.
+A: A Sua Excelência o Senhor; EXCELENTÍSSIMO Senhor Ministro; V. Exa. >> Excelentíssimo é só para os chefes dos três Poderes.
+A: Sua Senhoria; Excelentíssimo; V. Exa. >> Os dois primeiros erram.
+N: VOCATIVO é como você chama a pessoa no começo. ENDEREÇAMENTO é o que vai no envelope.
+K: Vocativo x endereçamento|Vocativo: o chamamento no começo ("Senhor Ministro,"). Endereçamento: para quem vai ("A Sua Excelência o Senhor..."). "Excelentíssimo" só para chefes de Poder.
+V: vocativo; respectivamente
+=== 1881701|PT|13.|Duas vírgulas, a mesma regra
+P: Dizer se as vírgulas depois de "Por volta dos vinte anos" e "Até que um dia" têm o mesmo motivo.
+C: As duas expressões dizem QUANDO e estão no começo da frase.
+I: *As duas vírgulas seguem a mesma regra. >> Separam a expressão de tempo que foi para a frente.
+N: Tempo, lugar ou modo no começo da frase pede vírgula.
+K: Por que há vírgula em "Até que um dia, ela voltou"?|Porque a expressão de TEMPO foi para o começo. Chama-se adjunto adverbial deslocado.
+V: deslocado
+=== 1881707|PT|14.|De "é pisoteado" para "se pisoteia"
+P: Dizer se a troca mantém a frase correta.
+C: "Que", antes do verbo, puxa o "se" para perto dele: que SE pisoteia.
+I: *Pode trocar "é pisoteado, amassado e moldado" por "se pisoteia, se amassa e se molda". >> As duas são voz passiva.
+N: Correção gramatical é uma coisa, estilo é outra. Pode soar estranho e estar certo.
+K: "É pisoteado" e "se pisoteia": qual a diferença?|Nenhuma no sentido: as duas são voz PASSIVA. A primeira é com SER + particípio; a segunda, com verbo + SE.
+V: voz passiva; preservar
+=== 435329|PT|10.|Trocar "lhes" por "os"
+P: Dizer se dá para trocar "lhes" por "os" depois de oferecer.
+C: Pergunte: oferecer o quê? a quem? "Lhes" é o "a quem".
+I: Pode, porque "oferecer" aceita os dois. >> Não aceita: a pessoa é sempre "a quem".
+N: "Dupla regência" é explicação bonita para enganar. Teste na frase: "ofereceu-os vagas" fica errado.
+K: Lhe/lhes x o/os|LHE = A ELE, a quem (ofereceu-lhe vagas). O = ELE, o quê (viu-o). Se cabe "a ele", use lhe.
+V: regência; sem prejuízo de
+=== 1741044|PT|2.|Trocar "apesar de"
+P: Qual locução cabe no lugar de "Apesar de" na frase "Apesar desses desincentivos...", mantendo sentido e correção.
+C: Depois de "apesar de" vem um NOME, não um verbo. A troca também precisa aceitar nome.
+A: Embora. >> Mesmo sentido, mas pede verbo: "embora haja desincentivos".
+A: Ainda que. >> Mesmo sentido, mas pede verbo.
+A: *Não obstante. >> Mesmo sentido e aceita nome: "não obstante esses desincentivos".
+A: Mesmo se. >> Pede verbo e muda o sentido.
+N: São dois testes: sentido E encaixe na frase. Três passam no primeiro e caem no segundo.
+K: "Não obstante" e "embora": por que não são trocáveis sempre?|As duas são "apesar de", mas EMBORA pede verbo ("embora chova") e NÃO OBSTANTE aceita nome ("não obstante a chuva").
+V: não obstante; locução; concessão
+=== 3599833|PT|1.|"Sempre" e o tom categórico
+P: Dizer se a palavra "sempre" deixa a frase com tom de certeza total.
+C: Categórico = sem dúvida, absoluto.
+I: *"Sempre" dá um tom categórico ao trecho. >> É palavra absoluta, sem exceção.
+N: A questão pergunta o EFEITO da palavra, não se o autor tem razão.
+K: "Tom categórico" quer dizer o quê?|Tom de CERTEZA absoluta, sem dúvida. Palavras que criam esse tom: sempre, nunca, todos, jamais.
+V: categórico
+=== 3717579|PT|6.|"Muita" é adjetivo?
+P: Dizer se "muita", em "muita sensibilidade", é adjetivo.
+C: "Muita" diz COMO é a sensibilidade ou QUANTO dela há?
+I: "Muita" é adjetivo, porque qualifica sensibilidade. >> Ela indica quantidade: é pronome indefinido.
+N: Adjetivo = como é. Pronome indefinido = quanto, sem número exato.
+K: "Muita sensibilidade": qual a classe de "muita"?|PRONOME INDEFINIDO: diz quantidade vaga antes do nome. Adjetivo diria uma qualidade, como "forte sensibilidade".
+V: pronome indefinido
+=== 4769844|PT|6.|"Muito bem"
+P: Dizer se "muito" aumenta a força de "bem".
+C: "Bem" é advérbio. Quem mexe com advérbio é outro advérbio.
+I: *"Muito" intensifica "bem". >> Muito bem é mais do que bem.
+N: Muito + nome = pronome (muita gente). Muito + advérbio, adjetivo ou verbo = advérbio (muito bem).
+K: "Muito" é pronome ou advérbio?|Antes de NOME, pronome (muito dinheiro, muita gente: varia). Com verbo, adjetivo ou advérbio, é ADVÉRBIO (muito bem: não varia).
+V: intensificar
+=== 4712732|PT|7.|Para quê?
+P: Dizer se "para não virar um agente de destruição" passa ideia de finalidade.
+C: Pergunte "para quê?". Se o trecho responde, é finalidade.
+I: *O trecho mostra o objetivo de quem age. >> "Para" + verbo no infinitivo = finalidade.
+N: "Denota" = mostra, indica.
+K: "Denota ideia de finalidade": traduza|MOSTRA o objetivo. "Estudo para passar": para quê? Para passar. Finalidade.
+V: denotar; finalidade
+=== 4810060|PT|7.|Concluiu o quê?
+P: Dizer se a oração que começa com "que" completa o verbo concluiu.
+C: Pergunte: a pesquisa concluiu O QUÊ? Troque a resposta por ISSO.
+I: *"Que a diferença... é latente" é objeto direto de "concluiu". >> A pesquisa concluiu ISSO.
+N: Coube ISSO sem preposição depois do verbo, é objeto direto.
+K: Como achar a oração objetiva direta?|Troque a oração inteira por ISSO: "concluiu que errou" = "concluiu isso". Sem preposição, é objeto direto.
+V: oração; latente
+=== 4810067|PT|7.|Denúncias podem ser feitas
+P: Duas coisas: o verbo está na voz passiva? "Denúncias" sofre a ação?
+C: A denúncia faz alguma coisa ou é feita por alguém?
+I: *Está na voz passiva, e "denúncias" é sujeito paciente. >> As denúncias recebem a ação.
+N: Paciente = recebe a ação, como o paciente recebe o remédio.
+K: "Sujeito paciente" é qual?|O que RECEBE a ação: "denúncias são feitas". Agente é o que FAZ: "a vítima fez a denúncia".
+V: voz passiva; sujeito paciente
+=== 4712742|PT|8.|"Que" sem vírgula
+P: Dizer se a oração é necessária para saber DE QUAIS pesquisas se fala.
+C: Não há vírgula antes do "que". Isso quer dizer restrição.
+I: *O trecho é indispensável, porque diz quais pesquisas são. >> Só as que foram tiradas do bolso.
+N: Sem vírgula, restringe (só esses). Com vírgula, explica (todos).
+K: "Delimita a referência" quer dizer o quê?|Diz exatamente DE QUAL se fala. É a função da oração RESTRITIVA, sem vírgula: "os alunos que estudam passam" (só esses).
+V: delimitar; imprescindível
+=== 4810066|PT|2.|"A despeito de"
+P: Duas coisas: "apesar de" é concessão? Pode virar "a despeito de"?
+C: Concessão = houve um obstáculo, mas a coisa aconteceu mesmo assim.
+I: *É concessão e a troca é possível. >> Apesar de = a despeito de = não obstante.
+N: Não confunda com "a respeito de", que é "sobre".
+K: A despeito de x a respeito de|A DESPEITO de = apesar de. A RESPEITO de = sobre. Uma letra muda tudo.
+V: não obstante; concessão
+=== 4810070|PT|14.|"De os" ou "dos"?
+P: Dizer se é OBRIGATÓRIO juntar "de" + "os" em "Apesar de os números serem alarmantes".
+C: "Os números" é sujeito de "serem". Sujeito não se gruda na preposição.
+I: Deve-se escrever "dos". >> Na norma padrão, fica separado: "de os números serem".
+N: Veja se depois vem um verbo no infinitivo com esse sujeito. Se vem, separe.
+K: "Antes de o juiz chegar" ou "antes do juiz chegar"?|Norma padrão: "antes DE O juiz chegar", porque "o juiz" é sujeito de chegar. Sem verbo depois, junta: "antes do juiz".
+V: contração; norma padrão
+=== 1881668|PT|1.|Os únicos serviços
+P: Dizer se dá para concluir que SÓ há saúde e educação no povoado.
+C: Uma palavra decide: "únicos".
+I: Os únicos serviços públicos do povoado são saúde e educação. >> O texto cita esses dois, mas não diz que são só eles.
+N: Citar não é o mesmo que limitar. "Únicos", "só" e "apenas" precisam estar no texto.
+K: O texto cita saúde e educação. Dá para dizer que são os ÚNICOS serviços?|Não. Citar dois não quer dizer que só existem dois. "Únicos" precisa estar dito.
+V: inferir
+=== 538155|PT|3.|O que são benesses
+P: Dizer se "benesses" foi usada como privilégios.
+C: O começo da palavra ajuda: BEM. É algo bom que se recebe.
+I: *Benesses = privilégios. >> Vantagens, favores.
+N: Não conhece a palavra? Olhe se a frase em volta é positiva ou negativa e troque.
+K: Benesse|Vantagem, favor, privilégio. "As benesses do cargo" = as vantagens do cargo.
+V: benesse
+=== 4253269|PT|6.|"Como" é advérbio?
+P: Dizer se a palavra "como", naquele trecho, é advérbio.
+C: "Como" muda de classe conforme a frase. Tente trocar por "igual a", "porque" ou "de que modo".
+I: "Como" ali é advérbio. >> Ali ele liga termos: é conjunção.
+N: Advérbio responde "de que modo?" ("não sei como fazer"). Se só liga, é conjunção.
+K: "Como": quando é advérbio e quando é conjunção?|Advérbio: "de que modo" (veja COMO ele fez). Conjunção: compara ou dá causa ("fala COMO o pai"; "COMO chovia, fiquei").
+V: conjunção
+=== 4082472|PT|6.|Duas palavras da mesma classe
+P: Em qual par as duas palavras têm a mesma classe gramatical.
+C: Dê a classe das duas antes de passar para a próxima opção.
+A: Vista e contumaz. >> "Contumaz" é adjetivo (teimoso, que repete); "vista" não é.
+A: *Quaisquer e própria. >> As duas são pronomes ali.
+A: Nenhuma e melhor. >> Pronome e comparativo.
+A: Alegadas e certas. >> "Alegadas" é adjetivo; "certas", antes do nome, é pronome.
+A: "O" e "nem". >> "Nem" é conjunção.
+N: "Certas pessoas" (algumas) é pronome. "Respostas certas" (corretas) é adjetivo. A posição muda a classe.
+K: "Certas pessoas" x "pessoas certas"|CERTAS pessoas = algumas (pronome indefinido). Pessoas CERTAS = adequadas (adjetivo).
+V: pronome indefinido; contumaz
+=== 4037444|PT|7.|Função de cada termo
+P: Em qual opção o nome da função combina com o termo.
+C: "Visto COMO cultura": o termo depois de "como" diz o que o sujeito é.
+A: "O fenômeno da cultura": objeto direto. >> A banca deu como errada: ali a função é outra.
+A: *"Como cultura": predicativo do sujeito. >> Diz uma qualidade ou classificação do sujeito.
+A: "De Deus": adjunto adnominal. >> A banca deu como errada.
+A: "Valores espirituais": complemento nominal. >> Não completa um nome com preposição.
+A: "Certo equilíbrio": sujeito. >> Não é dele que o verbo fala.
+N: Sem o texto completo é difícil. Na prova, volte sempre à linha indicada.
+K: "É visto como cultura": qual a função de "como cultura"?|PREDICATIVO do sujeito: diz o que o sujeito é considerado. Funciona assim com ver, considerar, tratar.
+V: predicativo
+=== 4712738|PT|8.|"Que" retoma ou completa?
+P: Dizer se o "que" retoma a palavra anterior, como pronome relativo.
+C: Faça dois testes: troque por "o qual" e depois por "isso".
+I: O "que" é pronome relativo e retoma o termo anterior. >> Ali ele só inicia uma oração que completa outra palavra.
+N: "O livro QUE li" (o qual) = pronome. "Quero QUE venha" (isso) = conjunção.
+K: "Que": teste do "o qual" e do "isso"|Cabe O QUAL: pronome relativo, retoma algo. Cabe ISSO no lugar da oração: conjunção integrante, não retoma nada.
+V: coesão; conjunção
+=== 3139046|IN|1.|Conta padrão e administrador
+P: Qual é a principal diferença entre os dois tipos de conta no Windows 10.
+C: Administrador mexe no que afeta o computador INTEIRO.
+A: As duas podem o mesmo. >> Não podem.
+A: Conta padrão precisa de senha. >> Senha é opcional nas duas.
+A: *Só o administrador muda data e hora do sistema. >> Afeta todos os usuários.
+A: Conta padrão não instala nenhum aplicativo. >> Instala alguns, como os da loja.
+A: Conta de administrador não pode mudar de nome. >> Pode.
+N: A quarta engana por ser quase verdade. Conta padrão não instala programa que afeta todos, mas instala outros.
+K: O que só o administrador do Windows faz?|O que afeta TODOS os usuários: mudar data e hora, instalar programa para todos, criar contas. A conta padrão ainda instala apps da loja.
+V: privilégio
+=== 3139048|IN|8.|=MED não é média
+S: A planilha tem, de A1 a A4, os números 5, 8, 7 e 2.
+P: Quanto dá =MED(A1:A4).
+C: MED é MEDiana, não média. Ponha em ordem: 2, 5, 7, 8.
+A: 5 >> É só o primeiro da lista.
+A: 3 >> Não vem de nenhuma conta aqui.
+A: 4 >> Não vem de nenhuma conta aqui.
+A: 5,5 >> É a MÉDIA: 22 dividido por 4. A armadilha está aqui.
+A: *6 >> Os do meio são 5 e 7. A metade entre eles é 6.
+N: MED = mediana. MÉDIA = média. São funções diferentes.
+K: =MED e =MÉDIA no Excel|MED: MEDIANA (põe em ordem e pega o do meio; se forem dois, faz a média deles). MÉDIA: soma e divide. Para 2, 5, 7, 8: MED = 6, MÉDIA = 5,5.
+V: mediana
+=== 3139049|IN|10.|Slide mestre
+P: Para que serve o Slide Mestre no PowerPoint.
+C: Mestre é quem manda nos outros. Mudou nele, mudou em todos.
+A: Ordem das animações. >> É o painel de animação.
+A: Cópia de segurança. >> É salvamento, não tem a ver.
+A: *Mudar o visual de toda a apresentação de uma vez. >> Fonte, cor, logotipo e posição.
+A: Comentários de revisão. >> É a guia Revisão.
+A: Transição entre slides. >> É a guia Transições.
+N: "Global" = de tudo de uma vez.
+K: Para que serve o Slide Mestre?|Para mudar o VISUAL de todos os slides de uma vez: fonte, cores, logotipo, posição. Fica na guia Exibir.
+V: global
+=== 3139050|IN|6.|Backup incremental
+P: O que diferencia o backup incremental dos outros.
+C: Incremento é um pouquinho a mais. Ele copia só o que mudou.
+A: *O arquivo costuma ser menor. >> Copia só o que mudou desde o último backup.
+A: É feito com menos frequência que o diferencial. >> Frequência é escolha de cada um, não característica.
+A: Restaura sozinho, sem os anteriores. >> Precisa do completo e de TODOS os incrementais.
+A: Fica sempre em disco externo. >> O lugar não define o tipo.
+A: Copia tudo. >> Isso é o completo.
+N: Incremental: cópia rápida e pequena, restauração demorada. Diferencial: o contrário.
+K: Incremental: vantagem e desvantagem|Vantagem: PEQUENO e rápido de fazer. Desvantagem: para restaurar, precisa do completo e de TODOS os incrementais, na ordem.
+V: incremental
+=== 3139056|IN|3.|Pesquisar só em um site
+P: Qual comando do Google mostra só resultados de um site.
+C: O comando tem o nome do que você quer: site.
+A: *site: >> Só aquele site.
+A: inurl: >> Palavra no endereço, de qualquer site.
+A: filetype: >> Tipo de arquivo, como pdf.
+A: exclude: >> Não existe. Para tirar, usa-se o sinal de menos.
+A: related: >> Sites PARECIDOS com aquele.
+N: Na prática, escreva sem espaço depois dos dois pontos: site:alepe.pe.gov.br.
+K: site: x related: no Google|SITE: resultados só daquele site. RELATED: sites parecidos com ele. FILETYPE: tipo de arquivo.
+V: operador
+=== 3139091|RL|7.|Cinco letras, todas consoantes
+S: PERNAMBUCO tem 10 letras, todas diferentes: 6 consoantes e 4 vogais. Formam-se grupos de 5 letras, e um é sorteado.
+P: Qual a chance de o grupo sorteado só ter consoantes.
+C: Conjunto = a ordem não importa. Logo, é combinação.
+A: 1/14 >> Não bate com a conta.
+A: *1/42 >> 6 grupos bons em 252: 6/252 = 1/42.
+A: 1/30 >> Não bate com a conta.
+A: 1/21 >> É o dobro do certo.
+A: 1/7 >> Muito alto.
+N: Duas contas: quantos grupos existem (C10,5 = 252) e quantos servem (C6,5 = 6). Depois divida.
+K: 10 letras, 6 consoantes. Grupos de 5 só com consoantes: qual a chance?|C(6,5) / C(10,5) = 6/252 = 1/42. "Conjunto" avisa que a ordem não importa: combinação.
+V: conjunto
+=== 3139094|RL|10.|Ana não é policial
+S: Uma das tarefas do policial civil é preservar o local do crime. Ana não é policial civil.
+P: O que dá para concluir com CERTEZA.
+C: O enunciado diz o que o policial faz. Não diz que SÓ ele faz.
+A: Ana não preserva local de crime. >> Ela pode ser bombeira, por exemplo.
+A: Se Ana preserva, ela é policial. >> Inverteu a frase.
+A: *Se Ana fosse policial, teria essa tarefa. >> É a regra aplicada a ela.
+A: Se Ana não é policial, então não preserva. >> Negar os dois lados não vale.
+A: Para preservar, é preciso ser policial. >> O enunciado não diz isso.
+N: De "todo policial faz X" você só tira duas coisas: fulano é policial, então faz; fulano não faz, então não é policial.
+K: "Todo policial preserva o local. Ana não é policial." O que se conclui?|NADA sobre Ana preservar ou não. Outra pessoa pode fazer o mesmo. Só vale: se ela fosse policial, teria a tarefa.
+V: premissa; condição necessária
+=== 3139099|RL|9.|Negar duas coisas ligadas por "e"
+S: Fox disse: nadei em MENOS de 70 segundos E saltei MAIS de 1,65 m. É mentira.
+P: Qual frase é a negação do que ele disse.
+C: Faça duas trocas: "e" vira "ou", e cada parte é negada com o igual junto.
+A: *70 segundos ou mais OU 1,65 m ou menos. >> As duas trocas certas.
+A: Mais de 70 ou menos de 1,65. >> Esqueceu o igual: e se foram 70 exatos?
+A: Mais de 70 E menos de 1,65. >> Manteve o "e" e esqueceu o igual.
+A: 70 ou mais E 1,65 ou menos. >> Manteve o "e".
+A: Não nadou em menos de 70 E não saltou mais de 1,65. >> Manteve o "e".
+N: O contrário de "menos de 70" é "70 ou mais".
+K: Negação de "menos de 70" e de "mais de 1,65"|Menos de 70 → 70 OU MAIS. Mais de 1,65 → 1,65 OU MENOS. O valor exato sempre entra na negação.
+V: negação
+=== 3139100|RL|2.|Dois dias de patrulha
+S: No segundo dia, o grupo andou 30% menos que no primeiro. No total foram 34 km.
+P: Quantos km foram andados no PRIMEIRO dia.
+C: 30% menos = 70% do primeiro. Então o total é 100% + 70% = 170%.
+A: 18 km. >> Daria 18 + 12,6 = 30,6.
+A: *20 km. >> 20 + 14 = 34. Fechou.
+A: 14 km. >> É o do segundo dia.
+A: 12 km. >> Daria 20,4.
+A: 16 km. >> Daria 27,2.
+N: Teste as alternativas: some com 70% dela mesma. A que der 34 é a resposta.
+K: "30% menos que no dia anterior": por quanto multiplico?|Por 0,7. Se o primeiro é x, o total é x + 0,7x = 1,7x. 1,7x = 34, então x = 20.
+V: em virtude de
+=== 3139109|RL|2.|Mais gente, mais máquina, mais munição
+S: 10 policiais com 3 máquinas fazem 2.000 munições em 4 horas. Agora são 15 policiais, 4 máquinas e 4.250 munições.
+P: Quantas horas por dia agora.
+C: Mais policiais e mais máquinas diminuem o tempo. Mais munição aumenta.
+A: 4 horas. >> Não bate.
+A: 4 horas e 30 minutos. >> Perto, mas não é.
+A: *4 horas e 15 minutos. >> 4 x (10/15) x (3/4) x (4250/2000) = 4,25 horas.
+A: 5 horas e 30 minutos. >> Não bate.
+A: 5 horas e 50 minutos. >> Não bate.
+N: 0,25 hora não são 25 minutos. É um quarto de hora: 15 minutos.
+K: 4,25 horas são quantas horas e minutos?|4 horas e 15 MINUTOS. Multiplique a parte depois da vírgula por 60: 0,25 x 60 = 15.
+V: demanda
+=== 3175835|RL|2.|Mutirão para zerar os casos (PC-PE 2024)
+S: 30 agentes, 6 horas por dia, em 40 dias, fizeram a lista cair de 90 para 70 casos. Agora são 50 agentes, 8 horas por dia.
+P: Em quantos dias os casos que SOBRARAM chegam a zero.
+C: Faltam 70, não 90. E em 40 dias só resolveram 20.
+A: Menos de 45. >> Não bate.
+A: Entre 45 e 50. >> Não bate.
+A: Entre 50 e 55. >> Não bate.
+A: Entre 55 e 60. >> Não bate.
+A: *Mais de 60. >> 40 x (30/50) x (6/8) x (70/20) = 63 dias.
+N: Separe antes da conta: resolvidos = 20, faltam = 70. O erro mais comum é trocar os dois.
+K: De 90 casos para 70: quantos foram resolvidos e quantos faltam?|Resolvidos: 20. Faltam: 70. Na regra de três, o trabalho JÁ feito é 20 e o trabalho A FAZER é 70.
+V: mutirão
+=== 3175840|RL|3.|Quanto restou (PC-PE 2024)
+S: Havia 90 casos. Depois de 40 dias, ficaram 70.
+P: Quantos por cento RESTARAM.
+C: "Remanesceram" = sobraram. A conta é 70 de 90.
+A: Menos de 30%. >> 22% é o que foi RESOLVIDO. Pegadinha.
+A: Entre 30% e 55%. >> Não bate.
+A: Entre 55% e 70%. >> Não bate.
+A: *Entre 70% e 80%. >> 70/90 = 77,8%.
+A: Mais de 80%. >> Não bate.
+N: Os números de roubos e assassinatos não servem para nada aqui. A banca põe dado a mais.
+K: "Remanescer" quer dizer o quê?|SOBRAR, continuar existindo. "Casos que remanesceram" = casos que restaram: 70 de 90 = 77,8%.
+V: remanescer
+=== 3175852|RL|9.|Frase equivalente ao "se... então" (PC-PE 2024)
+S: P4: "Se não preciso tentar roubá-lo, não cometi esse crime."
+P: Qual frase diz a MESMA coisa com outras palavras.
+C: Regra do "Neymar": NEga a primeira, troca por OU, MAntém a segunda.
+A: *Preciso tentar roubá-lo OU não cometi esse crime. >> Negou a primeira, manteve a segunda.
+A: Se preciso, cometi. >> Só negou os dois lados, sem inverter.
+A: Preciso, MAS não cometi. >> "Mas" vale "e", não "ou".
+A: Se não cometi, não preciso. >> Só inverteu, sem negar.
+A: Precisava E cometi. >> Não é equivalente.
+N: A negação de "não preciso" é "preciso". Duas negações se cancelam.
+K: Equivalência de "se P, então Q" com OU|NEgue P, troque por OU, MAntenha Q: "Se chove, molho" = "Não chove OU molho". Macete: NE-MA.
+V: equivalente; proposição
+=== 435396|RL|13.|Doze depósitos a juros simples
+S: A pessoa depositou R$ 500 por mês, 12 vezes, a 10% ao mês de juros simples. Nunca tirou nada.
+P: Dizer se, no dia do último depósito, ela tinha MAIS de R$ 9.000.
+C: Cada depósito fica um tempo diferente: o primeiro rende 11 meses, o último rende zero.
+I: *O total passa de R$ 9.000. >> Depósitos: 12 x 500 = 6.000. Juros: 50 x (11+10+...+1) = 50 x 66 = 3.300. Total: 9.300.
+N: Nos juros simples, cada R$ 500 rende sempre R$ 50 por mês. Conte quantos meses no total.
+K: Depósitos mensais a juros simples: como somar?|Some os depósitos e depois os juros: juro de um mês x total de meses. 12 depósitos rendem 11+10+...+0 = 66 meses. 66 x 50 = 3.300.
+V: montante
+=== 3139119|CT|1.|Para que serve a contabilidade
+P: Qual é o OBJETIVO da contabilidade.
+C: As outras são meios. Objetivo é o fim: para quem tudo isso é feito?
+A: Dar lucro. >> Quem dá lucro é o negócio.
+A: Apurar o resultado. >> É uma etapa.
+A: Fazer as demonstrações. >> É uma etapa.
+A: *Dar informação a quem precisa decidir. >> É a finalidade.
+A: Lançar nos livros. >> É uma etapa.
+N: Pergunte "para quê?" depois de cada opção. A que não tiver outro "para quê" é o objetivo.
+K: Lançar, apurar e demonstrar são objetivos da contabilidade?|Não, são MEIOS. O objetivo é INFORMAR os usuários (sócio, banco, governo) para decidirem.
+V: fidedigno; finalidade
+=== 3139120|CT|3.|A conta que joga contra
+P: Qual conta fica no patrimônio líquido, mas DIMINUI ele.
+C: São dois filtros: estar no PL e ter natureza contrária (devedora).
+A: Capital social. >> Está no PL e aumenta.
+A: Adiantamento a sócios. >> É do ativo.
+A: *Ações em tesouraria. >> A empresa comprou as próprias ações: o PL diminui.
+A: Ajuste de avaliação patrimonial. >> Está no PL, mas não é sempre contrária.
+A: Dividendos a pagar. >> É dívida, fica no passivo.
+N: "Natureza contrária" = conta redutora, retificadora.
+K: Ações em tesouraria: o que são e onde ficam?|Ações da própria empresa que ela comprou de volta. Ficam no PL, DIMINUINDO o valor (conta redutora, saldo devedor).
+V: ações em tesouraria; conta redutora
+=== 3139128|CT|5.|Pagou a dívida com juros
+S: A empresa pagou uma dívida de R$ 50 mil e mais R$ 5 mil de juros. Parte em dinheiro, parte no cartão.
+P: Que tipo de fato contábil é esse.
+C: Separe em dois: pagar a dívida (troca) e pagar juros (perda).
+A: Misto AUMENTATIVO. >> Seria se ela ganhasse, como em um desconto.
+A: *Misto DIMINUTIVO. >> Houve troca e também perda de 5 mil.
+A: Modificativo aumentativo. >> Houve troca junto, então é misto.
+A: Modificativo diminutivo. >> Só seria se fosse apenas perda.
+A: Permutativo. >> Só seria sem juros.
+N: A forma de pagar (dinheiro ou cartão) está ali para distrair.
+K: Fato permutativo, modificativo ou misto?|PERMUTATIVO: só troca. MODIFICATIVO: só ganho ou só perda. MISTO: os dois. Pagar com juros = misto diminutivo; com desconto = misto aumentativo.
+V: permutativo; duplicata
+=== 3139129|CT|7.|Balancete: ache a errada
+P: ATENÇÃO: pede a INCORRETA.
+C: Uma delas usa uma palavra forte: "obrigatória".
+A: Pode ter 2, 4, 6 ou 8 colunas. >> Verdade.
+A: Não mostra todos os erros. >> Verdade.
+A: É para uso interno. >> Verdade.
+A: Confere se débitos e créditos fecham. >> Verdade.
+A: *A lei das sociedades OBRIGA a fazer. >> É a errada: a Lei 6.404 não o lista entre as demonstrações.
+N: Você marcou uma frase verdadeira. Escreva "quero a errada" ao lado do enunciado.
+K: O balancete é obrigatório pela Lei das S.A.?|Não. É uma conferência de uso INTERNO: débitos = créditos. Obrigatórias são demonstrações como balanço e DRE.
+V: balancete
+=== 3139131|CT|8.|Empréstimo para sócio
+P: Em que lugar do balanço fica o dinheiro que a empresa emprestou ao sócio.
+C: A empresa vai RECEBER, então é ativo. Com sócio, a lei manda pôr no longo prazo.
+A: No patrimônio líquido. >> É direito a receber, não é capital.
+A: *No ativo não circulante, realizável a longo prazo. >> Lei 6.404, art. 179, II.
+A: Em investimentos, no ativo CIRCULANTE. >> Investimento nem fica no circulante.
+A: Despesa antecipada. >> Isso é despesa paga antes, como seguro.
+A: No PASSIVO. >> Passivo é o que ela DEVE. Aqui ela tem a receber.
+N: Empréstimo PARA sócio = ativo. Empréstimo DE sócio = passivo.
+K: Empréstimo a sócio: em que grupo e por quê?|ATIVO não circulante, realizável a LONGO PRAZO, mesmo que o prazo seja curto, porque não é negócio usual da empresa (Lei 6.404, art. 179, II).
+V: ativo; realizável a longo prazo
+=== 3139138|CT|4.|Regras da escrituração
+P: Qual frase sobre os lançamentos está certa.
+C: Há dois livros: o Diário (por data) e o Razão (por conta).
+A: *Há 4 fórmulas de lançamento. >> 1 débito e 1 crédito; 1 e vários; vários e 1; vários e vários.
+A: Os lançamentos são registrados no RAZÃO. >> O registro nasce no DIÁRIO.
+A: O Diário não é obrigatório. >> É obrigatório.
+A: As demonstrações são copiadas no RAZÃO. >> É no Diário.
+A: Não pode haver um débito e vários créditos. >> Pode: é a segunda fórmula.
+N: Diário = o que aconteceu a cada DIA. Razão = a história de cada CONTA.
+K: Livro Diário x livro Razão|DIÁRIO: tudo em ordem de data, obrigatório. RAZÃO: separado por conta. As 4 fórmulas: 1-1, 1-vários, vários-1, vários-vários.
+V: escrituração; livro razão
+=== 3175864|CT|9.|O que a DRE mostra (PC-PE 2024)
+P: O que as normas mandam a demonstração de resultado apresentar.
+C: Procure a frase sem proibição estranha ("excluam", "deixando de").
+A: Resultados SEM separar operacional de não operacional. >> Esse não é o critério exigido.
+A: Só negócios que continuam, sem mostrar os encerrados. >> Os encerrados têm de aparecer separados.
+A: Dividendo por ação. >> Não é na DRE que isso aparece como exigência.
+A: Todos os custos, até os de OPORTUNIDADE. >> Custo de oportunidade não é registrado na contabilidade.
+A: *Resultados abrangentes que mexeram na posição dos sócios. >> Foi o gabarito, pela norma atual.
+N: Só 57% acertaram. É uma questão de norma específica; guarde o termo "resultado abrangente".
+K: Custo de oportunidade entra na DRE?|Não. É o que se deixou de ganhar com outra escolha; a contabilidade não registra. Já as operações descontinuadas aparecem, e separadas.
+V: resultado abrangente; custo de oportunidade
+=== 3139157|ES|3.|Média, mediana e moda das perícias
+S: Perícias por dia: 18, 16, 18, 15 e 13.
+P: Qual frase sobre esses números está certa.
+C: Faça as três contas antes de ler as opções. Em ordem: 13, 15, 16, 18, 18.
+A: Moda igual à mediana. >> Moda 18, mediana 16.
+A: *As três são números inteiros. >> Moda 18, média 80/5 = 16, mediana 16.
+A: Assimetria à esquerda. >> A banca não aceitou: média e mediana são iguais.
+A: Média entre 16 e 17. >> É 16 exatos, não maior que 16.
+A: A mediana é o valor que mais aparece. >> Essa é a definição da MODA.
+N: A última troca a definição: "mais frequente" é moda.
+K: Moda, mediana e média em três palavras|MODA: o que mais aparece. MEDIANA: o do meio, em ordem. MÉDIA: soma dividida pela quantidade.
+V: moda; mediana
+=== 3139162|ES|9.|Brinquedos com defeito: total
+S: 50% são carrinhos (0,5% com defeito), 30% bonecas (1% com defeito) e 20% quebra-cabeças (2% com defeito).
+P: Qual a porcentagem TOTAL de brinquedos com defeito.
+C: Imagine 10.000 brinquedos e conte os defeituosos de cada tipo.
+A: Até 0,5%. >> Isso é só a taxa dos carrinhos.
+A: Entre 0,5% e 0,75%. >> Baixo demais.
+A: Entre 0,75% e 0,9%. >> Baixo demais.
+A: *Entre 0,9% e 1%. >> 25 + 30 + 40 = 95 em 10.000, ou 0,95%.
+A: Mais de 1%. >> Alto demais.
+N: Trocar porcentagem por uma quantidade imaginária evita erro de vírgula.
+K: 50% são carrinhos e 0,5% deles têm defeito. Em 10.000, quantos carrinhos com defeito?|5.000 carrinhos x 0,5% = 25. Faça isso para cada grupo e some: é a probabilidade total.
+V: percentual
+=== 3139164|ES|9.|Veio com defeito. É carrinho?
+S: A mesma fábrica: em 10.000 brinquedos, 95 têm defeito (25 carrinhos, 30 bonecas e 40 quebra-cabeças).
+P: SABENDO que veio com defeito, qual a chance de ser carrinho.
+C: O "se veio defeituoso" muda o total. Agora o grupo é só de 95, não de 10.000.
+A: *Menos de 30%. >> 25/95 = 26%.
+A: Entre 30% e 40%. >> Alto demais.
+A: Entre 40% e 50%. >> Alto demais.
+A: Igual a 50%. >> 50% é a parte dos carrinhos em TODOS os brinquedos, não entre os defeituosos.
+A: Mais de 50%. >> Alto demais.
+N: Você marcou 50%, o número do enunciado. "Se", "sabendo que" e "dado que" pedem um grupo menor.
+K: "Dado que" ou "sabendo que" em probabilidade|Muda o TOTAL: conte só dentro do grupo que já aconteceu. 25 carrinhos entre 95 defeituosos = 26%.
+V: dado que
+=== 3139169|ES|8.|O entrevistador na rua
+S: Um entrevistador fica na rua e chama para a pesquisa todo mundo que passa.
+P: Que tipo de amostragem é essa.
+C: Houve SORTEIO? Se não houve, não é aleatória.
+A: Aleatória simples. >> Precisa de sorteio com todos tendo a mesma chance.
+A: Aleatória estratificada. >> Precisa de sorteio dentro de cada grupo.
+A: Aleatória por conglomerados. >> Precisa de sorteio de grupos.
+A: Aleatória sistemática. >> Precisa de uma regra, como de 10 em 10.
+A: *Não casual. >> Sem sorteio: só quem passou ali teve chance.
+N: No dia a dia, "aleatório" é "qualquer um". Na prova, aleatório é SORTEADO.
+K: "Aleatório" na Estatística é o mesmo que "qualquer um"?|Não. É escolhido por SORTEIO, com chance conhecida. Parar quem passa na rua é amostra não casual (não probabilística).
+V: aleatório; amostragem
+=== 3139175|ES|5.|Desvio padrão só com as somas
+S: São 10 números. A soma deles é 40. A soma dos quadrados é 250.
+P: Qual o desvio padrão da população.
+C: Use: média dos quadrados menos o quadrado da média. Depois, raiz.
+A: 1 >> Não bate.
+A: 2 >> Não bate.
+A: *3 >> 250/10 = 25; (40/10)² = 16; 25 - 16 = 9; raiz de 9 = 3.
+A: 4 >> É a média, não o desvio.
+A: 5 >> É a raiz de 25: esqueceu de tirar o 16.
+N: Não pare no 9. Nove é a VARIÂNCIA; o desvio é a raiz dela.
+K: Variância com somas: qual a fórmula falada?|MÉDIA DOS QUADRADOS menos QUADRADO DA MÉDIA. O desvio padrão é a raiz do resultado. Ex.: 25 - 16 = 9, desvio 3.
+V: variância
+=== 3175884|ES|8.|Pesquisa nas celas (PC-PE 2024)
+S: São 100 celas. Sortearam 10 e entrevistaram TODOS os presos dessas 10.
+P: Que tipo de amostragem foi usada.
+C: O que foi sorteado: a pessoa ou a cela?
+A: Aleatória simples. >> Aí se sorteariam presos, um a um.
+A: Estratificada com a mesma quantidade em cada grupo. >> Aí se sorteariam alguns presos de TODAS as celas.
+A: Estratificada proporcional. >> Também pegaria de todas as celas.
+A: Sistemática. >> Seria de tantos em tantos.
+A: *Por conglomerados. >> Sorteia grupos e entrevista todos de dentro.
+N: Todos de ALGUNS grupos = conglomerado. Alguns de TODOS os grupos = estratificada.
+K: Conglomerados x estratificada|Conglomerados: TODOS de ALGUNS grupos. Estratificada: ALGUNS de TODOS os grupos.
+V: conglomerado; amostragem
