@@ -107,7 +107,28 @@ $('#f-sim').addEventListener('submit',e=>{e.preventDefault();const f=e.target,v=
 /* ---------- NOTAS: questões por disciplina ---------- */
 const DISC=['Direito Penal','Direito Processual Penal','Direito Constitucional','Direito Administrativo','Legislação Estadual','Português','Informática','Raciocínio Lógico','Contabilidade','Estatística'];
 DISC.forEach(d=>{const o=document.createElement('option');o.textContent=d;$('#q-disc').appendChild(o);});
+/* ---------- questões feitas no dia: toques na aba Hoje + baterias registradas na aba Notas ---------- */
+var dqV={},dqB={},dqMeta=0,dqAnt=null;
+const dqDoc=docStore('progresso/diaq',v=>{dqV=v||{};renderDq();});
+function dqTot(d){return(+dqV[d]||0)+(dqB[d]||0);}
+function renderDq(){
+  const el=$('#dq');if(!el)return;const td=today(),n=dqTot(td),meta=Math.max(10,dqMeta||0);
+  const D=[];for(let i=6;i>=0;i--){const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()-i);D.push([d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'),'DSTQQSS'[d.getDay()]]);}
+  const mx=Math.max(meta,...D.map(x=>dqTot(x[0]))),sem=D.reduce((a,x)=>a+dqTot(x[0]),0);
+  const todos=[...new Set([...Object.keys(dqV),...Object.keys(dqB)])].reduce((a,d)=>a+dqTot(d),0);
+  el.innerHTML=`<p class="dq-n" aria-live="polite"><b>${num(n,0)}</b> <span>de ${meta} (meta de hoje)${n>=meta?' · ✓ meta batida':''}</span></p>
+    <div class="bar" aria-hidden="true"><i style="width:${Math.min(100,n/meta*100)}%"></i></div>
+    <div class="dq-b"><button type="button" data-dq="1">+1</button><button type="button" data-dq="5">+5</button><button type="button" data-dq="10">+10</button><button type="button" data-dq="-1" aria-label="Tirar uma"${(+dqV[td]||0)>0?'':' disabled'}>−1</button></div>
+    ${dqAnt!=null?'<button type="button" class="rev-sair" data-dq="u">Desfazer o último toque</button>':''}
+    <div class="dq-s" role="img" aria-label="Últimos 7 dias: ${D.map(x=>dlabel(x[0])+', '+dqTot(x[0])).join('; ')}">${D.map(x=>{const v=dqTot(x[0]);return`<div class="${x[0]===td?'hj':''}"><small>${v||''}</small><i style="height:${v?Math.max(4,Math.round(v/mx*56)):2}px"></i><span>${x[1]}</span></div>`;}).join('')}</div>
+    <p class="xsmall muted"><b>${num(sem,0)}</b> nos últimos 7 dias · <b>${num(todos,0)}</b> desde que você começou a marcar.${dqB[td]?` Hoje, ${dqB[td]} vieram das baterias da aba Notas.`:''} As baterias registradas na aba Notas já entram aqui: não marque duas vezes.</p>`;
+}
+$('#dq').addEventListener('click',e=>{const b=e.target.closest('[data-dq]');if(!b)return;const td=today(),c=+dqV[td]||0;
+  if(b.dataset.dq==='u'){if(dqAnt&&dqAnt.d===td){const v=dqAnt.v;dqAnt=null;dqDoc.set({[td]:v});}else{dqAnt=null;renderDq();}return;}
+  const k=b.dataset.dq;dqAnt={d:td,v:c};dqDoc.set({[td]:Math.max(0,c+(+k))});const nb=$('#dq [data-dq="'+k+'"]');if(nb&&!nb.disabled)nb.focus({preventScroll:true});});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)renderDq();});
 const qs=store('questoes',items=>{
+  dqB={};Object.values(items).forEach(r=>{if(r&&r.d)dqB[r.d]=(dqB[r.d]||0)+(+r.q||0);});renderDq();
   const L=sorted(items);const agg={};
   L.forEach(r=>{const a=agg[r.disc]||(agg[r.disc]={q:0,a:0,last:null});a.q+=+r.q||0;a.a+=+r.a||0;a.last=r;});
   const box=$('#q-table');box.innerHTML='';
@@ -308,6 +329,7 @@ function renderHoje(){
       else if(hoje.every(it=>done[it.id]))h+='<p class="xmsg">Estudo de hoje concluído.</p>';
       if(cand.some(it=>!done[it.id]&&!hoje.includes(it)))h+='<button type="button" class="xbtn" id="h-mais">Estudar mais: puxar a próxima tarefa</button>';
       $('#h-estudo').innerHTML=h;
+      dqMeta=hoje.reduce((a,it)=>a+(+it.q||0),0);renderDq();
       hoje.forEach(it=>{if(it.d)disc.add(it.d);});
       const atras=[];
       C.weeks.slice(0,wi).forEach(w=>w.items.forEach(it=>{if(!done[it.id])atras.push(it);}));
@@ -357,7 +379,7 @@ function renderHoje(){
 document.getElementById('hoje').addEventListener('change',e=>{const t=e.target;if(t.matches('input[data-id]')&&window.__crono)window.__crono.save(t.dataset.id,t.checked);});
 
 /* ---------- backup por copiar e colar ---------- */
-const BK=['simulados','questoes','taf'];
+const BK=['simulados','questoes','taf','progresso-diaq'];
 function snapshot(){
   const o={v:1,feito:window.__crono?{...window.__crono.done}:{}};
   BK.forEach(k=>{try{o[k]=JSON.parse(localStorage.getItem('pcpe-'+k)||'{}');}catch(e){o[k]={};}});
