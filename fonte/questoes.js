@@ -11,8 +11,8 @@ const DISC=[...new Set(ITEMS.map(i=>i.d))];
 let st={f:{}},ready=false,ord='rank',disc='';
 const sdoc=window.__st?window.__st.docStore('progresso/questoes',v=>{st={f:{},...(v||{})};if(ready)render();}):{set(o){st={...st,...o};}};
 try{const v=JSON.parse(localStorage.getItem('pcpe-gq-view')||'{}');ord=v.o||ord;disc=v.d||'';}catch(e){}
-const pref=()=>window.__gqPref?window.__gqPref():{me:true,pol:false,nr:false};
-function savePref(){const p={me:$('gq-me').checked,pol:$('gq-pol').checked,nr:$('gq-nr').checked,hide:$('gq-hide').checked};try{localStorage.setItem('pcpe-gq-pref',JSON.stringify(p));}catch(e){}}
+const pref=()=>window.__gqPref?window.__gqPref():{me:true,pol:false,nr:true};
+function savePref(){const p={v:2,me:$('gq-me').checked,pol:$('gq-pol').checked,nr:$('gq-nr').checked,hide:$('gq-hide').checked};try{localStorage.setItem('pcpe-gq-pref',JSON.stringify(p));}catch(e){}}
 function row(it,rank,max){
   const url=window.__gqUrl?window.__gqUrl(it.id):'';const ok=!!st.f[it.id];
   const n=it.n,w=n==null?0:Math.max(3,Math.round(n/max*100));

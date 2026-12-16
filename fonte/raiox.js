@@ -40,7 +40,7 @@ function lista(){
 function abre(id){rid=id;resp=null;marc={};fase='ler';mostra();$('raiox-card').scrollIntoView({block:'start'});}
 function mostra(){
   const q=RX.find(x=>x.q===rid);if(!q)return lista();
-  const it=chap(q),url=it&&window.__gqUrl?window.__gqUrl(it.id):'',item=q.tipo==='i',fim=fase==='fim';
+  const it=chap(q),url=it&&window.__gqUrl?window.__gqUrl(it.id,{me:true,nr:true}):'',mais=url.includes('&tipo=')?window.__gqUrl(it.id,{me:false,nr:true}):'',item=q.tipo==='i',fim=fase==='fim';
   const ops=q.o.map((o,i)=>{const L=item?ROM[i]:LET[i];
     const cls=fim?(o.k?' certa':(!item&&resp===i?' errada':'')):'';
     const just=fim?`<span class="rx-pq"><b>${item?(o.k?'Certo.':'Errado.'):(o.k?'É a certa.':'Não é.')}</b> ${esc(o.w)}${item&&marc[i]!=null&&marc[i]!==o.k?' <i>(você marcou '+(marc[i]?'certo':'errado')+')</i>':''}</span>`:'';
@@ -57,7 +57,7 @@ function mostra(){
     ${ops}
     ${fim?`<div class="rx-b prox"><b>Na próxima vez</b><p>${esc(q.n)}</p></div>
       <div class="rx-b"><b>Palavras desta questão</b><ul class="rx-v">${q.v.map(v=>`<li><b>${esc(v)}</b>: ${esc(SIG[v])}</li>`).join('')}</ul></div>
-      ${url?`<div class="rx-b pratica"><b>Agora pratique</b><p>Faça 5 questões de ${esc(it.c.replace(/^\d+\.\s*/,''))}. Em cada uma, diga em voz alta o que ela pede antes de ler as alternativas.</p><a class="gq-go" href="${esc(url)}" target="_blank" rel="noopener">Praticar no Gran ↗</a></div>`:''}
+      ${url?`<div class="rx-b pratica"><b>Agora pratique</b><p>Faça 5 questões de ${esc(it.c.replace(/^\d+\.\s*/,''))}. Em cada uma, diga em voz alta o que ela pede antes de ler as alternativas.</p><a class="gq-go" href="${esc(url)}" target="_blank" rel="noopener">Praticar no Gran ↗</a><p class="xsmall muted">A lista só traz questões que você ainda não resolveu. Para a próxima vez ser diferente, clique em Responder em cada uma.${mais?` Se vier vazia ou curta, <a href="${esc(mais)}" target="_blank" rel="noopener">inclua as de Certo ou Errado ↗</a>.`:''}</p></div>`:''}
       <button type="button" class="rev-go" data-prox="1">Próxima questão</button>`:''}
   </div><button type="button" class="rev-sair" data-volta="1">Voltar à lista</button>`;
 }
