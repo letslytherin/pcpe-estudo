@@ -1,0 +1,103 @@
+# Preparação para os simulados de Agente. Cada bloco: === id|botão|quando|situação ; linhas: capítulo id|nº de questões|assunto curto
+# Só assuntos, nunca o enunciado: o 2º de 2024 ainda é inédito para ela.
+=== real|Prova de 2024|Semanas 6 e 7|Prova de verdade, de Agente. O Gran mostra que você já resolveu quase toda, então a nota dela não mede mais. Use como mapa do que a banca gosta de cobrar.
+w10-1|1|Administração pública na Constituição
+w3-0|1|Direitos do art. 5º
+w11-0|1|Segurança pública
+w10-0|1|Conselho Nacional de Justiça
+w5-7|1|Estatuto do Policial Civil
+w1-7|1|Estatuto dos Servidores de PE
+w9-1|1|Responsabilidade civil do Estado
+w3-3|1|Anulação de ato administrativo
+w9-4|1|Abuso de autoridade
+w8-3|1|Crimes contra a liberdade sexual
+w10-3|1|Trânsito
+w8-4|1|Crimes de funcionário público
+w2-3|1|Lei processual penal
+w2-4|1|Inquérito policial
+w3-6|1|Investigação
+w4-4|1|Corpo de delito e perícia
+w5-6|1|Internação provisória
+w1-8|1|Interpretação de texto
+w4-6|3|Conjunções e orações
+w10-6|1|Vírgula
+w4-5|2|Adjetivo e flexão do verbo
+w2-5|1|Sentido das palavras
+w11-8|4|Redação oficial
+w8-8|3|Word e pacote de escritório
+w9-9|1|Excel
+w2-7|1|Redes e protocolos
+w2-8|1|Regra de três
+w2-9|1|Porcentagem
+w8-10|3|Tabela-verdade, negação e equivalência
+w9-10|1|Argumentação
+w1-12|1|Conceitos básicos
+w5-11|3|Lançamentos contábeis
+w8-11|1|Balancete
+w9-11|1|Balanço patrimonial
+w10-10|1|DRE
+w11-12|1|Assimetria
+w8-12|1|Medidas de dispersão
+w5-12|2|Probabilidade
+w9-12|3|Amostragem
+=== s26|Agente 2026|Semana 8 (4 a 10/1)|Pelo menos 28 das 60 questões são iguais às do simulado de Escrivão de 17/12. Por isso ele serve para conferir se você aprendeu com os erros, e não como nota de verdade. Os assuntos abaixo são de 39 das 60 questões.
+w5-7|2|Estatuto do Policial Civil
+w1-1|1|Eficácia das normas
+w8-0|1|Direitos políticos
+w9-1|1|Responsabilidade civil do Estado
+w11-1|1|Licitação e contratação direta
+w2-1|1|Organização administrativa
+w9-4|1|Abuso de autoridade
+w11-3|1|Maria da Penha e Henry Borel
+w3-6|1|Inquérito e Lei 12.830
+w5-5|1|Reconhecimento de pessoas
+w11-5|1|Juizados Criminais
+w1-8|3|Interpretação e tipo de texto
+w10-6|1|Pontuação
+w8-7|1|Regência
+w4-6|1|Conectivos
+w5-8|1|Função do QUE
+w11-8|1|Redação oficial
+w1-10|1|Windows
+w9-9|1|Excel
+w3-9|1|E-mail e busca
+w4-8|1|Segurança e vírus
+w10-8|3|Probabilidade
+w3-10|1|Equações e sistemas
+w8-10|1|Lógica proposicional
+w5-11|1|Custo da mercadoria vendida
+w9-11|5|Balanço patrimonial
+w5-12|1|Probabilidade de eventos
+w9-12|3|Amostragem
+=== s24|Agente 2024, 2º|Semana 12 (1 a 7/2)|É o único de Agente que ainda é novidade para você. Guarde para quando a matéria estiver quase fechada: a nota dele é a que mais vale como termômetro. Não abra antes. Os assuntos abaixo cobrem parte das 60 questões.
+w10-1|1|Ministério Público
+w11-0|1|Segurança pública
+w8-1|1|Organização do Estado
+w11-1|1|Dispensa de licitação
+w1-5|1|Lei penal no tempo
+w9-4|1|Crimes hediondos
+w8-3|1|Estupro
+w11-4|1|Crimes ambientais
+w2-4|1|Inquérito policial
+w3-6|1|Indiciamento
+w5-6|1|Medidas cautelares
+w11-5|1|Juizados Criminais
+w1-8|3|Interpretação de texto
+w4-5|1|Classes de palavras
+w8-6|1|Concordância
+w9-7|1|Crase
+w11-7|1|Reescrita de frases
+w11-8|1|Redação oficial
+w2-8|3|Razão e proporção
+w1-10|1|Windows
+w10-7|1|Excel: funções
+w2-7|1|Redes
+w3-12|1|Médias
+w8-12|1|Medidas de dispersão
+w5-12|1|Probabilidade
+w9-12|1|Amostragem
+w2-11|1|Plano de contas
+w3-11|2|Escrituração e partidas dobradas
+w2-10|1|Patrimônio
+w9-11|1|Ativo
+w10-10|1|DRE

@@ -77,6 +77,16 @@ def raiox_json():
         out.append(o)
     j=lambda z:json.dumps(z,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
     return 'window.__raiox='+j(out)+';window.__vocab='+j(vo)+';'
+def prep_json():
+    import json
+    out=[]
+    for b in re.split(r'(?m)^=== ',rd('prep.txt'))[1:]:
+        L=b.strip().splitlines();i,t,q,s=L[0].split('|',3)
+        l=[[x.split('|')[0],int(x.split('|')[1]),x.split('|')[2]] for x in L[1:] if x.strip()]
+        assert all('"id": "'+x[0]+'"' in crono for x in l),i
+        assert len({x[0] for x in l})==len(l),i
+        out.append({'id':i,'t':t,'q':q,'s':s,'l':l});print('prep',i,sum(x[1] for x in l))
+    return json.dumps(out,ensure_ascii=False).replace('</','<\\/')
 def red_json():
     import json
     out=[]
@@ -135,7 +145,7 @@ acss+='''
 .tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .links button{font:600 13px var(--f-body);color:var(--accent);background:var(--accent-soft);border:0;border-radius:999px;padding:6px 11px;cursor:pointer}
 [hidden]{display:none!important}
-'''+rd('abas_extra.css')+rd('redacao.css')+rd('erros.css')+rd('feed.css')+rd('questoes.css')+rd('revisao.css')+rd('caca.css')+rd('livros.css')+rd('folha.css')+rd('raiox.css')
+'''+rd('abas_extra.css')+rd('redacao.css')+rd('erros.css')+rd('feed.css')+rd('questoes.css')+rd('revisao.css')+rd('caca.css')+rd('livros.css')+rd('folha.css')+rd('raiox.css')+rd('prep.css')
 
 # ---------- JS: motor + cenas de cada disciplina ----------
 js=re.search(r'<script>(.*?)</script>',base,re.S).group(1)
@@ -249,6 +259,10 @@ window.__red='''+red_json()+''';
 </script>
 <script>
 '''+rd('erros.js')+'''
+</script>
+<script>
+window.__prep='''+prep_json()+''';
+'''+rd('prep.js')+'''
 </script>
 <script>
 window.__cards='''+cards_json()+''';
