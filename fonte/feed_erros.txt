@@ -234,3 +234,120 @@ calc|q|triplica todo mês e pergunta "ao todo". você quer: ;; o último mês ;;
 ativo|t|se empurrar o primeiro dominó, o último cai. ok. mas alguém empurrou? se a questão não disse, você não pode dizer que caiu
 #! w4-6
 leitura|t|pronome é fantasia. troque pelo nome e leia de novo: se fizer sentido, achou quem está dentro
+#! w14-8
+delegado|t|estatuto do policial de PE: suspensão pode virar multa de 50% do dia, e o policial continua no plantão. é a chefia precisando dele
+#! w14-6
+futura|q|exonerada ilegalmente e a administração reconheceu. ela volta por: ;; reversão ;; *reintegração ;; recondução ;; =saída ilegal = reintegração, com o dinheiro atrasado
+#! w1-3
+cf88|t|originário: cria do zero, sem limite jurídico. reformador: tem limite formal, circunstancial e material. federação é cláusula pétrea, não fundamento do art. 1º
+#! w1-8
+cf88|q|doméstico tem direito a: ;; adicional de insalubridade ;; proteção contra automação ;; *seguro-desemprego ;; =pense numa casa, não numa fábrica
+cf88|t|18-16-14: noturno e perigoso, qualquer trabalho, aprendiz. decora a escadinha e não erra mais
+cf88|t|crédito trabalhista: 5 anos para trás, 2 anos para entrar na justiça depois de sair
+#! w1-1
+cf88|q|direitos fundamentais têm aplicação: ;; mediata ;; *imediata ;; limitada ;; =art. 5º, § 1º. vale já
+#! w1-7
+cf88|t|sempre de graça: habeas corpus e habeas data. ação popular só é isenta se não houver má-fé
+#! w4-9
+banca|t|lei que cria autarquia diz a tarefa dela, e ela fica presa a essa tarefa. o nome é especialidade, não reserva legal
+#! w12-7
+banca|t|o bolo é o regulamento, a caixa é o decreto. "ato do presidente" pede o nome da caixa
+banca|q|multa em empresa contratada que descumpriu o contrato: ;; poder de polícia ;; *poder disciplinar ;; poder hierárquico ;; =tem vínculo com a administração = disciplinar
+#! w12-6
+ativo|t|a mão pega o copo, mas quem pegou foi você. o policial é a mão do estado: teoria do órgão
+#! w14-4
+banca|q|imóvel escolhido por instalações e localização: ;; dispensa ;; *inexigibilidade ;; pregão ;; =só um serve, então não dá para competir
+#! w3-7
+banca|t|abolitio criminis: some a pena e os efeitos penais, mesmo com trânsito em julgado. só fica o dever de indenizar
+banca|q|tempo e lugar do crime, respectivamente: ;; ubiquidade e atividade ;; *atividade e ubiquidade ;; resultado e ação ;; =LUTA: lugar ubiquidade, tempo atividade
+cf88|t|lei penal só volta no tempo para ajudar. vale até para medida de segurança
+banca|t|genocídio lá fora entra na lista do "vale sempre" se o autor é brasileiro ou mora no Brasil
+banca|q|abolitio criminis é causa de: ;; perdão judicial ;; *extinção da punibilidade ;; atenuante ;; =art. 107, III, do CP
+leitura|t|abolitio = abolir o crime. desuso não revoga lei. decreto do presidente é indulto
+banca|t|condenação transitou? lei melhor quem aplica é o juiz da execução. súmula 611
+banca|q|lei penal temporária: ;; precisa ser revogada ;; não tem prazo ;; *o tempo faz parte da conduta punível ;; =ela acaba sozinha, e vale para o que foi feito durante
+banca|t|lei melhor volta "mesmo com condenação definitiva". nessa matéria a palavra "mesmo" costuma morar na frase certa
+banca|t|interpretação analógica pode piorar a vida do réu, porque foi o próprio legislador que escreveu "ou outro meio"
+#! w3-6
+banca|q|analogia no penal: ;; vale para incriminar ;; é proibida sempre ;; *só para beneficiar ;; =analogia boa, in bonam partem
+banca|t|dirigir bêbado com a rua vazia continua sendo crime. crime de perigo não precisa de vítima certa
+ativo|q|"ou qualquer outro meio" na lei é: ;; analogia ;; *interpretação analógica ;; interpretação autêntica ;; =exemplos + fórmula aberta
+#! w8-0
+banca|t|autoacusação falsa é só de CRIME. assumir contravenção dos outros é atípico
+#! w8-1
+delegado|t|negar ao preso a conversa reservada com o advogado é crime de abuso de autoridade, art. 20. pressa não é desculpa
+banca|q|organização criminosa (lei 12.850) exige: ;; 3 ou mais ;; *4 ou mais ;; 2 ou mais ;; =3 é associação criminosa, do código penal
+#! w8-3
+banca|t|henry borel copiou a maria da penha e ganhou um crime só dela: deixar de comunicar violência contra criança
+#! w10-7
+delegado|t|nota de culpa vai para o PRESO. cópia do auto vai para o juiz e, sem advogado, para a defensoria
+#! w9-8
+delegado|t|delegado nunca arquiva inquérito. nem com a punibilidade extinta. art. 17
+#! w11-2
+delegado|q|furto simples, pena de 1 a 4 anos, reclusão. fiança na delegacia? ;; não, porque é reclusão ;; *sim, pena máxima até 4 anos ;; só com o juiz ;; =o critério é a pena máxima
+#! w11-1
+delegado|t|temporária comum: 5 + 5. hediondo: 30 + 30. acabou o prazo, solta na hora, sem esperar alvará
+#! w15-8
+banca|q|transação penal é barrada por condenação anterior a pena: ;; restritiva de direitos ;; *privativa de liberdade ;; de multa ;; =a banca troca privativa por restritiva
+#! w10-4
+leitura|t|visar (querer), aspirar (querer), assistir (ver) e obedecer pedem "a". e preferir é "prefiro X a Y", sem "do que"
+#! w9-0
+leitura|t|troque a oração por "isso". "jango achava isso": objeto direto sem preposição
+#! w6-1
+leitura|q|"porquanto" significa: ;; portanto ;; *porque ;; embora ;; =porQUANTO explica, porTANTO conclui
+#! w5-4
+leitura|t|questão de sinônimo: troque a palavra na frase e leia baixinho. "intimamente ligado" mantém o sentido
+leitura|t|desiderato = aspiração, objetivo. o verbo "alcançar" pede um alvo
+#! w1-2
+leitura|t|o autor quer que eu concorde ou que eu entenda? entender = texto expositivo, função referencial
+#! w10-1
+leitura|t|"os milhares", no masculino. e locução verbal: só o primeiro verbo muda. "precisam parecer"
+#! w5-1
+ativo|q|negação de "ser boa já é suficiente": ;; não ser boa já é suficiente ;; *ser boa já não é suficiente ;; ser ruim já é suficiente ;; =o não vai no verbo, o sujeito fica igual
+#! w15-0
+calc|t|"lotes por dia" em semanas: some por dia e multiplique por 7. 25 x 7 = 175
+calc|t|começa no dia 1 com 640? no dia n já tiraram (n - 1) vezes. o dia 13 ainda tinha 220
+#! w6-0
+calc|q|840 em 2:3:5, a segunda tira 25%. sobra: ;; 252 ;; *189 ;; 210 ;; =252 é o meio do caminho. ainda falta tirar os 25%
+#! w10-6
+calc|t|"pelo menos um" = 1 menos "nenhum". 1 - 10/56 = 23/28
+calc|t|"só imagem, sem digital" = bolinha da imagem menos o meio. 92 - 48 = 44
+#! w11-0
+calc|t|achou x = 24? a questão pediu o outro grupo: 2 x 24 - 8 = 40
+#! w8-7
+calc|t|média em gráfico de frequência: soma de valor x altura. 0,1 + 0,4 + 0,9 + 1,6 = 3
+#! w9-3
+calc|q|erro padrão = 4% do desvio. n = ;; 25 ;; *625 ;; 400 ;; =achou a raiz 25? eleva ao quadrado
+#! w9-2
+calc|t|8 dados? a mediana é a média dos dois do meio: (17 + 18) / 2 = 17,5
+#! w15-7
+calc|q|curtose de pearson 4,2: ;; platicúrtica ;; mesocúrtica ;; *leptocúrtica ;; =acima de 3, pico fino como chapéu de bruxa
+#! w9-1
+calc|t|"exatamente um" tira o meio dos dois lados. "pelo menos um" inclui o meio
+calc|t|independência: compare P(A dado B) com P(A). 80% contra 69%: não são independentes
+#! w11-7
+ativo|t|DMZ é a varanda da rede. o portão que separa rua, varanda e sala é o firewall
+#! w12-0
+ativo|t|histórico de arquivos: escolhe pasta, frequência e por quanto tempo guarda
+ativo|t|assinatura digital: PRIVADA assina, PÚBLICA confere. incremental: rápido de fazer, lento de restaurar
+#! w11-3
+ativo|q|arrastar arquivo de C: para o pendrive E: ;; move ;; *copia ;; apaga ;; =unidade diferente copia, mesma unidade move
+#! w11-4
+ativo|t|deep web = não indexado. dark web = pedaço escondido dela, com tor. cookie lembra quem você é, cache só acelera
+#! w15-9
+ativo|t|site:pe.gov.br "polícia civil" = frase exata só nesse domínio. SMTP envia, IMAP recebe
+#! w5-2
+calc|t|tem 1.400, deve 1.400: situação líquida nula. capital 500 menos prejuízo 500 confirma
+#! w15-4
+calc|q|características fundamentais: ;; comparabilidade e verificabilidade ;; *relevância e representação fidedigna ;; tempestividade ;; =as outras são de melhoria
+#! w5-6
+calc|t|"a pagar" e "receita" são credoras. "a receber" e "despesa" são devedoras
+#! w6-3
+calc|t|carro à vista: debita veículos, credita caixa. ativo com ativo
+#! w7-1
+calc|t|pergunte: o PL mudou? não: permutativo. só mudou: modificativo. trocou e mudou: misto
+calc|q|fato modificativo: ;; compra à vista ;; recebimento de clientes ;; *baixa de mercadoria vencida ;; =algo some sem troca: perda
+#! w7-4
+calc|t|CMV = estoque inicial + compras líquidas - estoque final. devolução e imposto recuperável saem das compras
+#! w3-1
+calc|t|empréstimo a coligada vai para o realizável a longo prazo, mesmo vencendo em 6 meses. art. 179, II

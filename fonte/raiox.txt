@@ -2,6 +2,857 @@
 # === código|disciplina|capítulo|título  S: história  P: o que pede  C: pista  A: alternativa traduzida (* = certa) >> por quê
 # E: explicação como para uma criança (opcional)
 # I: item de julgar (* = certo) >> por quê  N: na próxima  K: cartão pergunta|resposta  V: palavras do vocab.txt
+# --- erros do Gran 17/12 ---
+=== 4911070|LE|2.|Tirou documento sem licença (Simulado PC-PE)
+S: Um policial civil de PE, sem punição anterior, levou um documento da repartição sem autorização. Não revelou segredo nenhum. A chefia quer que ele continue trabalhando.
+P: O que a Lei 6.425/1972 permite fazer com ele.
+C: A pena é suspensão. Agora pense: dá para trocar a suspensão por multa e o policial continuar no serviço?
+A: Sem antecedentes, a pena tem de ser repreensão; suspensão só se ele repetir. >> A lei liga essa falta à suspensão, mesmo na primeira vez.
+A: *Cabe suspensão, que pode virar multa de 50% do dia de vencimento, e ele segue trabalhando. >> É a conversão que o estatuto permite quando a Administração precisa do servidor em serviço.
+A: Cabe suspensão, mas trocar por multa só se ele for reincidente. >> A troca depende da conveniência do serviço, não da reincidência.
+A: Tirar documento sem licença leva sempre à demissão. >> Demissão é para casos mais graves, como revelar segredo. Aqui não houve.
+A: A suspensão vira multa de 100% do dia, e ele fica afastado. >> A multa é de metade, e a ideia da troca é justamente ele continuar trabalhando.
+E: Na escola, quem faz bagunça fica sem recreio. Mas se a professora precisa dele para ajudar na feira de ciências, ela troca: ele fica na sala ajudando e perde metade da mesada da semana. A multa existe para o servidor continuar trabalhando.
+N: Em pena de suspensão no estatuto, lembre do par: multa de 50% e servidor em serviço.
+K: No Estatuto do Policial Civil de PE, a suspensão pode virar multa?|Pode, quando for conveniente para o serviço: multa de 50% por dia de vencimento, e o policial continua trabalhando.
+V: repreensão; conversão em multa
+=== 4911071|LE|1a.|Voltou pela porta da frente (Simulado PC-PE)
+S: Uma servidora de PE foi exonerada de forma ilegal. Ela pediu reconsideração e a própria Administração reconheceu o erro. Enquanto ela estava fora, o cargo dela foi transformado em outro.
+P: Como ela volta, segundo a Lei 6.123/1968.
+C: Voltar porque a saída foi ilegal tem um nome. Ele não depende só de juiz.
+A: *Volta por reintegração, no cargo que resultou da transformação, recebendo o que deixou de ganhar. >> Reintegração é a volta de quem saiu de forma ilegal, com ressarcimento.
+A: Volta por reversão, recebendo só dali para a frente. >> Reversão é a volta do aposentado. E aqui há ressarcimento.
+A: Como o cargo mudou, ela fica em disponibilidade. >> O cargo novo existe. Ela volta para ele.
+A: Ela pode voltar, mas o dinheiro atrasado só com ordem do juiz. >> A decisão administrativa já garante o ressarcimento.
+A: Reintegração só pode vir de sentença judicial. >> Pode vir de decisão administrativa também.
+E: Você foi tirada do time por engano. O técnico percebe e chama você de volta. O time mudou de nome, mas você entra no time novo e ainda ganha as figurinhas que perdeu. Isso é reintegração.
+N: Faça a tabela de volta: reintegração (saída ilegal), reversão (aposentado), recondução (não passou no estágio ou o antigo dono voltou), aproveitamento (estava em disponibilidade).
+K: Servidora exonerada ilegalmente, e a Administração reconhece: como ela volta?|Por reintegração, com ressarcimento. Se o cargo foi transformado, volta no cargo resultante. Pode ser por decisão administrativa ou judicial.
+V: reintegração; reversão; disponibilidade
+=== 4911075|DC|3.|Poder constituinte e fundamentos (Simulado PC-PE)
+P: Qual frase sobre os princípios fundamentais e o poder constituinte está certa.
+C: O poder que cria a Constituição não tem chefe. O poder que muda a Constituição tem regras.
+A: *O originário é inicial, autônomo e sem limite jurídico. O reformador tem limites formais, circunstanciais e materiais. >> É a lição básica do poder constituinte.
+A: O reformador é soberano e pode acabar com cláusula pétrea se tiver votos. >> Nenhum quórum permite abolir cláusula pétrea.
+A: Estados e municípios fazem suas Constituições, olhando só os princípios sensíveis. >> Município tem lei orgânica, não Constituição. E o estado respeita muito mais que os sensíveis.
+A: Os objetivos do art. 3º são cláusulas pétreas e não podem ter nenhuma mudança no texto. >> As cláusulas pétreas estão no art. 60, § 4º. Os objetivos do art. 3º não estão lá.
+A: A forma federativa é um fundamento do art. 1º. >> Os fundamentos são soberania, cidadania, dignidade, valores sociais do trabalho e da livre iniciativa e pluralismo. Federação é cláusula pétrea, não fundamento.
+E: Quem inventa um jogo novo escreve as regras do jeito que quiser. Depois, quem quer mudar o jogo precisa seguir as regras do próprio jogo: votar, não mudar no meio da partida e nunca tirar as peças principais.
+N: Decore os fundamentos pela sigla SO-CI-DI-VA-PLU. Se aparecer "federação" na lista, é intrusa.
+K: Quais limites o poder constituinte derivado reformador tem?|Formais (quórum e quem propõe), circunstanciais (não emenda em intervenção, estado de defesa ou de sítio) e materiais (cláusulas pétreas). O originário não tem limite jurídico.
+V: poder constituinte originário; cláusula pétrea
+=== 2599744|DC|7.|Direito do trabalhador doméstico
+P: Qual direito a Constituição garante ao empregado doméstico.
+C: O doméstico ganhou muitos direitos do art. 7º, mas não os que só fazem sentido em empresa.
+A: Adicional por trabalho penoso, insalubre ou perigoso. >> Não está na lista do doméstico.
+A: Proteção contra a automação. >> Faz sentido em fábrica, não em casa.
+A: *Seguro-desemprego, quando perder o emprego sem querer. >> Está no parágrafo único do art. 7º.
+A: Piso salarial conforme o tamanho e a dificuldade do trabalho. >> Não está na lista.
+A: Proteção do mercado de trabalho da mulher com incentivos. >> Não está na lista.
+E: Pense numa casa, não numa fábrica. Robô tomando o lugar do trabalhador é problema de fábrica. Perder o emprego e ficar sem dinheiro acontece em qualquer lugar, então o doméstico tem seguro-desemprego.
+N: Na dúvida, pergunte: isso faz sentido dentro de uma casa? Se só faz sentido em empresa, provavelmente não é do doméstico.
+K: Empregado doméstico tem seguro-desemprego?|Tem (art. 7º, parágrafo único). Não tem, por exemplo, adicional de insalubridade nem proteção contra automação.
+V: rol
+=== 2599746|DC|2.|Direito fundamental vale na hora
+P: Como se aplicam as normas de direitos e garantias fundamentais, segundo o texto da Constituição.
+C: Art. 5º, § 1º. Uma palavra só.
+A: Mediata. >> Seria depender de outra lei. É o contrário.
+A: *Imediata. >> É o texto do art. 5º, § 1º.
+A: Diferida. >> Diferida é adiada. Não é o caso.
+A: Limitada. >> Limitada é o tipo de norma que precisa de lei. A regra geral do § 1º é outra.
+A: Indireta. >> Não é a palavra da Constituição.
+E: Quando a mãe diz "pode brincar", você não espera ela escrever um bilhete. Pode brincar já. Direito fundamental é assim: vale na hora.
+N: "Segundo o texto" pede a letra da lei, não discussão de doutrina.
+K: Qual a aplicação das normas de direitos fundamentais, pelo art. 5º, § 1º?|Imediata.
+V: aplicabilidade imediata
+=== 2599751|DC|7.|Idade para trabalhar
+P: Até que idade é proibido qualquer trabalho, e qual a exceção.
+C: São três números: 18, 16 e 14. Cada um tem uma função.
+A: Antes dos 18, menos aprendiz a partir dos 16. >> Mistura o 18 (trabalho noturno, perigoso ou insalubre) com o 16.
+A: *Antes dos 16, menos aprendiz a partir dos 14. >> Art. 7º, XXXIII.
+A: Antes dos 16, menos aprendiz a partir dos 15. >> Não existe 15 nessa regra.
+A: Antes dos 18, menos aprendiz a partir dos 14. >> O 18 é só para noturno, perigoso ou insalubre.
+A: Antes dos 18, menos aprendiz a partir dos 15. >> Os dois números estão errados.
+E: Na escada da idade: com 14 você pode ser aprendiz, como quem ajuda o padeiro aprendendo. Com 16 pode trabalhar de verdade. Com 18 pode até trabalhar de noite ou em lugar perigoso.
+N: Macete 18-16-14: noturno e perigoso, qualquer trabalho, aprendiz.
+K: Qual a regra de idade para trabalhar na Constituição?|Proibido trabalho noturno, perigoso ou insalubre antes dos 18; qualquer trabalho antes dos 16; aprendiz a partir dos 14.
+V: salvo
+=== 2599752|DC|6.|Ações que não custam nada
+P: Quais ações a Constituição diz que são sempre gratuitas.
+C: As duas que começam com "habeas".
+A: *Habeas corpus e habeas data. >> Art. 5º, LXXVII.
+A: Mandado de segurança e mandado de injunção. >> Não têm gratuidade garantida pela Constituição.
+A: Habeas corpus e ação popular. >> A ação popular é isenta de custas, salvo má-fé. Não é "necessariamente" gratuita.
+A: Habeas corpus e mandado de segurança. >> Mandado de segurança tem custas.
+A: Mandado de segurança e ação popular. >> Nenhuma das duas é sempre gratuita.
+E: Para abrir a porta da prisão (habeas corpus) ou para ver o que o governo anotou sobre você (habeas data), ninguém pode cobrar. Liberdade e informação sobre você mesmo não têm preço.
+N: "Necessariamente" exclui a ação popular, que só é gratuita se não houver má-fé.
+K: Quais ações são gratuitas pela Constituição?|Habeas corpus e habeas data (art. 5º, LXXVII). A ação popular é isenta de custas, salvo má-fé comprovada.
+V: habeas data; ação popular
+=== 2599754|DC|7.|Prazo para cobrar o patrão
+P: Qual o prazo de prescrição dos créditos do trabalho.
+C: Dois números: quantos anos para trás e quanto tempo depois de sair.
+A: Dois anos, até um ano depois de sair. >> Números trocados.
+A: Cinco anos, até um ano depois de sair. >> Depois de sair são dois anos.
+A: *Cinco anos, até dois anos depois de sair. >> Art. 7º, XXIX.
+A: Dez anos, até dois anos depois de sair. >> São cinco anos.
+A: Dez anos, até um ano depois de sair. >> Os dois números estão errados.
+E: Você saiu do emprego. Tem 2 anos para entrar na justiça. E, quando entra, pode cobrar o que ficou devendo nos últimos 5 anos. É como uma caixa que só guarda as últimas 5 mesadas.
+N: Macete "5 para trás, 2 para entrar".
+K: Qual a prescrição dos créditos trabalhistas?|Cinco anos, até o limite de dois anos depois do fim do contrato (art. 7º, XXIX).
+V: prescrição
+=== 2599776|DA|2.|Princípio da especialidade
+P: A lei que cria uma entidade da administração indireta tem de dizer o que ela vai fazer. Que princípio é esse.
+C: A entidade é criada para uma tarefa especial e não pode fugir dela.
+A: Controle. >> Controle é a fiscalização do ente que criou. Não é dizer a tarefa.
+A: Impessoalidade. >> Fala de tratar todos igual.
+A: Reserva legal. >> Parece, mas o nome que a doutrina dá a esse dever é outro.
+A: *Especialidade. >> A lei define a finalidade específica da entidade, e ela fica presa a essa tarefa.
+A: Segurança jurídica. >> Fala de estabilidade das relações.
+E: Você ganhou uma caixinha só para guardar lápis. Não pode guardar biscoito nela. A autarquia é a caixinha: foi criada para uma coisa e só faz aquela coisa.
+N: "Atividade indicada na lei" + "entidade descentralizada" = especialidade. Reserva legal é a pegadinha.
+K: Qual princípio exige que a lei diga a atividade da entidade da administração indireta?|Especialidade. A entidade fica presa à finalidade que a lei definiu.
+V: especialidade; descentralização
+=== 2599779|DA|4.|Decreto do Presidente
+P: Como se chama o ato do Presidente que traz normas para executar a lei.
+C: A pergunta quer o nome do ATO, a "embalagem". O conteúdo é outra coisa.
+A: *Decreto. >> O Presidente regulamenta a lei por decreto (art. 84, IV).
+A: Regulamento. >> Regulamento é o conteúdo. Ele sai dentro de um decreto.
+A: Instrução normativa. >> É ato de ministro ou de órgão.
+A: Portaria. >> É ato de autoridade abaixo do chefe do Executivo.
+A: Resolução. >> É ato de órgão colegiado.
+E: O bolo é o regulamento. A caixa em que o bolo chega é o decreto. A questão perguntou o nome da caixa que o Presidente usa.
+N: Leia o verbo: "ato por meio do qual" pede a forma. Ato do Presidente = decreto.
+K: Por qual ato o Presidente expede regulamentos para executar a lei?|Decreto (art. 84, IV). O regulamento é o conteúdo; o decreto é a forma.
+V: ato normativo
+=== 2599794|DA|3.|Teoria do órgão
+P: Qual teoria diz que o Estado manifesta a vontade por meio de unidades que juntam as tarefas dos agentes.
+C: A palavra "unidade" que congrega tarefas é o próprio nome da teoria.
+A: Imputação. >> A ideia de imputar a vontade ao Estado faz parte da explicação, mas o nome da teoria é outro.
+A: Responsabilidade. >> Fala de quem paga o dano.
+A: *Órgão. >> A vontade do agente é atribuída ao Estado por meio do órgão. Teoria de Otto Gierke.
+A: Representação. >> Trata o agente como um tutor do Estado. Foi superada.
+A: Outorga. >> É forma de descentralizar por lei.
+E: A mão pega o copo, mas quem pegou o copo foi você. A mão é um órgão do seu corpo. O policial é a mão do Estado: quando ele age, é o Estado que está agindo.
+N: Representação e mandato são teorias antigas. A aceita hoje é a do órgão.
+K: Qual teoria explica que a atuação do agente é atribuída ao Estado?|Teoria do órgão (Otto Gierke). Órgão é unidade sem personalidade jurídica que reúne atribuições.
+V: órgão; imputar
+=== 4911079|DA|13.|Imóvel que só ele serve (Simulado PC-PE)
+P: Qual frase sobre a Lei 14.133/2021 está certa, no caso de compras de uma delegacia.
+C: Quando só existe UM imóvel que serve, não dá para fazer competição.
+A: O mesmo servidor fazer o termo de referência, julgar como pregoeiro e fiscalizar o contrato respeita a segregação de funções. >> É o contrário. Segregar é separar as funções entre pessoas diferentes.
+A: Treinamento por profissional de notória especialização é dispensa por valor. >> É inexigibilidade, porque não há como comparar.
+A: *Comprar ou alugar imóvel cujas instalações e localização tornem a escolha necessária é inexigibilidade. >> Art. 74, V, da Lei 14.133.
+A: A vinculação ao edital obriga só os licitantes; a Administração pode mudar os critérios no meio. >> O edital obriga os dois lados.
+A: Na contratação direta indevida com erro grosseiro, só a autoridade responde; o contratado fica livre. >> O contratado responde junto pelo dano.
+E: Você precisa de uma casa ao lado do hospital, e só existe uma. Não adianta fazer concurso de casas, porque só tem uma que serve. Quando a competição é impossível, é inexigível.
+N: Inexigível = não dá para competir. Dispensável = daria, mas a lei deixa não fazer.
+K: Imóvel escolhido por instalações e localização: dispensa ou inexigibilidade?|Inexigibilidade (art. 74, V, da Lei 14.133). Notória especialização também é inexigibilidade.
+V: inexigibilidade; segregação de funções
+=== 4911080|DA|4.|Multa em empresa contratada (Simulado PC-PE)
+S: Uma autoridade criou um departamento dentro da Secretaria de Segurança. Depois esse departamento multou a empresa de vigilância que descumpriu o contrato.
+P: Qual frase sobre organização e poderes está certa.
+C: A empresa assinou contrato com o Estado. Quem tem vínculo especial com a Administração cai no poder disciplinar.
+A: Criar o departamento é descentralização e nasce uma pessoa jurídica nova. >> É desconcentração: o departamento é órgão, sem personalidade.
+A: A chefia controla o departamento por tutela, sem hierarquia. >> Dentro da mesma pessoa há hierarquia. Tutela é entre pessoas diferentes.
+A: *Multar a empresa contratada é poder disciplinar, porque ela tem vínculo específico com a Administração. >> O disciplinar alcança servidores e particulares com vínculo especial, como contratados.
+A: A multa contratual vem só do poder de polícia, porque vale para qualquer particular. >> Polícia é para particulares SEM vínculo. Aqui há contrato.
+A: Órgão criado por desconcentração pode ser réu em qualquer processo por danos. >> Órgão não tem personalidade. Quem responde é a pessoa jurídica.
+E: O dono do campinho pode tirar da partida quem entrou no time dele (disciplinar). Já para quem só está passando na rua, ele só pode pôr placa de "proibido jogar bola aqui" (polícia). A empresa entrou no time quando assinou o contrato.
+N: Pergunte: tem vínculo? Com vínculo, disciplinar. Sem vínculo, polícia. Cuidado com "exclusivamente".
+K: Multa a empresa contratada que descumpre o contrato: poder disciplinar ou de polícia?|Disciplinar, porque há vínculo específico com a Administração. Poder de polícia é para particulares sem vínculo.
+V: desconcentração; poder disciplinar; tutela administrativa
+=== 1038993|DP|2.|Lei que apaga o crime
+P: O que acontece com a lei penal nova, em cada situação.
+C: Lei que ajuda o réu volta no tempo, até depois da condenação definitiva. Lei que prejudica não volta.
+A: A que diminui a pena de crime tributário não volta no tempo. >> Volta, porque é melhor para o réu.
+A: A que cria crime por deixar de cumprir dever fiscal volta no tempo. >> Lei que cria crime nunca volta.
+A: A que deixa de considerar a conduta crime só vale para quem ainda não foi condenado em definitivo. >> Vale mesmo depois do trânsito em julgado.
+A: A que cria nova causa de extinção da punibilidade não vale para fatos antigos. >> Ajuda o réu, então vale.
+A: *A que deixa de considerar a conduta crime acaba com os efeitos penais da condenação, mesmo definitiva. >> Abolitio criminis, art. 2º do CP. Só ficam os efeitos civis.
+E: Se a escola tira a regra "proibido chiclete", quem estava de castigo por chiclete sai do castigo, mesmo que o castigo já tivesse começado. E a anotação na agenda é apagada. Só fica o dever de limpar o chiclete da carteira, que é o efeito civil.
+N: Abolitio: some pena e efeitos penais, ficam os civis. Vale mesmo com trânsito em julgado.
+K: A abolitio criminis alcança condenação já transitada em julgado?|Sim. Cessam a execução e os efeitos penais (art. 2º do CP). Permanecem os efeitos civis, como reparar o dano.
+V: abolitio criminis; trânsito em julgado; efeitos penais
+=== 1141685|DP|2.|Interpretação analógica pode piorar
+P: Qual frase sobre a aplicação da lei penal está certa.
+C: Analogia e interpretação analógica são coisas diferentes. Uma pode prejudicar o réu, a outra não.
+A: A lei que torna a conduta atípica volta até depois da condenação, mas alguns efeitos penais ficam. >> Somem todos os efeitos penais. Ficam só os civis.
+A: Terminado o prazo da lei temporária, ela perde toda a aplicação. >> Ela continua valendo para os fatos feitos durante a vigência. É ultrativa.
+A: O lugar do crime é só o da ação, mesmo se o resultado for em outro lugar. >> Para o lugar vale a ubiquidade: ação OU resultado.
+A: *A lei admite interpretação analógica, mesmo prejudicando o réu. >> É o próprio legislador que manda incluir casos parecidos, como "outro meio cruel".
+A: Analogia é proibida para leis que incriminam e para as que permitem. >> Analogia para ajudar o réu (normas permissivas) pode.
+E: A professora escreve: "proibido trazer chiclete, bala ou outro doce". O pirulito está proibido, porque a própria regra disse "outro doce". Isso é interpretação analógica. Já analogia seria o juiz criar uma regra que não estava escrita, e isso não pode para prejudicar.
+N: "Qualquer outro meio" escrito na lei = interpretação analógica, que pode prejudicar. Lei sem essa abertura = analogia, só para ajudar.
+K: Interpretação analógica pode prejudicar o réu?|Pode, porque o próprio legislador deixou a fórmula aberta ("ou outro meio"). A analogia, que preenche lacuna, só pode ajudar o réu.
+V: interpretação analógica; analogia; ultratividade
+=== 1181098|DP|2.|LUTA: lugar e tempo do crime
+P: Quais teorias o Código Penal adotou para o tempo e para o lugar do crime, nessa ordem.
+C: Cuidado com "respectivamente": a primeira teoria é do tempo, a segunda do lugar.
+A: Resultado e ação. >> Nenhuma das duas é a do CP.
+A: Consumação e resultado. >> Não.
+A: *Atividade e ubiquidade. >> Tempo: atividade (art. 4º). Lugar: ubiquidade (art. 6º).
+A: Ubiquidade e atividade. >> É a ordem invertida.
+A: Ação e consumação. >> Não.
+E: LUTA: Lugar Ubiquidade, Tempo Atividade. Para saber QUANDO, olha a hora em que a pessoa fez. Para saber ONDE, vale tanto onde fez quanto onde aconteceu o estrago.
+N: Sempre que aparecer "respectivamente", escreva ao lado da prova a ordem pedida antes de olhar as opções.
+K: Quais teorias o CP adota para tempo e lugar do crime?|Tempo: atividade (art. 4º). Lugar: ubiquidade (art. 6º). Macete LUTA.
+V: ubiquidade; respectivamente
+=== 1237515|DP|2.|Lei volta no tempo só para ajudar
+P: Qual frase sobre retroatividade da lei penal está certa.
+C: A Constituição diz: a lei penal não volta, salvo para beneficiar o réu.
+A: Retroage até lei que aumenta pena. >> Lei mais dura nunca volta.
+A: Lei melhor não retroage para medida de segurança. >> Retroage também.
+A: Lei melhor só retroage na abolitio criminis. >> Retroage em qualquer benefício, como pena menor.
+A: *A retroatividade é possível, desde que beneficie o réu. >> Art. 5º, XL, da CF.
+A: A Constituição proíbe a retroatividade em qualquer caso. >> Proíbe só a que prejudica.
+E: Se a mãe muda a regra para "agora pode dormir mais tarde", vale também para ontem: ninguém leva bronca por ter dormido tarde. Se muda para "agora tem que dormir mais cedo", só vale de hoje em diante.
+N: Palavras como "somente", "em qualquer circunstância" e "mesmo em caso de" costumam derrubar a frase.
+K: Quando a lei penal retroage?|Só para beneficiar o réu (art. 5º, XL, da CF). Vale para pena menor, abolitio e também para medida de segurança.
+V: retroatividade
+=== 1237759|DP|1.|Analogia só para ajudar
+P: Qual frase sobre analogia no direito penal está certa.
+C: Legalidade proíbe criar crime sem lei, mas não proíbe ajudar o réu.
+A: Vale para normas que incriminam e para as que não incriminam. >> Para incriminar, não pode.
+A: Vale só para as normas que incriminam. >> É exatamente o que não pode.
+A: Por causa da legalidade, não existe analogia no penal. >> Existe, desde que seja para beneficiar.
+A: *Pode, desde que seja para beneficiar o réu. >> Analogia in bonam partem.
+A: Pode, se a vítima concordar. >> A vontade da vítima não importa aqui.
+E: O juiz é como um árbitro. Se a regra do jogo não fala de um caso, ele pode usar uma regra parecida para dar uma chance ao jogador, mas nunca para expulsar alguém por algo que a regra não proíbe.
+N: Analogia: só in bonam partem. Lembre: "analogia boa".
+K: O direito penal admite analogia?|Só para beneficiar o réu (in bonam partem). Para criar crime ou piorar pena, nunca.
+V: analogia
+=== 1449625|DP|1.|Crime de perigo sem vítima certa
+P: Qual frase sobre as características do direito penal está certa.
+C: Existem crimes em que basta expor alguém a perigo, mesmo sem saber quem seria a vítima.
+A: *Pode ser crime só expor bens a perigo, mesmo sem vítima determinada. >> São os crimes de perigo, como dirigir embriagado.
+A: Os princípios são a fonte que preenche lacuna e não podem prejudicar o réu. >> A banca não aceitou: o meio de preencher lacuna que ela cobra é a analogia, e a frase troca as peças.
+A: Lei nova com diminuição e aumento de pena nunca vale para fato anterior, mesmo ajudando. >> A parte que ajuda pode voltar no tempo.
+A: Acabado o período da lei excepcional, ela não se aplica mais aos fatos de durante. >> Ela continua valendo para esses fatos. É ultrativa.
+A: Pela teoria da atividade, olha-se todo o caminho do crime para achar o lugar. >> Para o lugar, a teoria é a ubiquidade.
+E: Dirigir bêbado é proibido mesmo que a rua esteja vazia e ninguém se machuque. É como jogar bola dentro de casa perto do vaso: já é errado antes de quebrar, porque o perigo existe.
+N: Excepcional e temporária são ultrativas: valem para o que aconteceu durante a vigência.
+K: O direito penal pode punir conduta que só expõe a perigo, sem vítima determinada?|Pode. São os crimes de perigo, como embriaguez ao volante. Não precisa de vítima certa nem de dano.
+V: crime de perigo; ultratividade
+=== 1449632|DP|2.|Genocídio lá fora
+P: Qual frase sobre territorialidade e extraterritorialidade está certa.
+C: Genocídio está na lista do "vale sempre", quando o autor é brasileiro ou mora no Brasil.
+A: *Genocídio fora do Brasil pode ser julgado aqui, se o autor for estrangeiro domiciliado no Brasil, mesmo contra povo estrangeiro. >> Art. 7º, I, d.
+A: O brasileiro que comete crime lá fora pode ser punido aqui mesmo sem nunca voltar. >> Uma das condições é entrar no território nacional.
+A: Crime contra a administração pública lá fora só vale se o servidor voltar ao Brasil. >> É caso incondicionado. Não depende de voltar.
+A: Crime em navio do governo estrangeiro no mar brasileiro segue a lei brasileira. >> Navio público estrangeiro é como território do país dele.
+A: Crime em avião brasileiro particular lá fora nunca segue a lei brasileira, mesmo sem julgamento lá. >> Segue, se não for julgado no estrangeiro.
+E: Quem mora na sua casa obedece às regras da casa, mesmo quando faz algo grave lá fora. Genocídio é o pior dos crimes: se quem fez mora no Brasil, o Brasil pode julgar.
+N: Na lista do art. 7º, I, o genocídio tem condição: autor brasileiro ou domiciliado no Brasil.
+K: Genocídio cometido no exterior por estrangeiro domiciliado no Brasil: aplica-se a lei brasileira?|Sim. É extraterritorialidade incondicionada (art. 7º, I, d).
+V: extraterritorialidade; domiciliado; incondicionada
+=== 2010253|DP|2.|Abolitio extingue a punibilidade
+P: O que faz a lei nova que deixa de considerar um fato crime.
+C: Procure no art. 107 do CP a lista de causas que acabam com a punição.
+A: É proibida pela Constituição. >> A Constituição manda retroagir para ajudar.
+A: Não acaba com os efeitos penais. >> Acaba, sim.
+A: *Extingue a punibilidade do agente. >> Art. 107, III.
+A: Não alcança casos já transitados em julgado. >> Alcança.
+A: Transforma a lei antiga em excepcional ou temporária. >> Não tem relação.
+E: Se o jogo apaga a regra que você quebrou, o juiz não pode mais apitar falta. Acabou o direito de punir.
+N: Abolitio criminis está no art. 107, III: é causa de extinção da punibilidade.
+K: A abolitio criminis é causa de quê?|De extinção da punibilidade (art. 107, III, do CP). Vale mesmo depois do trânsito em julgado.
+V: abolitio criminis; extinção da punibilidade
+=== 2171679|DP|2.|O que é abolitio criminis
+P: O que significa abolitio criminis.
+C: Traduza o latim: abolir o crime.
+A: Fim da pena por decreto do Presidente. >> Isso lembra indulto.
+A: Absolvição porque a lei caiu em desuso. >> Desuso não revoga lei penal.
+A: *Lei nova que tira a conduta do rol de crimes. >> É a lei descriminalizadora.
+A: Deixar de aplicar a pena porque o próprio autor já sofreu demais. >> Isso é perdão judicial.
+A: Aplicar lei posterior mais favorável. >> Isso é a novatio legis in mellius, mais ampla.
+E: Abolir é acabar. Abolitio criminis é a lei dizer: "isso não é mais crime". Como a escola tirar a regra "proibido boné".
+N: Na dúvida com latim, traduza palavra por palavra antes de olhar as opções.
+K: O que é abolitio criminis?|Lei nova que deixa de considerar o fato crime. Extingue a punibilidade e os efeitos penais.
+V: abolitio criminis; indulto
+=== 2175456|DP|2.|Quem aplica a lei melhor depois da condenação
+P: Depois da condenação definitiva, quem aplica a lei nova mais benéfica.
+C: Súmula 611 do STF. A pena já está sendo cumprida: quem cuida dela?
+A: Os tribunais superiores, em competência originária. >> Não.
+A: *O juízo das execuções penais. >> Súmula 611 do STF.
+A: O juiz que deu a sentença. >> Ele já terminou o trabalho dele.
+A: O tribunal, em revisão criminal. >> Não precisa de revisão.
+A: O tribunal do júri. >> Não.
+E: O bolo já saiu do forno e está na mesa. Quem decide quanto cada um come agora não é o confeiteiro, é quem está servindo. O juiz da execução é quem serve a pena.
+N: Transitou em julgado? Tudo sobre a pena vai para o juiz da execução.
+K: Transitada em julgado a sentença, quem aplica a lei mais benigna?|O juízo das execuções (Súmula 611 do STF).
+V: juízo da execução; trânsito em julgado
+=== 2175563|DP|2.|Lei temporária
+P: Qual frase sobre a lei penal temporária está certa.
+C: A lei temporária já nasce com data para morrer, e o tempo faz parte da proibição.
+A: Vale para fatos da vigência, só se forem julgados nesse período. >> Vale mesmo se o julgamento vier depois.
+A: É feita para tempos anormais e não tem prazo certo. >> Essa é a excepcional. A temporária tem data.
+A: Vale no crime permanente mesmo que, ao parar, outra lei já esteja em vigor. >> No crime permanente vale a lei em vigor quando a conduta para (Súmula 711).
+A: Precisa ser revogada por outra lei para deixar de valer. >> Ela acaba sozinha, quando chega a data.
+A: *O tempo é parte da conduta punível. >> Só é crime porque foi feito naquele período.
+E: "Durante a Copa, proibido vender ingresso na porta do estádio." Quem vendeu durante a Copa responde, mesmo sendo julgado depois. A regra acaba sozinha quando a Copa acaba.
+N: Temporária = tem data. Excepcional = dura enquanto durar a situação. As duas são ultrativas.
+K: Qual a diferença entre lei temporária e excepcional?|Temporária tem prazo certo; excepcional dura enquanto durar a situação anormal. As duas se aplicam aos fatos praticados durante a vigência, mesmo depois de acabarem.
+V: lei temporária; ultratividade
+=== 2485731|DP|1.|"Qualquer outro meio"
+P: Quando a lei diz "qualquer outro meio" ou "outro recurso", como isso é preenchido.
+C: Foi a própria lei que deu exemplos e abriu a porta para casos parecidos.
+A: Analogia. >> Analogia preenche lacuna, quando a lei não fala nada.
+A: Interpretação progressiva. >> Adapta a lei a novas realidades.
+A: Interpretação autêntica. >> É a feita pelo próprio legislador em outra lei.
+A: *Interpretação analógica. >> Exemplos seguidos de fórmula genérica.
+A: Interpretação declarativa. >> Diz que a lei fala exatamente o que parece.
+E: "Pode trazer maçã, banana ou outra fruta." A uva entra, porque a própria regra disse "outra fruta". Isso é interpretação analógica.
+N: Viu "ou outro", "qualquer outro"? É interpretação analógica.
+K: Expressões como "ou qualquer outro meio" pedem o quê?|Interpretação analógica: a lei dá exemplos e uma fórmula genérica. Pode até prejudicar o réu, diferente da analogia.
+V: interpretação analógica
+=== 3072122|DP|2.|Lei melhor passa por cima da condenação
+P: Qual frase sobre aplicação da lei penal está certa.
+C: Lei melhor volta sempre, até com condenação definitiva.
+A: Lei mais dura retroage se surgir durante o processo. >> Nunca retroage.
+A: Lei temporária e excepcional sempre retroagem. >> Elas são ultrativas, valem para os fatos da vigência.
+A: Lei mais branda não retroage em crime permanente ou continuado. >> A regra desses crimes é aplicar a lei vigente quando a conduta para (Súmula 711). Isso não é o que a frase diz.
+A: *Lei posterior que beneficia o réu retroage, mesmo com condenação definitiva. >> Art. 2º, parágrafo único, do CP.
+A: Lei melhor não vale na execução, por causa da coisa julgada. >> Vale, e quem aplica é o juiz da execução.
+E: Se a nova regra diz que o castigo por chegar atrasado é só 1 dia sem videogame, quem pegou 1 semana também passa a ter só 1 dia, mesmo que o castigo já tenha começado.
+N: A palavra "mesmo" costuma aparecer na frase certa dessa matéria: "mesmo com trânsito em julgado".
+K: Lei penal benéfica retroage depois do trânsito em julgado?|Sim (art. 2º, parágrafo único, do CP). Quem aplica é o juízo da execução (Súmula 611).
+V: retroatividade; coisa julgada
+=== 2599740|DP|11.|Assumir contravenção dos outros
+P: Qual frase sobre crimes contra a Administração está certa.
+C: A autoacusação falsa fala em assumir CRIME. Contravenção ficou de fora.
+A: *Assumir perante o delegado uma contravenção feita por outra pessoa não é crime. >> O art. 341 só fala em crime.
+A: Indiciado por latrocínio que muda o rosto com plástica para fugir da punição não comete crime. >> Pode configurar fraude processual, que vale até antes de começar o processo penal (art. 347).
+A: A mãe que ajuda o filho criminoso a esconder o proveito do crime fica isenta de pena. >> Esse é o favorecimento real. A isenção da família só existe no favorecimento pessoal.
+A: A coação no curso do processo só existe em processo judicial. >> Vale também em inquérito policial, processo administrativo e juízo arbitral.
+A: Quem promete dinheiro para a testemunha mentir é coautor do falso testemunho. >> Responde por crime próprio, o do art. 343.
+E: Dizer "fui eu que quebrei o vaso" quando foi seu irmão é mentir para a polícia. A lei pune isso quando é coisa grande (crime). Para coisa pequena (contravenção), a lei não previu punição.
+N: Favorecimento: família isenta só no PESSOAL (esconder a pessoa). No REAL (esconder o produto), não.
+K: Assumir falsamente uma contravenção de outra pessoa é autoacusação falsa?|Não. O art. 341 só fala em crime. Contravenção fica atípica.
+V: autoacusação falsa; atípico; preposto
+=== 3323401|DP|12.|Proibir falar com o advogado (PC-PE Escrivão 2024)
+S: Um homem foi levado à delegacia para dar explicações. Ele pediu para falar com o advogado antes. O policial não deixou, dizendo que tinha pressa.
+P: Pela Lei de Abuso de Autoridade, o que é certo.
+C: Impedir a conversa pessoal e reservada do preso com o advogado está na lista de crimes da lei.
+A: O policial agiu certo, porque a lei não garante advogado na investigação. >> Garante.
+A: *A recusa é crime previsto na Lei de Abuso de Autoridade. >> Art. 20 da Lei 13.869.
+A: Ele só pode falar com advogado depois que existir processo. >> Pode desde a investigação.
+A: O policial só pode deixar com autorização do juiz. >> Não precisa de autorização.
+A: A lei trata isso só como falta administrativa. >> É crime.
+E: Na escola, se você é chamado na diretoria, tem direito de ligar para seus pais antes de responder. A diretora não pode dizer "depois você liga". Com o preso e o advogado é igual, e impedir é crime.
+N: "Necessidade urgente" na história não muda a regra. Desconfie quando a questão dá uma desculpa para a autoridade.
+K: Impedir o preso de falar com o advogado é abuso de autoridade?|Sim. Impedir entrevista pessoal e reservada do preso com seu advogado é crime (art. 20 da Lei 13.869/2019).
+V: abuso de autoridade
+=== 4911083|DP|12.|Abuso, organização criminosa e drogas (Simulado PC-PE)
+P: Julgar quatro frases e marcar quais estão certas. A resposta foi a letra B, itens I e III.
+C: Confira os números: quantas pessoas formam organização criminosa? E a palavra "exclusivo" no item IV.
+I: *Os crimes de abuso de autoridade pedem dolo e também a finalidade de prejudicar, beneficiar ou agir por capricho. >> Art. 1º, § 1º, da Lei 13.869.
+I: Organização criminosa é a união de três ou mais pessoas, para crimes com pena máxima acima de 4 anos. >> São QUATRO ou mais pessoas (Lei 12.850). Três é a associação criminosa do Código Penal.
+I: *O tráfico privilegiado, com a diminuição do art. 33, § 4º, não é hediondo. >> É o que diz a lei e o STF.
+I: Depois de homologada a delação, o juiz pode condenar só com a palavra do colaborador. >> A lei proíbe condenar apenas com a palavra do colaborador.
+E: Se um colega diz que foi você que pegou o lápis, a professora precisa de mais alguma prova antes de dar castigo. A palavra de quem fez acordo para se livrar não basta sozinha.
+N: Julgue item por item e corte as letras. Errou o II? Já caem A e C. Errou o IV? Caem C, D e E.
+K: Quantas pessoas formam organização criminosa na Lei 12.850?|Quatro ou mais, com divisão de tarefas, para crimes com pena máxima acima de 4 anos ou transnacionais. Três é associação criminosa (CP).
+V: organização criminosa; tráfico privilegiado; colaboração premiada
+=== 4911084|DP|14.|Maria da Penha x Henry Borel (Simulado PC-PE)
+P: Comparar as duas leis em quatro frases. A resposta foi a letra C: só o item III está certo.
+C: A Henry Borel copiou muita coisa da Maria da Penha. Desconfie de toda frase que diz que só uma delas tem algo.
+I: A Henry Borel aceita transação penal em crime leve contra criança. >> Não aceita. Nos crimes contra criança e adolescente não se aplica a Lei 9.099.
+I: Na Henry Borel, o delegado nunca pode afastar o agressor do lar. >> Pode, nas mesmas situações da Maria da Penha, como quando a cidade não é sede de comarca.
+I: *A Henry Borel criou o crime de deixar de comunicar violência contra criança, que a Maria da Penha não tem. >> Art. 26 da Lei 14.344.
+I: Só a Maria da Penha pune quem descumpre medida protetiva. >> A Henry Borel também tem esse crime (art. 25).
+E: A Henry Borel é a irmã mais nova da Maria da Penha. Ela herdou as roupas da irmã: medida protetiva, crime de descumprir, afastamento do lar. E ganhou uma roupa nova só dela: punir quem sabe da violência contra criança e fica calado.
+N: Em comparação de leis, as frases com "somente", "diferentemente" e "ao contrário" costumam ser falsas.
+K: Qual crime a Lei Henry Borel tem e a Maria da Penha não tem?|Deixar de comunicar à autoridade a violência contra criança ou adolescente (art. 26). Descumprir medida protetiva é crime nas duas.
+V: medida protetiva; transação penal
+=== 2599732|PP|8.|Perseguição sem parar
+P: Qual frase sobre prisão cautelar está certa.
+C: Uma das frases é a definição da lei para "perseguir" alguém no flagrante.
+A: Qualquer policial cumpre mandado registrado no CNJ, mas só na área do juiz que o expediu. >> Pode cumprir mesmo fora dessa área.
+A: Preventiva cabe em crime doloso e culposo com pena máxima acima de 4 anos. >> Só em crime doloso.
+A: Temporária cabe no inquérito ou na ação penal. >> Só no inquérito.
+A: *É flagrante quando o policial persegue o autor e, depois de vê-lo, vai atrás dele sem parar. >> É a perseguição do art. 290, § 1º.
+A: Em até 24 horas, o auto vai ao juiz e a nota de culpa vai para a Defensoria. >> A nota de culpa é entregue ao preso. A Defensoria recebe cópia do auto se ele não tiver advogado.
+E: É como pega-pega: se você corre atrás do colega sem parar, ainda vale pegar. Se parou para beber água e depois voltou, o pega-pega já acabou.
+N: Nota de culpa: para o PRESO. Cópia do auto: para o juiz e, sem advogado, para a Defensoria.
+K: Temporária pode ser decretada na ação penal?|Não. Só durante o inquérito policial. Já a preventiva cabe nas duas fases, e só em crime doloso.
+V: nota de culpa; encalço
+=== 2599734|PP|3.|Delegado não arquiva
+P: Qual frase sobre o inquérito policial está certa.
+C: O delegado manda investigar, mas nunca joga o inquérito no lixo.
+A: *Mesmo com a punibilidade extinta, o delegado não pode arquivar o inquérito. >> Art. 17 do CPP. A autoridade policial não arquiva.
+A: O juiz pode condenar só com o que foi colhido no inquérito. >> Não pode, exceto provas cautelares, não repetíveis e antecipadas (art. 155).
+A: No estupro, o inquérito depende de representação da vítima. >> Hoje é ação penal pública incondicionada.
+A: Em regra, dá para desarquivar o inquérito arquivado por atipicidade. >> Atipicidade faz coisa julgada material. Não volta.
+A: O inquérito é indispensável para a ação penal. >> É dispensável, se já houver provas.
+E: O delegado é o detetive que junta as pistas no caderno. Ele não pode rasgar o caderno, nem quando acha que acabou. Quem decide guardar o caderno na gaveta é outra pessoa.
+N: Decore: "delegado nunca arquiva" (art. 17). Atipicidade arquivada não volta.
+K: O delegado pode arquivar o inquérito?|Nunca (art. 17 do CPP), nem com a punibilidade extinta.
+V: arquivamento; elementos informativos
+=== 4911085|PP|11.|Fiança na delegacia (Simulado PC-PE)
+S: Tício, sem antecedentes, foi preso em flagrante por furto simples, que tem pena de 1 a 4 anos de reclusão.
+P: O que é certo nesse caso.
+C: O delegado pode dar fiança quando a pena máxima não passa de 4 anos. Não importa se é reclusão.
+A: Como é reclusão, só o juiz pode dar fiança. >> O critério é a pena máxima, não o tipo de pena.
+A: *O delegado pode dar fiança, porque a pena máxima não passa de 4 anos. >> Art. 322 do CPP.
+A: A prisão deve ser comunicada ao juiz, ao MP e à família em até 24 horas. >> A comunicação é IMEDIATA. Em 24 horas vai o auto.
+A: O juiz pode transformar o flagrante em preventiva por conta própria. >> Precisa de pedido do MP ou do delegado.
+A: Com liberdade provisória, o juiz não pode somar medida cautelar. >> Pode somar (art. 321).
+E: O delegado é como o inspetor da escola: ele pode resolver as brigas pequenas, de até 4 anos, sem levar à diretora. Se a briga é maior, só a diretora (juiz) resolve.
+N: Na frase C, a pegadinha está no final: "até 24 horas". O correto é imediatamente.
+K: Delegado pode conceder fiança em crime punido com reclusão?|Pode, se a pena máxima não passar de 4 anos (art. 322 do CPP). Furto simples entra.
+V: fiança; de ofício
+=== 4911086|PP|10.|Prisão temporária (Simulado PC-PE)
+P: Qual frase sobre prisão temporária (Lei 7.960/1989) está certa.
+C: Prazo comum: 5 dias, mais 5 em extrema e comprovada necessidade.
+A: O preso temporário fica separado dos outros, salvo se o presídio não tiver estrutura. >> A lei manda separar, sem essa exceção.
+A: Pedido do delegado: o juiz decide em 48 horas depois de ouvir o MP. >> O prazo é de 24 horas.
+A: *O juiz decreta, a pedido do delegado ou do MP, por 5 dias, prorrogáveis por mais 5 em extrema e comprovada necessidade. >> Art. 2º da Lei 7.960.
+A: Para o STF, basta ter fundadas razões de autoria em crime da lista. >> O STF exige mais: ser imprescindível para a investigação, fatos novos e proporcionalidade.
+A: Acabado o prazo, o preso só sai com alvará do juiz. >> Sai na hora, sem precisar de nova ordem.
+E: É um castigo com cronômetro: 5 dias. Se for muito necessário, mais 5. Quando o cronômetro apita, a porta abre sozinha, sem esperar alguém trazer um papel.
+N: Temporária comum: 5 + 5. Em crime hediondo: 30 + 30. Fim do prazo: soltura imediata.
+K: Qual o prazo da prisão temporária comum?|5 dias, prorrogáveis por mais 5 em extrema e comprovada necessidade. Em hediondos, 30 + 30. Acabou o prazo, solta na hora.
+V: prisão temporária; alvará de soltura; prorrogável
+=== 4911087|PP|12.|Juizado Especial Criminal (Simulado PC-PE)
+P: Julgar quatro frases sobre a Lei 9.099/1995. A resposta foi a letra C, itens I e II.
+C: Leia o item III palavra por palavra: que tipo de pena impede a transação?
+I: *Menor potencial ofensivo: contravenções e crimes com pena máxima de até 2 anos. >> Art. 61.
+I: *Se o autor vai ao juizado ou promete ir, não há flagrante nem fiança. >> Art. 69, parágrafo único.
+I: Não cabe transação se o autor já foi condenado em definitivo a pena restritiva de direitos. >> A lei fala em pena PRIVATIVA de liberdade.
+I: Se a transação for descumprida, o MP só pode executar a pena, porque houve coisa julgada. >> Súmula Vinculante 35: volta tudo como antes e o MP pode denunciar.
+E: Transação é um combinado: "você paga a multa e a gente esquece o assunto". Se a pessoa não cumpre, o combinado é desfeito e a conversa volta ao começo.
+N: Troque mentalmente "restritiva" por "privativa" e veja se a frase muda. A banca adora essa troca.
+K: Qual condenação anterior impede a transação penal?|Condenação definitiva, por crime, a pena PRIVATIVA de liberdade (art. 76, § 2º, I). Descumprida a transação, o MP pode denunciar (SV 35).
+V: transação penal; menor potencial ofensivo; coisa julgada
+=== 4911092|PT|10.|Visar com sentido de querer (Simulado PC-PE)
+P: Em qual frase a regência do verbo está certa.
+C: Quando o verbo tem sentido de desejar ou de ver, ele pede "a".
+A: Os militares aspiravam o poder. >> Aspirar no sentido de desejar pede "a": aspiravam ao poder.
+A: Os setores assistiram o desenrolar. >> Assistir no sentido de ver pede "a": assistiram ao desenrolar.
+A: Jango preferia resistir do que abandonar. >> Preferir pede "a" e não aceita "do que": preferia resistir a abandonar.
+A: *Os militares visavam ao controle do poder. >> Visar no sentido de pretender pede "a".
+A: A oficialidade obedeceu o comando. >> Obedecer pede "a": obedeceu ao comando.
+E: Alguns verbos são como portas que só abrem com a chave "a". Visar (querer), aspirar (querer), assistir (ver) e obedecer só funcionam com essa chave.
+N: Lista curta da prova: visar, aspirar, assistir (ver), obedecer e preferir. Todos pedem "a".
+K: Qual a regência de "visar" no sentido de pretender?|Pede "a": visar ao cargo. Igual a aspirar (desejar), assistir (ver) e obedecer. Preferir: prefiro X a Y.
+V: regência
+=== 4911097|PT|8.|O QUE depois de achar (Simulado PC-PE)
+P: Na frase "Jango achava que seria um golpe passageiro", que tipo de oração o "que" começa.
+C: Pergunte ao verbo: achava O QUÊ? A resposta vem sem preposição.
+A: Coordenada explicativa. >> Explicativa seria "porque". Aqui não explica nada.
+A: Subordinada substantiva objetiva indireta. >> Precisaria de preposição: "gostava DE que".
+A: Subordinada substantiva subjetiva. >> Seria sujeito do verbo, como "é bom que".
+A: Subordinada adjetiva restritiva. >> O "que" adjetivo retoma um nome antes dele. Aqui não há.
+A: *Subordinada substantiva objetiva direta. >> "Achava isso": o trecho é o objeto direto de achar.
+E: Troque o pedaço por "isso". "Jango achava isso." Funcionou e não precisou de "de" ou "a"? Então é objeto direto.
+N: Truque do ISSO: se "isso" entra no lugar, a oração é substantiva. Depois veja se precisa de preposição.
+K: Como achar o tipo de oração substantiva?|Troque por "isso". Isso é objeto sem preposição: objetiva direta. Com preposição: objetiva indireta. Se for sujeito: subjetiva.
+V: oração
+=== 2598309|PT|7.|Porquanto = porque
+P: Que sentido tem o conector "porquanto" na frase "nunca foi rompida, porquanto não pode sê-lo".
+C: Troque por "porque" e leia de novo.
+A: Concessivo. >> Concessivo é "embora".
+A: Conclusivo. >> Conclusivo é "portanto". Cuidado: parece, mas é outra palavra.
+A: Opositivo. >> Opositivo é "mas".
+A: Condicional. >> Condicional é "se".
+A: *Explicativo. >> Porquanto quer dizer "porque", "já que".
+E: Porquanto e portanto parecem gêmeos, mas são diferentes. Porquanto dá o motivo: "não fui à aula porquanto estava doente". Portanto dá a conclusão: "estava doente, portanto não fui".
+N: PorQUANTO tem "quanto" e explica. PorTANTO fecha a conta. Leia devagar as letras.
+K: "Porquanto" tem sentido de quê?|Explicativo ou causal: igual a "porque", "já que". Não confundir com "portanto", que é conclusivo.
+V: porquanto; conectivo
+=== 2582150|PT|3.|Profundamente ligado
+P: Em "o conceito de herói está profundamente ligado à cultura", "profundamente" quer dizer o quê.
+C: Troque cada opção na frase e veja qual mantém o sentido.
+A: Exageradamente. >> Muda o sentido: parece crítica.
+A: Frequentemente. >> Fala de quantas vezes, não de quanto.
+A: *Intimamente. >> Ligado de forma muito próxima e forte.
+A: Realmente. >> Só confirma, perde a ideia de força.
+A: Seriamente. >> Não combina com "ligado".
+E: Dois amigos que não se largam estão profundamente ligados, intimamente ligados. Não estão "frequentemente" ligados.
+N: Em questão de sinônimo, sempre recoloque a palavra na frase e leia em voz baixa.
+K: Como resolver questão de sinônimo no texto?|Troque a palavra pela opção dentro da frase. "Profundamente ligado" = "intimamente ligado".
+V: denotar
+=== 2677926|PT|3.|Desiderato
+P: O que quer dizer "desiderato" em "nem sempre o direito alcança esse desiderato".
+C: Algo que se quer alcançar. Pense em "desejo".
+A: *Aspiração. >> Desiderato é objetivo, aquilo que se deseja.
+A: Consolo. >> Não tem relação.
+A: Socorro. >> Não.
+A: Desenvolvimento. >> Parece pelo contexto, mas não é o sentido.
+A: Igualdade. >> Não.
+E: Desiderato é parente de desejo. É a estrela que você quer pegar. No texto, a estrela do direito é a justiça.
+N: Verbo "alcançar" pede um alvo. Procure a opção que é um alvo.
+K: O que significa "desiderato"?|Aspiração, objetivo, aquilo que se deseja alcançar.
+V: desiderato
+=== 2456083|PT|1.|Texto que informa
+P: Julgar três frases sobre um texto. A resposta foi a letra B: só o item III está certo.
+C: O texto conta fatos e causas da violência, sem defender uma opinião.
+I: "Medo" e "insegurança", no começo do texto, são sinônimos. >> São próximos, mas não iguais. O texto usa os dois para somar ideias.
+I: O texto é argumentativo. >> Ele expõe e explica. Não tenta convencer.
+I: *O foco é a função referencial: o objetivo é informar. >> É um texto expositivo, centrado no assunto.
+E: Uma reportagem que explica por que choveu muito é informativa. Um texto que diz "você tem que levar guarda-chuva" é argumentativo. O texto da prova era a reportagem.
+N: Pergunte: o autor quer que eu concorde ou quer que eu entenda? Entender = expositivo e referencial.
+K: Texto que explica causas, com dados, sem defender tese: qual tipo e função?|Expositivo, com função referencial (informar).
+V: referencial
+=== 2598202|PT|9.|Milhares é masculino
+P: Julgar três trocas de palavras quanto à gramática. A resposta foi a letra A: nenhuma troca está certa.
+C: Milhar é masculino. Em locução verbal, só o primeiro verbo muda.
+I: Trocar "dos milhares" por "das milhares". >> Milhar é masculino: os milhares.
+I: Trocar "os cientistas precisam parecer" por "precisam parecerem". >> Em locução verbal, só o auxiliar flexiona.
+I: Trocar "era incomum entrar em detalhes" por "entrarem". >> O sujeito oculto é "nós" (havíamos). Flexionado, ficaria "entrarmos".
+E: Na dupla "precisam parecer", o primeiro verbo é o capitão e veste a camisa do time (eles). O segundo fica de uniforme neutro. Se os dois vestirem, fica repetido.
+N: Decore: "os milhares", "os milhões". E: locução verbal, só o primeiro verbo muda.
+K: "Milhares" é masculino ou feminino?|Masculino: "os milhares de pessoas". Em locução verbal, o infinitivo não flexiona: "precisam parecer".
+V: locução
+=== 2598428|RL|9.|Negar sem trocar o sujeito
+P: Qual é a negação de "Ser uma pessoa boa já é o suficiente".
+C: Negar é pôr o "não" no verbo principal. O sujeito fica igual.
+A: Não ser uma pessoa boa já não é o suficiente. >> Negou duas vezes e mexeu no sujeito.
+A: Não ser uma pessoa boa já é o suficiente. >> Mudou o sujeito, não negou a frase.
+A: *Ser uma pessoa boa já não é o suficiente. >> Só o verbo "é" ganhou o "não".
+A: Não ser uma pessoa ruim já é o suficiente. >> Mexeu no sujeito.
+A: Ser uma pessoa ruim já é o suficiente. >> Trocou "boa" por "ruim". Não é negação.
+E: "O sorvete está gelado." A negação é "o sorvete não está gelado". Não vale dizer "o picolé está gelado". Você nega o que foi dito, sem trocar de quem se fala.
+N: Ache o verbo principal e ponha o "não" só nele.
+K: Como negar uma proposição simples?|Acrescente "não" ao verbo principal, sem mudar o sujeito. "X é suficiente" vira "X não é suficiente".
+V: negação; proposição
+=== 2598458|RL|8.|Lotes por semana
+S: O suspeito vendeu 1 lote por dia na 1ª semana, 3 por dia na 2ª, 5 por dia na 3ª, e assim até a 5ª semana. Vendeu todos os dias.
+P: Quantos lotes ele vendeu no total.
+C: Cada semana tem 7 dias. Primeiro some os lotes por dia, depois multiplique.
+A: *175. >> Por dia: 1 + 3 + 5 + 7 + 9 = 25. Vezes 7 dias = 175.
+A: 25. >> É a soma por dia. Faltou multiplicar pelos 7 dias.
+A: 125. >> Conta errada.
+A: 63. >> Conta errada.
+A: 35. >> Seria só 5 lotes vezes 7.
+E: Se na semana 1 você ganha 1 bala por dia, na semana 2 ganha 3 por dia, e assim vai, cada semana tem 7 dias de balas. Some as balas de um dia de cada semana e depois multiplique por 7.
+N: "Por dia" + "semana" = sempre lembrar dos 7 dias.
+K: 1, 3, 5, 7, 9 lotes por dia em 5 semanas: total?|(1 + 3 + 5 + 7 + 9) x 7 = 25 x 7 = 175. Soma dos n primeiros ímpares = n x n.
+V: progressão aritmética
+=== 4911106|RL|2.|Divisão proporcional e porcentagem (Simulado PC-PE)
+S: 840 procedimentos foram divididos entre três equipes, na proporção 2, 3 e 5. A segunda equipe manda 25% dos seus para análise só de documentos.
+P: Quantos procedimentos da segunda equipe NÃO vão para a análise de documentos.
+C: Duas etapas: primeiro ache quanto a segunda equipe recebeu, depois tire os 25%.
+A: 168. >> É a parte da primeira equipe (2 x 84).
+A: *189. >> 840 / 10 = 84. Segunda: 3 x 84 = 252. Tira 25% (63): sobram 189.
+A: 210. >> Seria 25% de 840. Não é o que pede.
+A: 252. >> É o total da segunda equipe. A conta parou no meio.
+A: 315. >> Não sai da conta.
+E: Vamos dividir 10 balas: 2 para Ana, 3 para Bia, 5 para Caio. Bia dá um quarto das balas dela para o irmão. Quantas ficam com ela? Primeiro veja quantas ela ganhou, depois tire o que deu.
+N: A resposta da primeira etapa (252) sempre está nas opções. Releia o "NÃO" do final.
+K: 840 em 2:3:5, a segunda tira 25%. Quanto sobra?|Partes: 2 + 3 + 5 = 10, cada uma vale 84. Segunda: 252. Sobra 75%: 189.
+V: diretamente proporcional; percentual
+=== 4911107|RL|11.|Pelo menos um (Simulado PC-PE)
+S: Serão sorteadas 3 pessoas de um grupo de 5 agentes e 3 escrivães.
+P: Qual a chance de vir pelo menos um escrivão.
+C: "Pelo menos um" é tudo menos "nenhum". Calcule o nenhum e tire de 1.
+A: 5/14. >> É o contrário. Seria 1 - 9/14.
+A: 15/28. >> Não sai da conta.
+A: *23/28. >> Grupos possíveis: C(8,3) = 56. Só agentes: C(5,3) = 10. Chance de nenhum escrivão: 10/56. Resposta: 1 - 10/56 = 46/56 = 23/28.
+A: 25/28. >> Conta errada.
+A: 27/28. >> Seria se só 1 grupo fosse ruim.
+E: Para saber a chance de ganhar pelo menos um presente, é mais fácil contar o jeito de não ganhar nenhum. Tudo que não é "nenhum" é "pelo menos um".
+N: Viu "pelo menos um"? Faça 1 menos "nenhum".
+K: Como calcular a probabilidade de "pelo menos um"?|1 - P(nenhum). Aqui: 1 - C(5,3)/C(8,3) = 1 - 10/56 = 23/28.
+V: evento complementar
+=== 4911108|RL|11.|Só imagem, sem digital (Simulado PC-PE)
+S: Há 180 registros. 105 têm digital, 92 têm imagem e 48 têm as duas coisas.
+P: Qual a chance de sortear um registro com imagem e SEM digital.
+C: Dos 92 com imagem, tire os que também têm digital.
+A: *11/45. >> 92 - 48 = 44. 44/180 = 11/45.
+A: 22/45. >> Dobro da resposta.
+A: 11/30. >> Conta errada.
+A: 4/15. >> Não sai da conta.
+A: 23/45. >> Seria 92/180, sem tirar os que têm os dois.
+E: Na turma, 92 gostam de sorvete, e 48 desses também gostam de bolo. Quantos gostam SÓ de sorvete? Tire os 48 dos 92. Sobram 44.
+N: Desenhe as duas bolinhas. A parte do meio é "os dois". "Só A" é a bolinha menos o meio.
+K: 92 com imagem, 48 com imagem e digital, 180 no total: P(só imagem)?|92 - 48 = 44. 44/180 = 11/45.
+V: interseção
+=== 4911109|RL|8.|Qual dia fica abaixo de 200 (Simulado PC-PE)
+S: No dia 1 havia 640 relatórios. Todo dia a equipe termina 35, e não chegam novos.
+P: Em que dia o número de relatórios fica menor que 200 pela primeira vez.
+C: No dia 1 ainda não tiraram nada. No dia n, já tiraram 35 vezes (n - 1).
+A: 12º dia. >> Conta errada.
+A: 13º dia. >> Esqueceu que o dia 1 começa com 640. No dia 13 sobram 220.
+A: *14º dia. >> Dia 14: 640 - 35 x 13 = 185. Dia 13 ainda tinha 220.
+A: 15º dia. >> Passou do ponto.
+A: 16º dia. >> Passou do ponto.
+E: Você tem 10 balas no domingo e come 1 por dia. Na segunda tem 9, não 10. O primeiro dia é o de partida: a conta só começa a descontar no dia seguinte.
+N: Em sequência que começa no "dia 1", use (n - 1). Teste a resposta e a vizinha.
+K: 640 no dia 1, menos 35 por dia. Quando fica abaixo de 200?|Dia n: 640 - 35(n - 1) < 200, então n - 1 > 12,6. n - 1 = 13, logo dia 14.
+V: progressão aritmética
+=== 4911110|RL|4.|O dobro menos 8 (Simulado PC-PE)
+S: 64 procedimentos foram divididos entre dois grupos. O primeiro recebeu o dobro do segundo, menos 8.
+P: Quantos o primeiro grupo recebeu.
+C: Chame o segundo de x. O primeiro é 2x - 8. Os dois somam 64.
+A: *40. >> x + 2x - 8 = 64, 3x = 72, x = 24. Primeiro: 48 - 8 = 40.
+A: 42. >> Conta errada.
+A: 44. >> Conta errada.
+A: 46. >> Conta errada.
+A: 48. >> É 2 x 24, esqueceu de tirar 8.
+E: Dois irmãos dividem 64 figurinhas. O mais velho fica com o dobro do caçula, mas dá 8 de volta. Se o caçula tem x, o mais velho tem 2x - 8. Juntos, 64.
+N: Depois de achar x, pergunte: a questão quer x ou o outro grupo?
+K: x + (2x - 8) = 64. Quanto vale o maior?|3x = 72, x = 24. Maior: 2 x 24 - 8 = 40.
+V: incógnita
+=== 2598784|ES|3.|Gráfico com média e mediana 3
+P: Entre cinco gráficos de barras (valores 1 a 4), qual tem média e mediana iguais a 3.
+C: Média: multiplique cada valor pela altura da barra e some. Mediana: onde o acumulado passa de 50%.
+A: Barras quase iguais em 1, 2, 3 e 4. >> A média fica perto de 2,5.
+A: Alturas 0,1; 0,3; 0,4; 0,2. >> Média 0,1 + 0,6 + 1,2 + 0,8 = 2,7.
+A: Alturas 0,4; 0,3; 0,2; 0,1. >> Média 2. Pesa para o lado do 1.
+A: Alturas 0,1; 0,4; 0,3; 0,2. >> Média 2,6.
+A: *Alturas 0,1; 0,2; 0,3; 0,4. >> Média 0,1 + 0,4 + 0,9 + 1,6 = 3. Acumulado: 0,1; 0,3; 0,6. Passa de 50% no 3.
+E: Imagine uma gangorra com pesos nas casas 1, 2, 3 e 4. Para ela equilibrar no 3, o peso maior tem de ficar perto do 4.
+N: Média = soma de valor x frequência. Mediana = onde o acumulado cruza 0,5.
+K: Como achar média e mediana num gráfico de frequência relativa?|Média: soma de valor x frequência. Mediana: valor em que a frequência acumulada passa de 0,5.
+V: mediana; frequência relativa
+=== 3175949|ES|8.|Erro padrão de 4% (PC-PE Agente 2024)
+P: Qual o tamanho da amostra para o erro padrão da média ser 4% do desvio padrão.
+C: Erro padrão = desvio padrão dividido pela raiz de n.
+A: *625. >> 1/raiz de n = 0,04, raiz de n = 25, n = 625.
+A: 400. >> Daria raiz 20, erro de 5%.
+A: 256. >> Daria raiz 16.
+A: 25. >> É a raiz. Faltou elevar ao quadrado.
+A: 4. >> Usou o 4% direto.
+E: Quanto mais amigos você pergunta, menos você erra o palpite. Mas o erro só cai com a raiz: para errar 4 vezes menos, precisa perguntar a 16 vezes mais gente.
+N: Achou a raiz de n? Ainda falta elevar ao quadrado. A raiz (25) sempre está nas opções.
+K: Erro padrão = 4% do desvio padrão. Qual n?|σ/raiz de n = 0,04σ, raiz de n = 25, n = 625.
+V: erro padrão
+=== 4911116|ES|5.|Média, mediana e amplitude (Simulado PC-PE)
+S: Tempos de 8 procedimentos, em ordem: 12, 14, 15, 17, 18, 20, 22, 26 minutos.
+P: Qual frase com média, mediana, amplitude e variância está certa.
+C: Número par de dados: a mediana é a média dos dois do meio.
+A: Média 18, mediana 17, amplitude 14. >> A mediana é 17,5.
+A: *Média 18, mediana 17,5, amplitude 14. >> Soma 144 / 8 = 18. Meio: (17 + 18) / 2 = 17,5. Amplitude: 26 - 12 = 14.
+A: Média 18, mediana 17,5, variância 20. >> Desvios ao quadrado somam 146. 146 / 7 dá cerca de 20,9.
+A: Média 17,5, mediana 18, amplitude 12. >> Inverteu média e mediana.
+A: Média 18, mediana 18, variância 18. >> Mediana e variância erradas.
+E: Oito crianças fazem fila por altura. Não existe uma única do meio: as do meio são a 4ª e a 5ª. A mediana é a altura que fica entre as duas.
+N: Antes de calcular a variância, veja se dá para eliminar pelas contas mais fáceis.
+K: Como achar a mediana com número par de dados?|Média dos dois valores do meio. Aqui: (17 + 18) / 2 = 17,5.
+V: mediana; amplitude; variância
+=== 4911117|ES|7.|Assimetria e curtose (Simulado PC-PE)
+S: Dados das multas: média 8.400, mediana 7.200, moda 6.000, desvio padrão 2.400 e curtose 4,2.
+P: Qual frase sobre forma da distribuição está certa.
+C: Moda < mediana < média: a cauda vai para a direita. Curtose acima de 3: pico alto.
+A: Assimetria negativa e platicúrtica. >> Média maior que mediana é assimetria POSITIVA. E 4,2 é leptocúrtica.
+A: Simétrica e mesocúrtica. >> Média diferente da moda: não é simétrica. Mesocúrtica é igual a 3.
+A: Assimetria positiva e platicúrtica. >> Platicúrtica seria abaixo de 3.
+A: *Assimetria positiva e leptocúrtica, com coeficiente de Pearson igual a 1. >> (8.400 - 6.000) / 2.400 = 1. Curtose 4,2 > 3.
+A: Assimetria negativa e leptocúrtica, coeficiente -1. >> O sinal é positivo.
+E: Leptocúrtica é a montanha fina e alta, como um chapéu de bruxa. Platicúrtica é a montanha achatada, como um prato. Assimetria positiva é quando a cauda escorre para a direita, para os valores grandes.
+N: Pearson para curtose: 3 é o meio. Acima, lepto. Abaixo, plati.
+K: Média 8.400, moda 6.000, desvio 2.400, curtose 4,2: forma?|Assimetria positiva, coeficiente (média - moda)/desvio = 1. Curtose 4,2 > 3: leptocúrtica.
+V: assimetria; leptocúrtica
+=== 4911118|ES|9.|Exatamente um programa (Simulado PC-PE)
+S: 500 servidores: 280 no programa A, 210 no B e 90 nos dois.
+P: Qual a chance de sortear alguém que fez EXATAMENTE um dos programas.
+C: "Exatamente um" tira quem fez os dois de cada lado.
+A: *62%. >> Só A: 280 - 90 = 190. Só B: 210 - 90 = 120. 310 / 500 = 62%.
+A: 80%. >> É "pelo menos um": 400 / 500.
+A: 44%. >> Conta errada.
+A: 56%. >> Somou 280 sem tirar os 90.
+A: 40%. >> Conta errada.
+E: Na turma, 28 gostam de futebol, 21 de vôlei e 9 dos dois. Quem gosta de UM só? 19 só futebol e 12 só vôlei. Os 9 que gostam dos dois ficam de fora.
+N: Diferencie: pelo menos um (inclui os dois) e exatamente um (exclui os dois).
+K: 280 em A, 210 em B, 90 nos dois, 500 no total. P(exatamente um)?|(280 - 90) + (210 - 90) = 310. 310/500 = 62%.
+V: interseção
+=== 4911119|ES|9.|Probabilidade condicional na tabela (Simulado PC-PE)
+S: 400 agentes. Fizeram o curso: 180 (144 aprovados). Não fizeram: 220 (132 aprovados). Total de aprovados: 276.
+P: Qual frase sobre a tabela está certa.
+C: "Dado que fez o curso" quer dizer: olhe só a linha do curso.
+A: P(aprovado, dado que fez o curso) = 36%. >> 144/180 = 80%. 36 é número de reprovados.
+A: Os eventos são independentes, porque os dois têm chance positiva. >> Isso não prova independência.
+A: P(fez o curso, dado que foi aprovado) = 80%. >> 144/276, cerca de 52%.
+A: P(não fez e foi aprovado) = 60%. >> 132/400 = 33%.
+A: *P(aprovado, dado que fez) = 80%, e os eventos não são independentes. >> 80% é diferente de P(aprovado) = 276/400 = 69%.
+E: Se quem estuda passa mais do que a turma toda, estudar muda a chance. Então "estudar" e "passar" não são independentes.
+N: "Dado que" diz qual linha ou coluna vira o novo total.
+K: Como saber se dois eventos são independentes numa tabela?|Compare P(A dado B) com P(A). Se forem diferentes, não são independentes. Aqui: 80% x 69%.
+V: dado que; probabilidade condicional
+=== 2599491|IN|5.|DMZ e firewall
+P: Qual dispositivo cria a DMZ e dá mais segurança à rede.
+C: A DMZ é uma área separada da rede, protegida por um filtro de tráfego.
+A: *Firewall. >> Ele separa a rede interna, a DMZ e a internet.
+A: Antivírus. >> Cuida de arquivos e programas, não da divisão da rede.
+A: Arpanet. >> Foi a avó da internet.
+A: .mil. >> É um domínio de sites militares.
+A: Servidor. >> Fica dentro da DMZ, não a cria.
+E: A DMZ é a varanda da casa: visitas podem entrar ali, mas não na sala. O portão que separa a rua, a varanda e a sala é o firewall.
+N: "Militarizada" no nome é pegadinha para atrair ".mil".
+K: Qual dispositivo cria a DMZ?|O firewall. A DMZ é a área intermediária, entre a internet e a rede interna, onde ficam servidores públicos.
+V: firewall
+=== 2599565|IN|6.|Histórico de Arquivos
+P: No Windows, qual opção faz backup só das pastas escolhidas, com frequência e tempo de guarda definidos.
+C: É a opção que guarda versões antigas dos arquivos ao longo do tempo.
+A: Backup no OneDrive. >> Sincroniza com a nuvem, mas o nome da opção pedida é outro.
+A: *Backup usando o Histórico de Arquivos. >> Permite escolher pastas, a frequência e por quanto tempo guardar.
+A: Fazer backup agora. >> É só um botão de executar.
+A: Backup em outra unidade. >> Não é o nome da função.
+A: Restaurar arquivos. >> É o caminho de volta, não o backup.
+E: O Histórico de Arquivos é como um álbum de fotos do seu caderno: de tempos em tempos tira uma foto, e você escolhe por quanto tempo guarda as fotos.
+N: Periodicidade + tempo de guarda + versões = Histórico de Arquivos.
+K: Qual recurso do Windows faz backup de pastas escolhidas com frequência e retenção?|Histórico de Arquivos.
+V: retenção
+=== 4911100|IN|1.|Arrastar para o pendrive (Simulado PC-PE)
+P: Qual frase sobre o Windows, arquivos e configurações está certa.
+C: Procure as palavras absolutas, como "exclusivamente" e "de forma idêntica".
+A: Arrastar da área de trabalho (C:) para um pendrive (E:) move o arquivo. >> Entre unidades diferentes, arrastar COPIA. Mover é na mesma unidade.
+A: Apagar arquivo de unidade de rede manda para a Lixeira local. >> Arquivo de rede é apagado direto, sem Lixeira.
+A: A pesquisa do Explorador busca só pelo nome, sem filtros. >> Ela filtra por data, tamanho e tipo.
+A: *O fundo da tela fica em Personalização, e a resolução fica em Sistema, na parte de Tela. >> É assim no Windows atual.
+A: Um atalho para pasta duplica o espaço, porque copia tudo. >> Atalho é só um caminho, quase sem tamanho.
+E: Mudar a sua figurinha de fundo é enfeitar (Personalização). Mudar o tamanho da imagem na tela é ajustar o aparelho (Sistema). Coisas de enfeite e coisas de máquina ficam em gavetas diferentes.
+N: Arrastar: mesma unidade move, unidade diferente copia.
+K: Arrastar arquivo de C: para E: com o botão esquerdo: copia ou move?|Copia. Na mesma unidade, move. Fundo de tela: Personalização. Resolução: Sistema > Tela.
+V: unidade de rede
+=== 4911103|IN|2.|Deep web e dark web (Simulado PC-PE)
+P: Qual frase sobre redes, intranet, nuvem e camadas da web está certa.
+C: Uma camada da web fica dentro da outra.
+A: *A deep web é o que os buscadores não indexam. A dark web é uma parte dela, escondida, acessada por programas como o Tor. >> Está certo.
+A: Intranet usa protocolos próprios, incompatíveis com TCP/IP. >> Intranet usa os mesmos protocolos da internet.
+A: SaaS entrega servidores e espaço para instalar sistema. >> Isso é IaaS. SaaS entrega o programa pronto.
+A: O cache guarda as preferências e mantém o login. >> Isso são os cookies.
+A: Grupos de discussão só funcionam com todos conectados ao mesmo tempo. >> Funcionam de forma assíncrona.
+E: Pense num iceberg. A ponta que aparece é a web comum. A parte embaixo da água é a deep web. Lá no fundo, num canto escuro que precisa de lanterna especial, fica a dark web.
+N: Cookie guarda quem você é. Cache guarda pedaços da página para abrir mais rápido.
+K: Qual a relação entre deep web e dark web?|Deep web é tudo que não é indexado. Dark web é uma parte dela, oculta de propósito, acessada por softwares como o Tor.
+V: indexar; cookie
+=== 4911104|IN|3.|Operador site: (Simulado PC-PE)
+P: Qual frase sobre e-mail, navegadores e buscas está certa.
+C: Uma das frases junta dois recursos de busca do Google.
+A: Responder a todos manda também para quem estava em Cco. >> Quem está em Cco fica escondido e não recebe.
+A: *"site:" com um domínio mais termos entre aspas busca a frase exata só naquele site. >> É o uso combinado dos operadores.
+A: SMTP recebe e IMAP envia. >> É ao contrário: SMTP envia, IMAP recebe.
+A: Navegação anônima esconde o seu IP como uma VPN. >> Só não guarda histórico no aparelho.
+A: Webmail aceita qualquer anexo, até .exe. >> Muitos bloqueiam executáveis.
+E: Aspas são como cola: as palavras ficam grudadas na ordem. "site:" é como dizer "procure só nessa loja". Juntos: "procure essa frase só nessa loja".
+N: SMTP: Sua Mensagem Tá Partindo (envio).
+K: O que faz a busca site:pe.gov.br "polícia civil"?|Mostra só páginas do domínio pe.gov.br com a frase exata "polícia civil".
+V: operador
+=== 4911105|IN|6.|Backup incremental (Simulado PC-PE)
+P: Qual frase sobre segurança, criptografia e backup está certa.
+C: Incremental copia pouco por dia, mas na hora de restaurar dá trabalho.
+A: Ransomware usa o computador escondido para minerar criptomoeda. >> Isso é cryptojacking. Ransomware sequestra os dados e pede resgate.
+A: Na assinatura digital, assina-se com a chave pública e confere-se com a privada. >> É ao contrário: assina com a privada, confere com a pública.
+A: *Incremental copia só o que mudou desde o último backup; é rápido no dia a dia, mas restaurar demora mais que no diferencial. >> Está certo.
+A: Phishing é vírus de macro que infecta o boot. >> Phishing é golpe para enganar a pessoa.
+A: Pasta sincronizada com a nuvem é backup que não muda: apagou aqui, fica lá. >> Na sincronização, apagou aqui, apaga lá.
+E: Incremental é anotar no caderno só o que mudou em cada dia. Escrever é rápido. Mas, para saber tudo, você precisa ler o caderno inteiro, dia por dia.
+N: Assinatura: PRIVADA assina, PÚBLICA confere. Sigilo: PÚBLICA tranca, PRIVADA abre.
+K: Diferença entre backup incremental e diferencial?|Incremental: copia o que mudou desde o último backup de qualquer tipo; rápido de fazer, lento de restaurar. Diferencial: desde o último completo.
+V: incremental; criptografia assimétrica
+=== 2573123|CT|2.|Situação líquida nula
+S: Ativo circulante 500 mil, não circulante 900 mil. Passivo circulante 600 mil, não circulante 800 mil. Capital 500 mil e prejuízo de 500 mil.
+P: A situação líquida é positiva, negativa ou nula.
+C: Some tudo que tem e tudo que deve. Compare.
+A: Positiva. >> Só se o ativo fosse maior que o passivo.
+A: Negativa. >> Só se devesse mais do que tem.
+A: *Nula. >> Ativo 1.400 mil menos passivo 1.400 mil = 0. Confere: capital 500 menos prejuízo 500 = 0.
+A: Equilibrada. >> Não é o nome técnico.
+A: Superavitária. >> Não.
+E: Você tem 14 balas e deve 14 balas aos amigos. Depois de pagar, fica com zero. Não está no lucro nem no buraco: está zerado.
+N: Faça a conta pelos dois lados: ativo menos passivo e capital mais ou menos resultado.
+K: Ativo 1.400, passivo 1.400. Qual a situação líquida?|Nula: PL = 0. Capital 500 com prejuízo 500 também dá zero.
+V: situação líquida
+=== 2599604|CT|1.|As duas qualidades fundamentais
+P: Quais são as características qualitativas FUNDAMENTAIS da informação contábil.
+C: São duas. As outras quatro são de melhoria.
+A: *Relevância e representação fidedigna. >> São as fundamentais (CPC 00).
+A: Comparabilidade e verificabilidade. >> São de melhoria.
+A: Tempestividade e compreensibilidade. >> São de melhoria.
+A: Consistência e confiabilidade. >> Não são os nomes atuais.
+A: Materialidade e custo-benefício. >> Materialidade faz parte da relevância. Custo é restrição.
+E: Para um mapa ser útil, ele precisa mostrar o caminho que importa (relevância) e mostrar o caminho certo, sem inventar rua (fidedigna). Ser bonito e fácil de ler ajuda, mas é melhoria.
+N: Fundamentais: RF (Relevância e Fidedigna). Melhoria: CVTC (Comparabilidade, Verificabilidade, Tempestividade, Compreensibilidade).
+K: Quais as características qualitativas fundamentais?|Relevância e representação fidedigna. As de melhoria são comparabilidade, verificabilidade, tempestividade e compreensibilidade.
+V: fidedigno; tempestividade
+=== 2599637|CT|3.|Contas de natureza credora
+P: Em qual grupo todas as contas têm natureza credora.
+C: Credoras: passivo, patrimônio líquido e receitas. Devedoras: ativo e despesas.
+A: Caixa, contas a receber, máquinas. >> Todas de ativo: devedoras.
+A: Despesa com salários, máquinas, receita de vendas. >> Só a receita é credora.
+A: Contas a receber, empréstimos a pagar, salários a pagar. >> Contas a receber é ativo.
+A: *Empréstimos a pagar, salários a pagar, receita de vendas. >> Dois passivos e uma receita: todas credoras.
+A: Caixa, despesa com salários, empréstimos a pagar. >> Só o empréstimo é credor.
+E: "A pagar" é o que você deve: fica do lado do crédito. "A receber" é o que te devem: é seu, fica no débito, como o caixa.
+N: Leia o final do nome: "a pagar" e "receita" são credoras; "a receber" e "despesa" são devedoras.
+K: Quais grupos de contas têm natureza credora?|Passivo, patrimônio líquido e receitas. Ativo e despesas são devedoras.
+V: natureza credora
+=== 2599642|CT|4.|Compra de carro à vista
+P: Na compra de um veículo à vista, que contas são debitadas e creditadas.
+C: Entra um bem e sai dinheiro. Os dois são ativo.
+A: Debita ativo e credita passivo. >> Seria compra a prazo.
+A: *Debita ativo e credita ativo. >> Débito em Veículos, crédito em Caixa.
+A: Debita passivo e credita resultado. >> Não.
+A: Debita resultado e credita passivo. >> Não.
+A: Debita resultado e credita ativo. >> Seria uma despesa paga.
+E: Você troca 10 moedas por um carrinho. Ganhou o carrinho e perdeu as moedas, mas as duas coisas são suas. Uma coisa sua entra, outra sai.
+N: À vista = sai caixa (ativo). A prazo = nasce dívida (passivo).
+K: Compra de veículo à vista: qual o lançamento?|D - Veículos (ativo); C - Caixa (ativo). É fato permutativo.
+V: débito
+=== 3175857|CT|5.|Atos e fatos (PC-PE Agente 2024)
+P: Julgar três frases sobre fatos contábeis. A resposta foi a letra A: só o item I está certo.
+C: Juros e multa mudam o patrimônio líquido. Financiar uma parte do carro não muda.
+I: *Compra de mercadoria à vista é fato permutativo. >> Entra estoque, sai caixa. O PL não muda.
+I: Compra de veículo metade à vista e metade financiada é fato misto. >> É permutativo: entra veículo, sai caixa e nasce dívida. O PL não muda.
+I: Pagar título vencido com juros e multa é fato modificativo. >> É misto: paga a dívida (troca) e tem despesa de juros e multa (muda o PL).
+E: Trocar figurinha por figurinha não muda quantas você tem de valor: é permutativo. Pagar uma dívida e ainda pagar uma multa por atraso é trocar E perder: é misto.
+N: Pergunte sempre: o patrimônio líquido mudou? Não mudou: permutativo. Só mudou: modificativo. Trocou e mudou: misto.
+K: Pagamento de dívida com juros e multa é que tipo de fato?|Misto: parte permutativa (baixa da dívida e do caixa) e parte modificativa (despesa de juros e multa).
+V: permutativo; fato misto
+=== 4911112|CT|5.|Mercadoria vencida (Simulado PC-PE)
+P: Qual opção é um fato contábil modificativo.
+C: Modificativo muda o patrimônio líquido. Procure uma perda.
+A: Compra de mercadoria à vista. >> Troca estoque por caixa: permutativo.
+A: Recebimento de clientes. >> Troca a receber por caixa: permutativo.
+A: Pagamento de salários. >> Paga uma dívida já registrada: permutativo.
+A: *Baixa de mercadoria vencida do estoque. >> Sai o estoque e nasce uma perda. O PL diminui.
+A: Lucro transferido para reserva legal. >> Troca dentro do próprio PL: permutativo.
+E: Se o iogurte vence na geladeira e você joga fora, você não trocou por nada. Você simplesmente perdeu. Isso diminui o que você tem.
+N: Procure a opção em que algo some sem trocar por outra coisa.
+K: Baixa de mercadoria vencida é que tipo de fato?|Modificativo diminutivo: reduz o ativo e o PL, por meio de uma perda.
+V: fato modificativo
+=== 4911113|CT|6.|Custo da mercadoria vendida (Simulado PC-PE)
+S: Estoque inicial 150 mil. Compras brutas 230 mil. Devoluções 15 mil. Impostos recuperáveis 23,5 mil. Estoque final 37,5 mil.
+P: Qual o custo das mercadorias vendidas.
+C: CMV = estoque inicial + compras líquidas - estoque final.
+A: 187.000. >> Conta errada.
+A: 230.000. >> São só as compras brutas.
+A: 154.000. >> Conta errada.
+A: 184.000. >> Conta errada.
+A: *304.000. >> Compras líquidas: 230 - 15 - 23,5 = 191,5. CMV: 150 + 191,5 - 37,5 = 304.
+E: Na estante tinha 150 livros. Chegaram mais 191 e meio. Sobraram 37 e meio. Quantos saíram? Tudo que tinha mais o que chegou, menos o que sobrou.
+N: Imposto recuperável e devolução SAEM das compras.
+K: Como calcular o CMV?|CMV = EI + compras líquidas - EF. Compras líquidas = brutas - devoluções - impostos recuperáveis. Aqui: 150 + 191,5 - 37,5 = 304 mil.
+V: CMV; imposto recuperável
+=== 4911114|CT|8.|Ativo circulante (Simulado PC-PE)
+S: Lista de saldos: clientes 120 mil, perdas estimadas com clientes 6 mil, caixa 45 mil, estoques 98 mil, empréstimo a coligada com vencimento em 6 meses 30 mil, seguros a apropriar 7 mil, entre outros.
+P: Qual o valor do ativo circulante.
+C: Empréstimo a coligada não entra no circulante, mesmo vencendo em 6 meses.
+A: 276.000. >> Conta errada.
+A: 187.000. >> Faltou conta.
+A: 294.000. >> Incluiu o empréstimo à coligada.
+A: *264.000. >> (120 - 6) + 45 + 98 + 7 = 264. O empréstimo à coligada vai para o realizável a longo prazo.
+A: 215.000. >> Faltou conta.
+E: Dinheiro emprestado para um primo da família não é dinheiro que você conta para a semana, mesmo que ele prometa pagar logo. A lei manda guardar esse crédito no grupo de longo prazo.
+N: Crédito com coligada, controlada, sócio ou diretor que não seja do negócio normal: sempre realizável a longo prazo (art. 179, II, da Lei 6.404).
+K: Empréstimo a coligada vencendo em 6 meses: circulante?|Não. Vai para o realizável a longo prazo (art. 179, II, da Lei 6.404), qualquer que seja o prazo.
+V: realizável a longo prazo; conta redutora; coligada
+=== 4911115|CT|8.|Ativo não circulante (Simulado PC-PE)
+S: Mesma lista: máquinas 180 mil, depreciação acumulada 54 mil, software 25 mil, participação em controlada 85 mil e empréstimo a coligada 30 mil.
+P: Qual o saldo do ativo não circulante.
+C: Não esqueça o empréstimo à coligada, e tire a depreciação.
+A: 264.000. >> É o ativo circulante.
+A: 166.000. >> Conta errada.
+A: *266.000. >> 30 + 85 + (180 - 54) + 25 = 266.
+A: 374.000. >> Esqueceu de tirar a depreciação e mais algo.
+A: 226.000. >> Conta errada.
+E: No grupo de coisas de longo prazo entram as máquinas (já descontado o desgaste), o programa, as participações e o empréstimo ao primo da família.
+N: Ativo não circulante tem quatro gavetas: realizável a longo prazo, investimentos, imobilizado e intangível.
+K: Quais contas entram no ANC dessa lista?|Empréstimo a coligada (30), participação em controlada (85), máquinas menos depreciação (126) e software (25): 266 mil.
+V: depreciação; intangível
 # --- erros do Gran 16/12 ---
 === 2638119|DP|2.|Lei penal no tempo: ação ou resultado?
 P: Qual frase sobre a aplicação da lei penal está certa.

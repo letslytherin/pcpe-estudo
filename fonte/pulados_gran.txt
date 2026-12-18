@@ -70,3 +70,16 @@
 837413|vista antes de 16/12
 837416|vista antes de 16/12
 837558|vista antes de 16/12
+4911068|gabarito ambíguo nas estatísticas (C e D empatadas)
+2598207|interpretação que depende do texto da prova
+2598577|Geografia, fora do edital
+2599570|Administração Geral, fora do edital
+2599571|Administração Geral, fora do edital
+2599572|Administração Geral, fora do edital
+2599573|Administração Geral, fora do edital
+2599676|AFO, fora do edital
+3323597|Arquivologia, fora do edital
+4911120|Arquivologia, fora do edital
+4911121|Arquivologia, fora do edital
+4911124|Arquivologia, fora do edital
+4911125|Arquivologia, fora do edital

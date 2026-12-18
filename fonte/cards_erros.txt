@@ -212,3 +212,74 @@
 3323507|Sequência que triplica: "ao todo" pede o último termo ou a soma?|A soma. Atalho: primeiro x (3 elevado ao número de termos - 1) / 2. Aqui: 50 x (2.187 - 1) / 2 = 54.650.
 3444746|De "se A, então B" e "se B, então C", o que dá para concluir?|Se A, então C. Não dá para afirmar C sozinho, nem dizer "se não A, então não C".
 3323469|Em "o poder o abandonasse", como descobrir quem é o "o"?|Troque pelo nome e leia. O poder abandonasse o pai: faz sentido. Em "no de Amaro", a palavra escondida é "gibão".
+# --- erros do Gran 17/12 ---
+4911070|No Estatuto do Policial Civil de PE, a suspensão pode virar multa?|Pode, quando for conveniente para o serviço: multa de 50% por dia de vencimento, e o policial continua trabalhando.
+4911071|Servidora exonerada ilegalmente, e a Administração reconhece: como ela volta?|Por reintegração, com ressarcimento. Se o cargo foi transformado, volta no cargo resultante. Pode ser por decisão administrativa ou judicial.
+4911075|Quais limites o poder constituinte derivado reformador tem?|Formais (quórum e quem propõe), circunstanciais (não emenda em intervenção, estado de defesa ou de sítio) e materiais (cláusulas pétreas). O originário não tem limite jurídico.
+2599744|Empregado doméstico tem seguro-desemprego?|Tem (art. 7º, parágrafo único). Não tem, por exemplo, adicional de insalubridade nem proteção contra automação.
+2599746|Qual a aplicação das normas de direitos fundamentais, pelo art. 5º, § 1º?|Imediata.
+2599751|Qual a regra de idade para trabalhar na Constituição?|Proibido trabalho noturno, perigoso ou insalubre antes dos 18; qualquer trabalho antes dos 16; aprendiz a partir dos 14.
+2599752|Quais ações são gratuitas pela Constituição?|Habeas corpus e habeas data (art. 5º, LXXVII). A ação popular é isenta de custas, salvo má-fé comprovada.
+2599754|Qual a prescrição dos créditos trabalhistas?|Cinco anos, até o limite de dois anos depois do fim do contrato (art. 7º, XXIX).
+2599776|Qual princípio exige que a lei diga a atividade da entidade da administração indireta?|Especialidade. A entidade fica presa à finalidade que a lei definiu.
+2599779|Por qual ato o Presidente expede regulamentos para executar a lei?|Decreto (art. 84, IV). O regulamento é o conteúdo; o decreto é a forma.
+2599794|Qual teoria explica que a atuação do agente é atribuída ao Estado?|Teoria do órgão (Otto Gierke). Órgão é unidade sem personalidade jurídica que reúne atribuições.
+4911079|Imóvel escolhido por instalações e localização: dispensa ou inexigibilidade?|Inexigibilidade (art. 74, V, da Lei 14.133). Notória especialização também é inexigibilidade.
+4911080|Multa a empresa contratada que descumpre o contrato: poder disciplinar ou de polícia?|Disciplinar, porque há vínculo específico com a Administração. Poder de polícia é para particulares sem vínculo.
+1038993|A abolitio criminis alcança condenação já transitada em julgado?|Sim. Cessam a execução e os efeitos penais (art. 2º do CP). Permanecem os efeitos civis, como reparar o dano.
+1141685|Interpretação analógica pode prejudicar o réu?|Pode, porque o próprio legislador deixou a fórmula aberta ("ou outro meio"). A analogia, que preenche lacuna, só pode ajudar o réu.
+1181098|Quais teorias o CP adota para tempo e lugar do crime?|Tempo: atividade (art. 4º). Lugar: ubiquidade (art. 6º). Macete LUTA.
+1237515|Quando a lei penal retroage?|Só para beneficiar o réu (art. 5º, XL, da CF). Vale para pena menor, abolitio e também para medida de segurança.
+1237759|O direito penal admite analogia?|Só para beneficiar o réu (in bonam partem). Para criar crime ou piorar pena, nunca.
+1449625|O direito penal pode punir conduta que só expõe a perigo, sem vítima determinada?|Pode. São os crimes de perigo, como embriaguez ao volante. Não precisa de vítima certa nem de dano.
+1449632|Genocídio cometido no exterior por estrangeiro domiciliado no Brasil: aplica-se a lei brasileira?|Sim. É extraterritorialidade incondicionada (art. 7º, I, d).
+2010253|A abolitio criminis é causa de quê?|De extinção da punibilidade (art. 107, III, do CP). Vale mesmo depois do trânsito em julgado.
+2171679|O que é abolitio criminis?|Lei nova que deixa de considerar o fato crime. Extingue a punibilidade e os efeitos penais.
+2175456|Transitada em julgado a sentença, quem aplica a lei mais benigna?|O juízo das execuções (Súmula 611 do STF).
+2175563|Qual a diferença entre lei temporária e excepcional?|Temporária tem prazo certo; excepcional dura enquanto durar a situação anormal. As duas se aplicam aos fatos praticados durante a vigência, mesmo depois de acabarem.
+2485731|Expressões como "ou qualquer outro meio" pedem o quê?|Interpretação analógica: a lei dá exemplos e uma fórmula genérica. Pode até prejudicar o réu, diferente da analogia.
+3072122|Lei penal benéfica retroage depois do trânsito em julgado?|Sim (art. 2º, parágrafo único, do CP). Quem aplica é o juízo da execução (Súmula 611).
+2599740|Assumir falsamente uma contravenção de outra pessoa é autoacusação falsa?|Não. O art. 341 só fala em crime. Contravenção fica atípica.
+3323401|Impedir o preso de falar com o advogado é abuso de autoridade?|Sim. Impedir entrevista pessoal e reservada do preso com seu advogado é crime (art. 20 da Lei 13.869/2019).
+4911083|Quantas pessoas formam organização criminosa na Lei 12.850?|Quatro ou mais, com divisão de tarefas, para crimes com pena máxima acima de 4 anos ou transnacionais. Três é associação criminosa (CP).
+4911084|Qual crime a Lei Henry Borel tem e a Maria da Penha não tem?|Deixar de comunicar à autoridade a violência contra criança ou adolescente (art. 26). Descumprir medida protetiva é crime nas duas.
+2599732|Temporária pode ser decretada na ação penal?|Não. Só durante o inquérito policial. Já a preventiva cabe nas duas fases, e só em crime doloso.
+2599734|O delegado pode arquivar o inquérito?|Nunca (art. 17 do CPP), nem com a punibilidade extinta.
+4911085|Delegado pode conceder fiança em crime punido com reclusão?|Pode, se a pena máxima não passar de 4 anos (art. 322 do CPP). Furto simples entra.
+4911086|Qual o prazo da prisão temporária comum?|5 dias, prorrogáveis por mais 5 em extrema e comprovada necessidade. Em hediondos, 30 + 30. Acabou o prazo, solta na hora.
+4911087|Qual condenação anterior impede a transação penal?|Condenação definitiva, por crime, a pena PRIVATIVA de liberdade (art. 76, § 2º, I). Descumprida a transação, o MP pode denunciar (SV 35).
+4911092|Qual a regência de "visar" no sentido de pretender?|Pede "a": visar ao cargo. Igual a aspirar (desejar), assistir (ver) e obedecer. Preferir: prefiro X a Y.
+4911097|Como achar o tipo de oração substantiva?|Troque por "isso". Isso é objeto sem preposição: objetiva direta. Com preposição: objetiva indireta. Se for sujeito: subjetiva.
+2598309|"Porquanto" tem sentido de quê?|Explicativo ou causal: igual a "porque", "já que". Não confundir com "portanto", que é conclusivo.
+2582150|Como resolver questão de sinônimo no texto?|Troque a palavra pela opção dentro da frase. "Profundamente ligado" = "intimamente ligado".
+2677926|O que significa "desiderato"?|Aspiração, objetivo, aquilo que se deseja alcançar.
+2456083|Texto que explica causas, com dados, sem defender tese: qual tipo e função?|Expositivo, com função referencial (informar).
+2598202|"Milhares" é masculino ou feminino?|Masculino: "os milhares de pessoas". Em locução verbal, o infinitivo não flexiona: "precisam parecer".
+2598428|Como negar uma proposição simples?|Acrescente "não" ao verbo principal, sem mudar o sujeito. "X é suficiente" vira "X não é suficiente".
+2598458|1, 3, 5, 7, 9 lotes por dia em 5 semanas: total?|(1 + 3 + 5 + 7 + 9) x 7 = 25 x 7 = 175. Soma dos n primeiros ímpares = n x n.
+4911106|840 em 2:3:5, a segunda tira 25%. Quanto sobra?|Partes: 2 + 3 + 5 = 10, cada uma vale 84. Segunda: 252. Sobra 75%: 189.
+4911107|Como calcular a probabilidade de "pelo menos um"?|1 - P(nenhum). Aqui: 1 - C(5,3)/C(8,3) = 1 - 10/56 = 23/28.
+4911108|92 com imagem, 48 com imagem e digital, 180 no total: P(só imagem)?|92 - 48 = 44. 44/180 = 11/45.
+4911109|640 no dia 1, menos 35 por dia. Quando fica abaixo de 200?|Dia n: 640 - 35(n - 1) < 200, então n - 1 > 12,6. n - 1 = 13, logo dia 14.
+4911110|x + (2x - 8) = 64. Quanto vale o maior?|3x = 72, x = 24. Maior: 2 x 24 - 8 = 40.
+2598784|Como achar média e mediana num gráfico de frequência relativa?|Média: soma de valor x frequência. Mediana: valor em que a frequência acumulada passa de 0,5.
+3175949|Erro padrão = 4% do desvio padrão. Qual n?|σ/raiz de n = 0,04σ, raiz de n = 25, n = 625.
+4911116|Como achar a mediana com número par de dados?|Média dos dois valores do meio. Aqui: (17 + 18) / 2 = 17,5.
+4911117|Média 8.400, moda 6.000, desvio 2.400, curtose 4,2: forma?|Assimetria positiva, coeficiente (média - moda)/desvio = 1. Curtose 4,2 > 3: leptocúrtica.
+4911118|280 em A, 210 em B, 90 nos dois, 500 no total. P(exatamente um)?|(280 - 90) + (210 - 90) = 310. 310/500 = 62%.
+4911119|Como saber se dois eventos são independentes numa tabela?|Compare P(A dado B) com P(A). Se forem diferentes, não são independentes. Aqui: 80% x 69%.
+2599491|Qual dispositivo cria a DMZ?|O firewall. A DMZ é a área intermediária, entre a internet e a rede interna, onde ficam servidores públicos.
+2599565|Qual recurso do Windows faz backup de pastas escolhidas com frequência e retenção?|Histórico de Arquivos.
+4911100|Arrastar arquivo de C: para E: com o botão esquerdo: copia ou move?|Copia. Na mesma unidade, move. Fundo de tela: Personalização. Resolução: Sistema > Tela.
+4911103|Qual a relação entre deep web e dark web?|Deep web é tudo que não é indexado. Dark web é uma parte dela, oculta de propósito, acessada por softwares como o Tor.
+4911104|O que faz a busca site:pe.gov.br "polícia civil"?|Mostra só páginas do domínio pe.gov.br com a frase exata "polícia civil".
+4911105|Diferença entre backup incremental e diferencial?|Incremental: copia o que mudou desde o último backup de qualquer tipo; rápido de fazer, lento de restaurar. Diferencial: desde o último completo.
+2573123|Ativo 1.400, passivo 1.400. Qual a situação líquida?|Nula: PL = 0. Capital 500 com prejuízo 500 também dá zero.
+2599604|Quais as características qualitativas fundamentais?|Relevância e representação fidedigna. As de melhoria são comparabilidade, verificabilidade, tempestividade e compreensibilidade.
+2599637|Quais grupos de contas têm natureza credora?|Passivo, patrimônio líquido e receitas. Ativo e despesas são devedoras.
+2599642|Compra de veículo à vista: qual o lançamento?|D - Veículos (ativo); C - Caixa (ativo). É fato permutativo.
+3175857|Pagamento de dívida com juros e multa é que tipo de fato?|Misto: parte permutativa (baixa da dívida e do caixa) e parte modificativa (despesa de juros e multa).
+4911112|Baixa de mercadoria vencida é que tipo de fato?|Modificativo diminutivo: reduz o ativo e o PL, por meio de uma perda.
+4911113|Como calcular o CMV?|CMV = EI + compras líquidas - EF. Compras líquidas = brutas - devoluções - impostos recuperáveis. Aqui: 150 + 191,5 - 37,5 = 304 mil.
+4911114|Empréstimo a coligada vencendo em 6 meses: circulante?|Não. Vai para o realizável a longo prazo (art. 179, II, da Lei 6.404), qualquer que seja o prazo.
+4911115|Quais contas entram no ANC dessa lista?|Empréstimo a coligada (30), participação em controlada (85), máquinas menos depreciação (126) e software (25): 266 mil.

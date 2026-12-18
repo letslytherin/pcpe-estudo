@@ -314,3 +314,71 @@ malware|qualquer programa feito para causar dano|O anexo do e-mail trazia um mal
 interseção|o que está nos dois grupos ao mesmo tempo|A interseção reúne quem fala inglês e também espanhol.
 argumento válido|conclusão que sai obrigatoriamente das frases dadas|Se as frases garantem o fim, é argumento válido.
 elíptico|que está escondido, mas dá para entender|Em "comprei pão, e ela, leite", o verbo "comprou" está elíptico.
+# --- palavras do Raio-X dos erros do Gran 17/12 ---
+conversão em multa|troca de uma suspensão por desconto no salário|Com a conversão em multa, o escrivão suspenso continuou trabalhando no plantão.
+disponibilidade|servidor estável fica parado, sem cargo, recebendo proporcional|Com o cargo extinto, o agente estável foi posto em disponibilidade.
+poder constituinte originário|força que cria uma Constituição nova do zero|A Constituição de 1988 nasceu do poder constituinte originário.
+cláusula pétrea|parte da Constituição que nenhuma emenda pode abolir|Os direitos individuais são cláusula pétrea.
+aplicabilidade imediata|vale desde já, sem esperar outra lei|O direito de ficar calado tem aplicabilidade imediata no interrogatório.
+prescrição|perda do prazo para cobrar ou punir|Com a prescrição, o Estado não pode mais punir aquele furto antigo.
+especialidade|entidade presa à tarefa que a lei lhe deu|Pela especialidade, uma autarquia de trânsito não pode cuidar de presídios.
+descentralização|passar uma tarefa do Estado para outra pessoa jurídica|A criação de uma autarquia é exemplo de descentralização.
+imputar|atribuir a alguém um ato ou uma culpa|O ato do policial é imputado ao Estado.
+inexigibilidade|contratar sem licitação porque não dá para competir|Só havia um imóvel ao lado do fórum, por isso houve inexigibilidade.
+segregação de funções|tarefas importantes divididas entre pessoas diferentes|Pela segregação de funções, quem compra a viatura não fiscaliza o contrato.
+desconcentração|dividir tarefas dentro da mesma pessoa jurídica, criando órgãos|A criação de uma nova delegacia especializada é desconcentração.
+poder disciplinar|punir servidores e quem tem vínculo especial com a Administração|A Secretaria usou o poder disciplinar para multar a empresa de vigilância contratada.
+abolitio criminis|lei nova que deixa de considerar a conduta crime|Com a abolitio criminis do adultério, os processos foram encerrados.
+efeitos penais|consequências criminais da condenação, como a reincidência|A abolitio apagou os efeitos penais, mas não o dever de indenizar.
+interpretação analógica|lei dá exemplos e termina com uma fórmula aberta|"Outro meio cruel" no homicídio é caso de interpretação analógica.
+ultratividade|lei que continua valendo para fatos antigos depois de acabar|A lei da Copa tem ultratividade para as vendas feitas durante o torneio.
+retroatividade|lei que volta no tempo para alcançar fatos passados|A retroatividade só vale quando beneficia o réu.
+crime de perigo|crime em que basta criar risco, sem dano|Dirigir embriagado é crime de perigo, mesmo sem acidente.
+extinção da punibilidade|fim do direito do Estado de punir|A morte do autor causa a extinção da punibilidade.
+juízo da execução|juiz que cuida da pena depois da condenação|O juízo da execução aplicou a lei nova mais benéfica ao condenado.
+lei temporária|lei que já nasce com data para acabar|A lei temporária valia só durante os jogos olímpicos.
+coisa julgada|decisão definitiva que não pode mais ser mudada por recurso|Com a coisa julgada, o caso só pode ser revisto em situações especiais.
+autoacusação falsa|assumir perante a autoridade um crime que não cometeu|O irmão que assumiu o furto do outro cometeu autoacusação falsa.
+abuso de autoridade|agente público que usa o cargo para prejudicar ou por capricho|Impedir o preso de falar com o advogado é abuso de autoridade.
+organização criminosa|quatro ou mais pessoas organizadas, com tarefas divididas, para crimes graves|A operação desmontou uma organização criminosa que roubava cargas.
+tráfico privilegiado|tráfico com pena diminuída para réu primário e sem ligação com facção|O juiz reconheceu o tráfico privilegiado e reduziu a pena.
+colaboração premiada|acordo em que o investigado ajuda a investigação em troca de benefício|A colaboração premiada revelou o chefe do grupo.
+medida protetiva|ordem do juiz para proteger a vítima, como manter distância|O agressor descumpriu a medida protetiva e foi preso.
+transação penal|acordo em crime leve para cumprir pena alternativa sem processo|Na transação penal, o autor aceitou pagar cestas básicas.
+nota de culpa|documento entregue ao preso dizendo o motivo da prisão|O escrivão entregou a nota de culpa ao preso em até 24 horas.
+encalço|ir logo atrás de alguém, seguindo seus passos|Os policiais saíram no encalço do suspeito pela avenida.
+arquivamento|encerrar a investigação e guardar os autos|O pedido de arquivamento do inquérito foi feito pelo Ministério Público.
+elementos informativos|dados colhidos no inquérito, sem contraditório|O juiz não pode condenar só com elementos informativos.
+fiança|valor pago para responder ao processo em liberdade|O delegado arbitrou fiança no furto simples.
+prisão temporária|prisão com prazo curto, só durante o inquérito|A prisão temporária do suspeito foi decretada por cinco dias.
+alvará de soltura|ordem escrita do juiz para soltar o preso|O alvará de soltura chegou à delegacia à tarde.
+prorrogável|que pode ter o prazo aumentado|O prazo da temporária é prorrogável uma vez.
+menor potencial ofensivo|infração leve, com pena máxima de até dois anos|A ameaça é crime de menor potencial ofensivo.
+porquanto|porque, já que|O suspeito foi solto, porquanto não havia prova.
+desiderato|aquilo que se deseja alcançar, o objetivo|O desiderato da operação era prender o líder do grupo.
+referencial|linguagem centrada em informar sobre o assunto|O boletim de ocorrência usa linguagem referencial.
+progressão aritmética|sequência que cresce ou cai sempre do mesmo valor|Ocorrências que caem 35 por dia formam uma progressão aritmética.
+diretamente proporcional|quanto maior um, maior o outro, na mesma razão|O número de processos foi dividido em partes diretamente proporcionais a 2, 3 e 5.
+evento complementar|tudo o que não é o evento, que somado dá 100%|O evento complementar de "pelo menos um escrivão" é "nenhum escrivão".
+incógnita|número desconhecido que a conta procura|Na equação, a incógnita x era o número de inquéritos do segundo grupo.
+frequência relativa|parte do total, em fração ou porcentagem|A frequência relativa dos furtos foi de 0,4 do total.
+erro padrão|quanto a média da amostra costuma errar|Com mais entrevistados, o erro padrão da pesquisa diminuiu.
+amplitude|maior valor menos o menor valor|A amplitude dos tempos de atendimento foi de 14 minutos.
+assimetria|distribuição com cauda mais comprida de um lado|A assimetria positiva mostra poucas multas muito altas.
+leptocúrtica|distribuição com pico alto e fino|Com curtose 4,2, a distribuição das multas é leptocúrtica.
+probabilidade condicional|chance de algo, sabendo que outra coisa já aconteceu|A probabilidade condicional de aprovação entre quem fez o curso foi de 80%.
+firewall|filtro que controla o que entra e sai da rede|O firewall bloqueou o acesso estranho ao sistema da delegacia.
+retenção|tempo em que as cópias ficam guardadas|A política de retenção guarda os backups por 30 dias.
+unidade de rede|pasta de outro computador que aparece como disco|O arquivo apagado da unidade de rede não foi para a Lixeira.
+indexar|o buscador registrar a página para mostrar na pesquisa|Páginas da deep web não são indexadas pelo Google.
+cookie|arquivinho que o site grava para lembrar quem você é|O cookie manteve o escrivão logado no sistema.
+criptografia assimétrica|par de chaves, uma pública e uma privada|A assinatura digital usa criptografia assimétrica.
+natureza credora|conta que aumenta com lançamento a crédito|Salários a pagar tem natureza credora.
+débito|lado esquerdo do lançamento, onde aumenta o ativo|Na compra da viatura, o débito foi em Veículos.
+fato misto|fato que troca bens e também muda o patrimônio líquido|Pagar a conta com multa é fato misto.
+fato modificativo|fato que muda o patrimônio líquido|A perda de material vencido é fato modificativo.
+CMV|custo das mercadorias que foram vendidas|O CMV soma o estoque inicial com as compras e tira o estoque final.
+imposto recuperável|imposto da compra que volta como crédito, por isso sai do custo|O ICMS recuperável foi tirado do custo das mercadorias.
+coligada|empresa em que outra tem influência significativa|O empréstimo à coligada foi para o longo prazo.
+depreciação|perda de valor do bem pelo uso e pelo tempo|A depreciação da viatura reduz o seu valor no balanço.
+intangível|bem sem corpo físico, como software ou marca|A licença do sistema de inquéritos é ativo intangível.
