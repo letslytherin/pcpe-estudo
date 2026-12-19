@@ -1,0 +1,21 @@
+
+/* ---------- cores do app: azul (padrão), branco e preto ---------- */
+:root[data-cor][data-cor]{filter:grayscale(1)}
+:root[data-cor][data-cor="branco"],:root[data-cor][data-cor="branco"] #anim{
+  --bg:#FFF; --card:#FFF; --stage:#FFF; --line:#BDBDBD; --grid:#EEE; --soft:#F4F4F4;
+  --ink:#000; --muted:#4F4F4F; --accent:#000; --accent-soft:#EBEBEB;
+  --p1:#000; --p1-soft:#EBEBEB; --p2:#3A3A3A; --p2-soft:#F4F4F4; --a:#000; --b:#4A4A4A; --c:#6B6B6B; --ok:#000; color-scheme:light}
+:root[data-cor][data-cor="preto"],:root[data-cor][data-cor="preto"] #anim{
+  --bg:#000; --card:#0D0D0D; --stage:#141414; --line:#4A4A4A; --grid:#222; --soft:#1C1C1C;
+  --ink:#FFF; --muted:#BDBDBD; --accent:#FFF; --accent-soft:#2A2A2A;
+  --p1:#FFF; --p1-soft:#2A2A2A; --p2:#D0D0D0; --p2-soft:#1C1C1C; --a:#FFF; --b:#CFCFCF; --c:#A6A6A6; --ok:#FFF; color-scheme:dark}
+.cor{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:14px;color:var(--muted)}
+.cor button{display:inline-flex;align-items:center;gap:7px;min-height:40px;font:600 14px var(--f-body);color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 13px;cursor:pointer}
+.cor button::before{content:'';width:14px;height:14px;border-radius:50%;border:1px solid var(--muted);background:#93ABF5}
+.cor button[data-k="branco"]::before{background:#fff}.cor button[data-k="preto"]::before{background:#000}
+.cor button[aria-pressed="true"]{border:2px solid var(--accent);padding:5px 12px}
+.cor button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* sem cor, certo e errado precisam de outra marca além do tom */
+:root[data-cor] .fd-opts button.ok{border:2px solid var(--ink)}:root[data-cor] .fd-opts button.ok::after{content:' ✓'}
+:root[data-cor] .fd-opts button.bad{border-style:dashed}:root[data-cor] .fd-opts button.bad::after{content:' ✗'}
+:root[data-cor] .dz-i button.ok{border-color:var(--ink)}

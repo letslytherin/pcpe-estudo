@@ -145,7 +145,7 @@ acss+='''
 .tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .links button{font:600 13px var(--f-body);color:var(--accent);background:var(--accent-soft);border:0;border-radius:999px;padding:6px 11px;cursor:pointer}
 [hidden]{display:none!important}
-'''+rd('abas_extra.css')+rd('redacao.css')+rd('erros.css')+rd('feed.css')+rd('questoes.css')+rd('revisao.css')+rd('caca.css')+rd('livros.css')+rd('folha.css')+rd('raiox.css')+rd('prep.css')+rd('contas.css')+rd('coach.css')+rd('discursiva.css')
+'''+rd('abas_extra.css')+rd('redacao.css')+rd('erros.css')+rd('feed.css')+rd('questoes.css')+rd('revisao.css')+rd('caca.css')+rd('livros.css')+rd('folha.css')+rd('raiox.css')+rd('prep.css')+rd('contas.css')+rd('coach.css')+rd('discursiva.css')+rd('tema.css')
 
 # ---------- JS: motor + cenas de cada disciplina ----------
 js=re.search(r'<script>(.*?)</script>',base,re.S).group(1)
@@ -200,9 +200,12 @@ ajs=engine+mount
 s=crono
 s=s.replace('<title>Cronograma PC-PE Agente</title>','<title>Estudo PC-PE Agente</title>',1)
 s=s.replace('<h1>Cronograma até a prova</h1>','<h1>Tudo para a prova da PC-PE</h1>',1)
-s=s.replace('</style>',acss+'\n</style>',1)
+s=s.replace('</style>',acss+'\n</style>\n<script>\n'+rd('tema.js')+'</script>',1)
 exec(open('patch_crono.py',encoding='utf-8').read())
 exec(open('patch_pod.py',encoding='utf-8').read())
+COR='''    <div class="cor" role="group" aria-label="Cores do app"><span>Cores:</span><button type="button" data-k="azul" aria-pressed="true">Azul</button><button type="button" data-k="branco" aria-pressed="false">Branco</button><button type="button" data-k="preto" aria-pressed="false">Preto</button></div>
+  </header>'''
+s=s.replace('  </header>',COR,1)
 hdr_end=s.index('</header>')+len('</header>')
 tabs='''
   <div class="tabs" role="tablist" aria-label="Seções">
