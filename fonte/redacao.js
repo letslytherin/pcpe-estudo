@@ -25,8 +25,9 @@ function noite(){
 }
 function hojeCard(){
   const el=$('h-red');if(!el)return;
-  el.innerHTML=`<p>Leia o modelo <b>${esc(R[cur].t)}</b> (cerca de 5 minutos).</p><div class="xbtnrow"><button type="button" class="xbtn2" id="h-red-go">Abrir o modelo</button></div>`;
-  $('h-red-go').addEventListener('click',()=>{window.__tab&&window.__tab('red');});
+  el.innerHTML=`<p>Leia o modelo <b>${esc(R[cur].t)}</b> (cerca de 5 minutos).</p><div class="xbtnrow"><button type="button" class="xbtn2" id="h-red-go">Abrir o modelo</button> <button type="button" class="xbtn2" id="h-red-es">Escrever uma parte</button></div>`;
+  $('h-red-go').addEventListener('click',()=>{window.__tab&&window.__tab('red');const m=$('rd-noite');m&&m.parentNode.scrollIntoView({block:'center'});});
+  $('h-red-es').addEventListener('click',()=>{window.__tab&&window.__tab('red');const m=$('disc-card');m&&m.scrollIntoView({block:'start'});});
 }
 $('rd-prev').addEventListener('click',()=>{cur=(cur-1+R.length)%R.length;noite();});
 $('rd-next').addEventListener('click',()=>{cur=(cur+1)%R.length;noite();});
