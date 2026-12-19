@@ -268,6 +268,9 @@ window.__prep='''+prep_json()+''';
 '''+rd('contas.js')+'''
 </script>
 <script>
+'''+__import__('direito_txt').js()+rd('direito.js')+'''
+</script>
+<script>
 '''+rd('coach.js')+'''
 </script>
 <script>

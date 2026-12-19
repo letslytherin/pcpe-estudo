@@ -1,0 +1,345 @@
+@flag1|Processo Penal|Flagrante: perseguição|CPP, art. 302, III
+C: Às 14h, um homem rouba uma loja e foge. A polícia sai atrás dele logo em seguida, sem parar de procurar. Às 19h, ele é alcançado e preso.
+?: O que a polícia fez logo depois do crime? | Começou a perseguir na mesma hora | Esperou o dia seguinte | Pediu um mandado => A lei fala em quem é perseguido "logo após". O começo da perseguição é que precisa ser rápido.
+?: A perseguição parou em algum momento? | Não, foi contínua | Sim, e recomeçou => Sem parar, ela pode durar horas. Não existe limite de 24 horas na lei.
+F: A prisão às 19h foi em flagrante?
+* Sim, porque a perseguição começou logo após o crime e não foi interrompida. => É o flagrante por perseguição.
+- Não, porque já tinham passado cinco horas do crime. => A lei não dá prazo em horas. O que conta é a perseguição contínua.
+- Não, porque só há flagrante quando a pessoa é vista cometendo o crime. => Essa é só uma das situações. A lei traz outras três.
+- Sim, porque todo crime permite flagrante por até 24 horas. => Esse prazo é lenda. Não está na lei.
+- Não, porque faltou mandado do juiz. => Flagrante dispensa mandado.
+V: E se a polícia só começasse a procurar no dia seguinte, sem pista nenhuma? | Não haveria flagrante por perseguição | Haveria, pois ele é culpado => Faltou o "logo após". Ser culpado não cria flagrante.
+R: Perseguiu logo após e não parou: pode durar horas e ainda é flagrante.
+
+@flag2|Processo Penal|Flagrante: achado com a prova|CPP, art. 302, IV
+C: Uma moto é roubada. Vinte minutos depois, uma patrulha que nem perseguia ninguém para um rapaz em atitude suspeita. Ele está com a moto e com a arma descrita pela vítima.
+?: Houve perseguição? | Não, ele foi encontrado | Sim => A patrulha topou com ele. Então não é o flagrante por perseguição.
+?: O que foi achado com ele? | Objetos que ligam ele ao crime | Nada de importante => Moto e arma fazem presumir que foi ele.
+?: Quanto tempo depois? | Logo depois | Semanas depois => "Logo depois" é a expressão da lei para este caso.
+F: Qual é a situação do rapaz?
+* Está em flagrante, pois foi encontrado logo depois com objetos que fazem presumir a autoria. => É o chamado flagrante presumido, ou ficto.
+- Não está em flagrante, pois não houve perseguição. => Perseguição é outra hipótese. Aqui basta ser encontrado com os objetos.
+- Está em flagrante próprio, pois estava cometendo o roubo. => O roubo já tinha acabado.
+- Só pode ser preso se confessar. => Confissão não é exigida para flagrante.
+- Só pode ser preso com mandado, pois o crime já terminou. => O flagrante alcança também quem é achado logo depois.
+V: E se ele fosse encontrado com a moto três meses depois? | Não seria mais flagrante do roubo | Seria flagrante do roubo => Três meses não é "logo depois". Mas, se ele sabe que a moto é roubada, ficar escondendo a moto pode ser receptação.
+R: Perseguido = logo após. Encontrado com a prova = logo depois.
+
+@flag3|Processo Penal|Flagrante: crime que continua|CPP, art. 303
+C: Uma mulher é sequestrada na segunda-feira. Na sexta, a polícia descobre o cativeiro, entra e encontra a vítima ainda presa com o sequestrador.
+?: Na sexta, o crime já tinha acabado? | Não, a vítima continuava presa | Sim, acabou na segunda => Enquanto a vítima está presa, o crime está acontecendo.
+?: Como se chama o crime que se prolonga no tempo? | Permanente | Instantâneo => Permanente: continua até alguém interromper. Instantâneo: acontece em um momento, como o furto.
+F: O sequestrador pode ser preso em flagrante na sexta?
+* Sim, porque no crime permanente há flagrante enquanto o crime não termina. => A regra está escrita no art. 303.
+- Não, porque passaram mais de 24 horas. => O relógio não começou: o crime ainda estava acontecendo.
+- Não, porque a polícia não o perseguiu desde segunda. => Não precisa. Ele foi pego cometendo o crime.
+- Sim, mas só se a vítima autorizar. => Flagrante aqui não depende disso.
+- Não, porque seria preciso mandado para entrar no cativeiro. => Flagrante permite entrar em casa sem mandado, até à noite.
+V: E se a vítima tivesse sido solta na terça, e ele achado em casa na sexta, sem nada? | Não haveria flagrante | Haveria, pois o crime é permanente => Ao soltar a vítima, a permanência acabou.
+R: Crime permanente: enquanto dura, é flagrante.
+
+@flag4|Processo Penal|Quem pode prender em flagrante|CPP, art. 301
+C: Na feira, um vendedor vê um homem furtar uma bolsa. Ele segura o homem até a polícia chegar. Ao lado, um policial de serviço via tudo e não fez nada.
+?: O vendedor é da polícia? | Não, é uma pessoa comum | Sim => A lei fala em "qualquer do povo".
+?: Para a pessoa comum, prender é dever ou escolha? | Escolha | Dever => O verbo da lei é "poderá".
+?: E para o policial? | Dever | Escolha => O verbo da lei é "deverão".
+F: Assinale a opção correta.
+* O vendedor podia prender, e o policial devia prender. => Pode x deve. É assim que a banca gosta de cobrar.
+- O vendedor cometeu crime, pois só a polícia prende. => Qualquer pessoa pode prender em flagrante.
+- O vendedor era obrigado a prender. => Para o povo é só uma possibilidade.
+- O policial podia escolher, pois havia um cidadão ajudando. => Para a polícia é dever.
+- Nenhum dos dois podia prender sem mandado. => Flagrante dispensa mandado.
+V: E se o vendedor preferisse não se arriscar e só ligasse para a polícia? | Nada de errado | Ele responderia por omissão => Para ele, prender é opcional.
+R: Povo pode. Polícia deve.
+
+@casa1|Processo Penal|Entrar em casa: socorro à noite|Constituição, art. 5º, XI
+C: São 23h. Policiais passam na rua e ouvem, de dentro de uma casa, uma mulher gritando por socorro e barulho de agressão. Eles não têm mandado.
+?: A regra é poder ou não poder entrar na casa dos outros? | Não poder sem o morador deixar | Poder sempre que for polícia => A casa é asilo inviolável. Essa é a regra.
+?: Existe exceção aqui? | Sim: socorro e crime acontecendo | Não, porque é noite => Flagrante, desastre e socorro valem a qualquer hora.
+F: Os policiais podem entrar?
+* Sim, mesmo à noite e sem mandado, para prestar socorro e por haver crime em andamento. => As duas exceções estão na Constituição.
+- Não, pois à noite só se entra com mandado. => Invertido: com mandado se entra de dia.
+- Não, pois falta a autorização do juiz. => Socorro não espera papel.
+- Sim, mas só depois que amanhecer. => O perigo é agora.
+- Sim, pois a polícia pode entrar em qualquer casa quando quiser. => A resposta "sim" está certa, mas o motivo está errado.
+V: E se não houvesse grito nem sinal de crime, só um palpite do policial? | Não poderia entrar | Poderia, pela experiência dele => Palpite não é flagrante. São necessários sinais concretos de crime, e a entrada pode ser considerada ilegal.
+R: Flagrante, desastre ou socorro: dia e noite, sem mandado.
+
+@casa2|Processo Penal|Entrar em casa: mandado à noite|Constituição, art. 5º, XI; CPP, art. 245
+C: O juiz autorizou a busca na casa de um investigado. Os policiais chegam às 23h com o mandado na mão. O morador abre a porta e diz: "Agora não. Voltem amanhã."
+?: Existe ordem do juiz? | Sim | Não => O mandado existe e é válido.
+?: Com mandado, em que período se entra? | De dia | A qualquer hora => A Constituição diz "durante o dia, por determinação judicial".
+?: O morador deixou entrar à noite? | Não | Sim => Se deixasse, poderia. A vontade dele abre a exceção.
+F: O que os policiais devem fazer?
+* Aguardar o dia para cumprir o mandado, já que o morador não consentiu. => Podem vigiar a casa por fora até lá.
+- Entrar, pois mandado vale a qualquer hora. => Essa é a pegadinha clássica.
+- Entrar, pois o morador não pode recusar ordem do juiz. => De dia, não pode. À noite, pode.
+- Desistir da busca, pois o mandado perdeu o valor. => Ele continua valendo para o dia.
+- Entrar, desde que duas testemunhas acompanhem. => Testemunha não troca a noite pelo dia.
+V: E se o morador dissesse "podem entrar"? | Poderiam entrar à noite | Teriam que esperar do mesmo jeito => O consentimento do morador resolve.
+R: Mandado é de dia. À noite, só com o "sim" do morador.
+
+@busca|Processo Penal|Revista pessoal na rua|CPP, art. 244
+C: Um policial vê um homem com um volume na cintura que parece o cabo de uma arma. Quando nota a viatura, ele tenta esconder o volume. O policial faz a revista, sem mandado.
+?: Havia um motivo concreto? | Sim: o volume e a tentativa de esconder | Não, só antipatia => A lei exige "fundada suspeita": algo que dá para descrever.
+?: Revista na pessoa precisa de mandado neste caso? | Não | Sim => Com fundada suspeita de arma, a lei dispensa.
+F: A revista foi válida?
+* Sim, pois havia fundada suspeita de posse de arma, o que dispensa mandado. => O motivo era concreto e anterior à revista.
+- Não, pois toda busca precisa de mandado. => A busca na casa segue regra mais rígida que a busca na pessoa.
+- Sim, pois o policial pode revistar qualquer um, sem motivo. => Sem fundada suspeita, não pode.
+- Só seria válida se a arma fosse encontrada. => O motivo se avalia antes, não pelo resultado.
+- Não, pois a revista só é possível depois da prisão. => A prisão é uma hipótese; a fundada suspeita é outra.
+V: E se o único motivo fosse "não gostei do jeito dele"? | A revista seria irregular | Seria válida do mesmo jeito => Impressão pessoal, sem fato concreto, não é fundada suspeita.
+R: Revista sem mandado pede um motivo que dê para explicar.
+
+@ilic|Processo Penal|Prova ilegal que leva a outra prova|CPP, art. 157
+C: Um policial obtém uma confissão sob tortura. Na confissão, o suspeito conta onde escondeu as joias. A polícia só acha as joias por causa disso.
+?: A confissão foi obtida dentro da lei? | Não | Sim => Tortura torna a prova ilícita.
+?: As joias foram achadas por qual caminho? | Só pela confissão ilegal | Por uma investigação separada => A segunda prova nasceu da primeira.
+F: O que acontece com as provas?
+* As duas são inadmissíveis: a confissão e as joias, que derivaram dela. => Se a árvore é envenenada, o fruto também é.
+- Só a confissão sai. As joias ficam, pois são prova física. => Não importa ser física. Importa de onde veio.
+- As duas ficam, pois provaram a verdade. => Resultado bom não conserta caminho ilegal.
+- As duas ficam, e só o policial é punido. => Ele responde, e as provas também saem.
+- As joias ficam, se o juiz achar o crime grave. => A gravidade não muda a regra.
+V: E se outra equipe, por uma investigação própria e legal, já estivesse chegando às joias? | As joias poderiam ser aceitas | Sairiam de todo jeito => É a fonte independente, exceção escrita na lei.
+R: Prova ilegal sai, e leva junto o que nasceu dela, salvo caminho independente.
+
+@corpo|Processo Penal|Confissão não substitui exame|CPP, art. 158
+C: Um homem confessa que quebrou o braço do vizinho. O vizinho está ferido, no hospital. O delegado diz: "Ele confessou, então não precisa de exame."
+?: O crime deixou marcas? | Sim, o braço quebrado | Não => Marcas são os "vestígios" da lei.
+?: Se deixou vestígios, o exame é necessário? | Sim, é indispensável | Só se não houver confissão => A lei diz que a confissão não supre o exame.
+F: O delegado está certo?
+* Não, pois, se há vestígios, o exame é indispensável e a confissão não o substitui. => Frase quase igual à da lei.
+- Sim, pois a confissão é a prova mais forte. => Não há prova rainha. A confissão se compara com as outras.
+- Sim, desde que a confissão seja por escrito. => A forma não muda a regra.
+- Não, pois o exame é obrigatório em todo crime. => Só nos que deixam vestígios.
+- Sim, se a vítima concordar. => A vontade da vítima não dispensa o exame.
+V: E num xingamento falado na rua, sem gravação? | Não há vestígio a examinar | O exame é obrigatório => Sem marca, não há o que periciar. Prova-se por testemunhas.
+R: Deixou marca? Tem que examinar, mesmo com confissão.
+
+@arq|Processo Penal|Delegado não arquiva inquérito|CPP, art. 17
+C: Depois de meses, o delegado conclui que não há prova contra ninguém. Ele quer encerrar o caso e guardar o inquérito na gaveta.
+?: Quem está querendo arquivar? | O delegado | O Ministério Público => O delegado é a autoridade policial.
+?: Ele pode fazer isso? | Não | Sim => A lei é direta: não poderá mandar arquivar.
+F: O que o delegado deve fazer?
+* Relatar o que apurou e encaminhar os autos, pois ele não pode arquivar o inquérito. => Ele conclui e envia. Quem decide é outro.
+- Arquivar, pois foi ele quem abriu o inquérito. => Abrir pode, arquivar não.
+- Arquivar, se a vítima concordar. => A vítima não dá esse poder a ele.
+- Arquivar e avisar o juiz depois. => Avisar não conserta o que ele não pode fazer.
+- Manter o inquérito aberto para sempre. => O inquérito tem prazo.
+V: E se a vítima pedir uma diligência ao delegado? | Ele avalia se faz | É obrigado a fazer => Pelo art. 14, a vítima e o indiciado podem pedir, e a autoridade decide.
+R: Delegado abre e relata. Arquivar, nunca.
+
+@prazo|Processo Penal|Prazo do inquérito|CPP, art. 10
+C: Dois inquéritos comuns na Justiça estadual. No primeiro, Ana foi presa em flagrante. No segundo, Beto responde solto.
+?: Quem tem mais pressa a seu favor? | Ana, que está presa | Beto, que está solto => Quem está preso não pode esperar muito.
+?: Qual prazo é o menor? | O de quem está preso | O de quem está solto => Por isso 10 e 30.
+F: Pela regra geral do Código, os prazos são:
+* 10 dias para Ana e 30 dias para Beto. => Preso 10, solto 30.
+- 30 dias para Ana e 10 dias para Beto. => Invertido.
+- 10 dias para os dois. => Solto tem mais tempo.
+- 30 dias para os dois. => Presa, Ana não pode esperar 30.
+- 15 dias para Ana e 30 dias para Beto. => Quinze não é a regra geral do Código.
+V: E se a lei de um crime específico trouxer outro prazo? | Vale o da lei específica | Vale sempre 10 e 30 => Por isso a questão diz "regra geral". Leia essa parte com atenção.
+R: Preso 10, solto 30.
+
+@repr|Processo Penal|Crime que depende da vítima|CPP, art. 5º, § 4º
+C: Uma pessoa sofre um crime de ação pública condicionada à representação. O delegado fica sabendo pelo jornal, mas a vítima não quis representar.
+?: O que quer dizer "condicionada à representação"? | Depende de a vítima autorizar | Só o juiz decide => Representação é a vítima dizer: "quero que apurem".
+?: A vítima autorizou? | Não | Sim => Falta a condição.
+F: O delegado pode abrir o inquérito?
+* Não, pois sem a representação o inquérito não pode começar. => A lei diz "não poderá sem ela ser iniciado".
+- Sim, de ofício, pois a notícia é pública. => De ofício é para a ação pública incondicionada.
+- Sim, e pede a representação no final. => Ela vem antes, não depois.
+- Sim, se o promotor mandar. => A requisição não substitui a vontade da vítima.
+- Não, pois só a vítima pode conduzir a investigação. => Quem investiga é a polícia. A vítima só autoriza.
+V: E se fosse um roubo, e a vítima não quisesse investigação? | O delegado pode abrir mesmo assim | Não pode abrir => Roubo é ação pública incondicionada: não depende da vítima.
+R: Condicionada = espera a vítima. Incondicionada = não espera.
+
+@nota|Processo Penal|Depois da prisão: 24 horas|CPP, arts. 306 e 310
+C: Um homem é preso em flagrante às 10h de terça. A família não sabe de nada, e ele não tem advogado.
+?: Quem deve ser avisado imediatamente? | Juiz, Ministério Público e família | Só a família => Imediatamente é na hora, não em 24 horas.
+?: O que o preso recebe por escrito? | A nota de culpa | A sentença => É o papel com o motivo da prisão, quem o prendeu e as testemunhas.
+?: Em quanto tempo? | Até 24 horas | Até 5 dias => O mesmo prazo vale para mandar o auto ao juiz.
+F: Assinale a opção correta.
+* O auto vai ao juiz em até 24 horas, com cópia à Defensoria, e no mesmo prazo ele recebe a nota de culpa. => Sem advogado, entra a Defensoria Pública.
+- A família deve ser avisada em até 24 horas. => Pegadinha: o aviso é imediato.
+- A nota de culpa é entregue só depois da condenação. => Ela explica a prisão, não a culpa provada.
+- O juiz só é avisado se o preso pedir. => O aviso é obrigatório.
+- Sem advogado, a prisão não pode ser registrada. => Registra-se e manda-se cópia à Defensoria.
+V: E a audiência em que o juiz analisa a prisão, qual o prazo máximo? | 24 horas após a prisão | 10 dias após a prisão => É a audiência de custódia, do art. 310.
+R: Avisar é na hora. Papel e audiência, até 24 horas.
+
+@sent|Processo Penal|Condenar só com o inquérito|CPP, art. 155
+C: No inquérito, uma testemunha acusou o réu. No processo, com o advogado presente, ninguém confirmou nada, e não surgiu outra prova. O juiz quer condenar usando só o inquérito.
+?: No inquérito, a defesa pôde contestar como no processo? | Não | Sim => No inquérito não há contraditório pleno. Ele junta elementos informativos.
+?: Contraditório é o quê? | O direito de ouvir e responder | O direito de mentir => Cada lado sabe o que o outro trouxe e pode rebater.
+F: O juiz pode condenar assim?
+* Não, pois não pode se basear exclusivamente nos elementos da investigação. => A palavra-chave é exclusivamente.
+- Sim, pois o juiz é livre para decidir. => É livre para avaliar, com esse limite.
+- Não, pois o inquérito nunca pode ser citado na sentença. => Pode, junto com provas do processo.
+- Sim, pois a testemunha falou com o delegado. => Isso continua sendo elemento de investigação.
+- Sim, se o crime for grave. => A gravidade não muda a regra.
+V: E se a prova fosse uma perícia feita na hora, que não dá para repetir? | Poderia ser usada | Não poderia => São as exceções: provas cautelares, não repetíveis e antecipadas.
+R: Só com o inquérito, não condena. Com ele mais prova do processo, pode.
+
+@furtoroubo|Penal|Furto ou roubo|CP, arts. 155 e 157
+C: No ônibus, Léo tira o celular da mochila de uma passageira sem ela notar. Mais tarde, na rua, aponta uma faca para um homem e leva o relógio dele.
+?: No ônibus, houve violência ou ameaça? | Não | Sim => A vítima nem percebeu.
+?: E na rua? | Sim, com a faca | Não => Apontar a faca é grave ameaça.
+F: Quais crimes ele cometeu?
+* Furto no ônibus e roubo na rua. => A diferença é a violência ou a grave ameaça contra a pessoa.
+- Roubo nos dois casos. => No ônibus não houve violência nem ameaça.
+- Furto nos dois casos. => A faca transforma em roubo.
+- Roubo no ônibus e furto na rua. => Invertido.
+- Furto no ônibus e extorsão na rua. => Na extorsão a vítima é forçada a fazer algo. Aqui ele mesmo levou.
+V: E se ele quebrasse o vidro de um carro vazio para pegar a bolsa? | Seria furto | Seria roubo => A violência foi contra a coisa, não contra a pessoa. É furto com rompimento de obstáculo.
+R: Violência ou ameaça contra gente = roubo. Contra coisa = furto.
+
+@improprio|Penal|Furto que vira roubo|CP, art. 157, § 1º
+C: Rui pega uma carteira na loja sem ninguém ver. Na saída, o segurança tenta segurá-lo. Rui dá um soco nele para fugir com a carteira.
+?: Quando ele pegou a carteira, houve violência? | Não | Sim => Até aqui seria furto.
+?: Quando veio o soco? | Logo depois de pegar | Antes de pegar => A ordem importa muito.
+?: Para que serviu o soco? | Para ficar com a carteira e fugir | Por uma briga antiga => A lei fala em garantir a impunidade ou a posse da coisa.
+F: Qual crime foi cometido?
+* Roubo, pois usou violência logo depois de pegar a coisa, para garantir a posse e a fuga. => É o roubo impróprio.
+- Furto, pois a carteira foi pega sem violência. => O soco logo depois mudou o crime.
+- Furto e lesão, pois são dois momentos separados. => A lei juntou tudo em um crime só, o roubo.
+- Extorsão, pois houve violência por dinheiro. => Ninguém foi forçado a entregar ou fazer algo.
+- Tentativa de furto, pois o segurança o viu. => Houve violência para ficar com a coisa.
+V: E se o soco viesse antes, para conseguir pegar a carteira? | Roubo próprio | Roubo impróprio => Violência antes ou durante: próprio. Logo depois: impróprio.
+R: Pegou e depois bateu para ficar com a coisa: roubo impróprio.
+
+@extorsao|Penal|Roubo ou extorsão|CP, arts. 157 e 158
+C: Um homem ameaça uma mulher com uma arma e diz: "Faça um Pix para esta chave." Sem a senha dela, ele não conseguiria o dinheiro. Ela faz a transferência.
+?: Houve grave ameaça? | Sim | Não => Isso existe no roubo e na extorsão. Ainda não separa os dois.
+?: O criminoso conseguiria sem a ajuda da vítima? | Não, ela precisou agir | Sim, bastava pegar => Essa é a pergunta que separa.
+F: Qual crime é esse?
+* Extorsão, pois a vítima foi forçada a fazer algo indispensável para a vantagem. => Ela digitou a senha e transferiu.
+- Roubo, pois houve arma. => Arma pode aparecer nos dois crimes.
+- Furto, pois o dinheiro saiu da conta. => Houve grave ameaça.
+- Estelionato, pois envolveu Pix. => Ela não foi enganada, foi ameaçada.
+- Apropriação indébita, pois ela entregou o dinheiro. => Na apropriação, a coisa é entregue sem ameaça.
+V: E se ele arrancasse o celular da mão dela com ameaça e fosse embora? | Roubo | Extorsão => Ele mesmo pegou. Não dependeu de um ato dela.
+R: Ele toma = roubo. Ela é forçada a fazer = extorsão.
+
+@fraude|Penal|Furto com fraude ou estelionato|CP, arts. 155, § 4º, II, e 171
+C: Caso 1: Téo finge ser técnico da internet, entra na casa e, enquanto a dona se distrai, pega um notebook. Caso 2: Téo vende um celular que não existe, e a compradora paga.
+?: Nos dois casos houve mentira? | Sim | Não => A mentira está nos dois. Não é ela que separa.
+?: No caso 1, a dona entregou o notebook? | Não, ele pegou | Sim => A mentira serviu para distrair.
+?: No caso 2, quem mandou o dinheiro? | A própria vítima | Téo pegou sozinho => A mentira serviu para fazer a vítima entregar.
+F: Quais são os crimes?
+* Furto mediante fraude no caso 1 e estelionato no caso 2. => Distrair para pegar x enganar para receber.
+- Estelionato nos dois, pois houve mentira. => Veja quem movimentou a coisa.
+- Estelionato no caso 1 e furto mediante fraude no caso 2. => Invertido.
+- Furto simples no caso 1 e apropriação indébita no caso 2. => A fraude qualifica o primeiro, e no segundo ele já agiu enganando desde o início.
+- Roubo no caso 1 e estelionato no caso 2. => Não houve violência nem ameaça.
+V: E se a dona entregasse o notebook por acreditar que ele ia consertar, e esse fosse o plano dele desde o início? | Estelionato | Furto mediante fraude => Agora ela entregou, enganada.
+R: A mentira distrai e ele pega = furto. A mentira convence e ela entrega = estelionato.
+
+@aprop|Penal|Apropriação indébita|CP, art. 168
+C: Nina empresta a bicicleta para Davi por uma semana, de boa-fé dos dois lados. Na semana seguinte, Davi decide ficar com ela e a vende.
+?: Como a bicicleta chegou a Davi? | Nina emprestou | Ele tirou escondido => Ele tinha a posse de forma correta.
+?: Quando nasceu a má intenção? | Depois de já estar com ela | Antes do empréstimo => Esse é o ponto que separa do estelionato.
+F: Qual crime Davi cometeu?
+* Apropriação indébita, pois já tinha a posse legítima e passou a agir como dono. => Primeiro recebeu bem, depois virou dono por conta própria.
+- Furto, pois ficou com coisa alheia. => Ele não tirou de ninguém. Já estava com ele.
+- Estelionato, pois enganou Nina. => Não houve engano no momento do empréstimo.
+- Nenhum crime, é só quebra de combinado. => Vender o que é do outro é agir como dono.
+- Receptação, pois vendeu coisa alheia. => Receptação exige coisa que veio de outro crime.
+V: E se ele pedisse emprestado já planejando vender? | Estelionato | Apropriação indébita => A mentira veio antes e fez Nina entregar.
+R: Recebeu direito e depois ficou com a coisa = apropriação.
+
+@receptacao|Penal|Receptação|CP, art. 180
+C: Caio compra por R$ 200 um celular que vale R$ 4 mil. O vendedor avisa: "É roubado, por isso está barato." Caio não participou do roubo.
+?: Caio participou do roubo? | Não | Sim => Então ele não responde pelo roubo.
+?: Ele sabia da origem? | Sim | Não => A receptação dolosa exige saber que é produto de crime.
+F: Qual crime Caio cometeu?
+* Receptação, pois adquiriu coisa que sabia ser produto de crime. => Quem compra alimenta o próximo roubo.
+- Roubo, pois ficou com o celular. => Ele não participou da subtração.
+- Nenhum, pois ele pagou. => Pagar não limpa a origem.
+- Furto, pois a coisa é alheia. => Ele não subtraiu, comprou.
+- Nenhum, enquanto o ladrão não for condenado. => A receptação não depende disso.
+V: E se ele não soubesse, mas o preço e o vendedor deixassem claro que era suspeito? | Pode ser receptação culposa | Nunca seria crime => A lei também pune quem devia presumir a origem, pelo preço ou por quem oferece.
+R: Não roubou, mas sabia e comprou = receptação.
+
+@peculato|Penal|Peculato|CP, art. 312
+C: Um escrivão guarda, por causa do cargo, o dinheiro apreendido em uma operação. Ele usa parte do valor para pagar uma dívida pessoal.
+?: Ele é funcionário público? | Sim | Não => Escrivão de polícia é funcionário público.
+?: Por que o dinheiro estava com ele? | Por causa do cargo | Porque alguém deu de presente => "Posse em razão do cargo" é a expressão da lei.
+F: Qual crime ele cometeu?
+* Peculato, pois se apropriou de valor que tinha em razão do cargo. => É como a apropriação indébita, mas de funcionário público.
+- Apropriação indébita, pois já estava com o dinheiro. => Quase. O cargo muda o crime para peculato.
+- Furto, pois pegou dinheiro alheio. => A posse já era dele, pelo cargo.
+- Corrupção passiva, pois obteve vantagem. => Ninguém ofereceu nem ele pediu nada a alguém.
+- Nenhum, se o dinheiro era de um particular. => A lei diz: bem público ou particular.
+V: E se o dinheiro não estivesse com ele, mas ele usasse a facilidade do cargo para pegá-lo da sala de outro? | Continua peculato | Vira furto comum => É o peculato-furto, do § 1º.
+R: Funcionário + coisa que o cargo pôs na mão dele, ou facilitou = peculato.
+
+@concussao|Penal|Concussão ou corrupção passiva|CP, arts. 316 e 317
+C: Fiscal A diz ao comerciante: "Você vai me pagar R$ 1 mil, senão eu fecho sua loja." Fiscal B diz a outro: "Se puder me ajudar com R$ 1 mil, eu agradeço."
+?: Qual verbo combina com o fiscal A? | Exigir | Pedir => Ele impôs, usando o poder do cargo.
+?: E com o fiscal B? | Pedir | Exigir => Pedir é "solicitar", no verbo da lei.
+F: Quais são os crimes?
+* A cometeu concussão e B cometeu corrupção passiva. => Exigir x solicitar. O verbo decide.
+- Os dois cometeram corrupção passiva. => O verbo de A é exigir.
+- Os dois cometeram concussão. => B não impôs nada, pediu.
+- A cometeu corrupção ativa e B cometeu corrupção passiva. => Corrupção ativa é de quem oferece ao funcionário.
+- Nenhum crime, se os comerciantes não pagarem. => O crime já existe ao exigir ou ao pedir.
+V: E se B só recebesse um dinheiro oferecido, sem pedir? | Corrupção passiva | Nenhum crime => Solicitar, receber ou aceitar promessa: os três contam.
+R: Exigiu = concussão. Pediu, recebeu ou aceitou = corrupção passiva.
+
+@ativa|Penal|Corrupção ativa|CP, art. 333
+C: Parado numa blitz, um motorista oferece R$ 300 para o policial não fazer a multa. O policial recusa e o leva à delegacia.
+?: Quem ofereceu? | O particular | O policial => Oferecer é verbo da corrupção ativa.
+?: O policial aceitou? | Não | Sim => Então o policial não cometeu crime nenhum.
+F: Assinale a opção correta.
+* O motorista cometeu corrupção ativa, mesmo com a recusa do policial. => Oferecer já basta.
+- Não houve crime, pois o policial recusou. => A recusa livra o policial, não o motorista.
+- Houve só tentativa, pois o dinheiro não foi entregue. => Com a oferta, o crime já está completo.
+- O motorista cometeu corrupção passiva. => Passiva é a do funcionário.
+- Os dois cometeram corrupção. => O policial não pediu nem aceitou.
+V: E se o policial aceitasse? | Ele responderia por corrupção passiva, e o motorista por ativa | Os dois responderiam só por corrupção ativa => Um negócio, dois crimes diferentes.
+R: Particular oferece = ativa. Funcionário pede ou aceita = passiva.
+
+@prevar|Penal|Prevaricação ou corrupção|CP, arts. 317, § 2º, e 319
+C: Um policial deixa de registrar uma ocorrência contra um antigo amigo, só por amizade. O amigo não pediu nada, e não houve dinheiro.
+?: Houve vantagem, como dinheiro? | Não | Sim => Sem vantagem, não é a corrupção comum.
+?: Alguém pediu a ele? | Não | Sim => Essa pergunta separa dois crimes parecidos.
+?: Por que ele se omitiu? | Sentimento pessoal, a amizade | Esquecimento => É o que a lei exige na prevaricação.
+F: Qual crime ele cometeu?
+* Prevaricação, pois deixou de praticar ato de ofício por sentimento pessoal. => Amizade, raiva, preguiça com interesse próprio: motivo dele.
+- Corrupção passiva, pois favoreceu alguém. => Não houve vantagem nem pedido.
+- Condescendência criminosa, pois foi indulgente. => Essa é com subordinado que cometeu infração no cargo.
+- Nenhum, pois não recebeu nada. => A prevaricação não exige vantagem.
+- Concussão, pois usou o cargo. => Ele não exigiu nada.
+V: E se ele se omitisse porque o amigo pediu? | Corrupção passiva privilegiada | Prevaricação => Ceder a pedido ou influência de outra pessoa está no art. 317, § 2º.
+R: Motivo dele = prevaricação. Pedido de outro = corrupção privilegiada.
+
+@condesc|Penal|Condescendência criminosa|CP, art. 320
+C: Um chefe de setor descobre que um servidor da sua equipe cometeu uma infração no cargo. Com pena, porque o rapaz tem filhos, ele não faz nada.
+?: Qual a relação entre os dois? | Chefe e subordinado | Colegas sem hierarquia => A lei fala em subordinado.
+?: Por que o chefe não agiu? | Por pena, indulgência | Por dinheiro => Indulgência é ter pena, perdoar.
+F: Qual crime o chefe cometeu?
+* Condescendência criminosa, pois por pena deixou de responsabilizar o subordinado. => Chefe + pena + infração no cargo.
+- Prevaricação, pois se omitiu. => Parecida, mas há um crime específico para o chefe que perdoa.
+- Corrupção passiva, pois protegeu o servidor. => Não houve vantagem nem pedido.
+- Peculato culposo, pois foi descuidado. => Não há bem desviado.
+- Nenhum, pois ele teve boa intenção. => A boa intenção não apaga o dever.
+V: E se o chefe recebesse dinheiro para ficar quieto? | Corrupção passiva | Condescendência criminosa => Apareceu a vantagem indevida.
+R: Chefe com pena do subordinado = condescendência.
+
+@resist|Penal|Resistência, desobediência e desacato|CP, arts. 329, 330 e 331
+C: Três pessoas numa operação legal. Ana xinga o policial para humilhá-lo. Bia empurra e soca o policial para impedir uma prisão. Cris só se recusa a cumprir uma ordem legal, parada e calada.
+?: Quem usou violência contra o ato? | Bia | Cris => Violência ou ameaça para impedir ato legal.
+?: Quem humilhou o funcionário? | Ana | Bia => Desacatar é ofender, desprezar.
+?: Quem só não obedeceu? | Cris | Ana => Sem violência e sem ofensa.
+F: Na ordem, Ana, Bia e Cris cometeram:
+* Desacato, resistência e desobediência. => Ofender, agredir, não cumprir.
+- Resistência, desacato e desobediência. => Ana não usou violência, e Bia não só ofendeu.
+- Desacato, desobediência e resistência. => Trocou Bia e Cris.
+- Desobediência, resistência e desacato. => Trocou Ana e Cris.
+- Todas cometeram resistência. => Só há resistência com violência ou ameaça.
+V: E se a ordem dada a Cris fosse ilegal? | Não haveria desobediência | Haveria do mesmo jeito => A lei exige "ordem legal".
+R: Agrediu = resistência. Ofendeu = desacato. Só não cumpriu = desobediência.

@@ -1,5 +1,6 @@
 
-#disc-card{scroll-margin-top:140px}
+#disc-card,#direito-card{scroll-margin-top:140px}
+#direito p{margin:8px 0}
 #disc p{margin:8px 0}
 .dz-l,.dz-i{display:flex;flex-direction:column;gap:8px;margin:10px 0}
 .dz-l button,.dz-i button{font:500 15px/1.4 var(--f-body);text-align:left;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:11px 13px;cursor:pointer}

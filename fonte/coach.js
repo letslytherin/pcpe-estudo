@@ -29,15 +29,16 @@ function dados(){
   const h=iso(),q=ler('diaq'),c=ler('contas'),C=window.__crono;
   const qt=Object.entries(q).filter(x=>/^\d{4}-/.test(x[0])),dia=c._dia||{};
   const dias=new Set([...Object.keys(st.at||{}),...qt.filter(x=>+x[1]>0).map(x=>x[0])]);if(dia.d)dias.add(dia.d);
+  const dj=ler('direito')._dia||{};if(dj.d)dias.add(dj.d);
   const ant=[...dias].filter(d=>d<h).sort().pop();
   let caps=0;if(C)C.weeks.forEach(w=>w.items.forEach(i=>{if(i.kind==='cap'&&C.done[i.id])caps++;}));
-  return{h,qh:+q[h]||0,ch:dia.d===h?dia.n:0,tot:qt.reduce((a,x)=>a+(+x[1]||0),0),dom:Object.entries(c).filter(x=>x[0]!=='_dia'&&x[1].l>2).length,dias,sem:[...dias].filter(d=>d>iso(-7)&&d<=h).length,aus:ant?dif(ant,h):0,caps,falta:dif(h,'2027-03-07')};
+  return{h,qh:+q[h]||0,ch:dia.d===h?dia.n:0,jh:dj.d===h?dj.n:0,tot:qt.reduce((a,x)=>a+(+x[1]||0),0),dom:Object.entries(c).filter(x=>x[0]!=='_dia'&&x[1].l>2).length,dias,sem:[...dias].filter(d=>d>iso(-7)&&d<=h).length,aus:ant?dif(ant,h):0,caps,falta:dif(h,'2027-03-07')};
 }
 function provas(D){const P=['No simulado, você foi de 20 para 26 acertos em um mês.','Em Português, você foi de 5 para 10 acertos em 12.','Você resolveu sozinha a conta das 600 fichas, igual à que tinha chutado no simulado.'];
   if(D.caps>1)P.push(`Você já estudou ${D.caps} capítulos do edital.`);if(D.tot>=20)P.push(`Você já marcou ${D.tot} questões feitas.`);if(D.dom)P.push(`Você já domina ${pl(D.dom,'assunto','assuntos')} de contas que antes não sabia por onde começar.`);if(D.dias.size>2)P.push(`Você já estudou em ${D.dias.size} dias diferentes.`);return P;}
 function render(){
   const D=dados(),hu=(st.hu||{})[D.h],r=RESP[hu],ix=dif('2026-12-01',D.h),de=a=>a[((ix%a.length)+a.length)%a.length],F=fase(D.falta);
-  const feito=D.qh>0||D.ch>0;if(doc&&feito&&!(st.at||{})[D.h]){doc.set({at:{...(st.at||{}),[D.h]:1}});return;}
+  const feito=D.qh>0||D.ch>0||D.jh>0;if(doc&&feito&&!(st.at||{})[D.h]){doc.set({at:{...(st.at||{}),[D.h]:1}});return;}
   let h=`<p class="co-f"><b>${D.falta>0?(D.falta===1?'Falta 1 dia':'Faltam '+D.falta+' dias'):F[0]}</b>${D.falta>0?` · ${esc(F[0])}`:''}</p>`;
   if(D.falta<=7){h+=`<p class="co-t">${esc(F[1])}</p>`;if(D.falta<=1){host.innerHTML=h;return;}}
   else h+=`<p class="co-t">${D.aus>=3&&!feito?`Que bom que você voltou. Foram ${D.aus} dias sem marcar estudo, e tudo bem: não tente compensar, só recomece de hoje.`:esc(de(ABRE))}</p><p class="xsmall muted">${esc(F[1])}</p>`;
