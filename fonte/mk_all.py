@@ -145,7 +145,7 @@ acss+='''
 .tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .links button{font:600 13px var(--f-body);color:var(--accent);background:var(--accent-soft);border:0;border-radius:999px;padding:6px 11px;cursor:pointer}
 [hidden]{display:none!important}
-'''+rd('abas_extra.css')+rd('redacao.css')+rd('erros.css')+rd('feed.css')+rd('questoes.css')+rd('revisao.css')+rd('caca.css')+rd('livros.css')+rd('folha.css')+rd('raiox.css')+rd('prep.css')
+'''+rd('abas_extra.css')+rd('redacao.css')+rd('erros.css')+rd('feed.css')+rd('questoes.css')+rd('revisao.css')+rd('caca.css')+rd('livros.css')+rd('folha.css')+rd('raiox.css')+rd('prep.css')+rd('contas.css')
 
 # ---------- JS: motor + cenas de cada disciplina ----------
 js=re.search(r'<script>(.*?)</script>',base,re.S).group(1)
@@ -263,6 +263,9 @@ window.__red='''+red_json()+''';
 <script>
 window.__prep='''+prep_json()+''';
 '''+rd('prep.js')+'''
+</script>
+<script>
+'''+rd('contas.js')+'''
 </script>
 <script>
 window.__cards='''+cards_json()+''';
