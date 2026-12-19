@@ -349,7 +349,7 @@ nota de culpa|documento entregue ao preso dizendo o motivo da prisão|O escrivã
 encalço|ir logo atrás de alguém, seguindo seus passos|Os policiais saíram no encalço do suspeito pela avenida.
 arquivamento|encerrar a investigação e guardar os autos|O pedido de arquivamento do inquérito foi feito pelo Ministério Público.
 elementos informativos|dados colhidos no inquérito, sem contraditório|O juiz não pode condenar só com elementos informativos.
-fiança|valor pago para responder ao processo em liberdade|O delegado arbitrou fiança no furto simples.
+fiança|valor pago para responder ao processo em liberdade|O delegado arbitrou fiança na apropriação indébita.
 prisão temporária|prisão com prazo curto, só durante o inquérito|A prisão temporária do suspeito foi decretada por cinco dias.
 alvará de soltura|ordem escrita do juiz para soltar o preso|O alvará de soltura chegou à delegacia à tarde.
 prorrogável|que pode ter o prazo aumentado|O prazo da temporária é prorrogável uma vez.

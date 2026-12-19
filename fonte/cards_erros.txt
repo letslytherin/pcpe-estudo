@@ -245,7 +245,7 @@
 4911084|Qual crime a Lei Henry Borel tem e a Maria da Penha não tem?|Deixar de comunicar à autoridade a violência contra criança ou adolescente (art. 26). Descumprir medida protetiva é crime nas duas.
 2599732|Temporária pode ser decretada na ação penal?|Não. Só durante o inquérito policial. Já a preventiva cabe nas duas fases, e só em crime doloso.
 2599734|O delegado pode arquivar o inquérito?|Nunca (art. 17 do CPP), nem com a punibilidade extinta.
-4911085|Delegado pode conceder fiança em crime punido com reclusão?|Pode, se a pena máxima não passar de 4 anos (art. 322 do CPP). Furto simples entra.
+4911085|Delegado pode conceder fiança em crime punido com reclusão?|Pode, se a pena máxima não passar de 4 anos (art. 322 do CPP). Furto simples NÃO entra mais: desde a Lei 15.397/2026, vai de 1 a 6 anos.
 4911086|Qual o prazo da prisão temporária comum?|5 dias, prorrogáveis por mais 5 em extrema e comprovada necessidade. Em hediondos, 30 + 30. Acabou o prazo, solta na hora.
 4911087|Qual condenação anterior impede a transação penal?|Condenação definitiva, por crime, a pena PRIVATIVA de liberdade (art. 76, § 2º, I). Descumprida a transação, o MP pode denunciar (SV 35).
 4911092|Qual a regência de "visar" no sentido de pretender?|Pede "a": visar ao cargo. Igual a aspirar (desejar), assistir (ver) e obedecer. Preferir: prefiro X a Y.

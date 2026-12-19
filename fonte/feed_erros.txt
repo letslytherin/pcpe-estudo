@@ -284,7 +284,7 @@ delegado|t|nota de culpa vai para o PRESO. cópia do auto vai para o juiz e, sem
 #! w9-8
 delegado|t|delegado nunca arquiva inquérito. nem com a punibilidade extinta. art. 17
 #! w11-2
-delegado|q|furto simples, pena de 1 a 4 anos, reclusão. fiança na delegacia? ;; não, porque é reclusão ;; *sim, pena máxima até 4 anos ;; só com o juiz ;; =o critério é a pena máxima
+delegado|q|apropriação indébita, reclusão de 1 a 4 anos. fiança na delegacia? ;; não, porque é reclusão ;; *sim, pena máxima até 4 anos ;; só com o juiz ;; =o critério é a pena máxima. furto simples saiu dessa: desde 2026 vai até 6 anos, só o juiz
 #! w11-1
 delegado|t|temporária comum: 5 + 5. hediondo: 30 + 30. acabou o prazo, solta na hora, sem esperar alvará
 #! w15-8

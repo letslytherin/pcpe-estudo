@@ -392,15 +392,15 @@ V: arquivamento; elementos informativos
 === 4911085|PP|11.|Fiança na delegacia (Simulado PC-PE)
 S: Tício, sem antecedentes, foi preso em flagrante por furto simples, que tem pena de 1 a 4 anos de reclusão.
 P: O que é certo nesse caso.
-C: O delegado pode dar fiança quando a pena máxima não passa de 4 anos. Não importa se é reclusão.
+C: O delegado pode dar fiança quando a pena máxima não passa de 4 anos. Não importa se é reclusão. ATENÇÃO: a questão usa a pena antiga. Desde a Lei 15.397/2026, furto simples vai de 1 a 6 anos, e aí só o juiz dá fiança.
 A: Como é reclusão, só o juiz pode dar fiança. >> O critério é a pena máxima, não o tipo de pena.
 A: *O delegado pode dar fiança, porque a pena máxima não passa de 4 anos. >> Art. 322 do CPP.
 A: A prisão deve ser comunicada ao juiz, ao MP e à família em até 24 horas. >> A comunicação é IMEDIATA. Em 24 horas vai o auto.
 A: O juiz pode transformar o flagrante em preventiva por conta própria. >> Precisa de pedido do MP ou do delegado.
 A: Com liberdade provisória, o juiz não pode somar medida cautelar. >> Pode somar (art. 321).
 E: O delegado é como o inspetor da escola: ele pode resolver as brigas pequenas, de até 4 anos, sem levar à diretora. Se a briga é maior, só a diretora (juiz) resolve.
-N: Na frase C, a pegadinha está no final: "até 24 horas". O correto é imediatamente.
-K: Delegado pode conceder fiança em crime punido com reclusão?|Pode, se a pena máxima não passar de 4 anos (art. 322 do CPP). Furto simples entra.
+N: Na frase C, a pegadinha está no final: "até 24 horas". O correto é imediatamente. E a regra dos 4 anos continua igual: o que mudou foi a pena do furto.
+K: Delegado pode conceder fiança em crime punido com reclusão?|Pode, se a pena máxima não passar de 4 anos (art. 322 do CPP). Furto simples NÃO entra mais: desde a Lei 15.397/2026, vai de 1 a 6 anos.
 V: fiança; de ofício
 === 4911086|PP|10.|Prisão temporária (Simulado PC-PE)
 P: Qual frase sobre prisão temporária (Lei 7.960/1989) está certa.
