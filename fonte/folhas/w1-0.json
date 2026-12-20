@@ -1,11 +1,13 @@
 {
-"id":"w1-0","area":"Direito Constitucional","conferido":"12/12/2026",
+"id":"w1-0",
+"area":"Direito Constitucional",
+"conferido":"12/12/2026",
 "titulo":"Constituição e **princípios fundamentais**",
 "lead":"Arts. 1º a 4º da Constituição Federal: fundamentos, separação dos Poderes, objetivos e princípios das relações internacionais. A banca troca um item de lista pelo de outra.",
 "trilha":[["Fundamentos","art. 1º"],["Poderes","art. 2º"],["Objetivos","art. 3º"],["Relações internacionais","art. 4º"]],
 "nums":[["5","fundamentos da República (art. 1º)"],["4","objetivos fundamentais (art. 3º)"],["10","princípios nas relações internacionais (art. 4º)"],["3","Poderes, independentes e harmônicos (art. 2º)"]],
 "mudou":[],
-"mudou_nota":"Os arts. 1º a 4º valem com o texto original de 1988. As emendas de 2026, como a EC 142, não alteraram esses artigos.",
+"mudou_nota":"Os arts. 1º a 4º valem com o texto original de 1988. Nenhuma emenda de 2026 alterou esses artigos.",
 "cards":[
  {"t":"República Federativa","ctx":"Frase de abertura do art. 1º.","key":"União **indissolúvel** dos Estados, Municípios e Distrito Federal.","pts":["Constitui-se em Estado Democrático de Direito.","Não existe direito de separação (secessão).","Territórios não aparecem nessa lista."],"fonte":"CF, art. 1º, caput."},
  {"t":"Os quatro rótulos","ctx":"Como classificar o Estado brasileiro.","key":"Forma de Estado: **federação**. Forma de governo: **república**.","pts":["Sistema de governo: presidencialismo.","Regime: democrático.","Só a forma federativa está entre as cláusulas pétreas, não a república."],"mac":"Fe-re-pre-de: Federação, República, Presidencialismo, Democracia.","fonte":"CF, arts. 1º e 60, § 4º."},

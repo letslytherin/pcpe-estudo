@@ -1,11 +1,13 @@
 {
-"id":"w3-0","area":"Direito Constitucional","conferido":"12/12/2026",
+"id":"w3-0",
+"area":"Direito Constitucional",
+"conferido":"12/12/2026",
 "titulo":"Art. 5º I: **direitos fundamentais e liberdades**",
 "lead":"Teoria geral (quem tem, contra quem vale, tratados) e as liberdades do art. 5º: expressão, crença, casa, sigilo, reunião, associação, propriedade e informação.",
 "trilha":[["Teoria","características e §§ 1º a 4º"],["Pensamento e crença","incisos IV a IX"],["Intimidade","incisos X a XII e LXXIX"],["Ação coletiva e bens","incisos XIII a XXXIV"]],
 "nums":[["3/5 em 2 turnos","tratado de direitos humanos com esse quórum, em cada Casa, vale como emenda"],["4","portas para entrar em casa sem consentimento: flagrante, desastre, socorro ou ordem judicial (de dia)"],["21h às 5h","cumprir mandado de busca em casa nesse intervalo é abuso de autoridade"],["1","trânsito em julgado: só é exigido para dissolver associação à força"]],
 "mudou":[],
-"mudou_nota":"Os incisos I a XXXIV não mudaram em 2026. O LXXIX (proteção de dados) veio com a EC 115/2022. A EC 142/2026 incluiu incisos penais, tratados na folha seguinte.",
+"mudou_nota":"Os incisos I a XXXIV não mudaram em 2026. O LXXIX (proteção de dados) veio com a EC 115/2022. A EC 142, de 03/12/2026, incluiu incisos penais, mas é posterior ao edital e não cai.",
 "cards":[
  {"t":"Características","ctx":"Teoria geral dos direitos fundamentais.","key":"São históricos, **inalienáveis, imprescritíveis, irrenunciáveis** e **relativos**.","pts":["Gerações: liberdade (1ª), igualdade (2ª), fraternidade (3ª).","Nenhum é absoluto: conflito resolve-se por ponderação.","O rol não é fechado (§ 2º)."],"fonte":"CF, art. 5º, § 2º; teoria constitucional."},
  {"t":"Titulares e destinatários","ctx":"Quem tem e contra quem valem.","key":"Brasileiros e estrangeiros; o STF alcança também o **não residente**.","pts":["Pessoa jurídica tem os direitos compatíveis, como a honra objetiva.","Valem contra o Estado e entre particulares (eficácia horizontal)."],"fonte":"CF, art. 5º, caput; STF, RE 201.819; Súmula 227 do STJ."},

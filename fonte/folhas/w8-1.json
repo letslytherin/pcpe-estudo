@@ -1,5 +1,7 @@
 {
-"id":"w8-1","area":"Direito Constitucional","conferido":"10/12/2026",
+"id":"w8-1",
+"area":"Direito Constitucional",
+"conferido":"10/12/2026",
 "titulo":"Organização do Estado e **intervenção**",
 "lead":"Arts. 18, 19 e 32 a 36 da Constituição: entes da Federação, criação de Estados e Municípios, vedações e intervenção federal e estadual, com a LC 230/2026.",
 "trilha":[["Entes","art. 18"],["Alteração territorial","art. 18, §§ 2º a 4º"],["Vedações, DF e Territórios","arts. 19, 32 e 33"],["Intervenção","arts. 34 a 36"]],
@@ -53,6 +55,6 @@
  {"e":"Decretada a intervenção federal por grave comprometimento da ordem pública, o decreto deverá ser submetido ao Congresso Nacional","alts":["em 10 dias.","em 48 horas.","em 24 horas, com convocação extraordinária se o Congresso não estiver funcionando.","apenas se o interventor for nomeado.","somente ao Senado Federal, em 30 dias."],"g":2,"com":"Art. 36, §§ 1º e 2º. A dispensa de apreciação não alcança o art. 34, III.","card":"12"},
  {"e":"Segundo a LC 230/2026, o desmembramento de parte de um Município para incorporação a outro limítrofe","alts":["pode resultar em novo Município, se aprovado em plebiscito.","é aprovado por lei federal, sem consulta popular.","tem iniciativa da Assembleia Legislativa, exige estudo de viabilidade e plebiscito e não pode criar novo Município.","aplica-se a conflitos entre Estados.","dispensa o plebiscito no Município que recebe a área."],"g":2,"com":"LC 230, arts. 1º e 2º. O plebiscito é único e ouve os dois Municípios.","card":"05"}
 ],
-"conferir":["A natureza vinculada da requisição e a classificação em espontânea ou provocada são da doutrina e da jurisprudência, não do texto.","Veja no edital se a LC 230/2026 entra na data limite da legislação."],
+"conferir":["A natureza vinculada da requisição e a classificação em espontânea ou provocada são da doutrina e da jurisprudência, não do texto.","Data de corte confirmada: o edital (item 21.32) cobra a legislação em vigor em 02/10/2026. A LC 230/2026 é de 15/04/2026: é anterior e cai."],
 "fontes":[["NORMA","Constituição Federal, arts. 18, 19, 32 a 36 e ADCT art. 96, texto compilado","https://www.planalto.gov.br/ccivil_03/constituicao/ConstituicaoCompilado.htm"],["NORMA","Lei Complementar 230/2026 (desmembramento de Municípios)","https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp230.htm"],["NORMA","Lei 9.709/1998, arts. 4º a 7º","https://www.planalto.gov.br/ccivil_03/leis/l9709.htm"],["SÚMULA","STF 637",""]]
 }

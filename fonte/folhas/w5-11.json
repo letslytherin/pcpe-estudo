@@ -1,13 +1,15 @@
 {
-"id":"w5-11","area":"Contabilidade Geral","conferido":"14/12/2026",
+"id":"w5-11",
+"area":"Contabilidade Geral",
+"conferido":"14/12/2026",
 "titulo":"Operações diversas: **mercadorias e depreciação**",
 "lead":"Custo de aquisição, inventário, CMV, PEPS e média, tributos sobre compras e vendas, depreciação e baixa do imobilizado (CPC 16 e CPC 27).",
 "trilha":[["Compras","o que entra no custo"],["CMV","inventário, PEPS e média"],["Vendas","deduções e lucro bruto"],["Imobilizado","depreciação e baixa"]],
 "nums":[["EI + C − EF","CMV no inventário periódico"],["2","critérios gerais do CPC 16: PEPS e custo médio ponderado"],["custo − residual","é o valor depreciável do bem"],["1 vez/ano","no mínimo, revisar vida útil, valor residual e método"]],
 "mudou":[
- {"antes":"PIS e Cofins incidem sobre as vendas.","agora":"**EC 132/2023**, com a redação da **EC 143/2026** (11/12/2026): a partir de **2027** cobra-se a **CBS** e extinguem-se PIS e Cofins, desde que a CBS esteja instituída.","cobra":"Nome do tributo novo e ano da troca."}
+ {"antes":"PIS e Cofins incidem sobre as vendas.","agora":"**EC 132/2023** (reforma tributária): a partir de **2027** cobra-se a **CBS** e extinguem-se PIS e Cofins, desde que a CBS esteja instituída.","cobra":"Nome do tributo novo e ano da troca."}
 ],
-"mudou_nota":"Os critérios de estoque (CPC 16) e de depreciação (CPC 27) desta folha não mudaram.",
+"mudou_nota":"Os critérios de estoque (CPC 16) e de depreciação (CPC 27) desta folha não mudaram. A EC 143, de 11/12/2026, ajustou essa transição, mas é posterior ao edital.",
 "cards":[
  {"t":"Custo de aquisição","ctx":"O que vai para o estoque.","key":"Preço + tributos **não recuperáveis** + frete + seguro + manuseio.","pts":["Saem descontos comerciais e abatimentos.","Tributo recuperável vira ativo, não custo.","Gasto para vender e entregar é despesa."],"fonte":"CPC 16 (R1), itens 11 e 16."},
  {"t":"Menor valor","ctx":"Quanto o estoque pode valer no balanço.","key":"**Custo ou valor realizável líquido**, o menor.","pts":["Valor realizável líquido: o que se espera obter na venda, já tirados os gastos.","A perda é despesa; a reversão reduz essa despesa."],"fonte":"CPC 16 (R1), itens 9 e 34; Lei 6.404/1976, art. 183, II."},
@@ -51,6 +53,6 @@
  {"e":"Um veículo de custo R$ 80.000, com depreciação acumulada de R$ 50.000, foi vendido por R$ 25.000 líquidos. A operação gera","alts":["ganho de R$ 25.000.","perda de R$ 55.000.","ganho de R$ 5.000.","perda de R$ 5.000.","nenhum resultado."],"g":3,"com":"Valor contábil: 30.000. 25.000 − 30.000 = perda de 5.000. A opção B compara com o custo, sem tirar a depreciação.","card":"12"},
  {"e":"Segundo o CPC 27, assinale a opção correta.","alts":["A depreciação é suspensa enquanto o ativo estiver ocioso, qualquer que seja o método.","O método baseado na receita gerada pelo ativo é o preferencial.","O valor residual e a vida útil devem ser revisados pelo menos ao final de cada exercício.","Os gastos de manutenção periódica aumentam o valor contábil do bem.","A depreciação deixa de ser reconhecida se o valor justo superar o valor contábil."],"g":2,"com":"Item 51. A depreciação continua mesmo que o valor justo exceda o contábil (item 52), e a manutenção é despesa.","card":"09"}
 ],
-"conferir":["As taxas fiscais de depreciação (IN RFB 1.700/2017, Anexo III) não foram conferidas no texto oficial e ficaram fora desta folha. Na prova, use a vida útil ou a taxa que o enunciado der.","A transição para a CBS começa em 2027. Os exemplos desta folha usam o ICMS, que segue em vigor. Confira no edital a data de corte das normas."],
-"fontes":[["NORMA","CPC 16 (R1), NBC TG 16 (R2), Estoques","https://www1.cfc.org.br/sisweb/SRE/docs/NBCTG16(R2).pdf"],["NORMA","CPC 27, NBC TG 27 (R4), Ativo Imobilizado","https://www1.cfc.org.br/sisweb/SRE/docs/NBCTG27(R4).pdf"],["NORMA","Lei 6.404/1976, arts. 183 e 187","https://www.planalto.gov.br/ccivil_03/leis/l6404consol.htm"],["NORMA","EC 143/2026 (art. 126 do ADCT)","https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm"],["CONTEÚDO","Doutrina contábil geral; exemplos recalculados",""]]
+"conferir":["As taxas fiscais de depreciação (IN RFB 1.700/2017, Anexo III) não foram conferidas no texto oficial e ficaram fora desta folha. Na prova, use a vida útil ou a taxa que o enunciado der.","A transição para a CBS começa em 2027. Os exemplos desta folha usam o ICMS, que segue em vigor."],
+"fontes":[["NORMA","CPC 16 (R1), NBC TG 16 (R2), Estoques","https://www1.cfc.org.br/sisweb/SRE/docs/NBCTG16(R2).pdf"],["NORMA","CPC 27, NBC TG 27 (R4), Ativo Imobilizado","https://www1.cfc.org.br/sisweb/SRE/docs/NBCTG27(R4).pdf"],["NORMA","Lei 6.404/1976, arts. 183 e 187","https://www.planalto.gov.br/ccivil_03/leis/l6404consol.htm"],["NORMA","EC 132/2023 (art. 126 do ADCT)","https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"],["CONTEÚDO","Doutrina contábil geral; exemplos recalculados",""]]
 }

@@ -1,5 +1,7 @@
 {
-"id":"w2-2","area":"Direito Penal","conferido":"06/12/2026",
+"id":"w2-2",
+"area":"Direito Penal",
+"conferido":"06/12/2026",
 "titulo":"Teoria do crime: **tentativa e excludentes**",
 "lead":"Arts. 13 a 25 do Código Penal: causalidade e omissão, consumação e tentativa, dolo, culpa e erro, e as quatro excludentes de ilicitude. É a base que a banca usa para montar caso concreto.",
 "trilha":[["Causalidade e omissão","art. 13"],["Consumação, tentativa e arrependimento","arts. 14 a 17"],["Dolo, culpa e erro","arts. 18 a 22"],["Excludentes de ilicitude","arts. 23 a 25"]],
@@ -53,6 +55,6 @@
  {"e":"Pedro reagiu a uma agressão injusta e, depois de o agressor estar imobilizado e inofensivo no chão, continuou a desferir golpes contra ele. Nesse caso, Pedro","alts":["fica isento de pena, porque a reação começou amparada pela legítima defesa.","responde pelo excesso, doloso ou culposo.","praticou crime impossível.","tem a pena obrigatoriamente reduzida de 1/6 a 1/3.","agiu em estado de necessidade."],"g":1,"com":"O parágrafo único do art. 23 é expresso: em qualquer das excludentes, o agente responde pelo excesso doloso ou culposo. O início lícito da reação não apaga o que veio depois de cessada a agressão.","card":"12"},
  {"e":"Quanto ao erro sobre a ilicitude do fato, o Código Penal estabelece que","alts":["o erro, se inevitável, isenta de pena; se evitável, poderá diminuí-la de 1/6 a 1/3.","o desconhecimento da lei isenta de pena, desde que inevitável.","o erro, ainda que evitável, isenta de pena.","o erro exclui o dolo e permite a punição por crime culposo, se previsto em lei.","o erro não produz qualquer efeito penal."],"g":0,"com":"É a redação do art. 21. A opção D descreve o erro de tipo (art. 20), que é o distrator clássico; e o desconhecimento da lei, segundo o próprio art. 21, é sempre inescusável.","card":"10"}
 ],
-"conferir":["Confirme no edital a data de corte da legislação. A Parte Geral não mudou em 2026, mas a banca pode cobrar o art. 25, parágrafo único, junto com o uso da força por policiais.","A ADPF 779 do STF afastou a tese da “legítima defesa da honra”. Guarde o conteúdo da decisão; o número da ação raramente é exigido na prova objetiva."],
+"conferir":["Data de corte confirmada: o edital (item 21.32) cobra a legislação em vigor em 02/10/2026. A Parte Geral não mudou em 2026, mas a banca pode cobrar o art. 25, parágrafo único, junto com o uso da força por policiais.","A ADPF 779 do STF afastou a tese da “legítima defesa da honra”. Guarde o conteúdo da decisão; o número da ação raramente é exigido na prova objetiva."],
 "fontes":[["NORMA","Código Penal, arts. 13 a 25, texto compilado","https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"],["NORMA","Lei 13.964/2019 (Pacote Anticrime), que incluiu o parágrafo único do art. 25","https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/L13964.htm"],["SÚMULA","STF 145 (flagrante preparado); STJ 567 (vigilância eletrônica)",""],["JURISPRUDÊNCIA","STF, ADPF 779 (legítima defesa da honra)",""]]
 }

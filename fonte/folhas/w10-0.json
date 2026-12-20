@@ -1,15 +1,15 @@
 {
-"id":"w10-0","area":"Direito Constitucional","conferido":"12/12/2026",
+"id":"w10-0",
+"area":"Direito Constitucional",
+"conferido":"20/12/2026",
 "titulo":"Os três Poderes: **Legislativo, Executivo e Judiciário**",
-"lead":"Arts. 44 a 126 da Constituição Federal: Congresso, processo legislativo, Presidente e Judiciário, com as mudanças da EC 142/2026.",
+"lead":"Arts. 44 a 126 da Constituição Federal: Congresso, processo legislativo, Presidente e Judiciário, no texto que vale para a prova (02/10/2026).",
 "trilha":[["Congresso","arts. 44 a 58"],["Processo legislativo","arts. 59 a 75"],["Executivo","arts. 76 a 91"],["Judiciário","arts. 92 a 126"]],
 "nums":[["3/5","em 2 turnos, nas duas Casas, para aprovar emenda à Constituição"],["60 + 60 dias","vigência da medida provisória, com uma prorrogação"],["15 dias úteis","para o Presidente sancionar ou vetar; silêncio é sanção"],["11 · 33 · 27","ministros do STF, do STJ (no mínimo) e do TST"]],
 "mudou":[
- {"antes":"O Congresso sustava atos normativos apenas do Poder Executivo que exorbitassem.","agora":"**EC 142/2026**: também pode sustar atos do **CNJ e do CNMP** em segurança pública, direito penal, processual penal e penitenciário (art. 49, V-A).","cobra":"Só nessas matérias, não em qualquer ato."},
- {"antes":"Art. 49 sem menção à inteligência.","agora":"**EC 142/2026**: o Congresso fiscaliza a atividade de inteligência (49, X-A) e o Presidente **fixa a Política Nacional de Inteligência** (84, XXIX).","cobra":"Quem fixa e quem fiscaliza."},
- {"antes":"CNJ expedia atos regulamentares no âmbito de sua competência, sem ressalva expressa.","agora":"**EC 142/2026**: vedado adotar medidas que atentem contra as competências do **Congresso** (art. 103-B, § 4º, I).","cobra":"“O CNJ pode regulamentar sem esse limite.” Errado."}
+ {"antes":"A Constituição não dizia que os Tribunais de Contas eram permanentes.","agora":"**EC 139/2026** (05/05/2026): são permanentes e essenciais ao controle externo, vedada a extinção, a criação ou a instalação (arts. 31, § 1º, e 75).","cobra":"É de antes do edital: pode cair."}
 ],
-"mudou_nota":"A EC 139/2026 passou a vedar a extinção, a criação ou a instalação de Tribunais de Contas (art. 75).",
+"mudou_nota":"**Novidade que não cai nesta prova:** a EC 142, de 03/12/2026, deu ao Congresso o poder de sustar atos do CNJ e do CNMP em matéria penal e de segurança (art. 49, V-A) e tratou da inteligência (arts. 49, X-A, e 84, XXIX). O edital (item 21.32) cobra a legislação em vigor na publicação dele, em 02/10/2026. Na prova, o art. 49, V, fala só em atos do **Poder Executivo**.",
 "cards":[
  {"t":"Congresso Nacional","ctx":"Bicameral: Câmara e Senado.","key":"Deputados: **povo**, sistema **proporcional**. Senadores: **Estados e DF**, **majoritário**.","pts":["Deputados por Estado: mínimo 8, máximo 70.","3 senadores por Estado e DF, mandato de 8 anos, 2 suplentes.","Legislatura: 4 anos."],"fonte":"CF, arts. 44 a 46."},
  {"t":"Competências das Casas","ctx":"48 com sanção; 49, 51 e 52 sem sanção.","key":"Câmara **autoriza** (2/3); Senado **julga**.","pts":["Art. 49: exclusiva do Congresso (tratados gravosos, intervenção, contas do Presidente).","Art. 52: Senado aprova autoridades e suspende lei declarada inconstitucional."],"fonte":"CF, arts. 48 a 52."},
@@ -22,7 +22,7 @@
  {"t":"Presidente da República","ctx":"Sistema presidencialista.","key":"Mandato de **4 anos**, com início em **5 de janeiro**.","pts":["Substituem, na ordem: Vice, Câmara, Senado, STF.","Ausência do País por mais de 15 dias sem licença: perde o cargo.","Vaga dupla nos 2 últimos anos: eleição indireta em 30 dias; antes, direta em 90."],"fonte":"CF, arts. 80 a 83."},
  {"t":"Responsabilidade do Presidente","ctx":"Depois de a Câmara admitir a acusação por 2/3.","key":"Crime comum: **STF**. Crime de responsabilidade: **Senado**.","pts":["Suspensão por até **180 dias**.","Nas infrações comuns, não há prisão antes da sentença condenatória.","Não responde, no mandato, por atos estranhos à função."],"fonte":"CF, art. 86."},
  {"t":"Garantias e vedações dos juízes","ctx":"Proteção do julgador.","key":"**Vitaliciedade, inamovibilidade e irredutibilidade** de subsídio.","pts":["Vitaliciedade no 1º grau: após 2 anos.","Só pode acumular uma função de magistério.","Quarentena: 3 anos para advogar onde atuava."],"fonte":"CF, art. 95."},
- {"t":"STF e CNJ","ctx":"Cúpula do Judiciário.","key":"STF: **11** ministros. CNJ: **15** membros, mandato de 2 anos.","pts":["STF: mais de 35 e menos de 70 anos; maioria absoluta do Senado.","Súmula vinculante: 2/3 do STF.","CNJ controla a administração e os deveres funcionais; não tem função jurisdicional.","CNJ é presidido pelo presidente do STF."],"fonte":"CF, arts. 101, 103-A e 103-B.","novo":1},
+ {"t":"STF e CNJ","ctx":"Cúpula do Judiciário.","key":"STF: **11** ministros. CNJ: **15** membros, mandato de 2 anos.","pts":["STF: mais de 35 e menos de 70 anos; maioria absoluta do Senado.","Súmula vinculante: 2/3 do STF.","CNJ controla a administração e os deveres funcionais; não tem função jurisdicional.","CNJ é presidido pelo presidente do STF."],"fonte":"CF, arts. 101, 103-A e 103-B."},
  {"t":"Quem julga quem","ctx":"Foro nos crimes comuns.","key":"Congressista: **STF**. Governador: **STJ**. Juiz estadual: **TJ**.","pts":["Ministro de Estado: STF.","Desembargador do TJ: STJ.","Crime contra bens da União: juiz federal (art. 109, IV), que não julga contravenção."],"fonte":"CF, arts. 96, III, 102, I, 105, I, e 109, IV."}
 ],
 "avancado":[
@@ -44,7 +44,7 @@
  ["O CNJ exerce jurisdição sobre todo o território nacional.","É órgão do Judiciário **sem função jurisdicional**."],
  ["O deputado não pode ser preso em nenhuma hipótese.","Pode em **flagrante de crime inafiançável**."]
 ],
-"fecho":["Deputado: proporcional. Senador: majoritário.","Emenda 3/5 em 2 turnos, sem sanção.","MP: 60 + 60; nada de penal nem processo.","Sanção ou veto em 15 dias úteis.","Câmara autoriza; Senado julga; STF julga o crime comum.","STF 11; STJ 33; TST 27; CNJ 15.","2026: Congresso pode sustar atos de CNJ e CNMP em segurança e matéria penal."],
+"fecho":["Deputado: proporcional. Senador: majoritário.","Emenda 3/5 em 2 turnos, sem sanção.","MP: 60 + 60; nada de penal nem processo.","Sanção ou veto em 15 dias úteis.","Câmara autoriza; Senado julga; STF julga o crime comum.","STF 11; STJ 33; TST 27; CNJ 15.","Congresso susta atos do **Executivo** que exorbitem (art. 49, V)."],
 "sim":[
  {"e":"A respeito do processo de emenda à Constituição, assinale a opção correta.","alts":["A proposta aprovada segue para sanção presidencial.","Basta um turno de votação em cada Casa.","A aprovação exige três quintos dos votos, em dois turnos, em cada Casa.","A proposta pode partir de um quinto dos deputados.","Matéria de proposta rejeitada pode voltar na mesma sessão legislativa por maioria absoluta."],"g":2,"com":"Art. 60, § 2º. A E troca pela regra do projeto de lei (art. 67).","card":"06"},
  {"e":"Segundo a Constituição, é vedada a edição de medida provisória sobre","alts":["direito processual civil.","matéria tributária em geral.","organização do sistema de saúde.","crédito extraordinário para calamidade.","trânsito e transporte."],"g":0,"com":"Art. 62, § 1º, I, b. Imposto pode ser tratado por MP (§ 2º), e crédito extraordinário é a exceção do inciso I, d.","card":"07"},
@@ -54,6 +54,6 @@
  {"e":"Compete ao Superior Tribunal de Justiça processar e julgar, originariamente, nos crimes comuns,","alts":["os deputados federais.","os Ministros de Estado.","os Governadores de Estado.","o Procurador-Geral da República.","o Vice-Presidente da República."],"g":2,"com":"Art. 105, I, a. Os demais são julgados pelo STF (art. 102, I, b e c).","card":"13"},
  {"e":"O veto presidencial pode ser rejeitado pelo voto de","alts":["maioria simples de cada Casa, em separado.","maioria absoluta dos Deputados e Senadores, em sessão conjunta.","três quintos dos membros do Congresso.","dois terços do Senado.","maioria dos presentes na Câmara."],"g":1,"com":"Art. 66, § 4º. Três quintos é o quórum da emenda.","card":"08"}
 ],
-"conferir":["O entendimento do HC 232.627 sobre foro depois do fim do cargo veio de julgamento de 2025; confira o alcance da tese no site do STF.","Confirme no edital a data limite da legislação: a EC 142 é de 03/12/2026."],
-"fontes":[["NORMA","Constituição Federal, arts. 44 a 126, texto compilado","https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"],["NORMA","Emendas Constitucionais 139/2026 e 142/2026, no texto compilado","https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"],["SÚMULA","STF 245",""],["JULGADO","STF, AP 937 (questão de ordem) e HC 232.627",""]]
+"conferir":["O entendimento do HC 232.627 sobre foro depois do fim do cargo veio de julgamento de 2025; confira o alcance da tese no site do STF."],
+"fontes":[["NORMA","Constituição Federal, arts. 44 a 126, texto compilado","https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"],["NORMA","Edital nº 1 – PCPE, de 2/10/2026, itens 21.32 e 21.33 (legislação e jurisprudência cobradas)","https://cdn.cebraspe.org.br/concursos/PC_PE_26/arquivos/19E649EFD47D414D072E0EBB585FDBE3E315F1A3D8F6C94626FB29E70ECB66FB.pdf"],["NORMA","Emenda Constitucional 139/2026, no texto compilado","https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"],["SÚMULA","STF 245",""],["JULGADO","STF, AP 937 (questão de ordem) e HC 232.627",""]]
 }

@@ -1,11 +1,13 @@
 {
-"id":"w1-1","area":"Direito Constitucional","conferido":"12/12/2026",
+"id":"w1-1",
+"area":"Direito Constitucional",
+"conferido":"12/12/2026",
 "titulo":"**Aplicabilidade** das normas constitucionais",
 "lead":"A classificação de José Afonso da Silva (plena, contida e limitada), a de Maria Helena Diniz e os exemplos da Constituição que a banca mais usa.",
 "trilha":[["Plena","produz tudo desde já"],["Contida","produz, mas admite restrição"],["Limitada","depende de lei"],["Controle da omissão","arts. 5º, LXXI, e 103, § 2º"]],
 "nums":[["3","espécies na classificação de José Afonso da Silva"],["2","tipos de limitada: institutiva e programática"],["4","categorias na classificação de Maria Helena Diniz"],["§ 1º","do art. 5º: direitos e garantias fundamentais têm aplicação imediata"]],
 "mudou":[],
-"mudou_nota":"A classificação é doutrinária e o art. 5º, § 1º, continua com a mesma redação. A EC 142/2026 acrescentou incisos ao art. 5º, sem mudar essa regra.",
+"mudou_nota":"A classificação é doutrinária e o art. 5º, § 1º, continua com a mesma redação.",
 "cards":[
  {"t":"Ideia central","ctx":"Toda norma constitucional tem alguma eficácia.","key":"O que varia é o **grau**: a norma produz todos os efeitos já, ou depende de lei.","pts":["Não há norma constitucional sem nenhum efeito jurídico.","Mesmo a limitada vincula o legislador."],"fonte":"Doutrina: José Afonso da Silva."},
  {"t":"Eficácia plena","ctx":"Está pronta para uso.","key":"Aplicabilidade **direta, imediata e integral**.","pts":["Não precisa de lei para valer.","Exemplo: separação dos Poderes (art. 2º).","Exemplo: gratuidade no transporte urbano aos maiores de 65 anos (art. 230, § 2º)."],"fonte":"Doutrina; CF, arts. 2º e 230, § 2º."},

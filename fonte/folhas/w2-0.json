@@ -1,11 +1,13 @@
 {
-"id":"w2-0","area":"Direito Constitucional","conferido":"12/12/2026",
+"id":"w2-0",
+"area":"Direito Constitucional",
+"conferido":"12/12/2026",
 "titulo":"**Poder constituinte**: originário e derivado",
 "lead":"Quem pode fazer e mudar a Constituição, com os arts. 25, 29, 32 e 60 da CF, os arts. 3º e 11 do ADCT e o que acontece com as leis antigas.",
 "trilha":[["Originário","cria a Constituição"],["Reforma","art. 60 e art. 3º do ADCT"],["Decorrente","art. 25 e art. 11 do ADCT"],["Efeitos no tempo","recepção e mutação"]],
 "nums":[["3/5 em 2 turnos","aprovação de emenda, em cada Casa do Congresso"],["1/3","mínimo de deputados ou de senadores para propor emenda"],["4","cláusulas pétreas expressas no art. 60, § 4º"],["5 anos","depois da promulgação veio a revisão, por maioria absoluta em sessão unicameral"]],
 "mudou":[],
-"mudou_nota":"O art. 60 não mudou. A emenda mais recente é a EC 142, de 03/12/2026, sobre segurança pública, que também alterou o art. 5º.",
+"mudou_nota":"O art. 60 não mudou. As ECs 140 a 143 são posteriores ao edital (02/10/2026) e não caem: o item 21.32 cobra a legislação em vigor na data dele.",
 "cards":[
  {"t":"Titular e exercício","ctx":"De quem é o poder e quem age.","key":"A titularidade é do **povo**; o exercício cabe aos representantes ou é direto.","pts":["Assembleia constituinte: forma democrática (1988).","Outorga: imposição por quem detém a força."],"fonte":"CF, art. 1º, parágrafo único."},
  {"t":"Poder originário","ctx":"Inaugura uma nova ordem jurídica.","key":"É **inicial, ilimitado** juridicamente, **incondicionado** e autônomo.","pts":["Inicial: não se apoia em norma anterior.","Incondicionado: não segue forma prefixada.","Permanente: não se esgota ao promulgar a Constituição.","É poder político, de fato, para a visão positivista."],"mac":"Inicial, ilimitado, incondicionado: os três “in”.","fonte":"Teoria constitucional."},
@@ -50,5 +52,5 @@
  {"e":"Sobre o processo de emenda à Constituição, assinale a opção correta.","alts":["A aprovação exige maioria absoluta em sessão unicameral.","Basta um turno em cada Casa, com 3/5 dos votos.","A emenda é sancionada e promulgada pelo Presidente da República.","A matéria rejeitada pode voltar no mesmo ano por maioria absoluta.","A promulgação cabe às Mesas da Câmara dos Deputados e do Senado Federal."],"g":4,"com":"Art. 60, § 3º. A opção A descreve a revisão do ADCT, não a emenda.","card":"06"}
 ],
 "conferir":["A natureza do poder das leis orgânicas do DF e dos Municípios é tema de doutrina, sem texto expresso. A folha segue a posição majoritária."],
-"fontes":[["NORMA","Constituição Federal, arts. 25, 29, 32 e 60; ADCT, arts. 2º, 3º e 11, texto compilado","https://www.planalto.gov.br/ccivil_03/constituicao/ConstituicaoCompilado.htm"],["NORMA","EC 142/2026","https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm"],["JULGADO","STF, ADI 815 (normas originárias) e ADI 2 (direito pré-constitucional)",""]]
+"fontes":[["NORMA","Constituição Federal, arts. 25, 29, 32 e 60; ADCT, arts. 2º, 3º e 11, texto compilado","https://www.planalto.gov.br/ccivil_03/constituicao/ConstituicaoCompilado.htm"],["JULGADO","STF, ADI 815 (normas originárias) e ADI 2 (direito pré-constitucional)",""],["NORMA","Edital nº 1 – PCPE, de 2/10/2026, itens 21.32 e 21.33 (legislação e jurisprudência cobradas)","https://cdn.cebraspe.org.br/concursos/PC_PE_26/arquivos/19E649EFD47D414D072E0EBB585FDBE3E315F1A3D8F6C94626FB29E70ECB66FB.pdf"]]
 }

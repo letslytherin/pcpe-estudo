@@ -1,0 +1,9 @@
+# Registro da conferência semanal das folhas. Folha relida: data|id|resultado. Leis: data|LEIS|resultado.
+# REGRA DO EDITAL (Edital nº 1 – PCPE, itens 21.32 e 21.33): vale a legislação em vigor em 02/10/2026. Jurisprudência: até 30 dias antes da prova.
+# Lei posterior a 02/10/2026 NÃO entra como regra da folha, só como aviso em mudou_nota.
+2026-12-20|LEIS|Posteriores ao edital, não caem: EC 140 e 141 (16/10/2026), EC 142 (03/12/2026), EC 143 (11/12/2026), Lei 15.555 (26/11/2026, ECA) e Lei 15.587 (15/12/2026, crimes ambientais). Folhas que ensinavam EC 141, 142 e 143 como regra voltaram ao texto de 02/10/2026. Demais leis da lista prioritária e as de PE: sem mudança desde 06/12/2026. Não abriu: PDF de súmulas do STF (403).
+2026-12-20|w1-5|relida; sem erro de lei; entrou vacatio legis, maioridade durante o sequestro, honra do Presidente, navio em alto-mar, macete LUTA
+2026-12-20|w1-4|relida; sem erro de lei; entrou crime x contravenção, reserva legal x taxatividade, limite de R$ 20 mil, caso de analogia
+2026-12-20|w4-6|relida; fonte da vírgula corrigida; entrou porquanto x portanto, mas também, tão... que, sujeito paciente
+2026-12-20|w3-3|relida; sem erro de lei; entrou atributo x elemento, admissão x licença, férias gozadas, respectivamente
+2026-12-20|w8-0|relida; preso provisório corrigido para a regra do edital; entrou militar da ativa x reserva, perda x suspensão

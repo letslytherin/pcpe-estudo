@@ -1,5 +1,7 @@
 {
-"id":"w1-6","area":"Direito Processual Penal","conferido":"08/12/2026",
+"id":"w1-6",
+"area":"Direito Processual Penal",
+"conferido":"08/12/2026",
 "titulo":"A base de tudo: **princípios do processo penal**",
 "lead":"Art. 5º e art. 93, IX, da Constituição; arts. 3º-A a 3º-F, 155 a 157, 261 e 563 do CPP, com o que o STF decidiu.",
 "trilha":[["Garantias do réu","inocência, silêncio, defesa"],["Juiz e acusação","juiz natural, sistema acusatório"],["Prova","ilícita e inquérito"],["Atos","publicidade, motivação, prejuízo"]],
@@ -52,6 +54,6 @@
  {"e":"Um réu foi condenado pelo tribunal do júri a 12 anos de reclusão e interpôs apelação. De acordo com a tese do STF no Tema 1068,","alts":["só pode ser preso após o trânsito em julgado.","a execução imediata exige pena de pelo menos 15 anos.","a execução depende do julgamento em segunda instância.","a apelação deixa de ser cabível.","a condenação pode ser executada de imediato, sem prejuízo do recurso."],"g":4,"com":"A soberania dos veredictos autoriza a execução imediata, qualquer que seja o total da pena. A opção B repete o texto antigo do art. 492.","card":"12"},
  {"e":"Sobre o interrogatório e o direito ao silêncio, é correto afirmar que","alts":["o silêncio equivale à confissão.","o preso pode atribuir-se identidade falsa para se defender.","o acusado deve ser informado, antes do interrogatório, do direito de permanecer calado.","o juiz pode conduzir coercitivamente o réu para interrogá-lo.","o silêncio só é permitido na fase policial."],"g":2,"com":"Art. 186 do CPP. A opção B contraria a Súmula 522 do STJ; a D contraria as ADPFs 395 e 444.","card":"05"}
 ],
-"conferir":["Confirme no edital a data de corte da legislação. A Lei 15.358/2026 mudou a audiência de custódia e o art. 78, I, do CPP.","As decisões do STF sobre o juiz das garantias foram conferidas em quadro do TJSP; o site do STF recusou o acesso automático. As súmulas e as ADPFs, ADCs e o Tema 1068 não foram relidos um a um no portal do STF nesta data (o Tema 1068 foi conferido por busca)."],
+"conferir":["Data de corte confirmada: o edital (item 21.32) cobra a legislação em vigor em 02/10/2026. A Lei 15.358/2026 é anterior: a mudança na audiência de custódia e no art. 78, I, do CPP cai.","As decisões do STF sobre o juiz das garantias foram conferidas em quadro do TJSP; o site do STF recusou o acesso automático. As súmulas e as ADPFs, ADCs e o Tema 1068 não foram relidos um a um no portal do STF nesta data (o Tema 1068 foi conferido por busca)."],
 "fontes":[["NORMA","Constituição Federal, arts. 5º, 93, IX, e 129, I","https://www.planalto.gov.br/ccivil_03/constituicao/ConstituicaoCompilado.htm"],["NORMA","Código de Processo Penal, texto compilado","https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm"],["DECISÃO","Quadro do TJSP sobre o julgamento das ADIs 6.298, 6.299, 6.300 e 6.305","https://api.tjsp.jus.br/Handlers/Handler/FileFetch.ashx?codigo=154676"],["SÚMULA","STF 523, 704 e Vinculante 14; STJ 444 e 522",""],["TESE","STF Tema 1068; ADCs 43, 44 e 54; ADPFs 395, 444 e 779",""]]
 }

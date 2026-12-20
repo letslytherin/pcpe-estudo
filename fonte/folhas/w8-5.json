@@ -1,5 +1,7 @@
 {
-"id":"w8-5","area":"Direito Processual Penal","conferido":"09/12/2026",
+"id":"w8-5",
+"area":"Direito Processual Penal",
+"conferido":"09/12/2026",
 "titulo":"Prisão em flagrante e **audiência de custódia**",
 "lead":"Arts. 301 a 310-A do CPP, já com as mudanças da Lei 15.272/2025 e da Lei 15.358/2026. A audiência de custódia agora é por videoconferência, e o juiz tem uma lista nova de motivos para manter o preso.",
 "trilha":[["Quem prende","arts. 301 a 303"],["Auto e prazos","arts. 304 a 309"],["Audiência de custódia","art. 310, caput a § 4º"],["Regras novas","art. 310, §§ 5º a 13, e art. 310-A"]],
@@ -55,6 +57,6 @@
  {"e":"A autoridade responsável pela custódia deixou de realizá-la, sem motivo idôneo, no prazo legal. Passadas outras 24 horas, nos termos do art. 310 do CPP,","alts":["a prisão passa a ser preventiva por força de lei.","a prisão é ilegal e deve ser relaxada, sem prejuízo da imediata decretação de preventiva.","o preso deve ser solto e não pode mais ser preso pelo mesmo fato.","o auto deve ser anulado e o inquérito arquivado.","a prisão em flagrante se convalida."],"g":1,"com":"O § 4º manda relaxar a prisão, mas ressalva a preventiva imediata. A opção C erra ao proibir nova prisão, e a A confunde o instituto.","card":"10"},
  {"e":"Entre as circunstâncias que, segundo o § 5º do art. 310 do CPP, recomendam a conversão do flagrante em preventiva, está","alts":["ter o agente bons antecedentes e residência fixa.","ter a infração sido praticada sem violência.","ter o agente já sido liberado em prévia audiência de custódia por outra infração, salvo absolvição posterior.","haver pena máxima de até 4 anos.","ter o agente confessado o crime."],"g":2,"com":"É o inciso III do § 5º, incluído pela Lei 15.272/2025. As demais opções trazem circunstâncias favoráveis ao preso, que não estão na lista.","card":"11"}
 ],
-"conferir":["O texto compilado do Planalto cita as ADI 6.298, 6.300 e 6.305 junto do § 4º do art. 310. Não verifiquei o resultado do julgamento no STF; confirme antes de usar em prova.","Não consultei o texto oficial do edital sobre a data de corte da legislação cobrada."],
+"conferir":["O texto compilado do Planalto cita as ADI 6.298, 6.300 e 6.305 junto do § 4º do art. 310. Não verifiquei o resultado do julgamento no STF; confirme antes de usar em prova.","Data de corte confirmada: o edital (item 21.32) cobra a legislação em vigor em 02/10/2026. As Leis 15.272/2025 e 15.358/2026 são anteriores e caem."],
 "fontes":[["NORMA","Código de Processo Penal, arts. 301 a 310-A, texto compilado","https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm"],["NORMA","Lei 15.272/2025 (circunstâncias da preventiva, DNA e periculosidade)","https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15272.htm"],["NORMA","Lei 15.358/2026 (marco legal do combate ao crime organizado)","https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15358.htm"],["SÚMULA","STF 145",""]]
 }

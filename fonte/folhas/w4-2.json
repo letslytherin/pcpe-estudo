@@ -1,5 +1,7 @@
 {
-"id":"w4-2","area":"Direito Penal","conferido":"06/12/2026",
+"id":"w4-2",
+"area":"Direito Penal",
+"conferido":"06/12/2026",
 "titulo":"Crimes contra a **liberdade individual**",
 "lead":"Arts. 146 a 154-B do Código Penal: constrangimento ilegal, bullying, ameaça, perseguição, violência psicológica, sequestro, trabalho escravo, tráfico de pessoas, domicílio, correspondência, segredos e invasão de dispositivo.",
 "trilha":[["Liberdade pessoal","arts. 146 a 149-A"],["Domicílio","art. 150"],["Correspondência","arts. 151 e 152"],["Segredos e dispositivos","arts. 153 a 154-B"]],
@@ -52,6 +54,6 @@
  {"e":"No crime de tráfico de pessoas (art. 149-A do Código Penal),","alts":["só há crime quando a finalidade é a exploração sexual.","a pena é de detenção, de 2 a 4 anos.","a pena é reduzida de um a dois terços se o agente for primário e não integrar organização criminosa.","retirar a vítima do território nacional não altera a pena.","o crime nunca é hediondo."],"g":2,"com":"Art. 149-A, § 2º. São cinco finalidades (A errada), a pena é reclusão de 4 a 8 anos (B), a saída do país aumenta a pena (D) e o crime contra criança ou adolescente é hediondo (E).","card":"09"},
  {"e":"Integrante de facção, no contexto da atuação do grupo definida no marco legal do combate ao crime organizado, ameaça de morte um comerciante. Após a Lei 15.358/2026, ele responde por","alts":["ameaça simples, com detenção de 1 a 6 meses.","ameaça do art. 147-C, com reclusão de 1 a 3 anos.","constrangimento ilegal, apenas com multa.","perseguição, que exige representação.","violência psicológica, com aumento de metade."],"g":1,"com":"O art. 147-C, criado em 2026, pune a ameaça feita nesse contexto com reclusão de 1 a 3 anos. A ameaça comum continua no art. 147.","card":"06"}
 ],
-"conferir":["Confirme no edital até que data a legislação é cobrada. As Leis 15.123/2025 e 15.358/2026 são recentes.","Parte da doutrina entende que o caput do art. 151 foi substituído pelo art. 40 da Lei 6.538/1978 (serviços postais). Veja como o seu material trata isso."],
+"conferir":["Data de corte confirmada: o edital (item 21.32) cobra a legislação em vigor em 02/10/2026. As Leis 15.123/2025 e 15.358/2026 são anteriores e caem.","Parte da doutrina entende que o caput do art. 151 foi substituído pelo art. 40 da Lei 6.538/1978 (serviços postais). Veja como o seu material trata isso."],
 "fontes":[["NORMA","Código Penal (Decreto-Lei 2.848/1940), arts. 146 a 154-B, texto compilado","https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"],["NORMA","Lei 8.072/1990 (crimes hediondos), art. 1º, XI e XII","https://www.planalto.gov.br/ccivil_03/leis/l8072.htm"],["NORMA","Lei 15.358/2026, marco legal do combate ao crime organizado","https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15358.htm"],["NORMA","Leis 14.132/2021, 14.155/2021, 14.188/2021, 14.811/2024, 14.994/2024 e 15.123/2025 (alterações do CP)",""]]
 }
