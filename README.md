@@ -1,6 +1,6 @@
 # PC-PE Estudo
 
-App pessoal de estudo para Agente da Polícia Civil de Pernambuco (prova em 7/3/2027): o que estudar e treinar hoje, cronograma de 16 semanas, metas de nota, registro de simulados, treino e marcas do TAF e animações com palitinhos das 10 disciplinas.
+App pessoal de estudo para Agente da Polícia Civil de Pernambuco (prova em 7/3/2027): o que fazer hoje, em ordem, plano que se ajusta sozinho até a prova, Raio-X dos erros, redação, metas de nota e treino do TAF.
 
 Abra pelo GitHub Pages e instale no celular (Chrome: ⋮ → Instalar app; Safari: Compartilhar → Adicionar à Tela de Início). Funciona offline depois de aberto uma vez. O progresso fica salvo no próprio aparelho; use o backup na aba Hoje para levá-lo a outro lugar.
 

@@ -8,7 +8,7 @@ function render(){
   const s=P[cur],L=s.l.map(x=>({n:x[1],a:x[2],id:x[0],k:cap(x[0])})).filter(x=>x.k);
   const tot=L.reduce((a,x)=>a+x.n,0),ok=L.reduce((a,x)=>a+(x.k.ok?x.n:0),0);
   const falta=L.filter(x=>!x.k.ok).sort((a,b)=>b.n-a.n||a.k.w-b.k.w),feitos=L.filter(x=>x.k.ok);
-  const row=x=>`<div class="pp-row"><span><b>${esc(x.a)}</b><small>${esc(x.k.d)} · ${x.n} ${x.n>1?'questões':'questão'}</small></span>${x.k.ok?'<i class="pp-ok">estudado ✓</i>':`<button type="button" data-ppsem="${x.k.w}" data-ppid="${x.id}">Semana ${x.k.w} ▸</button>`}</div>`;
+  const row=x=>`<div class="pp-row"><span><b>${esc(x.a)}</b><small>${esc(x.k.d)} · ${x.n} ${x.n>1?'questões':'questão'}</small></span>${x.k.ok?'<i class="pp-ok">estudado ✓</i>':`<button type="button" data-ppsem="${x.k.w}" data-ppid="${x.id}">Ver no plano ▸</button>`}</div>`;
   const V=tudo?falta:falta.slice(0,6);
   host.innerHTML=`<div class="er-filt pp-tabs">${P.map((p,i)=>`<button type="button" data-pp="${i}" aria-pressed="${i===cur}">${esc(p.t)}</button>`).join('')}</div>
   <p class="pp-q"><b>Quando:</b> ${esc(s.q)}</p><p class="xsmall">${esc(s.s)}</p>
@@ -20,7 +20,7 @@ function render(){
 host.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
   if(b.dataset.pp!=null){cur=+b.dataset.pp;tudo=false;render();}
   else if('ppmais' in b.dataset){tudo=!tudo;render();}
-  else if(b.dataset.ppsem){window.__tab('crono');const w=document.getElementById('semana-'+b.dataset.ppsem);if(w){w.open=true;const i=w.querySelector(`[data-id="${b.dataset.ppid}"]`)||w;requestAnimationFrame(()=>i.scrollIntoView({block:'center'}));}}});
+  else if(b.dataset.ppsem){window.__tab('crono');document.getElementById('tb-crono').click();}});
 document.getElementById('tb-notas').addEventListener('click',render);
 render();setTimeout(render,1500);
 })();

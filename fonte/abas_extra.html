@@ -1,62 +1,22 @@
   <div id="hoje" role="tabpanel" aria-labelledby="tb-hoje" class="xpanel">
-    <section class="card">
-      <h2 id="h-dia">Hoje</h2>
-      <p id="h-semana" class="muted"></p>
-      <div class="bar" aria-hidden="true"><i id="h-bar"></i></div>
-    </section>
-    <section class="card" id="coach-card">
-      <h2>Seu coach</h2>
-      <div id="coach"></div>
-    </section>
-    <section class="card">
-      <h2>Estudo de hoje</h2>
-      <p id="h-carga" class="muted xsmall"></p>
-      <div id="h-estudo" class="xlist"></div>
-      <div id="h-atras"></div>
-      <div id="h-err"></div>
-    </section>
-    <section class="card" id="aulas-card">
-      <h2>Aulas do Gran</h2>
-      <div id="aulas"></div>
-    </section>
-    <section class="card" id="contas-card">
-      <h2>Contas passo a passo</h2>
-      <div id="contas"></div>
-    </section>
-    <section class="card" id="direito-card">
-      <h2>Direito por casos</h2>
-      <div id="direito"></div>
-    </section>
-    <section class="card" id="dq-card">
-      <h2>Questões feitas hoje</h2>
-      <div id="dq"></div>
-    </section>
-    <section class="card">
-      <h2>Raio-X da questão</h2>
-      <p class="xsmall muted">Entenda o que cada questão errada pede e treine as palavras da prova.</p>
-      <div id="rx-atalho"></div>
-    </section>
-    <section class="card" id="rev-card">
-      <h2>Revisão dos erros de hoje</h2>
+    <section class="card" id="ps-topo"></section>
+    <div id="passos"></div>
+    <div id="pecas" hidden>
       <div id="rev"></div>
-    </section>
-    <section class="card" id="caca-card">
-      <h2>Caça ao erro</h2>
-      <div id="caca"></div>
-    </section>
-    <section class="card">
-      <h2>Treino de hoje</h2>
+      <div id="contas-card"><div id="contas"></div></div>
+      <div id="direito-card"><div id="direito"></div></div>
       <div id="h-treino"></div>
-      <p class="muted xsmall">Mudou de etapa ou fez um teste? Registre na aba TAF; o treino de hoje se ajusta sozinho.</p>
+    </div>
+    <section class="card" id="dq-card">
+      <details class="xmore"><summary>Questões feitas hoje</summary>
+        <p class="xsmall muted">As questões dos passos entram sozinhas. Use os botões só para as que fizer por fora.</p>
+        <div id="dq"></div>
+      </details>
     </section>
     <section class="card">
-      <h2>Para fechar o dia</h2>
-      <ul id="h-fim"></ul>
-      <div id="h-anim" class="links"></div>
-    </section>
-    <section class="card">
-      <h2>Antes de dormir</h2>
-      <div id="h-red"></div>
+      <details class="xmore"><summary>Cores do app</summary>
+        <div class="cor" role="group" aria-label="Cores do app"><button type="button" data-k="azul" aria-pressed="true">Azul</button><button type="button" data-k="branco" aria-pressed="false">Branco</button><button type="button" data-k="preto" aria-pressed="false">Preto</button></div>
+      </details>
     </section>
     <section class="card">
       <details class="xmore"><summary>Backup do progresso</summary>
@@ -203,7 +163,7 @@
       <div class="xbtnrow"><button type="button" class="xbtn2" id="c-rep">Repetir esta semana</button><button type="button" class="xbtn2" id="c-adi">Já consigo, avançar uma</button></div>
       <details class="xmore"><summary>Ver o plano inteiro</summary><div id="c-plan" class="xcplan"></div></details>
     </section>
-    <section class="card">
+    <section class="card" hidden>
       <h2>Corrida: em que etapa você está</h2>
       <p class="muted xsmall">Três corridas por semana, com um dia de folga entre elas. Antes, 5 minutos de caminhada rápida; depois, mais 5 de caminhada. O trote deve deixar você falar frases curtas. Só avance quando cumprir o critério.</p>
       <div id="et-corrida" class="xsteps"></div>

@@ -111,6 +111,7 @@ DISC.forEach(d=>{const o=document.createElement('option');o.textContent=d;$('#q-
 var dqV={},dqB={},dqMeta=0,dqAnt=null;
 const dqDoc=docStore('progresso/diaq',v=>{dqV=v||{};renderDq();});
 function dqTot(d){return(+dqV[d]||0)+(dqB[d]||0);}
+window.__dq={add(n){const td=today();dqDoc.set({[td]:Math.max(0,(+dqV[td]||0)+n)});},meta(n){if(n!==dqMeta){dqMeta=n;renderDq();}}};
 function renderDq(){
   const el=$('#dq');if(!el)return;const td=today(),n=dqTot(td),meta=Math.max(10,dqMeta||0);
   const D=[];for(let i=6;i>=0;i--){const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()-i);D.push([d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'),'DSTQQSS'[d.getDay()]]);}
@@ -121,7 +122,7 @@ function renderDq(){
     <div class="dq-b"><button type="button" data-dq="1">+1</button><button type="button" data-dq="5">+5</button><button type="button" data-dq="10">+10</button><button type="button" data-dq="-1" aria-label="Tirar uma"${(+dqV[td]||0)>0?'':' disabled'}>−1</button></div>
     ${dqAnt!=null?'<button type="button" class="rev-sair" data-dq="u">Desfazer o último toque</button>':''}
     <div class="dq-s" role="img" aria-label="Últimos 7 dias: ${D.map(x=>dlabel(x[0])+', '+dqTot(x[0])).join('; ')}">${D.map(x=>{const v=dqTot(x[0]);return`<div class="${x[0]===td?'hj':''}"><small>${v||''}</small><i style="height:${v?Math.max(4,Math.round(v/mx*56)):2}px"></i><span>${x[1]}</span></div>`;}).join('')}</div>
-    <p class="xsmall muted"><b>${num(sem,0)}</b> nos últimos 7 dias · <b>${num(todos,0)}</b> desde que você começou a marcar.${dqB[td]?` Hoje, ${dqB[td]} vieram das baterias da aba Notas.`:''} As baterias registradas na aba Notas já entram aqui: não marque duas vezes.</p>`;
+    <p class="xsmall muted"><b>${num(sem,0)}</b> nos últimos 7 dias · <b>${num(todos,0)}</b> desde que você começou a marcar.${dqB[td]?` Hoje, ${dqB[td]} vieram das baterias da aba Notas.`:''} As baterias registradas na aba Notas já entram aqui.</p>`;
 }
 $('#dq').addEventListener('click',e=>{const b=e.target.closest('[data-dq]');if(!b)return;const td=today(),c=+dqV[td]||0;
   if(b.dataset.dq==='u'){if(dqAnt&&dqAnt.d===td){const v=dqAnt.v;dqAnt=null;dqDoc.set({[td]:v});}else{dqAnt=null;renderDq();}return;}
@@ -206,8 +207,6 @@ const rc=steps($('#et-corrida'),CORR,'corrida','corrida'),rn=steps($('#et-nataca
 const etapas=docStore('progresso/taf',v=>{ST.et=v;rc(v);rn(v);if(READY)renderCorrida();renderHoje();});
 
 /* ---------- HOJE: coach do dia ---------- */
-const ANIM={'Direito Penal':0,'Direito Processual Penal':1,'Direito Constitucional':2,'Direito Administrativo':3,'Legislação Estadual':4,'Informática':5,'Português':6,'Raciocínio Lógico':7,'Contabilidade Geral':8,'Estatística':9};
-const DIAS=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
 const hesc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 /* ---------- cronograma de corrida (semanas a partir do início do cronograma de estudo) ---------- */
 const CPLAN=[
@@ -276,67 +275,11 @@ document.addEventListener('click',e=>{const t=e.target;if(!t)return;
   }
   document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-pod]');if(!b)return;e.preventDefault();e.stopPropagation();play(b.dataset.pod);},true);
 })();
-function distribute(wk){
-  const sun=[],rest=[];
-  const fx=[[],[],[],[],[],[]];
-  wk.items.forEach(it=>{if(it.kind==='fix'&&(it.tag==='Domingo'||it.tag==='Discursiva'))sun.push(it);else if(it.day!=null)fx[it.day].push(it);else rest.push(it);});
-  const plan=[[],[],[],[],[],[],sun],cum=[2,4,6,8,10,14];
-  rest.forEach((it,i)=>{const pos=(i+.5)/rest.length*14;plan[cum.findIndex(c=>pos<c)].push(it);});
-  for(let k=0;k<6;k++)plan[k]=plan[k].concat(fx[k]);
-  return plan;
-}
-function itemHtml(it,done){
-  let meta,ttl,filt='';
-  if(it.kind==='cap'){meta=`<span class="chip ${it.p.toLowerCase()}">${it.p}</span><span class="chip p${it.pr.toLowerCase()}">${it.pr}</span><span class="disc">${hesc(it.d)}</span>`;
-    ttl=`Guia cap. ${hesc(it.c)} + ${it.q} questões`;filt=`Disciplina: ${hesc(it.d)} · Assunto: ${hesc(it.a)}`;}
-  else{meta=`<span class="chip fx">${hesc(it.tag)}</span>`;ttl=hesc(it.c);if(it.a)filt=hesc(it.a);}
-  return `<label class="hitem${done?' done':''}"><input type="checkbox" data-id="${it.id}"${done?' checked':''}><span><span class="meta">${meta}</span><span class="ttl">${ttl}</span>${filt?`<div class="filt">${filt}</div>`:''}${window.__glink?window.__glink(it.id):''}</span></label>`;
-}
 document.addEventListener('change',e=>{if(e.target&&e.target.id==='h-sempiscina')etapas.set({semPiscina:e.target.checked});});
-document.addEventListener('click',e=>{if(e.target&&e.target.id==='h-mais'){const td=window.__crono&&window.__crono.hojeISO?window.__crono.hojeISO():'';let n=0;try{const o=JSON.parse(localStorage.getItem('pcpe-hoje-extra')||'{}');if(o.d===td)n=+o.n||0;}catch(x){}try{localStorage.setItem('pcpe-hoje-extra',JSON.stringify({d:td,n:n+1}));}catch(x){}renderHoje();}});
 document.addEventListener('change',e=>{if(e.target&&e.target.id==='h-sembarra')etapas.set({semBarra:e.target.checked});});
 function renderHoje(){
   if(!READY)return;
   const now=new Date();now.setHours(0,0,0,0);
-  $('#h-dia').textContent=`Hoje, ${DIAS[now.getDay()]}, ${now.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})}`;
-  const C=window.__crono;const disc=new Set();
-  if(C){
-    const done=C.done,diff=Math.floor((now-C.START)/864e5);
-    let wi=Math.floor(diff/7),dow=(now.getDay()+6)%7,preview=false;
-    if(diff<0){wi=0;dow=0;preview=true;}
-    if(wi>15){$('#h-semana').textContent='O cronograma terminou. Boa prova!';$('#h-estudo').innerHTML='';$('#h-carga').textContent='';$('#h-atras').innerHTML='';}
-    else{
-      const wk=C.weeks[wi],plan=distribute(wk),k=wk.items.filter(i=>done[i.id]).length;
-      const dl=Math.max(0,Math.round((new Date(2027,2,7)-now)/864e5));
-      $('#h-semana').textContent=`Semana ${wk.w} de 16 · ${wk.title} · ${k} de ${wk.items.length} tarefas da semana feitas · ${dl} dias até a prova`;
-      $('#h-bar').style.width=(k/wk.items.length*100)+'%';
-      /* Hoje dinâmico: o que foi feito antes de hoje sai da fila e a vaga é preenchida pela próxima tarefa */
-      const Q=C.quando||{},td=C.hojeISO?C.hojeISO():'';
-      const feitoHoje=id=>!!done[id]&&Q[id]===td,feitoAntes=id=>!!done[id]&&Q[id]!==td;
-      let ex=0;try{const o=JSON.parse(localStorage.getItem('pcpe-hoje-extra')||'{}');if(o.d===td)ex=+o.n||0;}catch(e){}
-      const rest=w=>distribute(w).slice(0,6).flat();
-      const R=rest(wk),start=dow<6?plan.slice(0,dow).flat().length:R.length;
-      let cand=R.slice(start);for(let k2=wi+1;k2<C.weeks.length&&cand.length<R.length+20;k2++)cand=cand.concat(rest(C.weeks[k2]));
-      const quota=(dow<6?plan[dow].length:0)+ex;
-      const hoje=dow===6?plan[6].slice():[];let n=0;
-      for(const it of cand){if(feitoAntes(it.id))continue;if(n<quota||feitoHoje(it.id)){hoje.push(it);n++;}}
-      const adiant=dow<6?plan[dow].filter(it=>feitoAntes(it.id)).length:0;
-      $('#h-carga').textContent=(preview?`O cronograma começa na segunda, ${C.START.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})}. Se quiser adiantar, estas são as próximas tarefas:`:
-        (dow===5?'Cerca de 4 horas hoje.':'Cerca de 2 horas hoje.')+(wk.note?' '+wk.note:''))+
-        (adiant?(adiant===1?' Você já adiantou 1 tarefa de hoje, então entrou a próxima da fila.':` Você já adiantou ${adiant} tarefas de hoje, então entraram as próximas da fila.`):'');
-      let h=hoje.map(it=>itemHtml(it,!!done[it.id])).join('');
-      if(!hoje.length)h='<p class="xempty">Nada novo marcado para hoje. Use o tempo para o que ficou para trás ou para refazer erros.</p>';
-      else if(hoje.every(it=>done[it.id]))h+='<p class="xmsg">Estudo de hoje concluído.</p>';
-      if(cand.some(it=>!done[it.id]&&!hoje.includes(it)))h+='<button type="button" class="xbtn" id="h-mais">Estudar mais: puxar a próxima tarefa</button>';
-      $('#h-estudo').innerHTML=h;
-      dqMeta=hoje.reduce((a,it)=>a+(+it.q||0),0);renderDq();
-      hoje.forEach(it=>{if(it.d)disc.add(it.d);});
-      const atras=[];
-      C.weeks.slice(0,wi).forEach(w=>w.items.forEach(it=>{if(!done[it.id])atras.push(it);}));
-      if(!preview)plan.slice(0,dow).flat().forEach(it=>{if(!done[it.id])atras.push(it);});
-      $('#h-atras').innerHTML=atras.length?`<h3 style="margin-top:12px">Ficou para trás (${atras.length})</h3>`+atras.slice(0,4).map(it=>itemHtml(it,false)).join('')+(atras.length>4?`<p class="xempty">E mais ${atras.length-4} na aba Cronograma.</p>`:''):'';
-    }
-  }
   /* treino */
   const et=ST.et||{},cn=Math.min(CORR.length,+et.corrida||1),nn=Math.min(NAT.length,+et.natacao||1);
   const best=t=>{const v=Object.values(ST.taf||{}).filter(r=>r.t===t).map(r=>+r.v);return v.length?Math.max(...v):null;};
@@ -367,19 +310,10 @@ function renderHoje(){
     `<label class="xsp"><input type="checkbox" id="h-sembarra"${sb?' checked':''}> Não tenho barra em casa (só na academia)</label>`+
     `<label class="xsp"><input type="checkbox" id="h-sempiscina"${sp?' checked':''}> Estou sem piscina por enquanto${sp?' (treino no quarto: cardio sem equipamento + respiração)':''}</label>`+
     (dw<6?'<p class="muted xsmall">Aqueça de 5 a 10 minutos antes e alongue no fim. Dor nas articulações ou no peito pede pausa.</p>':'');
-  /* fim do dia */
-  const fim=[];
-  if(dw<6&&C)fim.push('Refazer as questões que você errou hoje.');
-  fim.push('Anotar as baterias de questões na aba Notas e as marcas do treino na aba TAF.');
-  $('#h-fim').innerHTML=fim.map(t=>`<li>${hesc(t)}</li>`).join('');
-  const box=$('#h-anim');box.innerHTML='';
-  [...disc].filter(d=>ANIM[d]!=null).forEach(d=>{const b=document.createElement('button');b.type='button';b.textContent='Animações de '+d.replace('Direito ','').replace(' Geral','');
-    b.addEventListener('click',()=>window.__tab&&window.__tab('anim',ANIM[d]));box.appendChild(b);});
 }
-document.getElementById('hoje').addEventListener('change',e=>{const t=e.target;if(t.matches('input[data-id]')&&window.__crono)window.__crono.save(t.dataset.id,t.checked);});
 
 /* ---------- backup por copiar e colar ---------- */
-const BK=['simulados','questoes','taf','progresso-diaq','progresso-contas','progresso-coach','progresso-redacao','progresso-direito','progresso-aulas'];
+const BK=['simulados','questoes','taf','progresso-diaq','progresso-contas','progresso-coach','progresso-redacao','progresso-direito','progresso-aulas','progresso-plano'];
 function snapshot(){
   const o={v:1,feito:window.__crono?{...window.__crono.done}:{}};
   BK.forEach(k=>{try{o[k]=JSON.parse(localStorage.getItem('pcpe-'+k)||'{}');}catch(e){o[k]={};}});
