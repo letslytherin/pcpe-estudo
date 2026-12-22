@@ -200,7 +200,7 @@ ajs=engine+mount
 s=crono
 s=s.replace('<title>Cronograma PC-PE Agente</title>','<title>Estudo PC-PE Agente</title>',1)
 s=s.replace('<h1>Cronograma até a prova</h1>','<h1>Tudo para a prova da PC-PE</h1>',1)
-s=s.replace('</style>',acss+'\n</style>\n<script>\n'+rd('tema.js')+'</script>',1)
+s=s.replace('</style>',acss+'\n</style>\n<script>\n'+rd('tema.js')+rd('gran_app.js')+'</script>',1)
 exec(open('patch_crono.py',encoding='utf-8').read())
 exec(open('patch_pod.py',encoding='utf-8').read())
 # topo enxuto: os contadores antigos continuam no HTML (o cronograma escreve neles), mas escondidos

@@ -19,3 +19,4 @@
 :root[data-cor] .fd-opts button.ok{border:2px solid var(--ink)}:root[data-cor] .fd-opts button.ok::after{content:' ✓'}
 :root[data-cor] .fd-opts button.bad{border-style:dashed}:root[data-cor] .fd-opts button.bad::after{content:' ✗'}
 :root[data-cor] .dz-i button.ok{border-color:var(--ink)}
+.cor button[data-gran]::before{display:none}
