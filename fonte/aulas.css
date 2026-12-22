@@ -1,0 +1,7 @@
+
+#aulas p{margin:8px 0}
+.au-l{display:flex;flex-direction:column}
+.au-i{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.au-i input{width:20px;height:20px;margin:2px 0 0;flex:none;accent-color:var(--accent)}
+.au-i b,.au-i small{display:block}.au-i small{color:var(--muted);margin-top:1px}
+.au-i.ok b{text-decoration:line-through;color:var(--muted)}

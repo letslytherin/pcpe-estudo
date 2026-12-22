@@ -379,7 +379,7 @@ function renderHoje(){
 document.getElementById('hoje').addEventListener('change',e=>{const t=e.target;if(t.matches('input[data-id]')&&window.__crono)window.__crono.save(t.dataset.id,t.checked);});
 
 /* ---------- backup por copiar e colar ---------- */
-const BK=['simulados','questoes','taf','progresso-diaq','progresso-contas','progresso-coach','progresso-redacao','progresso-direito'];
+const BK=['simulados','questoes','taf','progresso-diaq','progresso-contas','progresso-coach','progresso-redacao','progresso-direito','progresso-aulas'];
 function snapshot(){
   const o={v:1,feito:window.__crono?{...window.__crono.done}:{}};
   BK.forEach(k=>{try{o[k]=JSON.parse(localStorage.getItem('pcpe-'+k)||'{}');}catch(e){o[k]={};}});
