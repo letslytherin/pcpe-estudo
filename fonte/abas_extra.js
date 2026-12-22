@@ -313,7 +313,16 @@ function renderHoje(){
 }
 
 /* ---------- backup por copiar e colar ---------- */
-const BK=['simulados','questoes','taf','progresso-diaq','progresso-contas','progresso-coach','progresso-redacao','progresso-direito','progresso-aulas','progresso-plano'];
+const BK=['simulados','questoes','taf','progresso-diaq','progresso-contas','progresso-coach','progresso-redacao','progresso-direito','progresso-aulas','progresso-plano','erros','progresso-erros','progresso-raiox','progresso-vocab','progresso-livros','progresso-questoes','progresso-feed','folha-lida'];
+/* junta dois progressos sem perder nada: nos registros com data vale o mais recente; nas contagens, a maior */
+const bkO=x=>x&&typeof x==='object'&&!Array.isArray(x);
+const bkD=o=>[o.r&&o.r.u,o.u,o.d].filter(x=>typeof x==='string'&&/^\d{4}-\d\d-\d\d/.test(x)).sort().pop()||'';
+function bkJunta(a,b,c){
+  if(b==null)return a;if(a==null){c.n++;return b;}
+  if(!bkO(a)||!bkO(b)){if(typeof a==='number'&&typeof b==='number'&&b>a){c.n++;return b;}return a;}
+  const x=bkD(a),y=bkD(b);if(x||y){if(y>x){c.n++;return{...a,...b};}return{...b,...a};}
+  const o={...a};for(const k in b)o[k]=bkJunta(a[k],b[k],c);return o;
+}
 function snapshot(){
   const o={v:1,feito:window.__crono?{...window.__crono.done}:{}};
   BK.forEach(k=>{try{o[k]=JSON.parse(localStorage.getItem('pcpe-'+k)||'{}');}catch(e){o[k]={};}});
@@ -331,8 +340,8 @@ $('#bk-load').addEventListener('click',()=>{
   let n=0;
   if(o.feito&&window.__crono){const m={};for(const id in o.feito)if(o.feito[id]&&!window.__crono.done[id]){m[id]=true;n++;}if(Object.keys(m).length)window.__crono.saveMany(m);}
   BK.forEach(k=>{const cur=(()=>{try{return JSON.parse(localStorage.getItem('pcpe-'+k)||'{}')}catch(e){return{}}})();
-    for(const id in (o[k]||{}))if(!cur[id]){cur[id]=o[k][id];n++;}
-    try{localStorage.setItem('pcpe-'+k,JSON.stringify(cur));}catch(e){}});
+    const c={n:0},novo=bkJunta(cur,o[k]||{},c);n+=c.n;
+    try{localStorage.setItem('pcpe-'+k,JSON.stringify(novo));}catch(e){}});
   if(o.etapas&&Object.keys(o.etapas).length)etapas.set(o.etapas);
   $('#bk-msg').textContent=`Backup trazido (${n} itens novos). Atualizando…`;$('#bk-text').value='';
   setTimeout(()=>location.reload(),2500);
