@@ -145,7 +145,7 @@ acss+='''
 .tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .links button{font:600 13px var(--f-body);color:var(--accent);background:var(--accent-soft);border:0;border-radius:999px;padding:6px 11px;cursor:pointer}
 [hidden]{display:none!important}
-'''+rd('abas_extra.css')+rd('redacao.css')+rd('erros.css')+rd('revisao.css')+rd('livros.css')+rd('folha.css')+rd('raiox.css')+rd('prep.css')+rd('contas.css')+rd('discursiva.css')+rd('plano.css')+rd('tema.css')
+'''+rd('abas_extra.css')+rd('redacao.css')+rd('erros.css')+rd('feed.css')+rd('revisao.css')+rd('livros.css')+rd('folha.css')+rd('raiox.css')+rd('prep.css')+rd('contas.css')+rd('discursiva.css')+rd('plano.css')+rd('tema.css')
 
 # ---------- JS: motor + cenas de cada disciplina ----------
 js=re.search(r'<script>(.*?)</script>',base,re.S).group(1)
@@ -217,25 +217,34 @@ tabs='''
     <button type="button" role="tab" id="tb-hoje" aria-selected="true" aria-controls="hoje">Hoje</button>
     <button type="button" role="tab" id="tb-crono" aria-selected="false" aria-controls="tab-crono">Plano</button>
     <button type="button" role="tab" id="tb-raiox" aria-selected="false" aria-controls="aba-raiox">Raio-X</button>
+    <button type="button" role="tab" id="tb-feed" aria-selected="false" aria-controls="feed">Feed</button>
     <button type="button" role="tab" id="tb-red" aria-selected="false" aria-controls="redacao">Redação</button>
     <button type="button" role="tab" id="tb-livros" aria-selected="false" aria-controls="livros">Livros</button>
     <button type="button" role="tab" id="tb-notas" aria-selected="false" aria-controls="notas">Notas</button>
     <button type="button" role="tab" id="tb-taf" aria-selected="false" aria-controls="taf">TAF</button>
+    <button type="button" role="tab" id="tb-anim" aria-selected="false" aria-controls="anim">Animações</button>
   </div>
   <div id="tab-crono" role="tabpanel" aria-labelledby="tb-crono" hidden style="display:flex;flex-direction:column;gap:20px">'''
 s=s[:hdr_end]+tabs+s[hdr_end:]
 foot=s.index('  <footer>')
 abas='''  </div>
-'''+rd('abas_extra.html')+rd('redacao.html')+'''
+'''+rd('abas_extra.html')+rd('redacao.html')+rd('feed.html')+'''
   <div id="livros" role="tabpanel" aria-labelledby="tb-livros" hidden></div>
+  <div id="anim" role="tabpanel" aria-labelledby="tb-anim" hidden>
+    <p class="hint">Escolha a disciplina. Cada uma tem cinco cenas curtas com palitinhos; a cena começa sozinha quando aparece na tela, e a regra fica logo abaixo.</p>
+    <div class="dchips" id="anim-disc" aria-label="Disciplinas"></div>
+    <nav id="anim-nav" aria-label="Cenas"></nav>
+    <main id="anim-cards" style="display:flex;flex-direction:column;gap:22px"></main>
+  </div>
 '''
 s=s[:foot]+abas+s[foot:]
 tabjs='''
 <script>
 (function(){
-const T=['hoje','crono','raiox','red','livros','notas','taf'],P={livros:'livros',hoje:'hoje',raiox:'aba-raiox',crono:'tab-crono',notas:'notas',taf:'taf',red:'redacao'};
-function tab(w){if(!T.includes(w))w='hoje';T.forEach(k=>{const on=k===w;document.getElementById('tb-'+k).setAttribute('aria-selected',on);document.getElementById(P[k]).hidden=!on;});
+const T=['hoje','crono','raiox','feed','red','livros','notas','taf','anim'],P={livros:'livros',hoje:'hoje',raiox:'aba-raiox',crono:'tab-crono',notas:'notas',taf:'taf',red:'redacao',feed:'feed',anim:'anim'};
+function tab(w,disc){if(!T.includes(w))w='hoje';T.forEach(k=>{const on=k===w;document.getElementById('tb-'+k).setAttribute('aria-selected',on);document.getElementById(P[k]).hidden=!on;});
   try{localStorage.setItem('pcpe-aba',w)}catch(e){}
+  if(w==='anim')requestAnimationFrame(()=>{window.__animShow&&window.__animShow(disc);});
   window.scrollTo({top:0});}
 T.forEach(k=>document.getElementById('tb-'+k).addEventListener('click',()=>tab(k)));
 window.__tab=tab;
@@ -278,8 +287,15 @@ window.__cards='''+cards_json()+''';
 '''+rd('folha.js')+'''
 </script>
 <script>
+window.__feed='''+feed_json()+''';
+'''+rd('feed.js')+'''
+</script>
+<script>
 '''+raiox_json()+'''
 '''+rd('raiox.js')+'''
+</script>
+<script>
+'''+ajs+'''
 </script>
 '''
 s=s.rstrip()+'\n'+tabjs

@@ -132,23 +132,23 @@ function rPlano(){
   const R=M.projeta(M.soma(D.d,1),S,caps),dias=[{d:D.d,p:D.p}].concat(R.dias);
   const SM=[];dias.forEach(x=>{const w=(M.dt(x.d).getDay()+6)%7,k=M.soma(x.d,-w);let s=SM.find(y=>y.k===k);if(!s)SM.push(s={k,dias:[]});s.dias.push(x);});
   const fe=caps.filter(c=>C.done[c.id]),nfe=caps.filter(c=>!C.done[c.id]),fut=caps.filter(c=>!C.done[c.id]&&R.S.done[c.id]),sob=caps.filter(c=>!R.S.done[c.id]);
-  let ultA='';dias.forEach(x=>x.p.forEach(p=>{if(p.f&&K[p.c].pr==='A')ultA=x.d;}));const sobA=sob.filter(c=>c.pr==='A').length;
+  let ultA='',ultN='';dias.forEach(x=>x.p.forEach(p=>{if(p.f){ultN=x.d;if(K[p.c].pr==='A')ultA=x.d;}}));const ate=sob.length||!ultN?M.FIM_NOVO:ultN;const sobA=sob.filter(c=>c.pr==='A').length;
   const chk=c=>`<label class="pn-c"><input type="checkbox" data-cap="${c.id}"${C.done[c.id]?' checked':''}><span><b>${esc(nome(c))}</b><small>${esc(curto(c.d))}${c.pr==='A'?' · cai muito':''}</small></span></label>`;
   const det=(k,t,b)=>`<details class="xmore" data-k="${k}"${ab[k]?' open':''}><summary>${t}</summary>${b}</details>`;
   const porMat=L=>[...new Set(L.map(c=>c.d))].map(d=>`<h3>${esc(curto(d))}</h3>${L.filter(c=>c.d===d).map(chk).join('')}`).join('');
   let o=`<section class="card"><h2>De hoje até a prova</h2><p><b>${fe.length} de ${caps.length}</b> capítulos fechados.</p><div class="bar" aria-hidden="true"><i style="width:${fe.length/caps.length*100}%"></i></div>
-   <ol class="pn-f"><li><b>Até 20/02: aprender.</b> Primeiro o que mais cai${sobA?`. No ritmo atual, ${pl(sobA,'capítulo importante fica','capítulos importantes ficam')} de fora: escolha 3h em alguns dias.`:ultA?`, que termina por volta de ${dm(ultA)}.`:'.'}</li><li><b>21/02 a 05/03: revisar.</b> Folhas, questões misturadas e simulado.</li><li><b>06/03: descansar.</b> Prova no domingo, 07/03.</li></ol>
-   <p class="xsmall muted">Conta com 2h de segunda a sexta, 4h no sábado e 2h no domingo. Pulou um dia? O plano se refaz sozinho.</p>
+   <ol class="pn-f"><li><b>Até ${dm(ate)}: aprender.</b> Primeiro o que mais cai${sobA?`. No ritmo atual, ${pl(sobA,'capítulo importante fica','capítulos importantes ficam')} de fora: veja a lista no fim desta página.`:ultA?`, que termina por volta de ${dm(ultA)}.`:'.'}</li><li><b>Depois, até 05/03: segunda volta.</b> Folhas de revisão, questões misturadas e simulados.</li><li><b>06/03: descansar.</b> Prova no domingo, 07/03.</li></ol>
+   <p class="xsmall muted">Conta com 4h todos os dias. Pulou um dia? O plano se refaz sozinho.</p>
    ${det('ja','Já estudei algum destes? Marque aqui',`<p class="xsmall muted">Marque só o que você já estudou de verdade. Sai do plano na hora.</p>${porMat(nfe)}`)}</section>`;
   o+=`<section class="card"><h2>Semana a semana</h2>${SM.map((s,i)=>{
     const cs=[...new Set(s.dias.flatMap(x=>x.p.filter(p=>p.c&&!Array.isArray(p.c)).map(p=>p.c)))],fim=new Set(s.dias.flatMap(x=>x.p.filter(p=>p.f).map(p=>p.c)));
     const nA=s.dias.reduce((a,x)=>a+x.p.reduce((b,p)=>b+(p.t==='aula'?p.m:0),0),0),nQ=s.dias.reduce((a,x)=>a+x.p.reduce((b,p)=>b+(p.t==='q'||p.t==='mix'?p.n:p.k==='port'?10:0),0),0),sm=s.dias.flatMap(x=>x.p.filter(p=>p.t==='sim').map(p=>`<li><b>Simulado em ${dm(x.d)}</b>: ${esc(p.n)}</li>`)),di=s.dias.some(x=>x.p.some(p=>p.t==='disc'));
     const ult=s.dias[s.dias.length-1].d;
-    return det('s'+s.k,`${i===0?'Esta semana':dm(s.k)+' a '+dm(ult)}<small>${cs.length?pl(cs.length,'capítulo','capítulos'):'revisão final'}${sm.length?' · simulado':''}</small>`,
+    return det('s'+s.k,`${i===0?'Esta semana':dm(s.k)+' a '+dm(ult)}<small>${cs.length?pl(cs.length,'capítulo','capítulos'):'segunda volta'}${sm.length?' · simulado':''}</small>`,
      `<ul class="pn-l">${cs.map(c=>`<li${C.done[c]?' class="ok"':''}><b>${esc(nome(K[c]))}</b><small>${esc(curto(K[c].d))}${fim.has(c)?'':' · continua na próxima'}</small></li>`).join('')}${cs.length?'':'<li>Folhas de revisão e questões misturadas</li>'}${sm.join('')}${di?'<li><b>Discursiva</b> no domingo</li>':''}</ul><p class="xsmall muted">Cerca de ${nQ} questões${nA?` e ${h(nA)} de aula em 1,5x`:''}.</p>`);}).join('')}</section>`;
   const ref=fe.filter(c=>M.faltam(c,{vis:au}).length);
   o+=`<section class="card"><h2>O que ficou de fora, de propósito</h2>
-   ${det('fora',`Só pela folha de revisão (${sob.length})`,`<p class="xsmall muted">Caem menos. Leia a folha se sobrar tempo, toque para abrir.</p><div class="ps-b">${sob.map(c=>bt(`data-folha="${c.id}"`,esc(curto(c.d)+': '+nome(c)))).join('')}</div>`)}
+   ${sob.length?det('fora',`Só pela folha de revisão (${sob.length})`,`<p class="xsmall muted">Leia a folha se sobrar tempo, toque para abrir.</p><div class="ps-b">${sob.map(c=>bt(`data-folha="${c.id}"`,esc(curto(c.d)+': '+nome(c)))).join('')}</div>`):''}
    ${det('aulas','Aulas do Gran para pular',`<ul class="rd-ul"><li><b>Raciocínio Lógico:</b> logaritmo, exponencial, função do 2º grau e simulados em vídeo.</li><li><b>Contabilidade:</b> folha de pagamento, variação cambial, financiamentos, duplicatas e as 7 aulas de NBC.</li><li><b>Estatística:</b> assimetria e curtose.</li><li><b>Processo Penal:</b> juiz das garantias, princípios e juizados.</li><li><b>Outras matérias:</b> vídeo só quando travar em um assunto.</li></ul>`)}
    ${ref.length?det('ref',`Aulas de reforço de capítulos já fechados (${ref.reduce((a,c)=>a+M.faltam(c,{vis:au}).length,0)})`,`<p class="xsmall muted">Só se você errar questão desses assuntos.</p><ul class="ps-l">${ref.map(c=>M.faltam(c,{vis:au}).map(x=>`<li><b>${esc(x[3])}</b><small>${MAT[x[0]]} · Tópico ${x[1]}, aula ${x[2]} · ${M.vmin(x)} min em 1,5x</small></li>`).join('')).join('')}</ul>`):''}
    ${fe.length?det('fe',`Capítulos fechados (${fe.length})`,porMat(fe)):''}</section>`;

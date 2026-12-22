@@ -34,7 +34,7 @@ const AULAS={
 'w10-4':[['P',4,20,'Prisão Temporária',31]],
 'w10-5':[['P',4,18,'Liberdade Provisória e Fiança',33]]};
 const SIMS=[['2027-01-09','w8-f0','Agente de Polícia Civil 2026, 1º Simulado'],['2027-01-23','w10-f0','Agente de Polícia 2024, 1º Simulado (refazer)'],['2027-02-06','w12-f2','Agente de Polícia 2024, 2º Simulado (o único inédito)'],['2027-02-20','w14-f0','60 questões novas, Cebraspe, múltipla escolha'],['2027-02-27','w15-f0','60 questões novas, Cebraspe, múltipla escolha']];
-const PROVA='2027-03-07',FIM_NOVO='2027-02-20',LEVES=['2026-12-24','2026-12-25','2026-12-31','2027-01-01'];
+const PROVA='2027-03-07',FIM_NOVO='2027-02-20';
 const EXA=['Raciocínio Lógico','Contabilidade Geral','Estatística'],PTI=['Português','Informática'];
 /* prioridade B que é degrau para um capítulo A: entra junto com os A */
 const DEGRAU=['w3-11','w2-12'];
@@ -45,11 +45,11 @@ const ak=x=>x.slice(0,3).join('-'),vmin=x=>Math.round(x[4]/1.5);
 const grupo=d=>EXA.includes(d)?0:PTI.includes(d)?2:1;
 function ordena(caps){
   const nivel=c=>c.pr==='C'?2:c.pr==='A'||DEGRAU.includes(c.id)?0:1,out=[];
-  [0,1].forEach(n=>{const L=[];[0,1,2].forEach(g=>{const G=caps.filter(c=>nivel(c)===n&&grupo(c.d)===g);G.forEach((c,i)=>L.push([(i+.5)/G.length,g,c]));});
+  [0,1,2].forEach(n=>{const L=[];[0,1,2].forEach(g=>{const G=caps.filter(c=>nivel(c)===n&&grupo(c.d)===g);G.forEach((c,i)=>L.push([(i+.5)/G.length,g,c]));});
     L.sort((a,b)=>a[0]-b[0]||a[1]-b[1]);out.push(...L.map(x=>x[2]));});
   return out;
 }
-const tempo=i=>{if(LEVES.includes(i))return 60;const w=dt(i).getDay();return w===6?240:120;};
+const tempo=()=>240; /* 4 horas todos os dias, escolha dela em 22/12/2026 */
 const faltam=(c,S)=>(AULAS[c.id]||[]).filter(x=>!S.vis[ak(x)]);
 /* aplica um passo ao estado, como se tivesse sido feito */
 function aplica(p,S){
@@ -69,15 +69,17 @@ function gera(dia,T,S,fila,pula){
   if(w===0&&F>6){if(R>=50&&ok('disc'))add({t:'disc',m:50});if(R>=20&&ok('erros'))add({t:'erros',m:20});}
   const corr=T>=60&&ok('corr')&&R>=20?10:0,trei=T>=120&&w!==0&&ok('treino')?20:0;
   R-=corr+trei;const mats=[];
-  if(dia>FIM_NOVO){
-    /* revisão final: folhas dos capítulos A e questões misturadas */
-    const A=fila.filter(c=>c.pr==='A'),n=dif(FIM_NOVO,dia)-1,k=Math.max(1,Math.min(4,Math.floor(R*.55/15)));
-    if(R>=15&&A.length){const L=[];for(let j=0;j<k;j++)L.push(A[(n*5+j)%A.length].id);add({t:'folhas',c:L,m:15*k});}
-    if(R>=20)add({t:'mix',n:Math.min(30,Math.floor(R/2)),m:2*Math.min(30,Math.floor(R/2))});
-  }else{
+  /* segunda volta: folhas dos capítulos A e questões misturadas */
+  const volta=()=>{
+    const A=fila.filter(c=>c.pr==='A'),n=dif('2026-12-01',dia),k=Math.max(1,Math.min(6,Math.floor(R*.5/15)));
+    if(R>=30&&A.length&&ok('folhas')){const L=[];for(let j=0;j<k;j++)L.push(A[(n*k+j)%A.length].id);add({t:'folhas',c:L,m:15*k});}
+    if(R>=20&&ok('mix')){const q=Math.min(50,Math.floor(R/2));add({t:'mix',n:q,m:q*2});}
+  };
+  if(dia>FIM_NOVO)volta();
+  else{
     let vid=0;
     for(const c of fila){
-      if(R<10||mats.length>=3)break;if(S.done[c.id])continue;
+      if(R<10||mats.length>=4)break;if(S.done[c.id])continue;
       let L=faltam(c,S);const tem=!!(AULAS[c.id]||[]).length;let usou=false;
       if(L.length){
         const V=[];let m=0;for(const x of L){if(m+vmin(x)<=R-5&&vid+m+vmin(x)<=90){V.push(x);m+=vmin(x);}else break;}
@@ -89,6 +91,7 @@ function gera(dia,T,S,fila,pula){
       if(n>=5){add({t:'q',c:c.id,n,m:n*2,f:n===falta?1:0});usou=true;}
       if(usou)mats.push(c);
     }
+    if(fila.every(c=>S.done[c.id]))volta();
   }
   R+=corr+trei;
   if(trei){const D=mats.map(c=>c.d);const tipo=D.some(d=>EXA.includes(d))?'port':D.some(d=>/Penal/.test(d))&&w%2?'casos':'contas';add({t:'treino',k:tipo,m:20});}
