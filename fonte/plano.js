@@ -6,7 +6,7 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 const CURSO='https://www.grancursosonline.com.br/aluno/curso/s/pc-pe-policia-civil-do-estado-de-pernambuco-agente-de-policia-diferenciais-exclusivos-pos-edital';
 const caps=[],K={};C.weeks.forEach(w=>w.items.forEach(i=>{if(i.kind==='cap'){caps.push(i);K[i.id]=i;}}));
 const FILA=M.ordena(caps),AK={};Object.entries(M.AULAS).forEach(([c,L])=>L.forEach(x=>{AK[M.ak(x)]=x;}));
-const MAT={R:'Raciocínio Lógico',C:'Contabilidade Geral',E:'Estatística',P:'Direito Processual Penal'};
+const MAT={R:'Raciocínio Lógico',C:'Contabilidade Geral',E:'Estatística',P:'Direito Processual Penal',N:'Direito Penal, professor Érico Palazzo'};
 const DIAS=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
 const hoje=()=>M.iso(window.__hojeTeste?new Date(window.__hojeTeste):new Date());
 const dm=i=>i.slice(8,10)+'/'+i.slice(5,7);
@@ -55,7 +55,7 @@ function passo(p){
   const c=p.c&&!Array.isArray(p.c)?K[p.c]:null,cab=c?`${curto(c.d)}: ${nome(c)}`:'';
   switch(p.t){
   case'rev':return{t:'Revisar erros antigos',d:'Responda de cabeça e só depois vire o cartão. Passou de 10 minutos, pare: o resto volta amanhã.',peca:'rev'};
-  case'aula':return{t:`Assistir ${pl(p.a.length,'aula','aulas')} no Gran`,s:cab,d:'Veja em 1,5x, com papel na mão. Quando o professor começar uma conta, pause e tente antes.',
+  case'aula':return{t:`Assistir ${pl(p.a.length,'aula','aulas')} no Gran`,s:cab,d:/^[NP]/.test(p.a[0])?'Veja em 1,5x. No fim de cada aula, pause e explique em voz alta, como se fosse para uma criança. Onde travar, volte.':'Veja em 1,5x, com papel na mão. Quando o professor começar uma conta, pause e tente antes.',
     x:`<ul class="ps-l">${p.a.map(k=>{const x=AK[k];return`<li><b>${esc(x[3])}</b><small>${MAT[x[0]]} · Tópico ${x[1]}, aula ${x[2]} · ${M.vmin(x)} min em 1,5x</small></li>`;}).join('')}</ul>${lk(CURSO,'Abrir o curso no Gran ↗')}`};
   case'ler':return{t:'Estudar o capítulo',s:cab,d:'Leia a folha de revisão primeiro. Ficou dúvida? Aí sim abra o capítulo do livro.',x:`<div class="ps-b">${leitura(p.c)}</div>`};
   case'q':{const u=window.__gqUrl?window.__gqUrl(p.c):'';return{t:`Fazer ${p.n} questões`,s:cab,d:p.f?'Leia a última frase do enunciado antes de tudo. Ao terminar, este capítulo fica concluído.':'Só do assunto que você acabou de ver, para fixar.',
@@ -149,7 +149,7 @@ function rPlano(){
   const ref=fe.filter(c=>M.faltam(c,{vis:au}).length);
   o+=`<section class="card"><h2>O que ficou de fora, de propósito</h2>
    ${sob.length?det('fora',`Só pela folha de revisão (${sob.length})`,`<p class="xsmall muted">Leia a folha se sobrar tempo, toque para abrir.</p><div class="ps-b">${sob.map(c=>bt(`data-folha="${c.id}"`,esc(curto(c.d)+': '+nome(c)))).join('')}</div>`):''}
-   ${det('aulas','Aulas do Gran para pular',`<ul class="rd-ul"><li><b>Raciocínio Lógico:</b> logaritmo, exponencial, função do 2º grau e simulados em vídeo.</li><li><b>Contabilidade:</b> folha de pagamento, variação cambial, financiamentos, duplicatas e as 7 aulas de NBC.</li><li><b>Estatística:</b> assimetria e curtose.</li><li><b>Processo Penal:</b> juiz das garantias, princípios e juizados.</li><li><b>Outras matérias:</b> vídeo só quando travar em um assunto.</li></ul>`)}
+   ${det('aulas','Aulas do Gran para pular',`<ul class="rd-ul"><li><b>Raciocínio Lógico:</b> logaritmo, exponencial, função do 2º grau e simulados em vídeo.</li><li><b>Contabilidade:</b> folha de pagamento, variação cambial, financiamentos, duplicatas e as 7 aulas de NBC.</li><li><b>Estatística:</b> assimetria e curtose.</li><li><b>Processo Penal:</b> juiz das garantias, princípios e juizados.</li><li><b>Penal:</b> honra, periclitação da vida, licitações e aplicação da lei penal no espaço.</li><li><b>Outras matérias:</b> vídeo só quando travar em um assunto.</li></ul>`)}
    ${ref.length?det('ref',`Aulas de reforço de capítulos já fechados (${ref.reduce((a,c)=>a+M.faltam(c,{vis:au}).length,0)})`,`<p class="xsmall muted">Só se você errar questão desses assuntos.</p><ul class="ps-l">${ref.map(c=>M.faltam(c,{vis:au}).map(x=>`<li><b>${esc(x[3])}</b><small>${MAT[x[0]]} · Tópico ${x[1]}, aula ${x[2]} · ${M.vmin(x)} min em 1,5x</small></li>`).join('')).join('')}</ul>`):''}
    ${fe.length?det('fe',`Capítulos fechados (${fe.length})`,porMat(fe)):''}</section>`;
   if(o!==pH){pH=o;plano.innerHTML=o;}

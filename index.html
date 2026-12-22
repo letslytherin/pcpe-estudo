@@ -2531,7 +2531,12 @@ const AULAS={
 'w8-5':[['P',4,6,'Prisão em Flagrante',34],['P',4,7,'Prisão em Flagrante II',30]],
 'w9-5':[['P',4,12,'Prisão Preventiva',36],['P',4,13,'Prisão Preventiva II',35]],
 'w10-4':[['P',4,20,'Prisão Temporária',31]],
-'w10-5':[['P',4,18,'Liberdade Provisória e Fiança',33]]};
+'w10-5':[['P',4,18,'Liberdade Provisória e Fiança',33]],
+/* Penal com o professor Érico Palazzo, pedido dela em 22/12/2026 */
+'w3-4':[['N',2,1,'Homicídio',28],['N',2,2,'Homicídio II',32],['N',2,3,'Homicídio III',30],['N',2,4,'Homicídio IV',32],['N',2,5,'Homicídio V',20],['N',2,6,'Feminicídio e Vicaricídio',39]],
+'w4-3':[['N',3,1,'Furto',34],['N',3,2,'Furto II',35],['N',3,3,'Furto III',24],['N',3,4,'Furto IV',30],['N',3,5,'Furto V',35],['N',3,6,'Furto VI',31],['N',3,8,'Roubo',34],['N',3,9,'Roubo II',33],['N',3,10,'Roubo III',30],['N',3,11,'Roubo IV',36],['N',3,12,'Roubo V',25],['N',3,13,'Extorsão',29],['N',3,14,'Extorsão II',28]],
+'w8-4':[['N',5,1,'Introdução e art. 327',37],['N',5,2,'Peculato',26],['N',5,3,'Peculato II',36],['N',5,4,'Arts. 313-A a 315',34],['N',5,5,'Concussão',31],['N',5,6,'Corrupção Passiva',33],['N',5,8,'Prevaricação',27]],
+'w9-4':[['N',6,1,'Abuso de Autoridade',29],['N',6,2,'Abuso de Autoridade II',31],['N',6,3,'Abuso de Autoridade III',32],['N',6,4,'Abuso de Autoridade IV',38]]};
 const SIMS=[['2027-01-09','w8-f0','Agente de Polícia Civil 2026, 1º Simulado'],['2027-01-23','w10-f0','Agente de Polícia 2024, 1º Simulado (refazer)'],['2027-02-06','w12-f2','Agente de Polícia 2024, 2º Simulado (o único inédito)'],['2027-02-20','w14-f0','60 questões novas, Cebraspe, múltipla escolha'],['2027-02-27','w15-f0','60 questões novas, Cebraspe, múltipla escolha']];
 const PROVA='2027-03-07',FIM_NOVO='2027-02-20';
 const EXA=['Raciocínio Lógico','Contabilidade Geral','Estatística'],PTI=['Português','Informática'];
@@ -2614,7 +2619,7 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 const CURSO='https://www.grancursosonline.com.br/aluno/curso/s/pc-pe-policia-civil-do-estado-de-pernambuco-agente-de-policia-diferenciais-exclusivos-pos-edital';
 const caps=[],K={};C.weeks.forEach(w=>w.items.forEach(i=>{if(i.kind==='cap'){caps.push(i);K[i.id]=i;}}));
 const FILA=M.ordena(caps),AK={};Object.entries(M.AULAS).forEach(([c,L])=>L.forEach(x=>{AK[M.ak(x)]=x;}));
-const MAT={R:'Raciocínio Lógico',C:'Contabilidade Geral',E:'Estatística',P:'Direito Processual Penal'};
+const MAT={R:'Raciocínio Lógico',C:'Contabilidade Geral',E:'Estatística',P:'Direito Processual Penal',N:'Direito Penal, professor Érico Palazzo'};
 const DIAS=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
 const hoje=()=>M.iso(window.__hojeTeste?new Date(window.__hojeTeste):new Date());
 const dm=i=>i.slice(8,10)+'/'+i.slice(5,7);
@@ -2663,7 +2668,7 @@ function passo(p){
   const c=p.c&&!Array.isArray(p.c)?K[p.c]:null,cab=c?`${curto(c.d)}: ${nome(c)}`:'';
   switch(p.t){
   case'rev':return{t:'Revisar erros antigos',d:'Responda de cabeça e só depois vire o cartão. Passou de 10 minutos, pare: o resto volta amanhã.',peca:'rev'};
-  case'aula':return{t:`Assistir ${pl(p.a.length,'aula','aulas')} no Gran`,s:cab,d:'Veja em 1,5x, com papel na mão. Quando o professor começar uma conta, pause e tente antes.',
+  case'aula':return{t:`Assistir ${pl(p.a.length,'aula','aulas')} no Gran`,s:cab,d:/^[NP]/.test(p.a[0])?'Veja em 1,5x. No fim de cada aula, pause e explique em voz alta, como se fosse para uma criança. Onde travar, volte.':'Veja em 1,5x, com papel na mão. Quando o professor começar uma conta, pause e tente antes.',
     x:`<ul class="ps-l">${p.a.map(k=>{const x=AK[k];return`<li><b>${esc(x[3])}</b><small>${MAT[x[0]]} · Tópico ${x[1]}, aula ${x[2]} · ${M.vmin(x)} min em 1,5x</small></li>`;}).join('')}</ul>${lk(CURSO,'Abrir o curso no Gran ↗')}`};
   case'ler':return{t:'Estudar o capítulo',s:cab,d:'Leia a folha de revisão primeiro. Ficou dúvida? Aí sim abra o capítulo do livro.',x:`<div class="ps-b">${leitura(p.c)}</div>`};
   case'q':{const u=window.__gqUrl?window.__gqUrl(p.c):'';return{t:`Fazer ${p.n} questões`,s:cab,d:p.f?'Leia a última frase do enunciado antes de tudo. Ao terminar, este capítulo fica concluído.':'Só do assunto que você acabou de ver, para fixar.',
@@ -2757,7 +2762,7 @@ function rPlano(){
   const ref=fe.filter(c=>M.faltam(c,{vis:au}).length);
   o+=`<section class="card"><h2>O que ficou de fora, de propósito</h2>
    ${sob.length?det('fora',`Só pela folha de revisão (${sob.length})`,`<p class="xsmall muted">Leia a folha se sobrar tempo, toque para abrir.</p><div class="ps-b">${sob.map(c=>bt(`data-folha="${c.id}"`,esc(curto(c.d)+': '+nome(c)))).join('')}</div>`):''}
-   ${det('aulas','Aulas do Gran para pular',`<ul class="rd-ul"><li><b>Raciocínio Lógico:</b> logaritmo, exponencial, função do 2º grau e simulados em vídeo.</li><li><b>Contabilidade:</b> folha de pagamento, variação cambial, financiamentos, duplicatas e as 7 aulas de NBC.</li><li><b>Estatística:</b> assimetria e curtose.</li><li><b>Processo Penal:</b> juiz das garantias, princípios e juizados.</li><li><b>Outras matérias:</b> vídeo só quando travar em um assunto.</li></ul>`)}
+   ${det('aulas','Aulas do Gran para pular',`<ul class="rd-ul"><li><b>Raciocínio Lógico:</b> logaritmo, exponencial, função do 2º grau e simulados em vídeo.</li><li><b>Contabilidade:</b> folha de pagamento, variação cambial, financiamentos, duplicatas e as 7 aulas de NBC.</li><li><b>Estatística:</b> assimetria e curtose.</li><li><b>Processo Penal:</b> juiz das garantias, princípios e juizados.</li><li><b>Penal:</b> honra, periclitação da vida, licitações e aplicação da lei penal no espaço.</li><li><b>Outras matérias:</b> vídeo só quando travar em um assunto.</li></ul>`)}
    ${ref.length?det('ref',`Aulas de reforço de capítulos já fechados (${ref.reduce((a,c)=>a+M.faltam(c,{vis:au}).length,0)})`,`<p class="xsmall muted">Só se você errar questão desses assuntos.</p><ul class="ps-l">${ref.map(c=>M.faltam(c,{vis:au}).map(x=>`<li><b>${esc(x[3])}</b><small>${MAT[x[0]]} · Tópico ${x[1]}, aula ${x[2]} · ${M.vmin(x)} min em 1,5x</small></li>`).join('')).join('')}</ul>`):''}
    ${fe.length?det('fe',`Capítulos fechados (${fe.length})`,porMat(fe)):''}</section>`;
   if(o!==pH){pH=o;plano.innerHTML=o;}

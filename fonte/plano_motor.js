@@ -32,7 +32,12 @@ const AULAS={
 'w8-5':[['P',4,6,'Prisão em Flagrante',34],['P',4,7,'Prisão em Flagrante II',30]],
 'w9-5':[['P',4,12,'Prisão Preventiva',36],['P',4,13,'Prisão Preventiva II',35]],
 'w10-4':[['P',4,20,'Prisão Temporária',31]],
-'w10-5':[['P',4,18,'Liberdade Provisória e Fiança',33]]};
+'w10-5':[['P',4,18,'Liberdade Provisória e Fiança',33]],
+/* Penal com o professor Érico Palazzo, pedido dela em 22/12/2026 */
+'w3-4':[['N',2,1,'Homicídio',28],['N',2,2,'Homicídio II',32],['N',2,3,'Homicídio III',30],['N',2,4,'Homicídio IV',32],['N',2,5,'Homicídio V',20],['N',2,6,'Feminicídio e Vicaricídio',39]],
+'w4-3':[['N',3,1,'Furto',34],['N',3,2,'Furto II',35],['N',3,3,'Furto III',24],['N',3,4,'Furto IV',30],['N',3,5,'Furto V',35],['N',3,6,'Furto VI',31],['N',3,8,'Roubo',34],['N',3,9,'Roubo II',33],['N',3,10,'Roubo III',30],['N',3,11,'Roubo IV',36],['N',3,12,'Roubo V',25],['N',3,13,'Extorsão',29],['N',3,14,'Extorsão II',28]],
+'w8-4':[['N',5,1,'Introdução e art. 327',37],['N',5,2,'Peculato',26],['N',5,3,'Peculato II',36],['N',5,4,'Arts. 313-A a 315',34],['N',5,5,'Concussão',31],['N',5,6,'Corrupção Passiva',33],['N',5,8,'Prevaricação',27]],
+'w9-4':[['N',6,1,'Abuso de Autoridade',29],['N',6,2,'Abuso de Autoridade II',31],['N',6,3,'Abuso de Autoridade III',32],['N',6,4,'Abuso de Autoridade IV',38]]};
 const SIMS=[['2027-01-09','w8-f0','Agente de Polícia Civil 2026, 1º Simulado'],['2027-01-23','w10-f0','Agente de Polícia 2024, 1º Simulado (refazer)'],['2027-02-06','w12-f2','Agente de Polícia 2024, 2º Simulado (o único inédito)'],['2027-02-20','w14-f0','60 questões novas, Cebraspe, múltipla escolha'],['2027-02-27','w15-f0','60 questões novas, Cebraspe, múltipla escolha']];
 const PROVA='2027-03-07',FIM_NOVO='2027-02-20';
 const EXA=['Raciocínio Lógico','Contabilidade Geral','Estatística'],PTI=['Português','Informática'];
