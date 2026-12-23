@@ -163,7 +163,7 @@ acss+='''
 .tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .links button{font:600 13px var(--f-body);color:var(--accent);background:var(--accent-soft);border:0;border-radius:999px;padding:6px 11px;cursor:pointer}
 [hidden]{display:none!important}
-'''+rd('abas_extra.css')+rd('redacao.css')+rd('erros.css')+rd('rodada.css')+rd('feed.css')+rd('caca.css')+rd('revisao.css')+rd('livros.css')+rd('folha.css')+rd('raiox.css')+rd('prep.css')+rd('contas.css')+rd('discursiva.css')+rd('plano.css')+rd('deitado.css')+rd('cadernos.css')+rd('tema.css')
+'''+rd('abas_extra.css')+rd('redacao.css')+rd('erros.css')+rd('rodada.css')+rd('feed.css')+rd('caca.css')+rd('revisao.css')+rd('livros.css')+rd('folha.css')+rd('raiox.css')+rd('prep.css')+rd('contas.css')+rd('discursiva.css')+rd('plano.css')+rd('deitado.css')+rd('cadernos.css')+rd('banco.css')+rd('tema.css')
 
 # ---------- JS: motor + cenas de cada disciplina ----------
 js=re.search(r'<script>(.*?)</script>',base,re.S).group(1)
@@ -233,6 +233,7 @@ hdr_end=s.index('</header>')+len('</header>')
 tabs='''
   <div class="tabs" role="tablist" aria-label="Seções">
     <button type="button" role="tab" id="tb-hoje" aria-selected="true" aria-controls="hoje">Hoje</button>
+    <button type="button" role="tab" id="tb-banco" aria-selected="false" aria-controls="banco">Questões</button>
     <button type="button" role="tab" id="tb-crono" aria-selected="false" aria-controls="tab-crono">Plano</button>
     <button type="button" role="tab" id="tb-raiox" aria-selected="false" aria-controls="aba-raiox">Erros</button>
     <button type="button" role="tab" id="tb-feed" aria-selected="false" aria-controls="feed">Feed</button>
@@ -247,6 +248,7 @@ s=s[:hdr_end]+tabs+s[hdr_end:]
 foot=s.index('  <footer>')
 abas='''  </div>
 '''+rd('abas_extra.html')+rd('redacao.html')+rd('feed.html')+'''
+  <div id="banco" role="tabpanel" aria-labelledby="tb-banco" hidden></div>
   <div id="livros" role="tabpanel" aria-labelledby="tb-livros" hidden></div>
   <div id="anim" role="tabpanel" aria-labelledby="tb-anim" hidden>
     <p class="hint">Escolha a disciplina. Cada uma tem cinco cenas curtas com palitinhos; a cena começa sozinha quando aparece na tela, e a regra fica logo abaixo.</p>
@@ -259,7 +261,7 @@ s=s[:foot]+abas+s[foot:]
 tabjs='''
 <script>
 (function(){
-const T=['hoje','crono','raiox','feed','red','livros','notas','taf','anim'],P={livros:'livros',hoje:'hoje',raiox:'aba-raiox',crono:'tab-crono',notas:'notas',taf:'taf',red:'redacao',feed:'feed',anim:'anim'};
+const T=['hoje','banco','crono','raiox','feed','red','livros','notas','taf','anim'],P={banco:'banco',livros:'livros',hoje:'hoje',raiox:'aba-raiox',crono:'tab-crono',notas:'notas',taf:'taf',red:'redacao',feed:'feed',anim:'anim'};
 function tab(w,disc){if(!T.includes(w))w='hoje';T.forEach(k=>{const on=k===w;document.getElementById('tb-'+k).setAttribute('aria-selected',on);document.getElementById(P[k]).hidden=!on;});
   try{localStorage.setItem('pcpe-aba',w)}catch(e){}
   if(w==='anim')requestAnimationFrame(()=>{window.__animShow&&window.__animShow(disc);});
@@ -299,7 +301,7 @@ window.__cards='''+cards_json()+''';
 '''+rd('revisao.js')+'''
 </script>
 <script>
-'''+rd('plano_motor.js')+rd('plano.js')+rd('ponte.js')+'\nwindow.__cadernos='+cadernos_json()+';\n'+rd('cadernos.js')+'''
+'''+rd('plano_motor.js')+rd('plano.js')+rd('ponte.js')+'\nwindow.__cadernos='+cadernos_json()+';\n'+rd('banco.js')+rd('cadernos.js')+'''
 </script>
 <script>
 '''+rd('livros.js')+'''

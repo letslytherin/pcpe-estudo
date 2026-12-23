@@ -277,8 +277,9 @@ function chapter(e){
 }
 function all(){
   const o=Object.entries(own).map(([id,v])=>({id:'u'+id,uid:id,q:v.q||'',disc:v.disc,ch:v.ch||'',a:v.a,f:v.f||'',o:v.o||'Registro seu',dt:v.d||'',url:''}));
-  return G.concat(o).map(e=>{const s=stt[e.id]||{};const ch=chapter(e);
-    return{...e,s,chap:ch,ok:!!s.ok,pronta:!s.ok&&(!ch||ch.feito)};});
+  const b=window.__bancoErros?window.__bancoErros():[];
+  return G.concat(o,b).map(e=>{const s=stt[e.id]||{};const ch=chapter(e);
+    return{...e,s,chap:ch,ok:!!s.ok||!!e.bok,pronta:!s.ok&&!e.bok&&(!ch||ch.feito)};});
 }
 function set(id,patch){const cur=stt[id]||{};sdoc.set({[id]:{...cur,...patch}});}
 function row(e){

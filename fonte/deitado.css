@@ -1,5 +1,5 @@
 /* ---------- tablet: em pé (abas numa linha só) e deitado (abas ao lado, Hoje em duas colunas) ---------- */
-@media (min-width:700px){.wrap{max-width:780px}.tabs{grid-template-columns:repeat(9,minmax(0,1fr))}.tabs button{font-size:13px}}
+@media (min-width:700px){.wrap{max-width:780px}.tabs{grid-template-columns:repeat(10,minmax(0,1fr))}.tabs button{font-size:13px}}
 @media (orientation:landscape) and (min-width:900px){
 .wrap{max-width:1320px;display:grid;grid-template-columns:148px minmax(0,1fr);grid-template-rows:auto;gap:0 24px;align-items:start;padding-block:16px 40px}
 .wrap>*{grid-column:2;min-width:0}
@@ -7,9 +7,9 @@
 .wrap>.tabs{grid-column:1;grid-row:1/span 30;top:16px;grid-template-columns:1fr;gap:2px;padding:6px;max-height:calc(100dvh - 32px);overflow-y:auto}
 .wrap>.tabs button{font-size:15px;text-align:left;padding:11px 12px}
 .wrap>[role=tabpanel]:not(#hoje):not(#tab-crono){width:100%;max-width:860px;justify-self:center}
-#hoje:not([hidden]){display:grid;grid-template-columns:minmax(270px,340px) minmax(0,1fr);grid-template-rows:repeat(8,auto) 1fr;gap:14px 20px;align-items:start}
+#hoje:not([hidden]){display:grid;grid-template-columns:minmax(270px,340px) minmax(0,1fr);grid-template-rows:repeat(9,auto) 1fr;gap:14px 20px;align-items:start}
 #hoje>*{grid-column:1;min-width:0}
-#hoje>#passos{grid-column:2;grid-row:1/span 9}
+#hoje>#passos{grid-column:2;grid-row:1/span 10}
 #plano{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
 .ps-i,#anim .card{scroll-margin-top:16px}
 .lv-top{top:0}

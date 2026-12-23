@@ -14,7 +14,7 @@ const dm=d=>d?d.slice(8)+'/'+d.slice(5,7):'';
 let le={},pronto=false;
 const doc=window.__st.docStore('progresso/leitura',v=>{le=v||{};if(pronto)cartoes();});
 function erros(){const v={},rx=(()=>{try{return JSON.parse(localStorage.getItem('pcpe-progresso-raiox')||'{}')||{};}catch(e){return{};}})();
-  E.list().forEach(e=>{const k=e.q||e.id,t=(e.s.t||[]);if(v[k])return;v[k]={...e,k,dt:quando(e),card:(window.__cards||{})[e.q],rx:raio(e.q),denovo:!e.ok&&(t[t.length-1]==='x'||(rx[e.q]&&rx[e.q].ok===false))};});
+  E.list().forEach(e=>{const k=e.q||e.id,t=(e.s.t||[]);if(v[k])return;v[k]={...e,k,dt:quando(e),card:(window.__cards||{})[e.q],rx:e.rx||raio(e.q),denovo:!e.ok&&(t[t.length-1]==='x'||(rx[e.q]&&rx[e.q].ok===false))};});
   return Object.values(v);}
 function caderno(d,T){const es=(T||erros()).filter(e=>e.disc===d),m={},R=CA.find(x=>x.d===d)||{r:[]};
   const pega=ch=>m[ch]=m[ch]||{ch,cap:CAP[d+'|'+ch],es:[],r:[],rn:0};
@@ -31,7 +31,7 @@ function erro(e,aberto){const falsas=e.rx&&e.rx.tipo==='i'?e.rx.o.filter(o=>!o.k
     ${certo?`<p class="cd-c"><b>O correto</b>${esc(certo)}</p>`:'<p class="cd-q">Ainda sem explicação. Refaça a questão e leia a folha deste capítulo.</p>'}
     ${e.rx&&e.rx.x?(aberto?`<p class="cd-k"><b>Como para uma criança</b>${esc(e.rx.x)}</p>`:`<details><summary>Como para uma criança</summary><p>${esc(e.rx.x)}</p></details>`):''}</article>`;}
 function acoes(cap){if(!cap)return'';const u=window.__gqUrl?window.__gqUrl(cap.id):'';
-  return`<div class="cd-b">${F[cap.id]?`<button type="button" data-folha="${cap.id}">Folha de revisão</button>`:''}${u?`<a href="${esc(u)}" target="_blank" rel="noopener">Praticar no Gran ↗</a>`:''}</div>`;}
+  return`<div class="cd-b">${F[cap.id]?`<button type="button" data-folha="${cap.id}">Folha de revisão</button>`:''}${window.__bancoCap&&window.__bancoCap(cap.id)?`<button type="button" data-bqcap="${cap.id}">Questões de prova (${window.__bancoCap(cap.id)})</button>`:''}${u?`<a href="${esc(u)}" target="_blank" rel="noopener">Praticar no Gran ↗</a>`:''}</div>`;}
 function pagina(d){const c=caderno(d),nov=c.es.filter(e=>!e.ok&&e.dt&&e.dt===c.ult).slice(0,5),max=Math.max(1,...c.caps.map(x=>x.peso));
   return`<header><p class="cd-kk">Caderno de erros</p><h2>${esc(d)}</h2><p class="cd-s">${pl(c.pend,'erro para vencer','erros para vencer')}${c.ult?' · último em '+dm(c.ult):''}</p></header>
    ${c.w?`<div class="cd-w"><b>Onde você mais escorrega</b><p>${esc(c.w)}</p></div>`:''}
@@ -96,5 +96,6 @@ function folhas(){const by={};C.weeks.forEach(w=>w.items.forEach(i=>{if(i.kind==
 const ant=window.__cadRender;pronto=true;cartoes();folhas();
 window.__cadRender=()=>{ant&&ant();cartoes();};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!modo)cartoes();});
+window.__fechaCad=()=>fecha();
 window.__cad={abre,noite,caderno,erros};
 })();
