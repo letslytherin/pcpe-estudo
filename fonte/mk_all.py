@@ -77,6 +77,24 @@ def raiox_json():
         out.append(o)
     j=lambda z:json.dumps(z,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
     return 'window.__raiox='+j(out)+';window.__vocab='+j(vo)+';'
+def cadernos_json():
+    import json
+    N={'DC':'Direito Constitucional','DA':'Direito Administrativo','DP':'Direito Penal','PP':'Direito Processual Penal','LE':'Legislação Estadual','PT':'Português','IN':'Informática','RL':'Raciocínio Lógico','CT':'Contabilidade Geral','ES':'Estatística'}
+    out=[]
+    for b in re.split(r'(?m)^=== ',rd('cadernos.txt'))[1:]:
+        L=b.strip().splitlines();d,w=L[0].split('|',1);o={'d':N[d],'w':w,'r':[]}
+        for l in L[1:]:
+            if not l.strip() or l.startswith('#'):continue
+            if l.startswith('R: '):
+                c,t,x=l[3:].split('|',2);assert re.match(r'\d+[ab]?\.$',c) and t and x,l
+                assert re.search(r'"d": "'+N[d]+r'"[^{}]*"c": "'+re.escape(c)+' |"c": "'+re.escape(c)+r' [^{}]*"d": "'+N[d]+'"',crono),('capítulo não existe',l);o['r'].append({'ch':c,'t':t,'x':x})
+            else:
+                assert l.startswith('T: ') and 'p' not in o['r'][-1],l
+                o['r'][-1]['p']=[[y.strip() for y in z.split(' => ',1)] for z in l[3:].split(' ;; ')];assert all(len(z)==2 and all(z) for z in o['r'][-1]['p']),l
+        assert len({r['t'] for r in o['r']})==len(o['r']),(d,'título repetido')
+        out.append(o)
+    assert len(out)==10;print('cadernos',sum(len(o['r']) for o in out))
+    return json.dumps(out,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
 def prep_json():
     import json
     out=[]
@@ -145,7 +163,7 @@ acss+='''
 .tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .links button{font:600 13px var(--f-body);color:var(--accent);background:var(--accent-soft);border:0;border-radius:999px;padding:6px 11px;cursor:pointer}
 [hidden]{display:none!important}
-'''+rd('abas_extra.css')+rd('redacao.css')+rd('erros.css')+rd('rodada.css')+rd('feed.css')+rd('caca.css')+rd('revisao.css')+rd('livros.css')+rd('folha.css')+rd('raiox.css')+rd('prep.css')+rd('contas.css')+rd('discursiva.css')+rd('plano.css')+rd('deitado.css')+rd('tema.css')
+'''+rd('abas_extra.css')+rd('redacao.css')+rd('erros.css')+rd('rodada.css')+rd('feed.css')+rd('caca.css')+rd('revisao.css')+rd('livros.css')+rd('folha.css')+rd('raiox.css')+rd('prep.css')+rd('contas.css')+rd('discursiva.css')+rd('plano.css')+rd('deitado.css')+rd('cadernos.css')+rd('tema.css')
 
 # ---------- JS: motor + cenas de cada disciplina ----------
 js=re.search(r'<script>(.*?)</script>',base,re.S).group(1)
@@ -281,7 +299,7 @@ window.__cards='''+cards_json()+''';
 '''+rd('revisao.js')+'''
 </script>
 <script>
-'''+rd('plano_motor.js')+rd('plano.js')+rd('ponte.js')+'''
+'''+rd('plano_motor.js')+rd('plano.js')+rd('ponte.js')+'\nwindow.__cadernos='+cadernos_json()+';\n'+rd('cadernos.js')+'''
 </script>
 <script>
 '''+rd('livros.js')+'''

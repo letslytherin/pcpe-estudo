@@ -276,7 +276,7 @@ function chapter(e){
   return null;
 }
 function all(){
-  const o=Object.entries(own).map(([id,v])=>({id:'u'+id,uid:id,q:v.q||'',disc:v.disc,ch:v.ch||'',a:v.a,f:v.f||'',o:v.o||'Registro seu',url:''}));
+  const o=Object.entries(own).map(([id,v])=>({id:'u'+id,uid:id,q:v.q||'',disc:v.disc,ch:v.ch||'',a:v.a,f:v.f||'',o:v.o||'Registro seu',dt:v.d||'',url:''}));
   return G.concat(o).map(e=>{const s=stt[e.id]||{};const ch=chapter(e);
     return{...e,s,chap:ch,ok:!!s.ok,pronta:!s.ok&&(!ch||ch.feito)};});
 }
@@ -309,7 +309,7 @@ function alerta(n,curta){if(!TEMAS.length)return curta?'':'<p>Nenhum tema com do
     const q=t.es.length,sub=[q?q+(q===1?' erro no caderno':' erros no caderno'):'',t.rn?t.rn+' nas últimas rodadas':''].filter(Boolean).join(' · ');
     const u=t.id&&window.__gqUrl?window.__gqUrl(t.id):'',folha=t.id&&window.__folhas&&window.__folhas[t.id];
     return`<div class="er-tm"><p><b>${i+1}. ${esc(t.disc.replace('Direito Processual Penal','Processo Penal').replace('Direito ',''))}: ${nomeT(t)}</b><small>${sub}</small></p>
-      <div class="ps-b">${t.lv?`<button type="button" class="xbtn2" data-livro="${t.lv.id}:${t.lv.c}">Ir para o capítulo ▸</button>`:''}${q?`<button type="button" class="xbtn2" data-material="${i}">Só os meus erros ▸</button>`:''}${curta?'':(folha?`<button type="button" class="xbtn2" data-folha="${t.id}">Folha de revisão</button>`:'')+(u?`<a class="ps-go" href="${esc(u)}" target="_blank" rel="noopener">Praticar no Gran ↗</a>`:'')}</div></div>`;}).join('')}</div>`;}
+      <div class="ps-b">${t.lv?`<button type="button" class="xbtn2" data-livro="${t.lv.id}:${t.lv.c}">Ir para o capítulo ▸</button>`:''}${q?`<button type="button" class="xbtn2" data-material="${i}">Só os meus erros ▸</button>`:''}${folha?`<button type="button" class="xbtn2" data-folha="${t.id}">Folha de revisão</button>`:''}${curta?'':(u?`<a class="ps-go" href="${esc(u)}" target="_blank" rel="noopener">Praticar no Gran ↗</a>`:'')}</div></div>`;}).join('')}</div>`;}
 function material(t){
   const pts=t.es.map(e=>{const c=(window.__cards||{})[e.q];return`<div class="lm-pt"><div class="lm-a">${esc(e.a)}${e.q?` <small>Q${esc(e.q)}</small>`:''}</div>${c?`<p class="lm-q">${esc(c[0])}</p><p class="lm-r">${esc(c[1])}</p>`:`<p class="lm-r">Ainda sem explicação pronta: refaça a questão no Gran e leia o trecho marcado abaixo.</p>`}</div>`;}).join('');
   const palavras=[...new Set(t.es.flatMap(e=>(e.a+' '+(((window.__cards||{})[e.q]||[])[0]||'')).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').match(/[a-z]{6,}/g)||[]))];
@@ -332,7 +332,7 @@ function render(){
   document.querySelectorAll('#err-filt [data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===filtro?'true':'false'));
   const h=$('h-err');
   if(h){h.hidden=!TEMAS.length;h.innerHTML=alerta(3,true)+'<button type="button" class="er-mais" id="h-err-go">Ver tudo na aba Erros</button>';}
-  window.__revRender&&window.__revRender();
+  window.__revRender&&window.__revRender();window.__cadRender&&window.__cadRender();
   const go=$('h-err-go');if(go)go.addEventListener('click',()=>window.__tab&&window.__tab('raiox'));
 }
 $('err-filt').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;filtro=b.dataset.f;render();});

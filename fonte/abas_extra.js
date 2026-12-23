@@ -313,7 +313,7 @@ function renderHoje(){
 }
 
 /* ---------- backup por copiar e colar ---------- */
-const BK=['simulados','questoes','taf','progresso-diaq','progresso-contas','progresso-coach','progresso-redacao','progresso-direito','progresso-aulas','progresso-plano','rodadas','erros','progresso-erros','progresso-raiox','progresso-vocab','progresso-livros','progresso-questoes','progresso-feed','folha-lida'];
+const BK=['simulados','questoes','taf','progresso-diaq','progresso-contas','progresso-coach','progresso-redacao','progresso-direito','progresso-aulas','progresso-plano','rodadas','erros','progresso-erros','progresso-raiox','progresso-vocab','progresso-livros','progresso-questoes','progresso-feed','folha-lida','progresso-leitura'];
 /* junta dois progressos sem perder nada: nos registros com data vale o mais recente; nas contagens, a maior */
 const bkO=x=>x&&typeof x==='object'&&!Array.isArray(x);
 const bkD=o=>[o.r&&o.r.u,o.u,o.d].filter(x=>typeof x==='string'&&/^\d{4}-\d\d-\d\d/.test(x)).sort().pop()||'';

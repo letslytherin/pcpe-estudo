@@ -786,13 +786,67 @@ ol.ps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:
 .wrap>.tabs{grid-column:1;grid-row:1/span 30;top:16px;grid-template-columns:1fr;gap:2px;padding:6px;max-height:calc(100dvh - 32px);overflow-y:auto}
 .wrap>.tabs button{font-size:15px;text-align:left;padding:11px 12px}
 .wrap>[role=tabpanel]:not(#hoje):not(#tab-crono){width:100%;max-width:860px;justify-self:center}
-#hoje:not([hidden]){display:grid;grid-template-columns:minmax(270px,340px) minmax(0,1fr);grid-template-rows:repeat(7,auto) 1fr;gap:14px 20px;align-items:start}
+#hoje:not([hidden]){display:grid;grid-template-columns:minmax(270px,340px) minmax(0,1fr);grid-template-rows:repeat(8,auto) 1fr;gap:14px 20px;align-items:start}
 #hoje>*{grid-column:1;min-width:0}
-#hoje>#passos{grid-column:2;grid-row:1/span 8}
+#hoje>#passos{grid-column:2;grid-row:1/span 9}
 #plano{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
 .ps-i,#anim .card{scroll-margin-top:16px}
 .lv-top{top:0}
 }
+/* ---------- cadernos de erros e leitura da noite ---------- */
+.cd-ir{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:64px;text-align:left;color:#F6E7CF;background:#2A2019;border:1px solid #5B4632;border-radius:14px;padding:14px 16px;cursor:pointer;font:400 15px/1.4 var(--f-body)}
+.cd-ir b{display:block;font-size:17px}.cd-ir small{display:block;font-size:14px;color:#D9C2A0;margin-top:2px}.cd-ir i{font-style:normal;font-size:24px}
+.cd-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:12px}
+.cd-g button{position:relative;overflow:hidden;min-height:78px;text-align:left;background:var(--soft);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px 12px 16px;cursor:pointer;font:400 14px/1.35 var(--f-body)}
+.cd-g b{display:block;font-size:15.5px}.cd-g small{font-size:13px;color:var(--muted)}
+.cd-g i{position:absolute;left:0;bottom:0;height:5px;background:var(--accent)}
+.cd-fl{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.cd-fl button{min-height:44px;text-align:left;font:600 14.5px/1.35 var(--f-body);color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:9px 12px;cursor:pointer}
+html.cd-aberta,html.cd-aberta body{overflow:hidden}
+#caderno{--t:var(--ink);--f:var(--bg);--s:var(--muted);--l:var(--line);--b:var(--card);--d:var(--accent);--v:#2E7A4B;--r:#B4532A;position:fixed;inset:0;z-index:45;overflow-y:auto;overscroll-behavior:contain;background:var(--f);color:var(--t);font:400 var(--cd-f,19px)/1.6 var(--f-body)}
+#caderno.nt{--t:#EFDFC6;--f:#17120E;--s:#BFA98A;--l:#443628;--b:#211A14;--d:#E9A95B;--v:#9DBB7C;--r:#E08E62;color-scheme:dark}
+#caderno *{box-sizing:border-box}
+#caderno button,#caderno a,#caderno summary{cursor:pointer}
+#caderno :focus-visible,.cd-ir:focus-visible,.cd-g button:focus-visible,.cd-fl button:focus-visible{outline:2px solid var(--d,var(--accent));outline-offset:2px}
+.cd-top{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;background:var(--f);border-bottom:1px solid var(--l);padding:8px max(16px,calc(50% - 340px))}
+.cd-top span{display:flex;gap:6px}
+.cd-top button{min-width:48px;min-height:44px;font:700 16px var(--f-body);color:var(--t);background:transparent;border:1px solid var(--l);border-radius:10px;padding:6px 14px}
+.cd-top button:disabled{opacity:.4}
+.cd-p1{max-width:712px;margin:0 auto;padding:24px 16px 80px;overflow-wrap:anywhere}
+.cd-p1 h2{font-size:1.7em;line-height:1.15;margin:2px 0 6px}
+.cd-p1 h2,.cd-p1 h3,.cd-p1 h4{color:var(--t);text-transform:none;letter-spacing:0;font-family:var(--f-body);font-weight:700}
+.cd-p1 h3{font-size:1.25em;line-height:1.25;margin:0 0 4px}
+.cd-p1 h4{font-size:1em;line-height:1.35;margin:0 0 4px}
+.cd-p1 p{margin:0}
+.cd-p1 section{margin-top:44px;scroll-margin-top:76px}
+.cd-kk,.cd-s,.cd-d{color:var(--s);font-size:.8em}
+.cd-d{margin:22px 0 -8px!important;font-weight:700;color:var(--d)}
+.cd-w{margin-top:20px;background:var(--b);border:1px solid var(--l);border-radius:14px;padding:16px}
+.cd-w b{color:var(--d);font-size:.85em}
+.cd-n{display:flex;flex-direction:column;gap:2px;margin-top:20px}
+.cd-n button{position:relative;display:flex;justify-content:space-between;gap:12px;min-height:44px;align-items:center;text-align:left;font:400 .85em/1.3 var(--f-body);color:var(--t);background:transparent;border:0;border-bottom:1px solid var(--l);padding:8px 2px}
+.cd-n i{position:absolute;left:0;bottom:-1px;height:3px;background:var(--d)}
+.cd-r{margin-top:20px}
+.cd-r dl{margin:10px 0 0;border-top:1px solid var(--l)}
+.cd-r dl div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:14px;padding:9px 0;border-bottom:1px solid var(--l);font-size:.92em;line-height:1.45}
+.cd-r dt{font-weight:700;color:var(--d)}.cd-r dd{margin:0}
+.cd-b{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.cd-b button,.cd-b a{display:inline-flex;align-items:center;min-height:44px;font:700 15px var(--f-body);color:var(--t);background:var(--b);border:1px solid var(--l);border-radius:10px;padding:8px 14px;text-decoration:none}
+.cd-t{margin-top:16px}.cd-p1 summary{min-height:44px;padding:9px 0;font-weight:700;font-size:.88em;color:var(--d)}
+.cd-e{margin-top:16px;background:var(--b);border:1px solid var(--l);border-radius:14px;padding:16px}
+.cd-e.ok{opacity:.72}
+.cd-e p{font-size:.92em;line-height:1.5}
+.cd-e p+p{margin-top:10px}.cd-e p b{display:block;font-size:.86em}
+.cd-e .cd-q{color:var(--s)}
+.cd-x span{display:block;text-decoration:line-through;text-decoration-color:var(--r);text-decoration-thickness:1.5px}
+.cd-x b{color:var(--r)}.cd-c b{color:var(--v)}.cd-c{font-weight:600}.cd-c b{font-weight:700}
+.cd-k b{color:var(--d)}
+.cd-tag{display:inline-block;font-size:.72em;font-weight:700;color:var(--r);border:1px solid var(--r);border-radius:999px;padding:1px 10px;margin-bottom:6px}.cd-tag.v{color:var(--v);border-color:var(--v)}
+.cd-p{border-bottom:1px solid var(--l)}.cd-p1 .cd-p summary{color:var(--t);font-weight:400;font-size:1em}.cd-p p{padding-bottom:12px;color:var(--s)}
+.cd-fim{margin-top:44px;text-align:center}.cd-fim button{width:100%;min-height:56px;font:700 18px var(--f-body);color:var(--f);background:var(--d);border:0;border-radius:14px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]):not([data-cor]) #caderno:not(.nt){--v:#7CC79A;--r:#EE9A70}:root:not([data-theme="light"]):not([data-cor]) .rev-ok{color:#7CC79A}}
+:root[data-theme="dark"] #caderno:not(.nt),:root[data-cor="preto"] #caderno:not(.nt){--v:#7CC79A;--r:#EE9A70}
+:root[data-theme="dark"] .rev-ok,:root[data-cor="preto"] .rev-ok{color:#7CC79A}
 
 /* ---------- cores do app: azul (padrão), branco e preto ---------- */
 :root[data-cor][data-cor]{filter:grayscale(1)}
@@ -896,6 +950,7 @@ document.addEventListener('DOMContentLoaded',pinta);
       <div id="direito-card"><div id="direito"></div></div>
       <div id="h-treino"></div>
     </div>
+    <section class="card" id="noite"></section>
     <section class="card" id="h-err" hidden></section>
     <section class="card" id="dq-card">
       <details class="xmore"><summary>Questões feitas hoje</summary>
@@ -1091,6 +1146,10 @@ document.addEventListener('DOMContentLoaded',pinta);
     </section>
   </div>
   <div id="aba-raiox" role="tabpanel" aria-labelledby="tb-raiox" hidden class="xpanel">
+    <section class="card" id="cad-card">
+      <h2>Meus cadernos de erros</h2>
+      <div id="cad"></div>
+    </section>
     <section class="card" id="mais-card">
       <h2>O que você mais erra</h2>
       <div id="err-alerta"></div>
@@ -1098,6 +1157,11 @@ document.addEventListener('DOMContentLoaded',pinta);
     <section class="card" id="rod-card">
       <h2>Análise das suas rodadas</h2>
       <div id="rod"></div>
+    </section>
+    <section class="card" id="folhas-card">
+      <h2>Folhas de revisão</h2>
+      <p class="xsmall muted">O resumo de cada capítulo. Escolha a disciplina.</p>
+      <div id="folhas"></div>
     </section>
     <section class="card" id="raiox-card">
       <h2>Raio-X da questão</h2>
@@ -1115,7 +1179,7 @@ document.addEventListener('DOMContentLoaded',pinta);
       </ol>
     </section>
     <section class="card" id="err-card">
-      <h2>Caderno de erros</h2>
+      <h2>Refazer as questões erradas</h2>
       <p class="muted xsmall">Cada questão errada fica ligada ao capítulo do cronograma. Quando você marca o capítulo como feito, ela aparece em "Prontas" para você refazer. Errou de novo, ela continua aqui; acertou, sai da lista.</p>
       <div id="err-stats" class="xstats"></div>
       <p id="err-top" class="xsmall"></p>
@@ -1689,7 +1753,7 @@ function renderHoje(){
 }
 
 /* ---------- backup por copiar e colar ---------- */
-const BK=['simulados','questoes','taf','progresso-diaq','progresso-contas','progresso-coach','progresso-redacao','progresso-direito','progresso-aulas','progresso-plano','rodadas','erros','progresso-erros','progresso-raiox','progresso-vocab','progresso-livros','progresso-questoes','progresso-feed','folha-lida'];
+const BK=['simulados','questoes','taf','progresso-diaq','progresso-contas','progresso-coach','progresso-redacao','progresso-direito','progresso-aulas','progresso-plano','rodadas','erros','progresso-erros','progresso-raiox','progresso-vocab','progresso-livros','progresso-questoes','progresso-feed','folha-lida','progresso-leitura'];
 /* junta dois progressos sem perder nada: nos registros com data vale o mais recente; nas contagens, a maior */
 const bkO=x=>x&&typeof x==='object'&&!Array.isArray(x);
 const bkD=o=>[o.r&&o.r.u,o.u,o.d].filter(x=>typeof x==='string'&&/^\d{4}-\d\d-\d\d/.test(x)).sort().pop()||'';
@@ -2078,7 +2142,7 @@ function chapter(e){
   return null;
 }
 function all(){
-  const o=Object.entries(own).map(([id,v])=>({id:'u'+id,uid:id,q:v.q||'',disc:v.disc,ch:v.ch||'',a:v.a,f:v.f||'',o:v.o||'Registro seu',url:''}));
+  const o=Object.entries(own).map(([id,v])=>({id:'u'+id,uid:id,q:v.q||'',disc:v.disc,ch:v.ch||'',a:v.a,f:v.f||'',o:v.o||'Registro seu',dt:v.d||'',url:''}));
   return G.concat(o).map(e=>{const s=stt[e.id]||{};const ch=chapter(e);
     return{...e,s,chap:ch,ok:!!s.ok,pronta:!s.ok&&(!ch||ch.feito)};});
 }
@@ -2111,7 +2175,7 @@ function alerta(n,curta){if(!TEMAS.length)return curta?'':'<p>Nenhum tema com do
     const q=t.es.length,sub=[q?q+(q===1?' erro no caderno':' erros no caderno'):'',t.rn?t.rn+' nas últimas rodadas':''].filter(Boolean).join(' · ');
     const u=t.id&&window.__gqUrl?window.__gqUrl(t.id):'',folha=t.id&&window.__folhas&&window.__folhas[t.id];
     return`<div class="er-tm"><p><b>${i+1}. ${esc(t.disc.replace('Direito Processual Penal','Processo Penal').replace('Direito ',''))}: ${nomeT(t)}</b><small>${sub}</small></p>
-      <div class="ps-b">${t.lv?`<button type="button" class="xbtn2" data-livro="${t.lv.id}:${t.lv.c}">Ir para o capítulo ▸</button>`:''}${q?`<button type="button" class="xbtn2" data-material="${i}">Só os meus erros ▸</button>`:''}${curta?'':(folha?`<button type="button" class="xbtn2" data-folha="${t.id}">Folha de revisão</button>`:'')+(u?`<a class="ps-go" href="${esc(u)}" target="_blank" rel="noopener">Praticar no Gran ↗</a>`:'')}</div></div>`;}).join('')}</div>`;}
+      <div class="ps-b">${t.lv?`<button type="button" class="xbtn2" data-livro="${t.lv.id}:${t.lv.c}">Ir para o capítulo ▸</button>`:''}${q?`<button type="button" class="xbtn2" data-material="${i}">Só os meus erros ▸</button>`:''}${folha?`<button type="button" class="xbtn2" data-folha="${t.id}">Folha de revisão</button>`:''}${curta?'':(u?`<a class="ps-go" href="${esc(u)}" target="_blank" rel="noopener">Praticar no Gran ↗</a>`:'')}</div></div>`;}).join('')}</div>`;}
 function material(t){
   const pts=t.es.map(e=>{const c=(window.__cards||{})[e.q];return`<div class="lm-pt"><div class="lm-a">${esc(e.a)}${e.q?` <small>Q${esc(e.q)}</small>`:''}</div>${c?`<p class="lm-q">${esc(c[0])}</p><p class="lm-r">${esc(c[1])}</p>`:`<p class="lm-r">Ainda sem explicação pronta: refaça a questão no Gran e leia o trecho marcado abaixo.</p>`}</div>`;}).join('');
   const palavras=[...new Set(t.es.flatMap(e=>(e.a+' '+(((window.__cards||{})[e.q]||[])[0]||'')).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').match(/[a-z]{6,}/g)||[]))];
@@ -2134,7 +2198,7 @@ function render(){
   document.querySelectorAll('#err-filt [data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===filtro?'true':'false'));
   const h=$('h-err');
   if(h){h.hidden=!TEMAS.length;h.innerHTML=alerta(3,true)+'<button type="button" class="er-mais" id="h-err-go">Ver tudo na aba Erros</button>';}
-  window.__revRender&&window.__revRender();
+  window.__revRender&&window.__revRender();window.__cadRender&&window.__cadRender();
   const go=$('h-err-go');if(go)go.addEventListener('click',()=>window.__tab&&window.__tab('raiox'));
 }
 $('err-filt').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;filtro=b.dataset.f;render();});
@@ -3083,6 +3147,108 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)logo();els
 window.addEventListener('online',logo);
 setInterval(()=>{if(!document.hidden&&P.u)sinc();},120000);
 tela();doLink();logo();window.__ponte={sinc,S,junta,get P(){return P;}};
+})();
+
+window.__cadernos=[{"d":"Direito Constitucional","w":"O texto da Constituição vem quase igual, com UMA palavra trocada. Seu trabalho é achar a palavra trocada.","r":[{"ch":"1.","t":"Três listas que se misturam","x":"A pergunta é sempre: de qual lista é isso? Fundamento é o que o Brasil É. Objetivo é o que o Brasil quer FAZER, por isso começa com verbo.","p":[["Fundamentos (art. 1º)","SO-CI-DI-VA-PLU: soberania, cidadania, dignidade, valores sociais do trabalho e da livre iniciativa, pluralismo POLÍTICO"],["Objetivos (art. 3º)","construir, garantir, erradicar, promover"],["Relações internacionais (art. 4º)","como o Brasil trata os outros países, com prevalência dos direitos humanos"]]},{"ch":"2.","t":"Direito fundamental vale na hora","x":"A regra é a aplicação IMEDIATA (art. 5º, § 1º). Não precisa esperar outra lei para começar a valer."},{"ch":"3.","t":"Quando não se mexe na Constituição","x":"Em crise não se emenda: intervenção federal, estado de defesa e estado de sítio. É como não trocar as regras do jogo no meio da briga. Para aprovar: 2 turnos em cada Casa e 3/5 dos votos."},{"ch":"4.","t":"Quem pode e quando pode","x":"Ação popular é do CIDADÃO, não de qualquer pessoa. Pensar é livre, mas anônimo não pode. E associação só é fechada de vez com decisão final.","p":[["Suspender associação","basta decisão judicial"],["Dissolver associação","decisão judicial com trânsito em julgado"]]},{"ch":"5.","t":"Os crimes que a Constituição trata com mais rigor","x":"Imprescritível quer dizer que o tempo não apaga. Só dois são assim. Os outros quatro são graves, mas prescrevem.","p":[["Imprescritíveis","racismo e ação de grupos armados"],["Sem graça nem anistia","3T+H: tortura, tráfico, terrorismo e hediondos"],["Pena do racismo","RECLUSÃO, nunca detenção"]]},{"ch":"5.","t":"Direitos de quem é preso","x":"Avisa-se o juiz E a família: é \"e\", não \"ou\". Prisão ilegal é RELAXADA, e quem relaxa é o juiz."},{"ch":"6.","t":"Qual remédio para qual problema","x":"Pergunte: o que falta para essa pessoa? A resposta dá o nome da ação.","p":[["Habeas corpus","liberdade de ir e vir"],["Habeas data","informação sobre MIM em banco de dados público"],["Mandado de injunção","falta a lei que regulamenta o direito"],["Mandado de segurança","direito líquido e certo que os outros remédios não protegem"],["Ação popular","o cidadão protege o que é de todos"]]},{"ch":"7.","t":"Números do trabalho","x":"Noturno, perigoso ou insalubre, só com 18. Qualquer trabalho, só com 16. Aprendiz, com 14. Para cobrar o patrão: 5 anos para trás, até 2 anos depois de sair."},{"ch":"8.","t":"Quem é brasileiro nato","x":"A lista de cargos só de nato é fechada. Governador não está nela. Quem nasce no exterior com pai ou mãe brasileiros a serviço do Brasil é nato."},{"ch":"9.","t":"Perder ou só suspender os direitos políticos","x":"Cassar é sempre proibido: viu \"cassação\", risque.","p":[["Perda","naturalização cancelada por sentença definitiva"],["Suspensão","incapacidade civil absoluta, condenação criminal definitiva (enquanto durar) e improbidade"]]},{"ch":"9.","t":"Idades para se eleger","x":"18 vereador. 21 deputado, prefeito e juiz de paz. 30 governador. 35 presidente e senador."},{"ch":"14.","t":"Defesa, sítio e segurança pública","x":"Os Conselhos só dão opinião: quem decreta é o Presidente. Policial civil não pode fazer greve.","p":[["Estado de sítio","precisa de autorização ANTES, do Congresso"],["Estado de defesa","decreta primeiro, o Congresso analisa depois"]]}]},{"d":"Direito Administrativo","w":"Os nomes vêm em pares e a banca inverte o par. Antes de marcar, diga o que cada nome do par significa.","r":[{"ch":"1.","t":"Quem faz ou o que se faz","x":"Pense numa escola. \"Quem\" são os professores. \"O quê\" é a aula.","p":[["Formal, subjetivo ou orgânico","QUEM: órgãos, entidades e agentes"],["Material, objetivo ou funcional","O QUÊ: a atividade"]]},{"ch":"1.","t":"Estado manda, administração executa","x":"Soberania é do Estado. O governo dá a direção. A Administração põe em prática e não tem soberania.","p":[["Extroversa","para fora, com o cidadão"],["Introversa","para dentro, arrumando a própria casa"]]},{"ch":"3.","t":"Empresa pública e recursos","x":"Empresa pública pode ser 100% da União: o capital é todo público, mas ela é de direito privado.","p":[["Recurso hierárquico próprio","para o chefe, vem da hierarquia"],["Recurso impróprio","para quem não é chefe, só se a lei previr"]]},{"ch":"4.","t":"De qual poder é a punição","x":"Pergunte: a pessoa tem um laço especial com a Administração? Se tem contrato ou cargo, é disciplinar.","p":[["Disciplinar","servidor e empresa contratada"],["Polícia","particular comum, sem esse laço"],["Avocar","o chefe puxa a tarefa por um tempo, nunca para sempre"]]},{"ch":"5.","t":"Peças do ato e poderes do ato","x":"O ato tem peças (elementos) e tem forças (atributos). São duas listas.","p":[["Elementos","COFIFOMOB: competência, finalidade, forma, motivo e objeto"],["Atributos","PATI: presunção de legitimidade, autoexecutoriedade, tipicidade e imperatividade"]]},{"ch":"5.","t":"Pode dizer não ou tem que dar","x":"Se tem R no miolo, é discRicionária. Na licença, quem cumpre os requisitos tem direito, como na CNH.","p":[["AutoRização e peRmissão","discricionárias: a administração escolhe"],["Licença e admissão","vinculadas: cumpriu, tem que dar"]]},{"ch":"5.","t":"Consertar, anular ou revogar","x":"Convalidar é consertar o ato, valendo desde o começo. A multa é imposta, mas para tomar o dinheiro à força precisa do juiz.","p":[["Anular","porque é ilegal"],["Revogar","porque deixou de ser conveniente"]]},{"ch":"9.","t":"Empresa e agente público respondem diferente","x":"É a mesma história de corrupção, com duas regras.","p":[["Empresa (Lei Anticorrupção)","responde mesmo sem provar dolo ou culpa"],["Agente (improbidade)","só com DOLO"]]},{"ch":"10.","t":"O Estado paga, mesmo sem culpa","x":"Bastam conduta, dano e ligação entre os dois. Depois, o Estado cobra do agente, só se houve dolo ou culpa.","p":[["Culpa SÓ da vítima","o Estado não paga"],["Culpa dos DOIS","o Estado paga menos"]]},{"ch":"11.","t":"O que não se delega","x":"CE-NO-RA: Competência Exclusiva, atos NOrmativos e Recursos Administrativos."},{"ch":"13.","t":"Só um serve, não há disputa","x":"Se só aquele imóvel atende, não dá para competir: é inexigibilidade, não dispensa."}]},{"d":"Direito Penal","w":"Crimes parecidos trocam de nome por um detalhe: a ordem dos fatos, o verbo ou quem é a vítima. Conte a história com suas palavras antes de dar o nome.","r":[{"ch":"1.","t":"Os três filhos da legalidade","x":"Imagine a regra da casa: tem que estar escrita, vir ANTES da bagunça e ser clara.","p":[["Reserva legal","só LEI cria crime"],["Anterioridade","a lei vem antes do fato"],["Taxatividade","a lei tem que ser clara"]]},{"ch":"1.","t":"Quando o caso é pequeno demais","x":"A insignificância tira a tipicidade MATERIAL: deixa de ser crime. Lembre de MARI: mínima ofensividade, ausência de periculosidade, reduzida reprovabilidade, inexpressiva lesão.","p":[["Em regra vale","descaminho até R$ 20 mil e cigarro até 1.000 maços, sem repetição"],["Não vale","violência doméstica contra a mulher e, em regra, crime contra a Administração"]]},{"ch":"1.","t":"Analogia e interpretação analógica","x":"Os nomes são quase gêmeos. A diferença é: a lei deixou a porta aberta ou não?","p":[["Analogia","a lei não falou nada; só pode AJUDAR o réu"],["Interpretação analógica","a lei deu exemplos e disse \"ou outro meio\"; pode até piorar"]]},{"ch":"2.","t":"LUTA: lugar e tempo do crime","x":"QUANDO foi? Na hora em que a pessoa agiu. ONDE foi? Vale onde agiu e onde o resultado aconteceu.","p":[["Lugar","Ubiquidade"],["Tempo","Atividade"]]},{"ch":"2.","t":"Qual lei vale","x":"A lei nova só volta no tempo para AJUDAR, até depois da condenação, e quem aplica é o juiz da execução. No crime que continua acontecendo, vale a lei mais nova, mesmo pior (Súmula 711).","p":[["Abolitio criminis","a lei apaga o crime; some a pena, mas fica o dever de reparar o dano"],["Lei temporária","vale para o que foi feito no tempo dela, mesmo depois que acaba"]]},{"ch":"2.","t":"Crime fora do Brasil","x":"Navio brasileiro em alto-mar conta como Brasil. Fora disso, alguns crimes são punidos aqui de qualquer jeito e outros dependem de condições.","p":[["Sem condição","contra a VIDA ou a LIBERDADE do Presidente, contra patrimônio, fé pública ou administração pública, e genocídio por brasileiro ou por quem mora aqui"],["Com condições","brasileiro que comete crime lá fora: tem que entrar no Brasil e ser crime lá também, entre outras"]]},{"ch":"3.","t":"Devolver e obedecer","x":"Devolver a coisa só baixa a pena se não houve violência nem ameaça. \"Meu chefe mandou\" só serve se a ordem não era claramente ilegal. Legítima defesa é na hora: depois é vingança."},{"ch":"4.","t":"Homicídio: qualifica ou aumenta","x":"Feminicídio é matar a mulher. Matar o filho dela para fazê-la sofrer é outro crime, o do art. 121-B. Privilégio combina com qualificadora do MODO (emboscada), não com a do MOTIVO."},{"ch":"5.","t":"Só responde pelo que dava para prever","x":"Se ninguém podia prever a morte, sobra só a lesão. Lesão contra a mulher em casa não depende da vontade dela para virar processo."},{"ch":"6.","t":"Perseguição e trabalho escravo","x":"Perseguir é repetir: uma vez só não é. Trabalho escravo não precisa de corrente: jornada exaustiva ou condição degradante já bastam."},{"ch":"7.","t":"Tomar a coisa: siga a ordem dos fatos","x":"Desenhe setas: o que veio primeiro, a violência ou o pegar?","p":[["Furto","pegou sem violência"],["Roubo próprio","violência ANTES ou durante, para pegar"],["Roubo impróprio","pegou e DEPOIS usou violência, para ficar com a coisa ou escapar"],["Extorsão","obriga a vítima a fazer algo; já vale com o constrangimento"],["Extorsão mediante sequestro","prende a pessoa e pede resgate"]]},{"ch":"7.","t":"Falhou, desistiu ou era impossível","x":"Fugir de medo da polícia não é desistir: é tentativa.","p":[["Desistência voluntária","podia continuar e não quis"],["Tentativa","queria continuar e não conseguiu"],["Crime impossível","aquele meio NUNCA daria certo"]]},{"ch":"8.","t":"Gato de luz: escondido ou enganando","x":"Pense no que a pessoa fez com a companhia: pegou escondido ou contou uma mentira?","p":[["Desviar a energia escondido","furto"],["Mexer no medidor para enganar","estelionato"]]},{"ch":"10.","t":"O verbo dá o nome do crime","x":"Leia só o verbo e responda.","p":[["EXIGIR","concussão"],["SOLICITAR, receber ou aceitar promessa","corrupção passiva"],["Deixar de agir por sentimento ou interesse pessoal","prevaricação"]]},{"ch":"11.","t":"Fugir da ordem de parada","x":"É desobediência. Só vira resistência com violência ou ameaça."},{"ch":"12.","t":"O que é hediondo","x":"Hediondo é lista: se não está nela, não é.","p":[["É hediondo","arma de uso PROIBIDO, furto com explosivo, homicídio simples em atividade de grupo de extermínio"],["Não é","arma de uso restrito e associação para o tráfico"]]},{"ch":"12.","t":"Quantas pessoas no grupo","x":"Conte as cabeças e veja se há divisão de tarefas.","p":[["3 ou mais","associação criminosa"],["4 ou mais, com divisão de tarefas","organização criminosa"]]},{"ch":"13.","t":"ECA: idade, ordem e castigo","x":"Criança tem menos de 12. Adolescente tem de 12 até antes dos 18. Só é apreendido em flagrante ou por ordem do JUIZ. Dar bebida a menor é crime; a escola não comunicar maus-tratos é infração administrativa."},{"ch":"14.","t":"Drogas e Maria da Penha","x":"Tráfico privilegiado não é hediondo. Medida protetiva, só o JUIZ revoga: o delegado informa e pede."}]},{"d":"Direito Processual Penal","w":"A pergunta quase sempre é \"quem pode?\" ou \"quanto tempo?\". Procure primeiro a pessoa e o prazo.","r":[{"ch":"2.","t":"Lei de processo vale na hora","x":"A lei nova vale para os próximos atos. O que já foi feito continua valendo."},{"ch":"3.","t":"O delegado não arquiva","x":"Nunca. Nem quando o crime já prescreveu."},{"ch":"4.","t":"O que o delegado faz sem o juiz","x":"Pedir dados cadastrais: pode, e a empresa responde em 24 horas. Indiciar é só dele, com fundamento. Tirar o caso dele: só com despacho fundamentado."},{"ch":"5.","t":"Dois prazos da perícia","x":"Os números são parecidos com os de outras regras. Guarde o par.","p":[["Autópsia","pelo menos 6 HORAS depois da morte, salvo sinais evidentes"],["Laudo","10 DIAS"]]},{"ch":"6.","t":"Reconhecimento por foto","x":"Sozinho não condena. Se o primeiro foi feito errado, ele estraga o segundo. Mas outras provas, sem ligação com ele, continuam valendo."},{"ch":"8.","t":"Dois tipos de prisão antes da condenação","x":"A temporária é para investigar. A preventiva é para evitar um perigo.","p":[["Temporária","só no inquérito; 5 dias + 5; em hediondo, 30 + 30"],["Preventiva","no inquérito ou no processo; o juiz NÃO decreta sozinho, alguém tem que pedir"]]},{"ch":"11.","t":"Fiança e liberdade são coisas diferentes","x":"Inafiançável só quer dizer \"não sai pagando\". Ainda pode sair sem fiança. Na delegacia, o delegado dá fiança se a pena máxima não passa de 4 anos."},{"ch":"12.","t":"Transação penal","x":"Quem já tem condenação definitiva por crime a pena de prisão não recebe. Se descumprir o acordo, o MP pode denunciar."}]},{"d":"Legislação Estadual","w":"São poucos erros e quase todos de nomes parecidos do Estatuto. Aprenda em pares.","r":[{"ch":"1a.","t":"Como o servidor volta","x":"Todo nome começa com RE. Pergunte: por que ele tinha saído?","p":[["Reintegração","foi demitido errado e volta com o dinheiro de volta"],["Reversão","estava aposentado"],["Recondução","volta ao cargo antigo"]]},{"ch":"2.","t":"Dinheiro e castigo do policial","x":"São dois pares que a banca inverte.","p":[["Diária","comida e hospedagem em viagem"],["Ajuda de custo","despesa de mudança de sede"],["Repreensão","por escrito, falta LEVE"],["Suspensão","até 30 dias, falta GRAVE ou reincidência"]]},{"ch":"2.","t":"Suspensão pode virar multa","x":"Se for bom para o serviço: 50% por dia de vencimento, e ele continua trabalhando."},{"ch":"4.","t":"Poderá não é deverá","x":"A Constituição de Pernambuco diz PODERÁ. Trocar por \"deverá\" deixa a frase errada."}]},{"d":"Português","w":"Você acerta mais quando troca a palavra por outra e lê de novo. Quase todo erro daqui se resolve com um teste de troca.","r":[{"ch":"1.","t":"Interpretar é não inventar","x":"Desconfie de sempre, nunca, todos e único: o texto tem que dizer exatamente isso. A banca usa as palavras do texto e troca quem faz o quê."},{"ch":"2.","t":"Palavras que ligam ideias","x":"Pergunte: a segunda parte briga com a primeira, admite um obstáculo ou conclui?","p":[["Oposição","mas, porém, todavia, no entanto, contudo"],["Concessão","apesar de, embora, a despeito de, não obstante"],["Conclusão","portanto, logo, por conseguinte"],["Explicação","porque, porquanto, já que"]]},{"ch":"3.","t":"Palavra difícil: troque e leia","x":"Coloque a opção no lugar da palavra. Se a frase continua dizendo o mesmo, serve.","p":[["Inadvertidamente","sem perceber"],["Deliberadamente","de propósito"],["Benesse","vantagem, favor"],["Desiderato","aquilo que se deseja"]]},{"ch":"6.","t":"Que classe é essa palavra","x":"Olhe para quem ela acompanha.","p":[["\"Muita gente\"","pronome indefinido, junto de substantivo"],["\"Muito bem\"","advérbio, junto de outro advérbio"],["Indicativo","certeza"],["Subjuntivo","dúvida ou desejo"],["Imperativo","ordem ou pedido"]]},{"ch":"8.","t":"O QUE tem dois trabalhos","x":"Faça a troca. Sobre a vírgula: sem ela, restringe; com ela, só explica.","p":[["Cabe \"o qual\"","pronome relativo"],["Cabe \"isso\"","conjunção integrante"]]},{"ch":"7.","t":"Função na frase","x":"Se cabe \"isso\" depois do verbo, sem preposição, é objeto direto. \"Mas também\" soma, não se opõe. Para + verbo dá finalidade."},{"ch":"9.","t":"O verbo obedece ao sujeito","x":"Ache o sujeito antes, mesmo se vier depois do verbo. \"Haver\" com sentido de existir fica no singular. \"Milhares\" é masculino: os milhares."},{"ch":"10.","t":"Verbo que pede A","x":"Oferecer algo A alguém: \"oferecer-lhes\". Visar com sentido de querer: visar AO cargo. Preferir: prefiro X A Y."},{"ch":"14.","t":"Não junte antes do sujeito","x":"\"Apesar de os números serem\", separado, porque \"os números\" é sujeito do verbo."},{"ch":"15.","t":"Redação oficial","x":"Quem fala é o órgão, não a pessoa. \"Excelentíssimo Senhor\" só para os chefes dos três Poderes.","p":[["Respeitosamente","para autoridade superior"],["Atenciosamente","mesmo nível ou abaixo"]]}]},{"d":"Informática","w":"Os erros são de nome: a banca descreve a coisa e dá o nome da vizinha. Ligue cada nome a uma imagem.","r":[{"ch":"1.","t":"Arrastar e atalhos","x":"Arrastou para o pendrive? Copia, porque é outra unidade. Na mesma unidade, move.","p":[["Win+E","abre as pastas"],["Win+D","mostra a área de trabalho"],["Win+L","bloqueia"],["Win+I","configurações"]]},{"ch":"2.","t":"Deep web e dark web","x":"Pense num iceberg: a dark web é só um pedaço da parte escondida.","p":[["Deep web","tudo que o buscador não mostra"],["Dark web","a parte oculta de propósito, acessada com o Tor"]]},{"ch":"3.","t":"Busca do Google","x":"Cada sinal faz uma coisa.","p":[["\"aspas\"","frase exata"],["-palavra","tira"],["site:","só naquele site"],["filetype:","só aquele tipo de arquivo"]]},{"ch":"5.","t":"Cada praga com sua imagem","x":"O nome conta o que ela faz.","p":[["Ransomware","sequestra os arquivos e pede resgate"],["Spyware","espiona"],["Backdoor","deixa uma porta aberta"],["Rootkit","se esconde"],["Screenlogger","fotografa a tela"]]},{"ch":"6.","t":"Os três backups","x":"Pergunte: copia o que mudou desde QUANDO?","p":[["Completo","copia tudo"],["Incremental","desde o último backup de qualquer tipo; rápido de fazer, lento de restaurar"],["Diferencial","desde o último COMPLETO"]]},{"ch":"8.","t":"O cifrão trava","x":"Onde está o $, não muda ao copiar.","p":[["A1","muda tudo"],["$A$1","não muda nada"],["$A1","trava a coluna"],["A$1","trava a linha"]]},{"ch":"10.","t":"Slide mestre","x":"Muda o visual de todos os slides de uma vez. Fica em Exibir."}]},{"d":"Raciocínio Lógico","w":"A conta costuma sair, mas a pergunta era outra. Antes de marcar, releia só a última frase do enunciado.","r":[{"ch":"2.","t":"Regra de três com setas","x":"Compare cada coluna SÓ com o que você procura. Mais gente, menos dias: inversa. Mais trabalho, mais dias: direta."},{"ch":"2.","t":"Dividir em partes","x":"Some as partes, ache quanto vale UMA e multiplique. Partes 2, 3 e 5 dão 10 partes."},{"ch":"3.","t":"Fez ou sobrou","x":"Se gastou 25%, sobrou 75%. Leia qual dos dois a pergunta quer."},{"ch":"7.","t":"Escolher ou montar grupos","x":"Quantos subconjuntos ao todo? 2 elevado a n. Escolher alguns sem ligar para a ordem? Combinação."},{"ch":"8.","t":"Sequências","x":"Se SOMA sempre o mesmo, é PA. Se MULTIPLICA, é PG. Veja se a pergunta quer um termo ou o total.","p":[["Termo da PA","primeiro + (n - 1) x razão"],["Soma dos n primeiros ímpares","n x n"]]},{"ch":"9.","t":"Negar direito","x":"Negar é dizer \"isso não é verdade\", sem inventar outra história.","p":[["Negar P e Q","não P OU não Q"],["Negar se P, então Q","P E não Q"],["Igual a se P, então Q","se não Q, então não P; ou então: não P ou Q"]]},{"ch":"10.","t":"Conclusão tem que valer sempre","x":"Se você consegue imaginar um caso em que as premissas são verdade e a conclusão não, ela não serve."},{"ch":"11.","t":"Pelo menos um","x":"Faça ao contrário: 1 menos a chance de NENHUM."},{"ch":"13.","t":"Juros não é montante","x":"Juros = capital x taxa x tempo. Montante = capital + juros."}]},{"d":"Contabilidade Geral","w":"Duas perguntas resolvem a maioria: é coisa que eu tenho ou que eu devo? Isso mexe no patrimônio líquido ou não?","r":[{"ch":"1.","t":"O que a contabilidade quer","x":"Ativo é o que a empresa CONTROLA, mesmo sem ser dona.","p":[["Objeto","o patrimônio"],["Objetivo","dar informação útil para decidir"],["Qualidades fundamentais","relevância e representação fidedigna"],["Qualidades de melhoria","comparar, verificar, na hora certa e fácil de entender"]]},{"ch":"2.","t":"Quando a empresa deve mais do que tem","x":"Tem 80 e deve 100: faltam 20. Isso é passivo a descoberto, com PL negativo. Depreciação diminui o ativo."},{"ch":"3.","t":"Devedora ou credora","x":"\"A receber\" é devedora, \"a pagar\" é credora. Redutora fica do lado contrário do grupo dela.","p":[["Natureza devedora","ativo e despesas"],["Natureza credora","passivo, patrimônio líquido e receitas"],["Redutoras do PL","ações em tesouraria, prejuízos acumulados, capital a integralizar"]]},{"ch":"5.","t":"O fato mudou a riqueza?","x":"Trocar dinheiro por carro não deixa ninguém mais rico nem mais pobre.","p":[["Permutativo","só troca, como comprar à vista"],["Modificativo","muda o PL, como a mercadoria que venceu"],["Misto","troca E muda, como pagar dívida com juros"]]},{"ch":"6.","t":"Imposto na compra: entra ou sai do custo","x":"Pergunte: a empresa vai recuperar esse imposto? Se vai, ele sai do custo e vira direito.","p":[["ICMS na compra para revenda","recupera: SAI do custo"],["IPI na compra pela loja","não recupera: ENTRA no custo"],["CMV","estoque inicial + compras líquidas - estoque final"]]},{"ch":"7.","t":"O balancete não vê tudo","x":"Ele só confere se os dois lados somam igual. Lançamento esquecido inteiro ou em dobro passa. O de OITO colunas mostra o saldo do período."},{"ch":"8.","t":"Onde a conta fica no balanço","x":"Circulante é até 12 meses. Empréstimo a coligada é uma exceção: vai para o longo prazo, seja qual for o prazo."},{"ch":"10.","t":"Estoque pelo menor valor","x":"Use o menor entre custo e valor realizável líquido, que é o preço de venda MENOS os gastos para terminar e vender. Depreciar pela receita não pode."}]},{"d":"Estatística","w":"Os nomes são poucos, mas parecidos. Fale o que cada um faz antes de fazer conta.","r":[{"ch":"3.","t":"Média, mediana e moda","x":"Numa fila de altura: a mediana é quem está no meio, a moda é a altura que mais aparece.","p":[["Média","soma tudo e divide"],["Mediana","o do meio, com os dados em ordem; se forem dois, a média deles"],["Moda","o que mais aparece"]]},{"ch":"5.","t":"Somar e multiplicar os dados","x":"Se todos subirem o mesmo degrau, a distância entre eles não muda.","p":[["Somar um número","desvio e variância não mudam"],["Multiplicar por k","desvio x k, variância x k ao quadrado"]]},{"ch":"7.","t":"Torta e pontuda","x":"Assimetria diz para que lado a curva puxa. Curtose diz se é pontuda: acima de 3, leptocúrtica."},{"ch":"8.","t":"Como sortear","x":"Pense numa escola com várias turmas.","p":[["Estratificada","sorteia alguns alunos DENTRO de cada turma"],["Conglomerados","sorteia turmas INTEIRAS"],["Sistemática","de k em k na lista"],["Aleatória simples","sorteio puro"]]},{"ch":"9.","t":"Junta, soma ou desconta","x":"\"E\" multiplica, se um não depende do outro. \"Ou\" soma e desconta o que contou duas vezes. \"Pelo menos um\" é 1 menos nenhum.","p":[["Independentes","um não muda a chance do outro"],["Excludentes","não acontecem juntos"]]}]}];
+/* ---------- cadernos de erros por disciplina + leitura da noite ---------- */
+(function(){
+const $=id=>document.getElementById(id),CA=window.__cadernos||[],E=window.__errApi,C=window.__crono,F=window.__folhas||{};
+if(!$('cad')||!$('noite')||!E||!C||!window.__st)return;
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pl=(n,a,b)=>n+' '+(n===1?a:b),curto=d=>d.replace('Direito Processual Penal','Processo Penal').replace('Direito ','').replace(' Geral','');
+let RX=null;const raio=q=>{if(!RX||!RX.n){RX={n:(window.__raiox||[]).length,m:{}};(window.__raiox||[]).forEach(x=>{RX.m[x.q]=x;});}return RX.m[q];};
+const hoje=()=>C.hojeISO?C.hojeISO():new Date().toISOString().slice(0,10);
+const CAP={};C.weeks.forEach(w=>w.items.forEach(i=>{if(i.kind==='cap')CAP[i.d+'|'+String(i.c).split(' ')[0]]=i;}));
+const nome=c=>String(c.c).replace(/^\d+[ab]?\.\s*/,'');
+/* data do lote em que o erro entrou: "(22/12)" vira 2026-12-22 */
+const quando=e=>{if(e.dt)return e.dt;const m=/(\d\d)\/(\d\d)/.exec(e.o||'');return m?(+m[2]>=9?'2026':'2027')+'-'+m[2]+'-'+m[1]:'';};
+const dm=d=>d?d.slice(8)+'/'+d.slice(5,7):'';
+let le={},pronto=false;
+const doc=window.__st.docStore('progresso/leitura',v=>{le=v||{};if(pronto)cartoes();});
+function erros(){const v={},rx=(()=>{try{return JSON.parse(localStorage.getItem('pcpe-progresso-raiox')||'{}')||{};}catch(e){return{};}})();
+  E.list().forEach(e=>{const k=e.q||e.id,t=(e.s.t||[]);if(v[k])return;v[k]={...e,k,dt:quando(e),card:(window.__cards||{})[e.q],rx:raio(e.q),denovo:!e.ok&&(t[t.length-1]==='x'||(rx[e.q]&&rx[e.q].ok===false))};});
+  return Object.values(v);}
+function caderno(d,T){const es=(T||erros()).filter(e=>e.disc===d),m={},R=CA.find(x=>x.d===d)||{r:[]};
+  const pega=ch=>m[ch]=m[ch]||{ch,cap:CAP[d+'|'+ch],es:[],r:[],rn:0};
+  es.forEach(e=>pega(e.ch||'').es.push(e));R.r.forEach((r,i)=>pega(r.ch).r.push({...r,k:d+'|'+r.t}));
+  Object.values(m).forEach(c=>{c.pend=c.es.filter(e=>!e.ok).length;c.rn=c.cap&&window.__rod?window.__rod.erradas(c.cap.id):0;c.peso=c.pend+c.rn;c.es.sort((a,b)=>a.ok-b.ok||b.denovo-a.denovo||b.dt.localeCompare(a.dt));});
+  return{d,w:R.w||'',es,pend:es.filter(e=>!e.ok).length,ult:es.map(e=>e.dt).sort().pop()||'',caps:Object.values(m).sort((a,b)=>b.peso-a.peso)};}
+/* ----- peças da leitura ----- */
+const bloco=r=>`<div class="cd-r"><h4>${esc(r.t)}</h4><p>${esc(r.x)}</p>${r.p?`<dl>${r.p.map(p=>`<div><dt>${esc(p[0])}</dt><dd>${esc(p[1])}</dd></div>`).join('')}</dl>`:''}</div>`;
+function erro(e,aberto){const falsas=e.rx&&e.rx.tipo==='i'?e.rx.o.filter(o=>!o.k):[];
+  const certo=e.card?e.card[1]:e.f||'';
+  return`<article class="cd-e${e.ok?' ok':''}"><h4>${esc(e.a)}</h4>${e.ok?'<span class="cd-tag v">Já acertei depois</span>':e.denovo?'<span class="cd-tag">Errei de novo</span>':''}
+    ${e.card?`<p class="cd-q">${esc(e.card[0])}</p>`:''}
+    ${falsas.map(o=>`<p class="cd-x"><b>Parece certo, mas é errado</b><span>${esc(o.t)}</span>${esc(o.w)}</p>`).join('')}
+    ${certo?`<p class="cd-c"><b>O correto</b>${esc(certo)}</p>`:'<p class="cd-q">Ainda sem explicação. Refaça a questão e leia a folha deste capítulo.</p>'}
+    ${e.rx&&e.rx.x?(aberto?`<p class="cd-k"><b>Como para uma criança</b>${esc(e.rx.x)}</p>`:`<details><summary>Como para uma criança</summary><p>${esc(e.rx.x)}</p></details>`):''}</article>`;}
+function acoes(cap){if(!cap)return'';const u=window.__gqUrl?window.__gqUrl(cap.id):'';
+  return`<div class="cd-b">${F[cap.id]?`<button type="button" data-folha="${cap.id}">Folha de revisão</button>`:''}${u?`<a href="${esc(u)}" target="_blank" rel="noopener">Praticar no Gran ↗</a>`:''}</div>`;}
+function pagina(d){const c=caderno(d),nov=c.es.filter(e=>!e.ok&&e.dt&&e.dt===c.ult).slice(0,5),max=Math.max(1,...c.caps.map(x=>x.peso));
+  return`<header><p class="cd-kk">Caderno de erros</p><h2>${esc(d)}</h2><p class="cd-s">${pl(c.pend,'erro para vencer','erros para vencer')}${c.ult?' · último em '+dm(c.ult):''}</p></header>
+   ${c.w?`<div class="cd-w"><b>Onde você mais escorrega</b><p>${esc(c.w)}</p></div>`:''}
+   <nav class="cd-n" aria-label="Capítulos deste caderno">${c.caps.map((x,i)=>`<button type="button" data-cdir="${i}"><span>${esc(x.cap?nome(x.cap):'Outros')}</span><i style="width:${Math.round(100*x.peso/max)}%"></i><b>${x.peso}</b></button>`).join('')}</nav>
+   ${nov.length?`<section><h3>Os mais novos</h3>${nov.map(e=>erro(e)).join('')}</section>`:''}
+   ${c.caps.map((x,i)=>{const res=x.es.filter(e=>!nov.includes(e));return`<section id="cd-c${i}"><h3>${esc(x.cap?nome(x.cap):'Outros')}</h3><p class="cd-s">${pl(x.pend,'erro no caderno','erros no caderno')}${x.rn?' · '+x.rn+' nas últimas rodadas':''}</p>
+     ${x.r.map(bloco).join('')}${acoes(x.cap)}
+     ${res.length?`<details class="cd-t"${x.r.length?'':' open'}><summary>${x.r.length?'Ver erro por erro ('+res.length+')':'Erro por erro'}</summary>${res.map(e=>erro(e)).join('')}</details>`:''}</section>`;}).join('')}`;}
+/* ----- leitura da noite: poucos blocos, começando pelo que foi estudado e pelo que mais erra ----- */
+function escolhe(){const h=hoje();if(le.hoje&&le.hoje.d===h&&le.hoje.r)return le.hoje.r;
+  const T=erros(),L=[],est=new Set();
+  try{const D=window.__plano.dia();D.p.forEach(p=>{if(D.ok[p.i]&&typeof p.c==='string')est.add(p.c);});}catch(e){}
+  CA.forEach(x=>caderno(x.d,T).caps.forEach(c=>c.r.forEach(r=>L.push({k:r.k,d:x.d,u:(le.lido||{})[r.k]||'',p:c.peso+(c.cap&&est.has(c.cap.id)?100:0)}))));
+  L.sort((a,b)=>a.u.localeCompare(b.u)||b.p-a.p);
+  const out=[],nd={};for(const x of L){if(out.length===4)break;if((nd[x.d]||0)>=2)continue;nd[x.d]=(nd[x.d]||0)+1;out.push(x.k);}
+  return out;}
+function noite(){const T=erros(),pend=T.filter(e=>!e.ok),ult=pend.map(e=>e.dt).sort().pop()||'';
+  const n=Math.floor(Date.parse(hoje())/864e5),lote=pend.filter(e=>e.dt===ult&&(e.card||e.f)),dn=pend.filter(e=>e.denovo&&e.card&&e.dt!==ult);
+  const gira=(a,q)=>a.length<=q?a:Array.from({length:q},(_,i)=>a[(n*q+i)%a.length]);
+  const es=[...gira(lote,dn.length?2:3),...gira(dn,1)],ks=escolhe(),bl=[];
+  ks.forEach(k=>CA.forEach(x=>x.r.forEach(r=>{if(x.d+'|'+r.t===k)bl.push({...r,d:x.d,k});})));
+  return{es,bl,ult,feito:!!(le.hoje&&le.hoje.d===hoje()&&le.hoje.ok)};}
+function minutos(N){const t=N.bl.map(r=>r.x+(r.p||[]).flat().join(' ')).join(' ')+N.es.map(e=>(e.card||[]).join(' ')+(e.rx&&e.rx.x||'')).join(' ');return Math.max(3,Math.round(t.split(/\s+/).length/150)+1);}
+function pagNoite(){const N=noite();
+  if(!le.hoje||le.hoje.d!==hoje())doc.set({hoje:{d:hoje(),r:N.bl.map(b=>b.k)}});
+  const perg=N.es.filter(e=>e.card).slice(0,3);
+  return`<header><p class="cd-kk">Antes de dormir · ${minutos(N)} min</p><h2>Leitura de hoje</h2><p class="cd-s">Só leia, com calma. Não precisa decorar nem marcar nada.</p></header>
+   ${N.es.length?`<section><h3>Seus erros mais recentes</h3>${N.es.map(e=>`<p class="cd-d">${esc(curto(e.disc))}</p>`+erro(e,true)).join('')}</section>`:''}
+   <section><h3>O que não confundir</h3>${N.bl.map(b=>`<p class="cd-d">${esc(curto(b.d))}</p>`+bloco(b)).join('')}</section>
+   ${perg.length?`<section><h3>De olhos fechados</h3><p class="cd-s">Tente lembrar. Toque só se quiser conferir.</p>${perg.map(e=>`<details class="cd-p"><summary>${esc(e.card[0])}</summary><p>${esc(e.card[1])}</p></details>`).join('')}</section>`:''}
+   <div class="cd-fim">${N.feito?'<p>Leitura de hoje feita. Boa noite.</p>':'<button type="button" data-cdfim="1">Terminei, boa noite</button>'}</div>`;}
+/* ----- janela de leitura ----- */
+let ov=null,foco=null,modo='';const TAM=[17,19,21,24];let tam=1;try{const t=localStorage.getItem('pcpe-letra');if(t!==null)tam=Math.min(3,Math.max(0,+t||0));}catch(e){}
+function letra(){ov.style.setProperty('--cd-f',TAM[tam]+'px');ov.querySelector('[data-cdl="-1"]').disabled=tam===0;ov.querySelector('[data-cdl="1"]').disabled=tam===3;}
+function abre(q){
+  if(!ov){ov=document.createElement('div');ov.id='caderno';ov.setAttribute('role','dialog');ov.setAttribute('aria-modal','true');document.body.appendChild(ov);
+    ov.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;const s=b.dataset;
+      if(s.cdx)fecha();
+      else if(s.cdl){tam=Math.min(3,Math.max(0,tam+ +s.cdl));try{localStorage.setItem('pcpe-letra',tam);}catch(e){}letra();}
+      else if(s.cdir){const e=$('cd-c'+s.cdir);if(e)e.scrollIntoView({block:'start'});}
+      else if(s.cdfim){const l={...(le.lido||{})};((le.hoje||{}).r||[]).forEach(k=>{l[k]=hoje();});doc.set({lido:l,hoje:{...(le.hoje||{}),d:hoje(),ok:1}});cartoes();fecha();}});
+    document.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&!ov.hidden&&!document.documentElement.classList.contains('fo-aberta'))fecha();});}
+  if(!modo)foco=document.activeElement;modo=q;const nt=q==='noite';ov.className=nt?'nt':'';ov.setAttribute('aria-label',nt?'Leitura de hoje':'Caderno de erros de '+q);
+  ov.innerHTML=`<div class="cd-top"><button type="button" data-cdx="1">‹ Voltar</button><span><button type="button" data-cdl="-1" aria-label="Letra menor">A−</button><button type="button" data-cdl="1" aria-label="Letra maior">A+</button></span></div><div class="cd-p1">${nt?pagNoite():pagina(q)}</div>`;
+  letra();ov.hidden=false;ov.scrollTop=0;document.documentElement.classList.add('cd-aberta');ov.querySelector('[data-cdx]').focus();
+  try{history.pushState({cad:q},'');}catch(e){}
+}
+function fecha(pop){if(!ov||ov.hidden)return;ov.hidden=true;modo='';document.documentElement.classList.remove('cd-aberta');cartoes();if(foco&&foco.isConnected)foco.focus();if(!pop){try{if(history.state&&history.state.cad)history.back();}catch(e){}}}
+window.addEventListener('popstate',ev=>{if(!(ev.state&&ev.state.cad))fecha(true);});
+document.addEventListener('click',ev=>{const b=ev.target.closest('[data-cad]');if(b){ev.preventDefault();abre(b.dataset.cad);}});
+/* ----- cartões nas abas ----- */
+function cartoes(){
+  const N=noite(),T=erros(),D=CA.map(x=>caderno(x.d,T)).sort((a,b)=>b.pend-a.pend),max=Math.max(1,...D.map(d=>d.pend));
+  const ir=`<button type="button" class="cd-ir" data-cad="noite"><span><b>Leitura antes de dormir</b><small>${N.feito?'Feita hoje. Toque para reler.':minutos(N)+' min · '+N.es.length+' erros recentes e '+N.bl.length+' assuntos para não confundir'}</small></span><i aria-hidden="true">${N.feito?'✓':'›'}</i></button>`;
+  const h1=ir+'<button type="button" class="er-mais" id="cd-go">Ver os cadernos por disciplina</button>';
+  if($('noite')._h!==h1){$('noite')._h=h1;$('noite').innerHTML=h1;$('cd-go').addEventListener('click',()=>{window.__tab('raiox');$('cad').scrollIntoView({block:'start'});});}
+  const h2=ir+`<div class="cd-g">${D.map(d=>`<button type="button" data-cad="${esc(d.d)}"><b>${esc(curto(d.d))}</b><small>${pl(d.pend,'erro','erros')}${d.ult?' · último em '+dm(d.ult):''}</small><i style="width:${Math.round(100*d.pend/max)}%"></i></button>`).join('')}</div>`;
+  if($('cad')._h!==h2){$('cad')._h=h2;$('cad').innerHTML=h2;}
+}
+function folhas(){const by={};C.weeks.forEach(w=>w.items.forEach(i=>{if(i.kind==='cap'&&F[i.id])(by[i.d]=by[i.d]||[]).push(i);}));
+  $('folhas').innerHTML=CA.filter(x=>by[x.d]).map(x=>`<details class="xmore"><summary>${esc(curto(x.d))} (${by[x.d].length})</summary><div class="cd-fl">${by[x.d].sort((a,b)=>parseInt(a.c)-parseInt(b.c)||String(a.c).localeCompare(b.c)).map(i=>`<button type="button" data-folha="${i.id}">${esc(i.c)}</button>`).join('')}</div></details>`).join('');}
+const ant=window.__cadRender;pronto=true;cartoes();folhas();
+window.__cadRender=()=>{ant&&ant();cartoes();};
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!modo)cartoes();});
+window.__cad={abre,noite,caderno,erros};
 })();
 
 </script>
