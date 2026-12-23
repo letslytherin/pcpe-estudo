@@ -267,6 +267,7 @@ const MOT=['','Não sabia o conteúdo','Confundi conceitos','Interpretei errado'
 let own={},stt={},filtro='prontas',fdisc='';
 const sdoc=ST.docStore('progresso/erros',v=>{stt=v||{};render();});
 const sown=ST.store('erros',v=>{own=v||{};render();});
+window.__errRender=()=>render();
 window.__errAdd=o=>sown.add(o);
 window.__errApi={list:()=>all(),st:id=>stt[id]||{},set:(id,p)=>set(id,p)};
 function chapter(e){
@@ -297,10 +298,18 @@ function row(e){
 
 function livroDe(disc,ch){const I=(window.__livros&&window.__livros.idx)||[];const b=I.find(x=>x.n===disc);if(!b||!ch)return null;
   const n=parseInt(ch,10);const i=b.caps.findIndex(t=>parseInt(t,10)===n&&/^\d/.test(t));return i<0?null:{id:b.id,c:i,t:b.caps[i]};}
-function temas(pend){const m={};pend.forEach(e=>{if(!e.ch)return;const k=e.disc+'|'+e.ch;(m[k]=m[k]||{disc:e.disc,ch:e.ch,es:[]}).es.push(e);});
-  return Object.values(m).filter(t=>t.es.length>=2).sort((a,b)=>b.es.length-a.es.length).slice(0,3).map(t=>({...t,lv:livroDe(t.disc,t.ch)}));}
-function alerta(){if(!TEMAS.length)return'';
-  return`<div class="er-alerta"><b>Você está errando muito nestes temas</b>${TEMAS.map((t,i)=>`<div class="er-tema"><span><b>${esc(t.disc.replace('Direito ',''))}</b> · ${esc(t.lv?t.lv.t.replace(/^\d+[ab]?\.\s*/,''):'capítulo '+t.ch)} <small>${t.es.length} erros</small></span><button type="button" data-material="${i}">Leia este material ▸</button></div>`).join('')}</div>`;}
+function temas(pend){const m={};pend.forEach(e=>{if(!e.ch)return;const k=e.disc+'|'+e.ch;(m[k]=m[k]||{disc:e.disc,ch:e.ch,id:e.chap&&e.chap.id,es:[]}).es.push(e);});
+  /* capítulos com muitos erros nas últimas rodadas também entram, mesmo sem questão no caderno */
+  const R=window.__rod;if(R&&window.__crono)window.__crono.weeks.forEach(w=>w.items.forEach(it=>{if(it.kind!=='cap')return;const n=R.erradas(it.id);if(n<2)return;const ch=String(it.c).split(' ')[0],k=it.d+'|'+ch;(m[k]=m[k]||{disc:it.d,ch,id:it.id,es:[]}).rn=n;}));
+  const peso=t=>Math.max(t.es.length,t.rn||0);
+  return Object.values(m).filter(t=>peso(t)>=2).sort((a,b)=>peso(b)-peso(a)||b.es.length-a.es.length).slice(0,6).map(t=>({...t,lv:livroDe(t.disc,t.ch)}));}
+function alerta(n,curta){if(!TEMAS.length)return curta?'':'<p>Nenhum tema com dois erros ou mais por enquanto.</p>';
+  const nomeT=t=>esc(t.lv?t.lv.t.replace(/^\d+[ab]?\.\s*/,''):'capítulo '+t.ch);
+  return`<div class="er-alerta">${curta?'<b>O que você mais erra</b>':''}${TEMAS.slice(0,n).map((t,i)=>{
+    const q=t.es.length,sub=[q?q+(q===1?' erro no caderno':' erros no caderno'):'',t.rn?t.rn+' nas últimas rodadas':''].filter(Boolean).join(' · ');
+    const u=t.id&&window.__gqUrl?window.__gqUrl(t.id):'',folha=t.id&&window.__folhas&&window.__folhas[t.id];
+    return`<div class="er-tm"><p><b>${i+1}. ${esc(t.disc.replace('Direito Processual Penal','Processo Penal').replace('Direito ',''))}: ${nomeT(t)}</b><small>${sub}</small></p>
+      <div class="ps-b">${t.lv?`<button type="button" class="xbtn2" data-livro="${t.lv.id}:${t.lv.c}">Ir para o capítulo ▸</button>`:''}${q?`<button type="button" class="xbtn2" data-material="${i}">Só os meus erros ▸</button>`:''}${curta?'':(folha?`<button type="button" class="xbtn2" data-folha="${t.id}">Folha de revisão</button>`:'')+(u?`<a class="ps-go" href="${esc(u)}" target="_blank" rel="noopener">Praticar no Gran ↗</a>`:'')}</div></div>`;}).join('')}</div>`;}
 function material(t){
   const pts=t.es.map(e=>{const c=(window.__cards||{})[e.q];return`<div class="lm-pt"><div class="lm-a">${esc(e.a)}${e.q?` <small>Q${esc(e.q)}</small>`:''}</div>${c?`<p class="lm-q">${esc(c[0])}</p><p class="lm-r">${esc(c[1])}</p>`:`<p class="lm-r">Ainda sem explicação pronta: refaça a questão no Gran e leia o trecho marcado abaixo.</p>`}</div>`;}).join('');
   const palavras=[...new Set(t.es.flatMap(e=>(e.a+' '+(((window.__cards||{})[e.q]||[])[0]||'')).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').match(/[a-z]{6,}/g)||[]))];
@@ -315,16 +324,16 @@ function render(){
   $('err-stats').innerHTML=`<div><b>${prontas.length}</b><span>prontas para refazer</span></div><div><b>${pend.length-prontas.length}</b><span>esperando o capítulo</span></div><div><b>${feitas.length}</b><span>refeitas e acertadas</span></div>`;
   const by={};pend.forEach(e=>{by[e.disc]=(by[e.disc]||0)+1;});
   $('err-top').textContent=pend.length?'Mais erros pendentes: '+Object.entries(by).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([d,n])=>d+' ('+n+')').join(', ')+'.':'';
-  TEMAS=temas(pend);$('err-alerta').innerHTML=alerta();
+  TEMAS=temas(pend);$('err-alerta').innerHTML=alerta(6);
   let V=filtro==='prontas'?prontas:filtro==='todas'?pend:feitas;
   if(fdisc)V=V.filter(e=>e.disc===fdisc);
   V.sort((a,b)=>(a.chap?a.chap.w:99)-(b.chap?b.chap.w:99));
   $('err-list').innerHTML=V.length?V.map(row).join(''):`<p class="xempty">${filtro==='prontas'?'Nada pronto para refazer agora. Os erros entram aqui quando você marca o capítulo deles como feito no cronograma.':'Nada aqui.'}</p>`;
   document.querySelectorAll('#err-filt [data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===filtro?'true':'false'));
   const h=$('h-err');
-  if(h)h.innerHTML=alerta()+(prontas.length?`<p class="xsmall" style="margin-top:12px">Caderno de erros: <b>${prontas.length}</b> ${prontas.length===1?'questão pronta':'questões prontas'} para refazer. <button type="button" class="xbtn2" id="h-err-go">Abrir</button></p>`:'');
+  if(h){h.hidden=!TEMAS.length;h.innerHTML=alerta(3,true)+'<button type="button" class="er-mais" id="h-err-go">Ver tudo na aba Erros</button>';}
   window.__revRender&&window.__revRender();
-  const go=$('h-err-go');if(go)go.addEventListener('click',()=>{window.__tab&&window.__tab('notas');setTimeout(()=>$('err-card').scrollIntoView({block:'start'}),50);});
+  const go=$('h-err-go');if(go)go.addEventListener('click',()=>window.__tab&&window.__tab('raiox'));
 }
 $('err-filt').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;filtro=b.dataset.f;render();});
 $('err-disc').innerHTML='<option value="">Todas as disciplinas</option>'+DISCS.map(d=>`<option>${d}</option>`).join('');

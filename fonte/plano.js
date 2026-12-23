@@ -103,7 +103,8 @@ function render(){
   let o='<ol class="ps">';
   D.p.forEach((p,n)=>{const x=passo(p),ok=!!D.ok[p.i],on=abre===p.i,agora=at&&at.i===p.i;if(on&&x.peca)vis.push([p.i,PECAS[x.peca]]);
     o+=`<li class="ps-i${ok?' ok':''}${agora?' ag':''}"><button type="button" class="ps-h" data-abre="${p.i}" aria-expanded="${on}"><span class="ps-n" aria-hidden="true">${ok?'✓':n+1}</span><span class="ps-x"><b>${esc(x.t)}</b>${x.s?`<small>${esc(x.s)}</small>`:''}</span><span class="ps-m">${agora?'<em>AGORA</em>':''}${ok?'feito':p.m+' min'}</span></button>`;
-    if(on)o+=`<div class="ps-c"><p>${esc(x.d)}</p>${x.x||''}<div data-slot="${p.i}"></div>${ok?bt(`data-des="${p.i}"`,'Desmarcar'):bt(`data-ok="${p.i}"`,'Feito, próximo passo','ps-ok')}</div>`;
+    const rod=(p.t==='q'||p.t==='mix'||(p.t==='treino'&&p.k==='port'))&&window.__rod;
+    if(on)o+=`<div class="ps-c"><p>${esc(x.d)}</p>${x.x||''}${rod?rod.passo(p,D.d):p.t==='corr'&&window.__rod?window.__rod.hoje():''}<div data-slot="${p.i}"></div>${ok?bt(`data-des="${p.i}"`,'Desmarcar'):rod&&!rod.tem(D.d,p.i)?bt(`data-ok="${p.i}"`,'Concluir sem análise','er-mais'):bt(`data-ok="${p.i}"`,'Feito, próximo passo','ps-ok')}</div>`;
     o+='</li>';});
   if(F>1){const on=abre==='fisico';o+=`<li class="ps-i ps-fis"><button type="button" class="ps-h" data-abre="fisico" aria-expanded="${on}"><span class="ps-n" aria-hidden="true">+</span><span class="ps-x"><b>Treino do TAF</b><small>Em outro horário, fora do tempo de estudo</small></span></button>${on?'<div class="ps-c"><div data-slot="fisico"></div></div>':''}</li>`;if(on)vis.push(['fisico','h-treino']);}
   o+='</ol>';
@@ -120,7 +121,7 @@ $('hoje').addEventListener('click',e=>{const b=e.target.closest('[data-tempo],[d
   else if(d.ok){marca(d.ok,true);const n=host.querySelector('.ps-i.ag .ps-h')||host.querySelector('.ps-fim');if(n){n.closest('li,div').scrollIntoView({block:'center'});if(n.focus)n.focus({preventScroll:true});}}
   else if(d.des)marca(d.des,false);
   else if(d.mix){e.preventDefault();const L=FILA.filter(c=>c.pr==='A'&&C.done[c.id]&&(window.__gq||{})[c.id]);const c=L[M.dif('2026-12-01',hoje())%Math.max(1,L.length)];window.open(L.length?mixUrl(L):window.__gqUrl(c?c.id:'w8-10'),'_blank','noopener');}
-  else if(d.ir){window.__tab(d.ir==='erros'?'notas':d.ir);if(d.ir==='erros')setTimeout(()=>$('err-card').scrollIntoView({block:'start'}),50);}
+  else if(d.ir){window.__tab(d.ir==='erros'?'raiox':d.ir);if(d.ir==='erros')setTimeout(()=>$('err-card').scrollIntoView({block:'start'}),50);}
 });
 function mixUrl(L){const cs=new Set(),k=M.dif('2026-12-01',hoje());L.map((c,i)=>L[(i*7+k)%L.length]).slice(0,12).forEach(c=>{const g=window.__gq[c.id];if(g[0][0]!=='D'&&g[2]!==1)g[0].split(',').forEach(x=>cs.add(x));});
   return'https://questoes.grancursosonline.com.br/aluno/filtro/concursos?tiposProva=1&banca=27&tipo=multipla+escolha&nivel=1&anos=2026%2C2025%2C2024%2C2023%2C2022%2C2021%2C2020%2C2019&resolucao=NAORESOLVI&assunto='+[...cs].join('%2C')+'&desatualizada=0&anulada=0';}

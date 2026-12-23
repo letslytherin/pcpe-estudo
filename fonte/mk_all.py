@@ -145,7 +145,7 @@ acss+='''
 .tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .links button{font:600 13px var(--f-body);color:var(--accent);background:var(--accent-soft);border:0;border-radius:999px;padding:6px 11px;cursor:pointer}
 [hidden]{display:none!important}
-'''+rd('abas_extra.css')+rd('redacao.css')+rd('erros.css')+rd('feed.css')+rd('caca.css')+rd('revisao.css')+rd('livros.css')+rd('folha.css')+rd('raiox.css')+rd('prep.css')+rd('contas.css')+rd('discursiva.css')+rd('plano.css')+rd('deitado.css')+rd('tema.css')
+'''+rd('abas_extra.css')+rd('redacao.css')+rd('erros.css')+rd('rodada.css')+rd('feed.css')+rd('caca.css')+rd('revisao.css')+rd('livros.css')+rd('folha.css')+rd('raiox.css')+rd('prep.css')+rd('contas.css')+rd('discursiva.css')+rd('plano.css')+rd('deitado.css')+rd('tema.css')
 
 # ---------- JS: motor + cenas de cada disciplina ----------
 js=re.search(r'<script>(.*?)</script>',base,re.S).group(1)
@@ -216,7 +216,7 @@ tabs='''
   <div class="tabs" role="tablist" aria-label="Seções">
     <button type="button" role="tab" id="tb-hoje" aria-selected="true" aria-controls="hoje">Hoje</button>
     <button type="button" role="tab" id="tb-crono" aria-selected="false" aria-controls="tab-crono">Plano</button>
-    <button type="button" role="tab" id="tb-raiox" aria-selected="false" aria-controls="aba-raiox">Raio-X</button>
+    <button type="button" role="tab" id="tb-raiox" aria-selected="false" aria-controls="aba-raiox">Erros</button>
     <button type="button" role="tab" id="tb-feed" aria-selected="false" aria-controls="feed">Feed</button>
     <button type="button" role="tab" id="tb-red" aria-selected="false" aria-controls="redacao">Redação</button>
     <button type="button" role="tab" id="tb-livros" aria-selected="false" aria-controls="livros">Livros</button>
@@ -259,6 +259,9 @@ window.__red='''+red_json()+''';
 </script>
 <script>
 '''+rd('erros.js')+'''
+</script>
+<script>
+'''+rd('rodada.js')+'''
 </script>
 <script>
 window.__prep='''+prep_json()+''';

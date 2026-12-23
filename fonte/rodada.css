@@ -1,0 +1,18 @@
+/* ---------- o que mais erra + análise de cada rodada ---------- */
+.er-tm{border-top:1px solid color-mix(in srgb,#e0a63a 50%,transparent);padding-top:10px;display:flex;flex-direction:column;gap:8px}
+.er-tm>p{margin:0}.er-tm small{display:block;color:var(--muted)}
+.er-mais{font:600 14px var(--f-body);background:none;border:0;color:var(--ink);text-decoration:underline;cursor:pointer;padding:8px 0;text-align:left}
+.er-alerta .ps-b .xbtn2,.er-alerta .ps-go{background:var(--card);color:var(--ink);border:1px solid #e0a63a}
+.er-alerta .ps-go{font-size:14px;padding:9px 12px}
+.rd-f{border:1px solid var(--line);border-radius:12px;background:var(--soft);padding:14px;display:flex;flex-direction:column;gap:12px}
+.rd-f p{margin:0}.rd-f select{width:100%;min-height:44px;font:500 15px var(--f-body);color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px}
+.rd-n{display:flex;flex-wrap:wrap;gap:12px 18px}.rd-n label{display:flex;align-items:center;gap:8px;font-weight:600}
+.rd-n input{width:74px;min-height:44px;font:700 18px var(--f-body);text-align:center;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px}
+.rd-m{display:flex;flex-wrap:wrap;gap:8px}
+.rd-m button{font:600 14px var(--f-body);min-height:42px;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.rd-m button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.rd-er{color:#b4532a;font-weight:600}
+.rd-a{border-left:4px solid var(--accent);background:var(--soft);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px}
+.rd-a p,.rd-a ul{margin:0}.rd-a h3{margin:0;font-size:17px}.rd-a li{margin:4px 0}
+.rd-h{list-style:none;padding:0;margin:0}.rd-h li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.rd-h small{display:block;color:var(--muted)}

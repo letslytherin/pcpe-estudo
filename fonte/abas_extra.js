@@ -111,7 +111,7 @@ DISC.forEach(d=>{const o=document.createElement('option');o.textContent=d;$('#q-
 var dqV={},dqB={},dqMeta=0,dqAnt=null;
 const dqDoc=docStore('progresso/diaq',v=>{dqV=v||{};renderDq();});
 function dqTot(d){return(+dqV[d]||0)+(dqB[d]||0);}
-window.__dq={add(n){const td=today();dqDoc.set({[td]:Math.max(0,(+dqV[td]||0)+n)});},meta(n){if(n!==dqMeta){dqMeta=n;renderDq();}}};
+window.__dq={add(n,d){const td=d||today();dqDoc.set({[td]:Math.max(0,(+dqV[td]||0)+n)});},meta(n){if(n!==dqMeta){dqMeta=n;renderDq();}}};
 function renderDq(){
   const el=$('#dq');if(!el)return;const td=today(),n=dqTot(td),meta=Math.max(10,dqMeta||0);
   const D=[];for(let i=6;i>=0;i--){const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()-i);D.push([d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'),'DSTQQSS'[d.getDay()]]);}
@@ -313,7 +313,7 @@ function renderHoje(){
 }
 
 /* ---------- backup por copiar e colar ---------- */
-const BK=['simulados','questoes','taf','progresso-diaq','progresso-contas','progresso-coach','progresso-redacao','progresso-direito','progresso-aulas','progresso-plano','erros','progresso-erros','progresso-raiox','progresso-vocab','progresso-livros','progresso-questoes','progresso-feed','folha-lida'];
+const BK=['simulados','questoes','taf','progresso-diaq','progresso-contas','progresso-coach','progresso-redacao','progresso-direito','progresso-aulas','progresso-plano','rodadas','erros','progresso-erros','progresso-raiox','progresso-vocab','progresso-livros','progresso-questoes','progresso-feed','folha-lida'];
 /* junta dois progressos sem perder nada: nos registros com data vale o mais recente; nas contagens, a maior */
 const bkO=x=>x&&typeof x==='object'&&!Array.isArray(x);
 const bkD=o=>[o.r&&o.r.u,o.u,o.d].filter(x=>typeof x==='string'&&/^\d{4}-\d\d-\d\d/.test(x)).sort().pop()||'';

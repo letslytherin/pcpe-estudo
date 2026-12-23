@@ -7,6 +7,7 @@
       <div id="direito-card"><div id="direito"></div></div>
       <div id="h-treino"></div>
     </div>
+    <section class="card" id="h-err" hidden></section>
     <section class="card" id="dq-card">
       <details class="xmore"><summary>Questões feitas hoje</summary>
         <p class="xsmall muted">As questões dos passos entram sozinhas. Use os botões só para as que fizer por fora.</p>
@@ -89,28 +90,6 @@
       <p id="sim-msg" class="xmsg"></p>
       <div id="sim-chart" class="xchart"></div>
       <div id="sim-list" class="xlist"></div>
-    </section>
-
-    <section class="card" id="err-card">
-      <h2>Caderno de erros</h2>
-      <p class="muted xsmall">Cada questão errada fica ligada ao capítulo do cronograma. Quando você marca o capítulo como feito, ela aparece em "Prontas" para você refazer. Errou de novo, ela continua aqui; acertou, sai da lista.</p>
-      <div id="err-stats" class="xstats"></div>
-      <p id="err-top" class="xsmall"></p>
-      <div id="err-alerta"></div>
-      <div class="er-bar"><div id="err-filt" class="er-filt"><button type="button" data-f="prontas">Prontas</button><button type="button" data-f="todas">Pendentes</button><button type="button" data-f="feitas">Acertadas</button></div>
-        <select id="err-disc" aria-label="Filtrar por disciplina"></select></div>
-      <div id="err-list" class="er-list"></div>
-      <details class="xmore"><summary>Anotar um erro novo</summary>
-        <form id="f-err" class="xform">
-          <label>Disciplina<select name="disc" id="err-fdisc" required></select></label>
-          <label>Assunto<input type="text" name="a" maxlength="80" required placeholder="Ex.: crase antes de pronome"></label>
-          <label>O que fixar (vira o verso do cartão de revisão)<input type="text" name="f" maxlength="240" placeholder="Ex.: crase antes de pronome demonstrativo aquele"></label>
-          <label>Capítulo do cronograma (opcional)<input type="text" name="ch" maxlength="4" inputmode="numeric" placeholder="Ex.: 11"></label>
-          <label>Código no Gran (opcional)<input type="text" name="q" maxlength="12" inputmode="numeric" placeholder="Ex.: 3139044"></label>
-          <label>Origem (opcional)<input type="text" name="o" maxlength="40" placeholder="Ex.: bateria de crase"></label>
-          <button type="submit">Salvar no caderno</button>
-        </form>
-      </details>
     </section>
 
     <section class="card">
@@ -220,6 +199,14 @@
     </section>
   </div>
   <div id="aba-raiox" role="tabpanel" aria-labelledby="tb-raiox" hidden class="xpanel">
+    <section class="card" id="mais-card">
+      <h2>O que você mais erra</h2>
+      <div id="err-alerta"></div>
+    </section>
+    <section class="card" id="rod-card">
+      <h2>Análise das suas rodadas</h2>
+      <div id="rod"></div>
+    </section>
     <section class="card" id="raiox-card">
       <h2>Raio-X da questão</h2>
       <div id="raiox"></div>
@@ -234,6 +221,26 @@
         <li><b>Palavra difícil esconde ideia fácil.</b> Monossubsistente, natureza devedora, porquanto, abolitio criminis. Traduza primeiro, responda depois.<div class="rx-ir"><button type="button" data-rxgo="2582248">Munição molhada</button><button type="button" data-rxgo="2677974">Natureza devedora</button><button type="button" data-rxgo="2598309">Porquanto</button></div></li>
         <li><b>O assunto que mais volta:</b> hoje foram os crimes contra o patrimônio, com 8 dos 15. No total, o começo do Penal ainda lidera, com 34 dos 281 do Raio-X.</li>
       </ol>
+    </section>
+    <section class="card" id="err-card">
+      <h2>Caderno de erros</h2>
+      <p class="muted xsmall">Cada questão errada fica ligada ao capítulo do cronograma. Quando você marca o capítulo como feito, ela aparece em "Prontas" para você refazer. Errou de novo, ela continua aqui; acertou, sai da lista.</p>
+      <div id="err-stats" class="xstats"></div>
+      <p id="err-top" class="xsmall"></p>
+      <div class="er-bar"><div id="err-filt" class="er-filt"><button type="button" data-f="prontas">Prontas</button><button type="button" data-f="todas">Pendentes</button><button type="button" data-f="feitas">Acertadas</button></div>
+        <select id="err-disc" aria-label="Filtrar por disciplina"></select></div>
+      <div id="err-list" class="er-list"></div>
+      <details class="xmore"><summary>Anotar um erro novo</summary>
+        <form id="f-err" class="xform">
+          <label>Disciplina<select name="disc" id="err-fdisc" required></select></label>
+          <label>Assunto<input type="text" name="a" maxlength="80" required placeholder="Ex.: crase antes de pronome"></label>
+          <label>O que fixar (vira o verso do cartão de revisão)<input type="text" name="f" maxlength="240" placeholder="Ex.: crase antes de pronome demonstrativo aquele"></label>
+          <label>Capítulo do cronograma (opcional)<input type="text" name="ch" maxlength="4" inputmode="numeric" placeholder="Ex.: 11"></label>
+          <label>Código no Gran (opcional)<input type="text" name="q" maxlength="12" inputmode="numeric" placeholder="Ex.: 3139044"></label>
+          <label>Origem (opcional)<input type="text" name="o" maxlength="40" placeholder="Ex.: bateria de crase"></label>
+          <button type="submit">Salvar no caderno</button>
+        </form>
+      </details>
     </section>
     <section class="card" id="vocab-card">
       <h2>Vocabulário da prova</h2>
