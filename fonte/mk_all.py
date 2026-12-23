@@ -301,7 +301,7 @@ window.__cards='''+cards_json()+''';
 '''+rd('revisao.js')+'''
 </script>
 <script>
-'''+rd('plano_motor.js')+rd('plano.js')+rd('ponte.js')+'\nwindow.__cadernos='+cadernos_json()+';\n'+rd('banco.js')+rd('cadernos.js')+'''
+'''+rd('plano_motor.js')+rd('plano.js')+rd('ponte.js')+'\nwindow.__cadernos='+cadernos_json()+';\n'+rd('banco.js').replace('__BANCO_V__',__import__('hashlib').sha1(open('../banco.bin','rb').read()).hexdigest()[:10])+rd('cadernos.js')+'''
 </script>
 <script>
 '''+rd('livros.js')+'''
