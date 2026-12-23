@@ -281,7 +281,7 @@ window.__cards='''+cards_json()+''';
 '''+rd('revisao.js')+'''
 </script>
 <script>
-'''+rd('plano_motor.js')+rd('plano.js')+'''
+'''+rd('plano_motor.js')+rd('plano.js')+rd('ponte.js')+'''
 </script>
 <script>
 '''+rd('livros.js')+'''

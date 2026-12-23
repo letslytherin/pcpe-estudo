@@ -112,6 +112,7 @@ function render(){
   if(host._h!==o){host._h=o;guarda();host.innerHTML=o;vis.forEach(([i,e])=>{const s=host.querySelector(`[data-slot="${i}"]`),k=$(e);if(s&&k)s.appendChild(k);});}
   if(window.__dq)window.__dq.meta(D.p.reduce((a,p)=>a+(p.t==='q'||p.t==='mix'?p.n:p.t==='treino'&&p.k==='port'?10:p.t==='sim'?60:0),0));
   if(!$('tab-crono').hidden)rPlano();
+  if(window.__plano)mud.forEach(f=>f());
 }
 $('hoje').addEventListener('click',e=>{const b=e.target.closest('[data-tempo],[data-abre],[data-ok],[data-des],[data-ir],[data-mais],[data-mix]');if(!b)return;const d=b.dataset;
   if(b.closest('#pecas,#rev,#contas-card,#direito-card'))return;
@@ -164,5 +165,16 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden){aberto=nu
 dAu=window.__st.docStore('progresso/aulas',v=>{au=v||{};if(dSt)render();});
 dSt=window.__st.docStore('progresso/plano',v=>{st=v||{};if(dSt)render();});
 const ant=window.__hoje;window.__hoje=()=>{ant&&ant();render();};
-render();window.__plano={render,dia,rPlano};
+/* um passo feito pelo widget num dia em que o app não foi aberto: entra no progresso, sem mexer na lista de hoje */
+function efeito(d,w,v){
+  const c=typeof w.c==='string'?'w'+w.c:'',qf={...(st.qf||{})},lido={...(st.lido||{})},ativo={...(st.ativo||{})};
+  if(v)ativo[d]=1;if(w.t==='q'&&K[c])qf[c]=Math.max(0,(+qf[c]||0)+(v?w.n:-w.n));if(w.t==='ler'&&K[c])lido[c]=v?1:0;
+  if(w.t==='aula'&&K[c]){const L=(M.AULAS[c]||[]).map(M.ak),X=v?L.filter(k=>!au[k]).slice(0,w.n):L.filter(k=>au[k]).slice(-w.n),o={};X.forEach(k=>{o[k]=v?1:0;});dAu.set(o);}
+  dSt.set({qf,lido,ativo});
+  const n=w.t==='q'||w.t==='mix'?w.n:w.t==='treino'&&w.k==='port'?10:w.t==='sim'?60:0;if(n&&window.__dq)window.__dq.add(v?n:-n,d);
+  if(w.t==='q'&&w.f&&K[c])C.save(c,!!v);if(w.t==='sim'&&M.SIMS[w.s])C.save(M.SIMS[w.s][1],!!v);
+  render();
+}
+const mud=[];
+render();window.__plano={render,dia,rPlano,marca,efeito,estado,guardado:d=>st.dia&&st.dia.d===d?st.dia:null,aoMudar:f=>mud.push(f)};
 })();
