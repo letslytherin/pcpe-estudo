@@ -2,6 +2,170 @@
 # === código|disciplina|capítulo|título  S: história  P: o que pede  C: pista  A: alternativa traduzida (* = certa) >> por quê
 # E: explicação como para uma criança (opcional)
 # I: item de julgar (* = certo) >> por quê  N: na próxima  K: cartão pergunta|resposta  V: palavras do vocab.txt
+# --- erros do Gran 22/12 ---
+=== 4558969|DP|7.|A violência veio depois de pegar
+S: De madrugada, Carlos entrou numa casa pela janela, sem quebrar nada, e pegou objetos de valor. Antes de sair, os moradores apareceram. Ele bateu neles para não perder o que já tinha pegado e fugiu.
+P: O nome do crime de Carlos.
+C: Veja a ORDEM: primeiro ele pegou, depois usou violência. E para que serviu a violência?
+A: Furto com pena maior por quebrar obstáculo. >> Ele não quebrou nada. E, com violência contra pessoa, deixa de ser furto.
+A: *Roubo impróprio. >> Pegou primeiro e usou violência logo depois, para ficar com as coisas. É o art. 157, § 1º, do CP.
+A: Furto simples, com pena maior por invadir a casa. >> Não existe esse aumento no furto. E houve violência.
+A: Roubo próprio. >> No próprio, a violência vem ANTES ou DURANTE, para conseguir pegar. Aqui veio depois.
+A: Invasão de casa mais furto, somando as penas. >> Entrar na casa era o caminho para pegar as coisas. E a violência transformou tudo em roubo.
+E: Um menino pega seu brinquedo escondido. Você vê e corre atrás. Aí ele empurra você para não devolver. Começou como "pegar escondido", mas o empurrão mudou o nome para roubo. Como o empurrão veio depois de pegar, é roubo impróprio.
+N: Desenhe a ordem com setas. Violência → pegar = próprio. Pegar → violência para ficar com a coisa ou escapar = impróprio. A pena é a mesma.
+K: Qual a diferença entre roubo próprio e roubo impróprio?|Próprio: violência ou ameaça antes ou durante, para pegar. Impróprio: logo depois de pegar, para garantir a coisa ou a impunidade (art. 157, § 1º, do CP). A pena é a mesma.
+V: roubo impróprio; absorvido
+=== 2703333|DP|7.|Prendeu a pessoa para pedir resgate
+S: Almir usou uma arma para prender Emília num cativeiro. Depois ligou para a família e exigiu 10 mil reais para soltá-la. A família não pagou e chamou a polícia, que achou Emília três dias depois.
+P: Dizer se o crime foi ROUBO com pena maior por causa da arma e da vítima presa.
+C: Ele tirou alguma coisa da mão de Emília? Ou usou Emília como moeda de troca?
+I: O crime de Almir foi roubo, com pena maior pela arma e pela vítima presa. >> Foi extorsão mediante sequestro (art. 159 do CP): prendeu a pessoa para cobrar um preço pela liberdade. O crime se completa quando a vítima é presa, mesmo sem ninguém pagar.
+E: No roubo, o menino segura seu braço e toma sua bola. Na extorsão mediante sequestro, ele tranca você no quarto e diz para sua mãe: "só solto se me der a bola". Você virou a moeda de troca. Isso não é roubo.
+N: Procure a palavra RESGATE ou a ideia dela. No roubo com vítima presa, a prisão serve para conseguir pegar as coisas. No sequestro, a prisão é o próprio jeito de cobrar.
+K: Prendeu a vítima e exigiu dinheiro da família para soltar: roubo majorado ou extorsão mediante sequestro?|Extorsão mediante sequestro (art. 159 do CP). Consuma-se com a prisão da vítima, mesmo sem pagamento. Se durar mais de 24 horas, é qualificada.
+V: extorsão mediante sequestro; majorado
+=== 3180500|DP|11.|Fugiu da ordem de parada (PC-PE Delegado 2024)
+S: Marcos acabou de cometer um roubo e saiu de carro. Um policial militar, fazendo patrulha na rua, mandou parar. Marcos fugiu e foi preso mais tarde.
+P: Quais crimes ele cometeu, segundo o STJ.
+C: Ele não bateu nem xingou. Só NÃO OBEDECEU. E fugir da polícia dá direito a ignorar a ordem?
+A: Só o roubo. >> É a armadilha. Parece que fugir é um direito, mas o STJ diz que ignorar a ordem de parada também é crime.
+A: Roubo mais desacato. >> Desacato é humilhar ou ofender o funcionário. Ele não ofendeu ninguém.
+A: Roubo mais resistência. >> Resistência exige violência ou ameaça contra quem cumpre a ordem. Ele só fugiu.
+A: *Roubo mais desobediência. >> Ordem legal de parada, dada no policiamento de rua, tem de ser cumprida (art. 330 do CP e Tema 1060 do STJ).
+A: Roubo mais fuga com violência contra pessoa. >> Esse crime é de quem já está preso e foge usando violência.
+E: A professora vê você correndo com o lanche do colega e grita "pare!". Você continua correndo. São dois erros: pegar o lanche e não obedecer. Querer escapar do castigo não dá licença para ignorar a ordem.
+N: Guarde os três verbos: NÃO CUMPRIR = desobediência. BATER OU AMEAÇAR = resistência. HUMILHAR = desacato.
+K: Fugir de ordem de parada da polícia em patrulha é crime?|É desobediência (art. 330 do CP), segundo o STJ, Tema 1060. Não vale dizer que fugia para não ser preso. Só vira resistência se houver violência ou ameaça.
+V: desobediência; concurso material
+=== 4591813|DP|3.|Devolveu o quadro, mas tinha ameaçado
+S: Com arma na mão, Roberto ameaçou matar a esposa do vigia de um museu. Com medo, o vigia abriu a sala e Roberto levou uma obra de arte. Três dias depois, arrependido, devolveu a obra inteira.
+P: Dizer se devolver a obra garante o desconto de um a dois terços na pena.
+C: O desconto do art. 16 tem uma condição que vem antes de todas. Como ele conseguiu a obra?
+I: Como devolveu por vontade própria e antes de o juiz receber a denúncia, ganha o desconto do arrependimento posterior. >> O desconto só existe em crime SEM violência e SEM grave ameaça à pessoa. Aqui teve arma e ameaça de morte.
+E: Se você pega o biscoito escondido e devolve, a mãe dá um castigo menor. Mas se você ameaçou o irmão para pegar o biscoito, devolver é bom, só que o desconto não vale mais. O susto que ele levou não dá para devolver.
+N: Antes de conferir "devolveu" e "antes da denúncia", procure ameaça ou violência na história. Se achar, pare: art. 16 não vale.
+K: Cabe arrependimento posterior no roubo com ameaça, se a coisa for devolvida?|Não. O art. 16 do CP só vale para crime sem violência ou grave ameaça à pessoa. Devolver pode, no máximo, contar como atenuante.
+V: arrependimento posterior; denúncia
+=== 3958599|DP|7.|Cabo de vassoura é arma?
+P: Dizer se usar um cabo de vassoura no roubo pode aumentar a pena como arma branca, mesmo sem o objeto ser achado ou examinado.
+C: O que importa é se a coisa consegue machucar e se dá para PROVAR isso. Exame é o único jeito de provar?
+I: *Pode aumentar a pena, se ficar provado que o cabo podia machucar, mesmo sem exame nem apreensão. >> Arma branca inclui objeto comum usado para ferir. E a prova pode vir de outro jeito, como a palavra da vítima e das testemunhas.
+E: Um lápis serve para escrever. Mas, se alguém usa o lápis para espetar o colega, naquela hora ele virou arma. E a professora não precisa guardar o lápis: basta quem viu contar o que aconteceu.
+N: Não rejeite a frase só porque o objeto é estranho. Leia as condições: "desde que provado" deixa a frase mais segura.
+K: Objeto comum, como cabo de vassoura, pode aumentar a pena do roubo como arma branca?|Pode (art. 157, § 2º, VII, do CP), se provado que podia machucar. Perícia e apreensão não são obrigatórias quando há outras provas.
+V: potencialidade lesiva; arma branca; causa de aumento
+=== 2582248|DP|7.|Atirou e a munição estava molhada
+P: Qual frase sobre furto e roubo está certa.
+C: Munição molhada: a arma NUNCA mataria, ou só falhou DAQUELA vez?
+A: *Quem rouba querendo a coisa e aperta o gatilho duas vezes contra a vítima, mas a munição molhada falha, tenta latrocínio. >> A arma funcionava. A falha foi um acaso, então houve tentativa de matar para roubar.
+A: O furto se faz num ato só e, por isso, aceita tentativa. >> A frase briga com ela mesma. O furto tem vários passos, e é por ISSO que aceita tentativa.
+A: Furto qualificado nunca pode ter o desconto da coisa de pequeno valor. >> Pode, se o ladrão é primário, a coisa vale pouco e a qualificadora é objetiva (Súmula 511 do STJ).
+A: Marido que ameaça a esposa e pega o celular dela só para ler mensagens comete roubo. >> A banca deu como errada, porque ele não queria ficar com o celular. Pode ser outro crime.
+A: Loja com segurança particular torna o furto impossível. >> O segurança dificulta, mas não impede (Súmula 567 do STJ).
+E: Você joga uma bola para derrubar o vaso e, bem na hora, bate um vento e ela desvia. Você tentou, só não deu certo. Diferente é jogar uma bolha de sabão: ela nunca derrubaria o vaso. A arma com munição molhada é a bola com vento.
+N: Pergunte: "podia ter dado certo?" Se podia, é tentativa. Se nunca daria certo, é crime impossível. E desconfie de "nunca" e "torna impossível".
+K: Arma que funciona, mas falha por munição molhada: crime impossível ou tentativa?|Tentativa. A falha foi um acaso (ineficácia relativa). Crime impossível só quando o meio NUNCA poderia dar certo (art. 17 do CP).
+V: latrocínio; monossubsistente; ineficácia absoluta
+=== 2604638|DP|7.|Furtou a loja da mãe de 60 anos
+S: João arrombou a loja em que trabalha e levou mercadorias. A loja é da mãe dele, que tem 60 anos.
+P: O que acontece com João.
+C: Filho que furta a mãe costuma ficar sem pena. Mas a questão disse a IDADE dela por um motivo.
+A: *Furto com pena maior por arrombar. >> O perdão da família não vale quando a vítima tem 60 anos ou mais (art. 183, III, do CP). Então ele responde.
+A: Só dano com grande prejuízo. >> Quebrar foi o meio para furtar. O crime principal é o furto.
+A: Furto de coisa comum, porque ele é herdeiro. >> A mãe está viva. A loja é só dela. Herdeiro não é dono antes da hora.
+A: Não responde, porque filho tem isenção de pena. >> Essa é a regra do art. 181, mas ela cai quando a vítima tem 60 anos ou mais. É a armadilha.
+A: Apropriação indébita, por causa do emprego. >> Nesse crime, a coisa já estava na mão dele de forma permitida. Aqui ele arrombou para pegar.
+E: Em casa há uma regra: se você pega bala da sua mãe, ninguém chama o diretor. Mas existe um aviso embaixo: "com quem tem 60 anos ou mais, essa regra não vale". A mãe de João tem 60 anos, então ele responde como qualquer um.
+N: Quando a questão dá a idade, use a idade. Aos 60 exatos já conta. O perdão da família também cai com violência ou ameaça e não protege o amigo que ajudou.
+K: Filho que furta a mãe de 60 anos fica isento de pena?|Não. A isenção do art. 181 do CP não vale se a vítima tem 60 anos ou mais (art. 183, III), se há violência ou grave ameaça, nem para o estranho que participa.
+V: isenção de pena; rompimento de obstáculo
+=== 2700781|DP|7.|Pegou o carro só para dar uma volta
+S: Um homem fingiu ser manobrista de um salão. A cliente entregou o carro para ele estacionar. Ele deu uma volta e devolveu horas depois, porque quis, sem nenhum estrago.
+P: Dizer se isso não é crime.
+C: Ele queria FICAR com o carro ou só usar um pouco?
+I: *O que ele fez não é crime. >> É o chamado furto de uso: usou por pouco tempo e devolveu logo, inteiro e por vontade própria. Falta a intenção de ficar com a coisa.
+E: Você pega a bicicleta do primo sem pedir, dá uma volta no quarteirão e põe de volta no lugar, inteirinha. Foi feio, mas você não quis ficar com ela. Para ser furto, tem de querer a coisa para si.
+N: Confira três pontos: só queria usar, devolveu logo e devolveu inteiro por vontade própria. Faltou um? Pode ser furto. No ROUBO, com ameaça, essa desculpa não costuma ser aceita.
+K: O que é furto de uso, e ele é crime?|Usar coisa alheia por pouco tempo e devolver logo, inteira e por vontade própria. Não é crime de furto, porque falta a intenção de ficar com a coisa.
+V: furto de uso; atípico
+=== 2228102|DP|8.|Enganou o relógio da luz
+S: Alguém colocou um material transparente no medidor de energia. O relógio passou a marcar menos do que a casa gastava, e a companhia cobrou menos, sem perceber.
+P: Que crime é esse, para o STJ.
+C: A energia foi desviada escondida, ou a companhia continuou entregando e foi ENGANADA na conta?
+A: *Estelionato. >> A companhia entregou a energia, mas foi enganada sobre a quantidade. Enganar para ter vantagem é estelionato (art. 171 do CP).
+A: Mexer sem permissão em sistema de informática. >> Esse crime é de funcionário público que altera sistema da Administração.
+A: Apropriação indébita. >> Seria ficar com algo que recebeu de forma correta, sem enganar ninguém.
+A: Dano. >> O objetivo não era estragar o relógio, e sim pagar menos.
+A: Furto. >> Furto seria o "gato": puxar a energia ANTES do relógio, sem a companhia saber.
+E: Na cantina, pegar um suco escondido é furto. Tomar três sucos e mostrar um papelzinho falso que diz "tomei um" é estelionato: a moça entregou os sucos, mas você a enganou na conta. Mexer no relógio da luz é mostrar o papelzinho falso.
+N: "Gato" (ligação escondida) = furto. Relógio mexido (conta enganada) = estelionato.
+K: Energia elétrica: quando é furto e quando é estelionato?|Furto: "gato", desvio escondido da energia (art. 155, § 3º, do CP). Estelionato: mexer no medidor para enganar a companhia sobre o consumo (STJ).
+V: estelionato; vantagem ilícita
+=== 3959022|DP|8.|Fraude na falência tem nome próprio
+P: Dizer se fazer uma fraude ligada à falência, para prejudicar quem tem dinheiro a receber da empresa, é estelionato.
+C: Tem engano e tem vantagem, parece estelionato. Mas a palavra FALÊNCIA puxa outra lei.
+I: Fraude feita antes ou depois da falência, que prejudica os credores, é estelionato. >> Existe um crime só para isso: fraude a credores, no art. 168 da Lei de Falências (Lei 11.101/2005). A regra especial vence a geral.
+E: Na escola, empurrar é "falta". Mas empurrar na piscina tem uma regra própria, com castigo maior, porque é mais perigoso. Se aconteceu na piscina, vale a regra da piscina. Na falência, vale a regra da falência.
+N: Quando a frase tem um cenário bem específico (falência, licitação, drogas), desconfie do crime comum do CP. Procure a lei especial.
+K: Ato fraudulento na falência, que prejudica credores, é estelionato?|Não. É fraude a credores, art. 168 da Lei 11.101/2005, com reclusão de 3 a 6 anos e multa. A lei especial vence a geral.
+V: credor; falência; estelionato
+=== 2582656|CT|7.|Qual balancete mostra o saldo do período
+P: Em que tipo de balancete aparece o movimento do período e, logo ao lado, o saldo DESSE movimento.
+C: Conte os pares de colunas. O saldo do movimento é diferente do saldo final.
+A: *Só no de oito colunas. >> Ele tem quatro pares: saldo inicial, movimento, saldo do movimento e saldo final.
+A: Só no de duas colunas. >> Ele mostra só o saldo final, devedor ou credor.
+A: No de duas e no de quatro. >> O de duas nem mostra movimento.
+A: No de quatro e no de seis. >> Eles mostram movimento, mas o saldo ao lado é o saldo FINAL, não o do período.
+A: No de seis e no de oito. >> O de seis tem saldo inicial, movimento e saldo final. Falta o saldo só do período.
+E: Você tinha 10 figurinhas. Hoje ganhou 5 e perdeu 2. O "saldo de hoje" é 3 a mais. O "saldo final" é 13. São números diferentes. Só o balancete maior, de oito colunas, tem lugar para escrever os dois.
+N: Decore em pares: 2 = final. 4 = movimento + final. 6 = inicial + movimento + final. 8 = inicial + movimento + saldo do período + final.
+K: Qual balancete mostra o movimento do período seguido do saldo desse movimento?|Só o de oito colunas: saldo inicial, movimento, saldo do período e saldo final. O de seis não traz o saldo do período.
+V: balancete; respectivamente
+=== 2599661|CT|3.|Cada conta na sua gaveta
+P: Em qual linha todas as cinco contas estão no grupo certo.
+C: Comece pela mais fácil. Caixa é dinheiro que a empresa tem. Corte as letras em que caixa não é ativo.
+A: *Pessoal: resultado. Imóveis: ativo. Vendas: resultado. Fornecedores: passivo. Caixa: ativo. >> Todas certas.
+A: Pessoal: ativo. Imóveis: ativo. Vendas: resultado. Fornecedores: passivo. Caixa: resultado. >> Despesa não é ativo, e caixa não é resultado.
+A: Pessoal: resultado. Imóveis: passivo. Vendas: resultado. Fornecedores: ativo. Caixa: passivo. >> Imóveis e caixa são bens, e fornecedores é dívida. Trocou tudo.
+A: Pessoal: passivo. Imóveis: resultado. Vendas: ativo. Fornecedores: passivo. Caixa: ativo. >> Despesa e receita são de resultado. Imóvel é ativo.
+A: Pessoal: ativo. Imóveis: ativo. Vendas: passivo. Fornecedores: passivo. Caixa: resultado. >> Venda é receita, então é resultado. Caixa é ativo.
+E: Pense em três gavetas. Na primeira, o que é meu: cofrinho e casa. Na segunda, o que eu devo: a balinha que comprei fiado. Na terceira, o que ganhei e gastei no mês. Caixa e imóvel são meus, fornecedor é fiado, venda e salário são ganho e gasto.
+N: Não leia a linha inteira. Escolha uma conta fácil, corte letras, depois passe para a segunda conta.
+K: Fornecedores, caixa, receita de vendas e despesa de pessoal: em que grupo fica cada uma?|Fornecedores: passivo. Caixa: ativo. Receita de vendas e despesa de pessoal: resultado.
+V: plano de contas; conta de resultado
+=== 2677974|CT|3.|Contas de natureza devedora
+P: Em qual linha as três contas são devedoras.
+C: "Devedora" não quer dizer que a empresa deve. Bens, direitos e despesas são devedores.
+A: *Caixa, contas a receber, máquinas. >> Dinheiro, direito e bem: tudo ativo, tudo devedor.
+A: Salários (despesa), máquinas, receita de vendas. >> As duas primeiras servem. Receita é credora.
+A: Empréstimos a pagar, salários a pagar, receita de vendas. >> As três são credoras: duas dívidas e uma receita.
+A: Contas a receber, empréstimos a pagar, salários a pagar. >> Só a primeira é devedora. "A pagar" é dívida, então é credora.
+A: Caixa, salários (despesa), empréstimos a pagar. >> As duas primeiras servem. A última é dívida, credora.
+E: Imagine uma folha com dois lados. No lado esquerdo você anota o que tem e o que gastou. No direito, o que deve e o que ganhou. "Devedora" é só o nome do lado esquerdo. Não quer dizer que você está devendo.
+N: Basta UMA conta errada para cortar a letra. Procure "a pagar" e "receita": as duas são credoras.
+K: Quais contas têm natureza devedora?|Ativo (bens e direitos) e despesas. Passivo, patrimônio líquido e receitas são credoras. "A receber" é devedora; "a pagar" é credora.
+V: natureza devedora; natureza credora
+=== 3959252|CT|3.|Plano de contas não é livro
+P: Dizer se o plano de contas é um livro obrigatório que precisa de registro na junta comercial.
+C: O plano de contas guarda os FATOS da empresa ou só a LISTA de nomes das contas?
+I: O plano de contas é livro obrigatório e tem de ser registrado na junta, junto com o diário e o razão. >> Ele é só a lista organizada de contas, um guia interno da empresa. O livro que a lei manda autenticar é o diário.
+E: O caderno de receitas da vovó tem um índice com os nomes dos bolos. O índice ajuda a achar, mas não é o bolo nem o dia em que ele foi feito. O plano de contas é o índice. O diário é onde se escreve o que aconteceu em cada dia.
+N: Quando a frase juntar três coisas ("junto com o diário e o razão"), veja se uma delas é intrusa.
+K: O plano de contas é livro contábil obrigatório?|Não. É a lista organizada das contas, feita para cada empresa. Livro obrigatório, com autenticação, é o diário.
+V: plano de contas; livro diário; livro razão
+=== 2249357|PT|8.|Cinco "que", só três são pronomes
+P: Em quais trechos o "que" é pronome relativo, ou seja, retoma a palavra que vem antes.
+C: Troque o "que" por "o qual" ou "a qual". Se a frase continuar boa, é pronome relativo.
+I: No item I, o "que" vem depois do verbo "dizer". >> Quem diz, diz ISSO. O "que" só liga as duas partes. É conjunção integrante.
+I: *No item II, o "que" vem depois de "cultura" e diz o que ela criou. >> Cabe "a qual" criou. Retoma "cultura".
+I: *No item III, o "que" vem depois de "violência" e diz o que ela faz com as pessoas. >> Cabe "a qual". Retoma o que veio antes.
+I: No item IV, o "que" está no meio de "há que" + verbo. >> "Há que fazer" quer dizer "é preciso fazer". O "que" faz parte da expressão e não retoma nada.
+I: *No item V, o "que" vem depois de "carga genética" e diz o que ela separa. >> Cabe "a qual" nos separa. A resposta é II, III e V, letra D.
+E: O pronome relativo é como um apelido: em vez de repetir "a bola", você diz "que". "Peguei a bola QUE caiu": o "que" é a bola. Já em "acho QUE vai chover", o "que" não é apelido de nada, é só uma cola entre as partes.
+N: Faça o teste em cada item e escreva R ou X do lado. Só depois olhe as letras. E guarde: "há que" + verbo = "é preciso".
+K: Como saber se o "que" é pronome relativo? E em "há que se fazer"?|Troque por "o qual" ou "a qual": se couber, é relativo. Em "há que" + verbo, a ideia é "é preciso", e o "que" não retoma nada.
+V: pronome relativo; conjunção
 # --- erros do Gran 17/12 ---
 === 4911070|LE|2.|Tirou documento sem licença (Simulado PC-PE)
 S: Um policial civil de PE, sem punição anterior, levou um documento da repartição sem autorização. Não revelou segredo nenhum. A chefia quer que ele continue trabalhando.

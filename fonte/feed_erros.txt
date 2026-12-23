@@ -351,3 +351,25 @@ calc|q|fato modificativo: ;; compra à vista ;; recebimento de clientes ;; *baix
 calc|t|CMV = estoque inicial + compras líquidas - estoque final. devolução e imposto recuperável saem das compras
 #! w3-1
 calc|t|empréstimo a coligada vai para o realizável a longo prazo, mesmo vencendo em 6 meses. art. 179, II
+#! w4-3
+delegado|q|pegou os objetos e SÓ DEPOIS bateu no dono para não perder tudo: ;; furto ;; *roubo impróprio ;; roubo próprio ;; =a ordem decide. violência antes: próprio. logo depois: impróprio
+delegado|t|prendeu a pessoa e cobrou da família para soltar? não é roubo. é extorsão mediante sequestro, e nem precisa o resgate ser pago
+banca|q|cabo de vassoura pode aumentar a pena do roubo como arma branca? ;; não, só faca ;; só com perícia ;; *sim, se provado que machuca ;; =perícia e apreensão são dispensáveis quando há outra prova
+delegado|q|arma funciona, mas a munição molhada falhou: ;; crime impossível ;; *tentativa ;; fato atípico ;; =podia ter dado certo? então é tentativa
+banca|t|filho que furta os pais fica isento de pena. só que não vale se a vítima tem 60 anos ou mais. questão deu a idade? use a idade
+futura|t|pegou o carro, deu uma volta e devolveu logo, inteiro, porque quis: furto de uso, não é crime
+#! w9-3
+delegado|q|fugiu da ordem de parada da polícia, sem violência: ;; nada, fugir é direito ;; resistência ;; *desobediência ;; =STJ, tema 1060. bater ou ameaçar é resistência, humilhar é desacato
+#! w2-2
+banca|t|devolveu tudo antes da denúncia? só tem desconto do art. 16 se NÃO houve violência nem grave ameaça. roubo com arma está fora
+#! w5-4
+delegado|q|mexeu no relógio de luz para marcar menos: ;; furto ;; *estelionato ;; dano ;; ="gato" é furto. relógio enganado é estelionato
+banca|t|fraude para prejudicar credores na falência não é estelionato. é crime próprio da lei 11.101, art. 168
+#! w8-11
+calc|th|balancete em pares de colunas // 2: saldo final // 4: movimento e final // 6: inicial, movimento e final // 8: inicial, movimento, saldo do período e final
+#! w2-11
+calc|q|qual destas é conta de resultado? ;; fornecedores ;; imóveis ;; *despesas de pessoal ;; =receita e despesa são resultado. fornecedor é passivo, imóvel é ativo
+calc|t|conta devedora não é dívida. bens, direitos e despesas são devedores. "a pagar" e "receita" são credoras
+calc|t|plano de contas é só a lista das contas. livro com autenticação é o diário
+#! w5-8
+leitura|t|"que" vira "o qual"? pronome relativo. "há que fazer" = é preciso fazer, e aí o "que" não retoma nada

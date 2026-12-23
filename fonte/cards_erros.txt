@@ -283,3 +283,19 @@
 4911113|Como calcular o CMV?|CMV = EI + compras líquidas - EF. Compras líquidas = brutas - devoluções - impostos recuperáveis. Aqui: 150 + 191,5 - 37,5 = 304 mil.
 4911114|Empréstimo a coligada vencendo em 6 meses: circulante?|Não. Vai para o realizável a longo prazo (art. 179, II, da Lei 6.404), qualquer que seja o prazo.
 4911115|Quais contas entram no ANC dessa lista?|Empréstimo a coligada (30), participação em controlada (85), máquinas menos depreciação (126) e software (25): 266 mil.
+# --- erros do Gran 22/12 ---
+4558969|Qual a diferença entre roubo próprio e roubo impróprio?|Próprio: violência ou ameaça antes ou durante, para pegar. Impróprio: logo depois de pegar, para garantir a coisa ou a impunidade (art. 157, § 1º, do CP). A pena é a mesma.
+2703333|Prendeu a vítima e exigiu dinheiro da família para soltar: roubo majorado ou extorsão mediante sequestro?|Extorsão mediante sequestro (art. 159 do CP). Consuma-se com a prisão da vítima, mesmo sem pagamento. Se durar mais de 24 horas, é qualificada.
+3180500|Fugir de ordem de parada da polícia em patrulha é crime?|É desobediência (art. 330 do CP), segundo o STJ, Tema 1060. Não vale dizer que fugia para não ser preso. Só vira resistência se houver violência ou ameaça.
+4591813|Cabe arrependimento posterior no roubo com ameaça, se a coisa for devolvida?|Não. O art. 16 do CP só vale para crime sem violência ou grave ameaça à pessoa. Devolver pode, no máximo, contar como atenuante.
+3958599|Objeto comum, como cabo de vassoura, pode aumentar a pena do roubo como arma branca?|Pode (art. 157, § 2º, VII, do CP), se provado que podia machucar. Perícia e apreensão não são obrigatórias quando há outras provas.
+2582248|Arma que funciona, mas falha por munição molhada: crime impossível ou tentativa?|Tentativa. A falha foi um acaso (ineficácia relativa). Crime impossível só quando o meio NUNCA poderia dar certo (art. 17 do CP).
+2604638|Filho que furta a mãe de 60 anos fica isento de pena?|Não. A isenção do art. 181 do CP não vale se a vítima tem 60 anos ou mais (art. 183, III), se há violência ou grave ameaça, nem para o estranho que participa.
+2700781|O que é furto de uso, e ele é crime?|Usar coisa alheia por pouco tempo e devolver logo, inteira e por vontade própria. Não é crime de furto, porque falta a intenção de ficar com a coisa.
+2228102|Energia elétrica: quando é furto e quando é estelionato?|Furto: "gato", desvio escondido da energia (art. 155, § 3º, do CP). Estelionato: mexer no medidor para enganar a companhia sobre o consumo (STJ).
+3959022|Ato fraudulento na falência, que prejudica credores, é estelionato?|Não. É fraude a credores, art. 168 da Lei 11.101/2005, com reclusão de 3 a 6 anos e multa. A lei especial vence a geral.
+2582656|Qual balancete mostra o movimento do período seguido do saldo desse movimento?|Só o de oito colunas: saldo inicial, movimento, saldo do período e saldo final. O de seis não traz o saldo do período.
+2599661|Fornecedores, caixa, receita de vendas e despesa de pessoal: em que grupo fica cada uma?|Fornecedores: passivo. Caixa: ativo. Receita de vendas e despesa de pessoal: resultado.
+2677974|Quais contas têm natureza devedora?|Ativo (bens e direitos) e despesas. Passivo, patrimônio líquido e receitas são credoras. "A receber" é devedora; "a pagar" é credora.
+3959252|O plano de contas é livro contábil obrigatório?|Não. É a lista organizada das contas, feita para cada empresa. Livro obrigatório, com autenticação, é o diário.
+2249357|Como saber se o "que" é pronome relativo? E em "há que se fazer"?|Troque por "o qual" ou "a qual": se couber, é relativo. Em "há que" + verbo, a ideia é "é preciso", e o "que" não retoma nada.

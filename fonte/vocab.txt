@@ -382,3 +382,25 @@ imposto recuperável|imposto da compra que volta como crédito, por isso sai do 
 coligada|empresa em que outra tem influência significativa|O empréstimo à coligada foi para o longo prazo.
 depreciação|perda de valor do bem pelo uso e pelo tempo|A depreciação da viatura reduz o seu valor no balanço.
 intangível|bem sem corpo físico, como software ou marca|A licença do sistema de inquéritos é ativo intangível.
+# --- palavras do Raio-X dos erros do Gran 22/12 ---
+roubo impróprio|roubo em que a violência vem logo depois de pegar a coisa|Ele já estava com a bolsa quando empurrou a dona: roubo impróprio.
+extorsão mediante sequestro|prender alguém para cobrar um preço pela liberdade|A família recebeu a ligação pedindo resgate: extorsão mediante sequestro.
+desobediência|crime de não cumprir ordem legal de funcionário público|O motorista ignorou a ordem de parada e respondeu por desobediência.
+denúncia|pedido do MP que dá início ao processo criminal|O juiz recebeu a denúncia contra o assaltante.
+potencialidade lesiva|capacidade de machucar|A testemunha confirmou a potencialidade lesiva da barra de ferro.
+arma branca|objeto que fere sem ser arma de fogo, como faca|O assaltante mostrou uma arma branca à vítima.
+latrocínio|roubo com morte da vítima causada pela violência|O delegado tratou o caso como latrocínio, e não como homicídio.
+monossubsistente|crime que se faz num ato só, sem dar para dividir em passos|A injúria falada é monossubsistente e não aceita tentativa.
+ineficácia absoluta|quando o meio usado nunca poderia dar certo|Arma de brinquedo para matar a tiros é caso de ineficácia absoluta.
+isenção de pena|quando há crime, mas a lei manda não punir|O filho pediu a isenção de pena, mas a mãe tinha 65 anos.
+rompimento de obstáculo|quebrar ou forçar o que protege a coisa, como porta ou cadeado|A perícia no cadeado provou o rompimento de obstáculo.
+furto de uso|pegar só para usar um pouco e devolver logo, sem querer ficar|Devolveu a moto inteira em uma hora: a defesa alegou furto de uso.
+estelionato|enganar alguém para ter vantagem e causar prejuízo|O golpe do falso boleto foi registrado como estelionato.
+vantagem ilícita|ganho que a lei não permite|Ele obteve vantagem ilícita ao enganar o comprador.
+credor|quem tem dinheiro a receber|O credor procurou a delegacia para denunciar a fraude.
+falência|processo de quem não consegue pagar as dívidas da empresa|O sócio escondeu bens antes da falência.
+plano de contas|lista organizada de todas as contas que a empresa usa|O contador consultou o plano de contas antes de lançar a compra.
+conta de resultado|conta de receita ou de despesa|O gasto com combustível da viatura é conta de resultado.
+natureza devedora|conta que aumenta pelo lado do débito, como bens e despesas|A conta caixa tem natureza devedora.
+livro diário|livro que registra os fatos da empresa dia a dia|O perito achou a venda falsa no livro diário.
+pronome relativo|palavra que retoma o termo anterior, como "o qual"|Em "o policial que chegou", o "que" é pronome relativo.

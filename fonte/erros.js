@@ -245,6 +245,23 @@ const GRAN12=[['4911070',LE,'2.','Tirou documento sem licença (Simulado PC-PE)'
 ['4911115',CT,'8.','Ativo não circulante (Simulado PC-PE)']
 ].map(g=>({id:'g'+g[0],q:g[0],disc:g[1],ch:g[2],a:g[3],o:'Questões erradas no Gran (17/12)',url:''}));
 G.push(...GRAN12);
+const GRAN13=[['4558969',DP,'7.','A violência veio depois de pegar'],
+['2703333',DP,'7.','Prendeu a pessoa para pedir resgate'],
+['3180500',DP,'11.','Fugiu da ordem de parada (PC-PE Delegado 2024)'],
+['4591813',DP,'3.','Devolveu o quadro, mas tinha ameaçado'],
+['3958599',DP,'7.','Cabo de vassoura é arma?'],
+['2582248',DP,'7.','Atirou e a munição estava molhada'],
+['2604638',DP,'7.','Furtou a loja da mãe de 60 anos'],
+['2700781',DP,'7.','Pegou o carro só para dar uma volta'],
+['2228102',DP,'8.','Enganou o relógio da luz'],
+['3959022',DP,'8.','Fraude na falência tem nome próprio'],
+['2582656',CT,'7.','Qual balancete mostra o saldo do período'],
+['2599661',CT,'3.','Cada conta na sua gaveta'],
+['2677974',CT,'3.','Contas de natureza devedora'],
+['3959252',CT,'3.','Plano de contas não é livro'],
+['2249357',PT,'8.','Cinco "que", só três são pronomes']
+].map(g=>({id:'g'+g[0],q:g[0],disc:g[1],ch:g[2],a:g[3],o:'Questões erradas no Gran (22/12)',url:''}));
+G.push(...GRAN13);
 const DISCS=[DC,DA,DP,PP,LE,PT,IN,RL,CT,ES];
 const MOT=['','Não sabia o conteúdo','Confundi conceitos','Interpretei errado','Desatenção','Chutei'];
 let own={},stt={},filtro='prontas',fdisc='';
