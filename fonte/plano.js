@@ -48,7 +48,7 @@ function marca(id,v){
 const bt=(a,t,cls)=>`<button type="button" class="${cls||'xbtn2'}" ${a}>${t}</button>`;
 const lk=(u,t)=>`<a class="ps-go" href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`;
 /* 3D do capítulo: abre só as cenas dele, uma depois da outra. O 3D guarda no mesmo aparelho o que já foi visto */
-const DENTRO=/github\.io$|^(localhost|127\.0\.0\.1)$/.test(location.hostname),CH3={contabilidade:'contab',estatistica:'estat',logica:'logica',penal:'penal',processo:'processo'};
+const DENTRO=/github\.io$|^(localhost|127\.0\.0\.1)$/.test(location.hostname),CH3={contabilidade:'contab',estatistica:'estat',logica:'logica',penal:'penal',processo:'processo',portugues:'portugues'};
 const vistas=id=>{const[a,L]=M.T3[id];try{const s=JSON.parse(localStorage.getItem('pcpe3d-'+CH3[a])||'{}').cenas||{};return L.filter(x=>s[x]).length;}catch(e){return 0;}};
 const bt3=(id,t,cls)=>M.T3[id]?`<a class="${cls||'xbtn2'}" href="${DENTRO?'':'https://letslytherin.github.io/pcpe-estudo/'}3d-${M.T3[id][0]}.html#r=${M.T3[id][1].join(',')}"${DENTRO?'':' target="_blank" rel="noopener"'}>${t}</a>`:'';
 function leitura(id){
