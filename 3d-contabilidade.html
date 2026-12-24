@@ -514,7 +514,7 @@ function cidade(info){modo='cidade';palco=null;nova();const nt=noite();cena.fog=
  ajusta(true);sujo=true;}
 const b_alt={1:5.4,2:4.2,3:3.8,4:5.2,5:5.8,6:4.4,7:4.2,8:6.8,9:6.8,10:3.8,11:8.4};
 function arvore(g,x,z,k){C(g,.14*k,.8*k,0x7a5636,x,.3,z);E(g,.75*k,noite()?0x2f7d56:0x58a868,x,1.55*k,z);E(g,.5*k,noite()?0x3a9166:0x6dbd7a,x+.3*k,2*k,z+.1);}
-function foca(n){if(modo!=='cidade')return;const l=lotes[n-1],d0=orb.d,c0=orb.c.clone(),c1=new T.Vector3(l[0],1.8,l[1]),a0=orb.az,p0=orb.po,d1=W/H<1?24:20;anima(1.1,t=>{const e=ease(t);orb.c.lerpVectors(c0,c1,e);orb.d=d0+(d1-d0)*e;orb.az=a0+(.45-a0)*e;orb.po=p0+(1.05-p0)*e;});}
+function foca(n){if(modo!=='cidade')return;labs.forEach((l,i)=>{l.on=i===n-1;});const l=lotes[n-1],d0=orb.d,c0=orb.c.clone(),c1=new T.Vector3(l[0],1.8,l[1]),a0=orb.az,p0=orb.po,d1=W/H<1?24:20;anima(1.1,t=>{const e=ease(t);orb.c.lerpVectors(c0,c1,e);orb.d=d0+(d1-d0)*e;orb.az=a0+(.45-a0)*e;orb.po=p0+(1.05-p0)*e;});}
 
 /* ---------- palcos ---------- */
 const TX=()=>({ink:css('--ink'),deb:css('--deb'),cre:css('--cre'),papel:css('--papel'),lin:css('--lin')});
