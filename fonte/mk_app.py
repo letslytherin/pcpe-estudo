@@ -39,13 +39,15 @@ head='''<!doctype html>
 '''
 title=re.search(r'<title>.*?</title>',s).group(0)
 s=s.replace(title,'',1)
+s=s.replace('href="https://letslytherin.github.io/pcpe-estudo/3d-contabilidade.html" target="_blank" rel="noopener"','href="3d-contabilidade.html"')
 body=s
 sw='''<script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));</script>'''
 html=head+title+'\n</head>\n<body>\n'+body+'\n'+sw+'\n</body>\n</html>\n'
 open(os.path.join(OUT,'index.html'),'w',encoding='utf-8').write(html)
 import glob as _g
 _lv=sorted(_g.glob(os.path.join(OUT,'livros','*.json')))
-LIV=','.join("'livros/%s'"%os.path.basename(f) for f in _lv)
+_lv+=sorted(_g.glob(os.path.join(OUT,'3d-*.html')))
+LIV=','.join("'%s'"%os.path.relpath(f,OUT).replace(os.sep,'/') for f in _lv)
 ver=hashlib.sha1(html.encode()+b''.join(open(f,'rb').read() for f in _lv)).hexdigest()[:10]
 open(os.path.join(OUT,'manifest.webmanifest'),'w',encoding='utf-8').write(json.dumps({
  "name":"PC-PE Estudo","short_name":"PC-PE","description":"Coach diário de estudo e TAF para Agente da PC-PE",
@@ -61,7 +63,7 @@ self.addEventListener('fetch',e=>{
   const r=e.request;if(r.method!=='GET')return;
   const u=new URL(r.url);
   if(u.pathname.endsWith('.mp3'))return;
-  if(r.mode==='navigate'){e.respondWith(fetch(r).then(res=>{const cp=res.clone();caches.open(CACHE).then(c=>c.put('index.html',cp));return res;}).catch(()=>caches.match('index.html')));return;}
+  if(r.mode==='navigate'){const pg=(u.pathname.match(/3d-[a-z-]+\\.html$/)||['index.html'])[0];e.respondWith(fetch(r).then(res=>{if(res.ok){const cp=res.clone();caches.open(CACHE).then(c=>c.put(pg,cp));}return res;}).catch(()=>caches.match(pg)));return;}
   if(u.origin===location.origin||u.hostname.endsWith('fonts.googleapis.com')||u.hostname.endsWith('fonts.gstatic.com')){
     e.respondWith(caches.match(r).then(hit=>{const net=fetch(r).then(res=>{if(res.ok||res.type==='opaque'){const cp=res.clone();caches.open(CACHE).then(c=>c.put(r,cp));}return res;}).catch(()=>hit);return hit||net;}));}
 });

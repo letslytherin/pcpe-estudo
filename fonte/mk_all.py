@@ -251,6 +251,7 @@ abas='''  </div>
   <div id="banco" role="tabpanel" aria-labelledby="tb-banco" hidden></div>
   <div id="livros" role="tabpanel" aria-labelledby="tb-livros" hidden></div>
   <div id="anim" role="tabpanel" aria-labelledby="tb-anim" hidden>
+    <section class="card tresd"><h2>Contabilidade em 3D: Operação Espuma Azul</h2><p>Investigue uma lavanderia de fachada e aprenda os 11 tópicos do edital. Tem treino, simulado, banco de erro e redação.</p><p class="tresd-l"><a class="tresd-b" href="https://letslytherin.github.io/pcpe-estudo/3d-contabilidade.html" target="_blank" rel="noopener">Abrir o 3D</a></p></section>
     <p class="hint">Escolha a disciplina. Cada uma tem cinco cenas curtas com palitinhos; a cena começa sozinha quando aparece na tela, e a regra fica logo abaixo.</p>
     <div class="dchips" id="anim-disc" aria-label="Disciplinas"></div>
     <nav id="anim-nav" aria-label="Cenas"></nav>
