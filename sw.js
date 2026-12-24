@@ -1,5 +1,5 @@
-const CACHE='pcpe-01ae526b11';
-const CORE=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','livros/contabilidade-geral.json','livros/direito-administrativo.json','livros/direito-constitucional.json','livros/direito-penal.json','livros/direito-processual-penal.json','livros/estatistica.json','livros/informatica.json','livros/legislacao-estadual.json','livros/portugues.json','livros/raciocinio-logico.json','3d-contabilidade.html','3d-estatistica.html'];
+const CACHE='pcpe-c01865b020';
+const CORE=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','livros/contabilidade-geral.json','livros/direito-administrativo.json','livros/direito-constitucional.json','livros/direito-penal.json','livros/direito-processual-penal.json','livros/estatistica.json','livros/informatica.json','livros/legislacao-estadual.json','livros/portugues.json','livros/raciocinio-logico.json','3d-contabilidade.html','3d-estatistica.html','3d-logica.html'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
 self.addEventListener('fetch',e=>{
