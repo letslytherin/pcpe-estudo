@@ -56,6 +56,8 @@ T: Abolitio criminis => a lei apaga o crime; some a pena, mas fica o dever de re
 R: 2.|Crime fora do Brasil|Navio brasileiro em alto-mar conta como Brasil. Fora disso, alguns crimes são punidos aqui de qualquer jeito e outros dependem de condições.
 T: Sem condição => contra a VIDA ou a LIBERDADE do Presidente, contra patrimônio, fé pública ou administração pública, e genocídio por brasileiro ou por quem mora aqui ;; Com condições => brasileiro que comete crime lá fora: tem que entrar no Brasil e ser crime lá também, entre outras
 R: 3.|Devolver e obedecer|Devolver a coisa só baixa a pena se não houve violência nem ameaça. "Meu chefe mandou" só serve se a ordem não era claramente ilegal. Legítima defesa é na hora: depois é vingança.
+R: 3.|Um fato novo quebrou a corrente|A vítima fugiu do assalto e morreu atropelada longe dali. Se um fato novo, sozinho, causou a morte, a pessoa só responde pelo que já tinha feito (art. 13, § 1º). Por isso não é latrocínio.
+T: Morte causada pela violência do roubo => latrocínio ;; Morte causada SÓ por um fato novo => a morte não entra na conta dele
 R: 4.|Homicídio: qualifica ou aumenta|Feminicídio é matar a mulher. Matar o filho dela para fazê-la sofrer é outro crime, o do art. 121-B. Privilégio combina com qualificadora do MODO (emboscada), não com a do MOTIVO.
 R: 5.|Só responde pelo que dava para prever|Se ninguém podia prever a morte, sobra só a lesão. Lesão contra a mulher em casa não depende da vontade dela para virar processo.
 R: 6.|Perseguição e trabalho escravo|Perseguir é repetir: uma vez só não é. Trabalho escravo não precisa de corrente: jornada exaustiva ou condição degradante já bastam.
@@ -63,8 +65,23 @@ R: 7.|Tomar a coisa: siga a ordem dos fatos|Desenhe setas: o que veio primeiro, 
 T: Furto => pegou sem violência ;; Roubo próprio => violência ANTES ou durante, para pegar ;; Roubo impróprio => pegou e DEPOIS usou violência, para ficar com a coisa ou escapar ;; Extorsão => obriga a vítima a fazer algo; já vale com o constrangimento ;; Extorsão mediante sequestro => prende a pessoa e pede resgate
 R: 7.|Falhou, desistiu ou era impossível|Fugir de medo da polícia não é desistir: é tentativa.
 T: Desistência voluntária => podia continuar e não quis ;; Tentativa => queria continuar e não conseguiu ;; Crime impossível => aquele meio NUNCA daria certo
+R: 7.|Violência contra quem ou contra o quê|Leu "violência"? Pergunte contra quem. Roubo pede PESSOA. Deixar a pessoa sem defesa, com remédio ou hipnose, também é roubo.
+T: Violência contra a pessoa => roubo ;; Violência contra a porta ou o cadeado => furto qualificado ;; Vítima posta sem defesa => roubo, por violência imprópria
+R: 7.|Pagou por medo ou por engano|No falso sequestro por telefone existe mentira, mas a vítima paga por MEDO. Então é extorsão. Cobrar propina com ameaça também é.
+T: Entregou com MEDO => extorsão ;; Entregou ENGANADA, achando que estava tudo certo => estelionato
+R: 7.|Quando o crime já está completo|Na extorsão, ninguém precisa receber o dinheiro (Súmula 96 do STJ). No roubo impróprio, o que completa é a violência ou a ameaça, logo depois de pegar.
+T: Extorsão => completa quando a vítima é obrigada a agir ;; Roubo impróprio => completa com a violência ou a ameaça ;; Só pegou, sem violência => ainda é furto
+R: 7.|Usar e devolver não é largar|No furto de uso, a pessoa só queria usar e DEVOLVE logo, inteiro, onde pegou. Se ABANDONOU em outro lugar, é furto.
+R: 7.|O perdão da família tem três furos|Filho que furta o pai ou a mãe, em regra, fica sem pena. Mas a regra cai se a vítima tem 60 ANOS ou mais, se houve violência ou ameaça à pessoa, e para o amigo de fora que ajudou.
+R: 7.|O que aumenta a pena do roubo|Arma BRANCA voltou à lei com o Pacote Anticrime, em 2019. Ônibus vazio não serve para aumentar a pena-base, segundo o STJ.
+T: Arma branca => de 1/3 até metade ;; Arma de fogo => 2/3 ;; Arma de fogo de uso restrito ou proibido => pena em DOBRO
 R: 8.|Gato de luz: escondido ou enganando|Pense no que a pessoa fez com a companhia: pegou escondido ou contou uma mentira?
 T: Desviar a energia escondido => furto ;; Mexer no medidor para enganar => estelionato
+R: 8.|Esquecido, perdido ou recebido|Coisa esquecida ainda tem dona, que sabe onde deixou. E só há receptação simples se a pessoa SABIA que a coisa veio de crime. Se a questão não diz que sabia, não invente.
+T: Levar coisa ESQUECIDA => furto ;; Ficar com coisa PERDIDA => apropriação de coisa achada ;; Receber SABENDO que veio de crime => receptação
+R: 8.|Policial não é sempre peculato|Veja se o dinheiro chegou por causa do CARGO. O policial de férias que inventou uma fiança enganou a vítima: é estelionato.
+T: Peculato => fica com o bem que tem por causa do cargo ;; Peculato por erro de outrem => a pessoa erra sozinha e ele recebe no exercício do cargo ;; Estelionato => ele cria a mentira
+R: 8.|Estelionato não depende mais da vítima|A Lei 15.397/2026 acabou com a regra da representação. Hoje a ação é pública INCONDICIONADA. Questão antiga ainda traz a regra velha.
 R: 10.|O verbo dá o nome do crime|Leia só o verbo e responda.
 T: EXIGIR => concussão ;; SOLICITAR, receber ou aceitar promessa => corrupção passiva ;; Deixar de agir por sentimento ou interesse pessoal => prevaricação
 R: 11.|Fugir da ordem de parada|É desobediência. Só vira resistência com violência ou ameaça.

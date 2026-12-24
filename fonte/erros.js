@@ -262,6 +262,20 @@ const GRAN13=[['4558969',DP,'7.','A violência veio depois de pegar'],
 ['2249357',PT,'8.','Cinco "que", só três são pronomes']
 ].map(g=>({id:'g'+g[0],q:g[0],disc:g[1],ch:g[2],a:g[3],o:'Questões erradas no Gran (22/12)',url:''}));
 G.push(...GRAN13);
+const GRAN14=[['1864498',DP,'7.','O falso sequestro da neta'],
+['1864514',DP,'7.','Quando o roubo impróprio fica completo'],
+['2070361',DP,'7.','Largou o carro longe, quatro horas depois'],
+['2070531',DP,'7.','Cobrou a propina com ameaça'],
+['2249563',DP,'7.','Hipnotizou para levar as coisas'],
+['2289454',DP,'8.','O policial de férias e a fiança inventada'],
+['2289469',DP,'8.','O aparelho esquecido no cinema'],
+['2345908',DP,'7.','O dinheiro foi apreendido na porta do presídio'],
+['2345965',DP,'7.','O que o Pacote Anticrime mudou no roubo'],
+['2573569',DP,'7.','O ônibus vazio e outras quatro frases'],
+['2582243',DP,'3.','A vítima correu e foi atropelada'],
+['2582550',DP,'7.','Arrombou a casa do pai de 62 anos']
+].map(g=>({id:'g'+g[0],q:g[0],disc:g[1],ch:g[2],a:g[3],o:'Questões erradas no Gran (23/12)',url:''}));
+G.push(...GRAN14);
 const DISCS=[DC,DA,DP,PP,LE,PT,IN,RL,CT,ES];
 const MOT=['','Não sabia o conteúdo','Confundi conceitos','Interpretei errado','Desatenção','Chutei'];
 let own={},stt={},filtro='prontas',fdisc='';

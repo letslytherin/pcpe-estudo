@@ -373,3 +373,18 @@ calc|t|conta devedora não é dívida. bens, direitos e despesas são devedores.
 calc|t|plano de contas é só a lista das contas. livro com autenticação é o diário
 #! w5-8
 leitura|t|"que" vira "o qual"? pronome relativo. "há que fazer" = é preciso fazer, e aí o "que" não retoma nada
+#! w4-3
+delegado|q|golpe do falso sequestro por telefone, vítima paga com medo: ;; estelionato ;; *extorsão ;; extorsão mediante sequestro ;; =pagou por medo, não por bom negócio. e ninguém foi sequestrado de verdade
+banca|t|roubo impróprio só fica completo com a violência ou a ameaça, logo depois de pegar. antes disso, o nome ainda é furto
+futura|t|largar não é devolver. pegou o carro e abandonou longe, horas depois? furto. no furto de uso, a coisa volta logo, inteira, para o lugar dela
+delegado|q|agente público usa ameaça para cobrar a propina que prometeram a ele: ;; corrupção passiva ;; *extorsão ;; não é crime, era dívida ;; =propina nunca é dívida. só aceitar a promessa seria corrupção passiva
+banca|q|deu sonífero para a vítima e levou o celular: ;; furto ;; estelionato ;; *roubo ;; =tirou a chance de defesa por qualquer meio: é a violência imprópria, art. 157
+delegado|t|extorsão com o dinheiro apreendido antes de chegar ao criminoso: completa do mesmo jeito. súmula 96 do STJ
+dobradas|q|o que o pacote anticrime colocou no roubo? ;; concurso de pessoas ;; *aumento por arma branca ;; vítima presa durante o roubo ;; =os outros já estavam na lei. todos aumentam a pena, mas a pergunta era o que chegou em 2019
+banca|t|roubo em ônibus vazio: o STJ não deixa aumentar a pena-base só por ser ônibus. o que pesa é o perigo para muita gente
+leitura|t|leu "violência"? complete: contra quem ou contra o quê? contra pessoa é roubo. contra a porta é furto qualificado
+#! w5-4
+delegado|q|policial de férias inventa uma fiança e embolsa o dinheiro: ;; peculato ;; *estelionato ;; apropriação indébita ;; =não recebeu por causa do cargo e foi ele quem criou a mentira
+banca|t|coisa esquecida não é coisa perdida. a dona sabe onde deixou. levar é furto. e receptação simples exige saber que veio de crime
+#! w2-2
+delegado|q|vítima foge do assalto e morre atropelada longe dali. o assaltante, que não levou nada, responde por: ;; latrocínio ;; roubo e homicídio ;; *tentativa de roubo ;; =o atropelamento é causa nova que sozinha matou. art. 13, § 1º

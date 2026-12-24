@@ -299,3 +299,16 @@
 2677974|Quais contas têm natureza devedora?|Ativo (bens e direitos) e despesas. Passivo, patrimônio líquido e receitas são credoras. "A receber" é devedora; "a pagar" é credora.
 3959252|O plano de contas é livro contábil obrigatório?|Não. É a lista organizada das contas, feita para cada empresa. Livro obrigatório, com autenticação, é o diário.
 2249357|Como saber se o "que" é pronome relativo? E em "há que se fazer"?|Troque por "o qual" ou "a qual": se couber, é relativo. Em "há que" + verbo, a ideia é "é preciso", e o "que" não retoma nada.
+# --- erros do Gran 23/12 ---
+1864498|Golpe do falso sequestro por telefone: estelionato ou extorsão?|Extorsão (art. 158 do CP). A vítima paga por MEDO, e não por achar que faz um bom negócio. Não é extorsão mediante sequestro, porque ninguém foi sequestrado de verdade.
+1864514|Em que momento o roubo impróprio se consuma?|Quando a pessoa usa a violência ou a grave ameaça, logo depois de pegar a coisa. Antes disso, só havia furto (art. 157, § 1º, do CP).
+2070361|Pegou um carro e, horas depois, abandonou em outro lugar: é furto de uso?|Não. É furto. O furto de uso exige devolver logo, a coisa inteira, no lugar de onde saiu ou ao dono. Abandonar não é devolver.
+2070531|Funcionário usa violência ou ameaça para cobrar a propina prometida: qual é o crime?|Extorsão (art. 158 do CP). A propina é vantagem indevida, e a violência ou ameaça muda o nome do crime. Só aceitar a promessa seria corrupção passiva.
+2249563|Deixar a vítima sem defesa, com remédio ou hipnose, e levar as coisas dela: furto ou roubo?|Roubo. É a violência imprópria: reduzir a vítima à impossibilidade de resistência, por qualquer meio (art. 157, caput, do CP).
+2289454|Policial de férias mente que há fiança e fica com o dinheiro: peculato ou estelionato?|Estelionato (art. 171 do CP). Ele não recebeu por causa do cargo e foi ele quem enganou a vítima. No peculato por erro de outrem (art. 313), a pessoa erra sozinha e o funcionário recebe no exercício do cargo.
+2289469|Pegar para si coisa ESQUECIDA num lugar conhecido é furto ou apropriação de coisa achada?|Furto. Coisa esquecida não é coisa perdida: a dona sabe onde deixou. E receptação simples (art. 180 do CP) exige SABER que a coisa é produto de crime.
+2345908|Na extorsão, se a polícia apreende o dinheiro antes de o criminoso receber, é tentativa?|Não. É extorsão consumada. O crime se completa quando a vítima é obrigada a agir, mesmo sem a vantagem ser recebida (Súmula 96 do STJ).
+2345965|O que o Pacote Anticrime (Lei 13.964/2019) colocou no crime de roubo?|O aumento por ARMA BRANCA (1/3 até metade, art. 157, § 2º, VII, do CP) e a pena em dobro por arma de fogo de uso restrito ou proibido (§ 2º-B).
+2573569|Hoje, o estelionato depende de representação da vítima?|Não. A Lei 15.397/2026 revogou o § 5º do art. 171 do CP. A ação é pública incondicionada. Questões antigas ainda trazem a regra velha.
+2582243|A vítima foge do assalto e morre atropelada longe dali: é latrocínio?|Não. O atropelamento é causa nova que, sozinha, produziu a morte (art. 13, § 1º, do CP). Sem levar nada, responde por tentativa de roubo, com aumento pela arma de fogo.
+2582550|Violência contra a porta para furtar: é roubo?|Não. Roubo exige violência ou grave ameaça à PESSOA. Quebrar porta ou cadeado para furtar é furto qualificado por rompimento de obstáculo (art. 155, § 4º, I, do CP).

@@ -404,3 +404,19 @@ conta de resultado|conta de receita ou de despesa|O gasto com combustível da vi
 natureza devedora|conta que aumenta pelo lado do débito, como bens e despesas|A conta caixa tem natureza devedora.
 livro diário|livro que registra os fatos da empresa dia a dia|O perito achou a venda falsa no livro diário.
 pronome relativo|palavra que retoma o termo anterior, como "o qual"|Em "o policial que chegou", o "que" é pronome relativo.
+# --- palavras do Raio-X dos erros do Gran 23/12 ---
+extorsão|obrigar alguém, com violência ou ameaça, a fazer algo que dê vantagem|A cobrança de "taxa de proteção" ao comerciante foi tratada como extorsão.
+ludibriar|enganar, fazer de bobo|O golpista conseguiu ludibriar três moradores no mesmo dia.
+plurissubsistente|crime que se faz em vários passos e dá para parar no meio|O furto é plurissubsistente: escolher, pegar e sair.
+consumar|completar o crime, com tudo o que a lei descreve|O furto se consumou quando ele saiu com o celular.
+subtrair|tirar a coisa de alguém, sem permissão|O suspeito confessou subtrair peças do depósito.
+incorrer|cair em, cometer|Quem ameaça a testemunha pode incorrer em crime.
+violência imprópria|deixar a vítima sem poder reagir, sem bater nem ameaçar|Pôr sonífero na bebida para levar a carteira é violência imprópria.
+peculato|funcionário público que fica com bem que recebeu por causa do cargo|O escrivão que levou o dinheiro apreendido respondeu por peculato.
+receptação|comprar, receber ou esconder coisa que sabe que veio de crime|Comprou a moto sabendo que era furtada: receptação.
+apropriação de coisa achada|ficar com coisa perdida e não devolver nem entregar à autoridade|Achou uma carteira perdida na rua e ficou com ela: apropriação de coisa achada.
+incorporação patrimonial|juntar a coisa ao que é seu, como se fosse dono|Ele guardou o relógio com intenção de incorporação patrimonial.
+dispositivo|parte de uma lei, como artigo, parágrafo ou inciso|O delegado citou o dispositivo que trata do roubo.
+pena-base|primeira etapa da conta da pena, de onde o juiz parte|O juiz fixou a pena-base no mínimo.
+esbulho possessório|invadir terreno ou prédio alheio para tomar a posse|O grupo armado que tomou o sítio respondeu por esbulho possessório.
+concausa|outra causa que se junta à ação para dar o resultado|O laudo mostrou que o incêndio no hospital foi uma concausa da morte.

@@ -2,6 +2,144 @@
 # === código|disciplina|capítulo|título  S: história  P: o que pede  C: pista  A: alternativa traduzida (* = certa) >> por quê
 # E: explicação como para uma criança (opcional)
 # I: item de julgar (* = certo) >> por quê  N: na próxima  K: cartão pergunta|resposta  V: palavras do vocab.txt
+# --- erros do Gran 23/12 ---
+=== 1864498|DP|7.|O falso sequestro da neta
+S: Jamil ligou para Lurdes e fingiu que a neta dela tinha sido sequestrada. Com medo, Lurdes mandou dinheiro para a conta de um comparsa. A neta nunca foi sequestrada.
+P: Dizer se o crime de Jamil foi estelionato.
+C: Houve mentira, é verdade. Mas Lurdes pagou porque foi ENGANADA num negócio ou porque ficou com MEDO?
+I: O que Jamil fez foi estelionato. >> Foi extorsão (art. 158 do CP). A mentira serviu para assustar. Lurdes pagou por medo do que fariam com a neta, e isso é grave ameaça.
+E: Um menino diz: "troca comigo, esta figurinha é rara", e é mentira. Você troca feliz. Isso é enganar. Outro diz: "peguei seu cachorro, só devolvo se me der a bola", e é mentira também. Você entrega a bola tremendo de medo. A mentira virou ameaça, e ameaçar para ganhar é extorsão.
+N: Pergunte como a vítima entregou o dinheiro. Entregou contente, achando bom negócio = estelionato. Entregou com medo = extorsão. E não é extorsão mediante sequestro, porque ninguém foi preso.
+K: Golpe do falso sequestro por telefone: estelionato ou extorsão?|Extorsão (art. 158 do CP). A vítima paga por MEDO, e não por achar que faz um bom negócio. Não é extorsão mediante sequestro, porque ninguém foi sequestrado de verdade.
+V: estelionato; extorsão; ludibriar
+=== 1864514|DP|7.|Quando o roubo impróprio fica completo
+P: Dizer se o roubo impróprio nunca aceita tentativa porque ficaria completo ANTES da violência ou da ameaça.
+C: Esqueça a primeira parte, cheia de palavras difíceis. Leia só o motivo, depois do "pois". Sem violência, já existe roubo?
+I: O roubo impróprio não aceita tentativa, porque já está completo antes da violência ou da ameaça. >> O motivo está ao contrário. Antes da violência só existe furto. É a violência ou a ameaça, logo depois de pegar, que completa o roubo impróprio (art. 157, § 1º, do CP).
+E: Para fazer um bolo de chocolate, você mistura a massa e depois põe o chocolate. Antes do chocolate, é só um bolo comum. No roubo impróprio, pegar a coisa é a massa e a violência é o chocolate. Sem a violência, ainda é só furto.
+N: Em frase com "pois" ou "porque", confira o motivo separado. Motivo errado derruba a frase inteira. Os livros discutem se cabe tentativa no roubo impróprio, mas aqui você nem precisava saber disso.
+K: Em que momento o roubo impróprio se consuma?|Quando a pessoa usa a violência ou a grave ameaça, logo depois de pegar a coisa. Antes disso, só havia furto (art. 157, § 1º, do CP).
+V: roubo impróprio; plurissubsistente; consumar
+=== 2070361|DP|7.|Largou o carro longe, quatro horas depois
+S: Um homem fugia da polícia. No caminho, pegou um carro, sem ameaçar ninguém. Quatro horas depois, largou o carro em outro lugar.
+P: Dizer se isso é só furto de uso e, por isso, não é crime.
+C: Ele DEVOLVEU o carro ou só ABANDONOU?
+I: Ele não cometeu crime, porque foi só furto de uso. >> No furto de uso, a pessoa devolve logo, inteiro e no lugar de onde tirou. Ele largou o carro longe, horas depois, e o dono ficou sem. É furto.
+E: Você pega a bicicleta do primo sem pedir, dá uma volta e põe de volta na garagem dele. Isso é usar. Agora imagine largar a bicicleta em outro bairro e ir embora. O primo ficou sem bicicleta. Largar não é devolver.
+N: Compare com o falso manobrista, que devolveu o carro por vontade própria. Procure o verbo: DEVOLVEU pode ser furto de uso. ABANDONOU é furto.
+K: Pegou um carro e, horas depois, abandonou em outro lugar: é furto de uso?|Não. É furto. O furto de uso exige devolver logo, a coisa inteira, no lugar de onde saiu ou ao dono. Abandonar não é devolver.
+V: furto de uso; atípico; subtrair
+=== 2070531|DP|7.|Cobrou a propina com ameaça
+S: Agenor andava de moto sem capacete. Para não levar multa, prometeu 400 reais ao agente de trânsito Roberto, para pagar na semana seguinte. A questão imagina que Roberto aceitou e que Agenor não pagou.
+P: Dizer se Roberto comete extorsão caso use violência ou ameaça para cobrar esse dinheiro.
+C: Roberto tinha DIREITO de receber esse dinheiro? E de que jeito ele cobrou?
+I: *Se Roberto usar violência ou ameaça para receber o dinheiro prometido, comete extorsão. >> Propina nunca é dívida de verdade: é vantagem indevida. Obrigar alguém a pagar com violência ou ameaça é extorsão (art. 158 do CP).
+E: Um colega promete uma bala para o fiscal da sala não contar uma bagunça. Depois não dá a bala. O fiscal não pode reclamar, porque o trato já era errado. E, se ele empurrar o colega para tomar a bala, fez outra coisa errada, ainda pior.
+N: Separe os momentos. Só aceitar a promessa = corrupção passiva. Cobrar depois com violência ou ameaça = extorsão. Ser funcionário público não impede que o crime seja extorsão.
+K: Funcionário usa violência ou ameaça para cobrar a propina prometida: qual é o crime?|Extorsão (art. 158 do CP). A propina é vantagem indevida, e a violência ou ameaça muda o nome do crime. Só aceitar a promessa seria corrupção passiva.
+V: extorsão; vantagem ilícita; incorrer
+=== 2249563|DP|7.|Hipnotizou para levar as coisas
+S: Mévio hipnotizou Alberto. Sem conseguir reagir, Alberto teve os bens levados.
+P: O nome do crime e se ele ficou completo.
+C: Não houve soco nem ameaça. Mas Alberto PODIA se defender?
+A: Estelionato completo. >> No estelionato, a vítima entrega a coisa porque foi enganada. Aqui ele estava sem defesa, e a coisa foi tirada.
+A: Furto completo. >> É a armadilha, porque não houve pancada. Só que deixar a vítima sem poder reagir também faz virar roubo.
+A: *Roubo completo. >> A lei inclui no roubo quem deixa a vítima sem poder resistir, "por qualquer meio" (art. 157 do CP). E ele levou os bens, então completou.
+A: Roubo tentado. >> Ele conseguiu levar os bens. Não ficou só na tentativa.
+A: Furto tentado. >> Errou duas vezes: é roubo e foi completo.
+E: Para pegar seu brinquedo, um menino pode empurrar você. Ou pode dar um remédio para você dormir e pegar com calma. Nos dois jeitos, ele tirou sua chance de se defender. A lei trata os dois como roubo.
+N: Remédio para dormir, bebida "batizada", hipnose: a vítima ficou sem defesa por culpa dele? É roubo. Se ela já estava dormindo sozinha, é furto.
+K: Deixar a vítima sem defesa, com remédio ou hipnose, e levar as coisas dela: furto ou roubo?|Roubo. É a violência imprópria: reduzir a vítima à impossibilidade de resistência, por qualquer meio (art. 157, caput, do CP).
+V: violência imprópria; subtrair; consumar
+=== 2289454|DP|8.|O policial de férias e a fiança inventada
+S: Bráulio é policial e estava de férias. Na delegacia, só esperava um amigo. A mãe de um preso achou que podia pagar a fiança a ele. Bráulio viu no sistema que não cabia fiança, mas mentiu, disse um valor e ficou com o dinheiro.
+P: O nome do crime de Bráulio.
+C: Duas perguntas: ele recebeu o dinheiro por causa do trabalho dele? E quem criou a mentira?
+A: Apropriação indébita. >> Nesse crime, a pessoa recebe a coisa de forma correta e só DEPOIS resolve ficar. Ele mentiu desde o começo.
+A: Ficar com coisa que chegou por engano. >> Aqui o erro não foi um acaso. Foi ele quem inventou a fiança.
+A: Peculato por erro de outra pessoa. >> Exige receber no exercício do cargo e que a pessoa erre sozinha. Ele estava de férias e provocou o erro.
+A: *Estelionato. >> Ele mentiu para a mãe, ela acreditou e entregou o dinheiro. Enganar para ganhar é estelionato (art. 171 do CP).
+A: Peculato. >> Exige ter a posse do dinheiro por causa do cargo. De férias e sem cuidar do caso, ele não tinha.
+E: Um aluno que é ajudante da cantina está de folga. Uma mãe pergunta quanto custa o passeio. O passeio é de graça, mas ele diz "dez reais" e guarda no bolso. Ele não pegou dinheiro da cantina. Ele enganou a mãe. Isso é estelionato.
+N: Não marque peculato só porque leu "policial". Confira se o dinheiro chegou por causa do CARGO. A palavra "férias" foi escrita para isso.
+K: Policial de férias mente que há fiança e fica com o dinheiro: peculato ou estelionato?|Estelionato (art. 171 do CP). Ele não recebeu por causa do cargo e foi ele quem enganou a vítima. No peculato por erro de outrem (art. 313), a pessoa erra sozinha e o funcionário recebe no exercício do cargo.
+V: peculato; estelionato; insuscetível
+=== 2289469|DP|8.|O aparelho esquecido no cinema
+S: Renata esqueceu um aparelho na poltrona do cinema e voltou logo para buscar. Estela, funcionária, achou e levou para casa, para ficar com ele. O marido, Alexandre, viu que valia 3.000 reais e anunciou por 1.500.
+P: Dizer o crime de Estela e se Alexandre também cometeu crime.
+C: O aparelho estava PERDIDO ou só ESQUECIDO num lugar certo? E a história diz que Alexandre SABIA de onde ele veio?
+A: Estela furtou, e Alexandre cometeu receptação. >> A parte de Estela está certa. Só que a receptação simples exige SABER que a coisa veio de crime, e a história não diz que ele sabia.
+A: Estela ficou com coisa achada, e Alexandre cometeu receptação qualificada. >> O aparelho não estava perdido. E a forma qualificada exige atividade de comércio.
+A: Estela furtou, e Alexandre cometeu receptação qualificada. >> Um anúncio só não faz dele um comerciante.
+A: *Estela furtou, e Alexandre não cometeu crime. >> Coisa esquecida ainda tem dona, que sabe onde deixou. Levar é furto. Para Alexandre, a história só conta que ele descobriu o VALOR, e não a origem.
+A: Estela ficou com coisa achada, e Alexandre cometeu receptação. >> Erra nos dois: não era coisa perdida, e falta dizer que ele sabia.
+E: Você esquece o estojo na carteira e volta para buscar. O estojo não está perdido: você sabe onde ele está. Quem leva, pega o que é seu. Já o irmão de quem levou só viu um estojo em casa. Se ninguém contou a ele de onde veio, ele não fez nada errado de propósito.
+N: Não complete a história com a sua imaginação. Se a banca não escreveu "sabia que era furtado", não suponha. Muita gente erra esta questão justamente aí.
+K: Pegar para si coisa ESQUECIDA num lugar conhecido é furto ou apropriação de coisa achada?|Furto. Coisa esquecida não é coisa perdida: a dona sabe onde deixou. E receptação simples (art. 180 do CP) exige SABER que a coisa é produto de crime.
+V: receptação; apropriação de coisa achada; incorporação patrimonial
+=== 2345908|DP|7.|O dinheiro foi apreendido na porta do presídio
+S: Alberto e Bruno estão presos. Alberto mandou Bruno pedir dinheiro à esposa, senão Bruno morreria. A esposa levou o dinheiro, mas o policial penal apreendeu tudo na entrada. Alberto não recebeu nada.
+P: O nome do crime e se ele ficou completo ou só na tentativa.
+C: Para a extorsão ficar completa, a pessoa precisa RECEBER o dinheiro?
+A: Tentativa de roubo. >> No roubo, ele mesmo toma a coisa na hora. Aqui ele obrigou a vítima a fazer algo: mandar trazer o dinheiro.
+A: Tentativa de extorsão. >> É a armadilha. Parece tentativa porque ele não recebeu. Só que receber não é necessário.
+A: Roubo completo. >> Ele não tirou nada de ninguém. Dependia de a vítima agir.
+A: *Extorsão completa. >> Ameaçou de morte, e a vítima fez o que ele mandou. Isso já completa o crime (Súmula 96 do STJ).
+A: Não é crime. >> Ameaçar alguém de morte para ganhar dinheiro é crime, dentro ou fora do presídio.
+E: "Manda sua mãe trazer um bolo, senão eu bato em você." Você pede, a mãe traz, mas a professora guarda o bolo na porta. O menino não comeu nem um pedaço. Mesmo assim, a chantagem já aconteceu inteira.
+N: Em extorsão, não olhe se o dinheiro chegou. Olhe se a vítima foi obrigada a agir. Receber é só o final da história, e não faz falta.
+K: Na extorsão, se a polícia apreende o dinheiro antes de o criminoso receber, é tentativa?|Não. É extorsão consumada. O crime se completa quando a vítima é obrigada a agir, mesmo sem a vantagem ser recebida (Súmula 96 do STJ).
+V: extorsão; consumar; atípico
+=== 2345965|DP|7.|O que o Pacote Anticrime mudou no roubo
+P: Qual destes aumentos de pena do roubo foi colocado pela Lei 13.964/2019, o Pacote Anticrime.
+C: Todas as opções aumentam mesmo a pena do roubo. A pergunta é outra: qual delas chegou em 2019?
+A: *Usar arma branca, como uma faca. >> Tinha saído da lei em 2018 e voltou em 2019, no inciso VII do § 2º do art. 157 do CP.
+A: Levar o carro para outro estado ou outro país. >> Aumenta a pena, mas está na lei desde 1996.
+A: Manter a vítima presa durante o roubo. >> Aumenta a pena, mas também é de 1996.
+A: Roubar quem transporta valores, sabendo disso. >> Aumenta a pena, mas é bem mais antigo que 2019.
+A: Roubar em duas ou mais pessoas. >> Aumenta a pena, mas também é antigo.
+E: A mãe pergunta: "qual destes brinquedos você ganhou no Natal?" Todos são seus. Só que um chegou no Natal e os outros já estavam no quarto. Se você responder só "este é meu", não respondeu à pergunta. Aqui, o brinquedo do Natal é a arma branca.
+N: Quando todas parecem certas, volte ao enunciado e ache o filtro. Aqui era "a Lei 13.964/2019 introduziu". Guarde: Pacote Anticrime no roubo = ARMA BRANCA, e pena em dobro para arma de fogo de uso restrito ou proibido.
+K: O que o Pacote Anticrime (Lei 13.964/2019) colocou no crime de roubo?|O aumento por ARMA BRANCA (1/3 até metade, art. 157, § 2º, VII, do CP) e a pena em dobro por arma de fogo de uso restrito ou proibido (§ 2º-B).
+V: arma branca; majorado; dispositivo
+=== 2573569|DP|7.|O ônibus vazio e outras quatro frases
+P: Qual das cinco frases sobre crimes contra o patrimônio está certa.
+C: Procure o número trocado, o "somente" e o "ainda que". Eles derrubam três frases.
+A: O estelionato só vai para a Justiça se a vítima pedir, menos quando ela tem mais de 65 anos. >> Na época, a idade da lei era mais de 70. Hoje nem existe mais essa regra: a Lei 15.397/2026 acabou com ela, e a vítima não precisa pedir.
+A: *Roubar dentro de um ônibus VAZIO não é motivo para aumentar o começo da pena. >> O que pesa no roubo em ônibus é o perigo para muita gente. Vazio, esse perigo não existe. É o que decide o STJ.
+A: Quebrar o cadeado e a fechadura, armado, já basta para ser roubo. >> Ele ainda não ameaçou ninguém nem tentou pegar nada. Para o STJ, isso é só preparação.
+A: Quem toma um terreno à força responde SOMENTE por esse crime. >> A lei manda somar a pena da violência (art. 161, § 2º, do CP).
+A: Quem rouba a esposa com violência fica sem pena. >> O perdão da família cai quando há violência ou ameaça (art. 183, I, do CP).
+E: Soltar uma bola na sala cheia é perigoso, porque pode acertar muita gente. Soltar a mesma bola na sala vazia não é tão perigoso. Quem dá o castigo tem de olhar se a sala estava cheia. No ônibus vazio, não dá para dizer "havia muita gente em perigo".
+N: Em questão de "assinale a correta", risque primeiro as frases com número trocado, "somente" e "ainda que haja violência". Sobra pouco para decidir.
+K: Hoje, o estelionato depende de representação da vítima?|Não. A Lei 15.397/2026 revogou o § 5º do art. 171 do CP. A ação é pública incondicionada. Questões antigas ainda trazem a regra velha.
+V: pena-base; esbulho possessório; representação; isenção de pena
+=== 2582243|DP|3.|A vítima correu e foi atropelada
+S: Armado, Rafael anunciou um assalto. Raimundo correu antes de entregar qualquer coisa, e Rafael fugiu para o outro lado. A uns 500 metros dali, Raimundo atravessou a rua, foi atropelado e morreu.
+P: O crime de Rafael e se a morte entra na conta dele.
+C: Quem causou a morte: a arma de Rafael ou o carro, lá na frente, quando Rafael já nem estava perto?
+A: *Tentativa de roubo, com pena maior pela arma de fogo, e sem responder pela morte. >> Ele não levou nada. E o atropelamento foi uma causa nova, que sozinha produziu a morte (art. 13, § 1º, do CP).
+A: Tentativa de roubo mais homicídio, porque a morte era consequência certa do plano. >> A morte não era certa. Ninguém rouba sabendo que a vítima será atropelada longe dali.
+A: Latrocínio completo. >> No latrocínio, a morte vem da VIOLÊNCIA do roubo. Aqui veio do atropelamento.
+A: Latrocínio tentado. >> Ele não tentou matar. E a morte não veio da violência dele.
+A: Tentativa de roubo mais homicídio, porque aceitou o risco de matar. >> Nada mostra que ele pensou na morte e não ligou. Ele até correu para o outro lado.
+E: Um menino tenta tomar seu lanche e você corre. Ele vai embora para o outro lado. Na outra rua, você tropeça num cachorro e se machuca. O menino errou ao tentar tomar o lanche. Só que o tombo veio de outra coisa, o cachorro, e por isso não é colocado na conta dele.
+N: Siga a corrente: ação → resultado. Apareceu no meio um fato novo que sozinho causou a morte? A corrente quebrou, e a pessoa só responde pelo que já tinha feito.
+K: A vítima foge do assalto e morre atropelada longe dali: é latrocínio?|Não. O atropelamento é causa nova que, sozinha, produziu a morte (art. 13, § 1º, do CP). Sem levar nada, responde por tentativa de roubo, com aumento pela arma de fogo.
+V: concausa; superveniente; latrocínio
+=== 2582550|DP|7.|Arrombou a casa do pai de 62 anos
+S: Um homem de 35 anos arrombou a porta da casa do pai, de 62 anos, e levou a televisão. Ele não agrediu ninguém.
+P: Dizer se ele pode ser punido e por qual crime.
+C: Dois detalhes foram escritos de propósito: a IDADE do pai e a violência contra a PORTA.
+A: Furto simples. >> Ele arrombou a porta. Quebrar o que protege a coisa deixa o furto qualificado.
+A: *Furto qualificado. >> Houve rompimento de obstáculo (art. 155, § 4º, I, do CP). E o perdão da família não vale, porque o pai tem 60 anos ou mais (art. 183, III).
+A: Furto mais dano. >> Quebrar a porta já está dentro do furto qualificado. Não conta duas vezes.
+A: Não é punido, porque é filho. >> É a armadilha. Essa regra existe, mas cai quando a vítima tem 60 anos ou mais.
+A: Roubo. >> Roubo pede violência contra PESSOA. Aqui a violência foi contra a porta.
+E: Chutar a porta não é chutar o irmão. Se você quebra a porta do armário para pegar um doce, ninguém apanhou. É furto, só que mais grave, porque quebrou. E o "deixa para lá, é da família" não vale quando o dono do doce é o vovô de 60 anos ou mais.
+N: Viu "violência"? Complete a frase: contra QUEM ou contra O QUÊ? Contra pessoa = roubo. Contra coisa = furto qualificado. E esta é irmã da questão da loja da mãe de 60 anos: idade no texto é pista.
+K: Violência contra a porta para furtar: é roubo?|Não. Roubo exige violência ou grave ameaça à PESSOA. Quebrar porta ou cadeado para furtar é furto qualificado por rompimento de obstáculo (art. 155, § 4º, I, do CP).
+V: rompimento de obstáculo; isenção de pena; qualificadora
 # --- erros do Gran 22/12 ---
 === 4558969|DP|7.|A violência veio depois de pegar
 S: De madrugada, Carlos entrou numa casa pela janela, sem quebrar nada, e pegou objetos de valor. Antes de sair, os moradores apareceram. Ele bateu neles para não perder o que já tinha pegado e fugiu.
