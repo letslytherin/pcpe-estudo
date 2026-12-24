@@ -35,3 +35,4 @@ ol.ps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:
 .pn-c input{width:20px;height:20px;margin:2px 0 0;flex:none;accent-color:var(--accent)}.pn-c b{display:block}
 .xbtn2:not(#x){min-height:40px}
 #plano .pn-l,#passos .ps-l,#plano .ps-l{padding:0}
+a.xbtn2{text-decoration:none;display:inline-flex;align-items:center}

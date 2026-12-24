@@ -15,7 +15,7 @@ const pl=(n,a,b)=>n+' '+(n===1?a:b);
 const curto=d=>d.replace('Direito Processual Penal','Processo Penal').replace('Direito ','').replace(' Geral','');
 const nome=c=>c.c.replace(/^\d+[ab]?\.\s*/,'');
 let au={},st={},dAu=null,dSt=null,aberto=null,forca='';
-const estado=()=>JSON.parse(JSON.stringify({done:C.done||{},vis:au,lido:st.lido||{},qf:st.qf||{}}));
+const estado=()=>JSON.parse(JSON.stringify({done:C.done||{},vis:au,lido:st.lido||{},qf:st.qf||{},v3:st.v3||{}}));
 
 /* ---------- o dia: calculado na hora; vira fixo no primeiro toque ---------- */
 function dia(){
@@ -25,7 +25,7 @@ function dia(){
 function grava(D,mais){dSt.set({dia:D,...(mais||{})});}
 function refaz(T,somar){
   const D=dia(),feitos=D.p.filter(p=>D.ok[p.i]),gasto=feitos.reduce((a,p)=>a+p.m,0),nT=somar?gasto+somar:T;
-  const pula=feitos.map(p=>p.t).filter(t=>!['q','aula','ler'].includes(t));if(somar)pula.push('rev','treino','corr','disc','erros','sim');
+  const pula=feitos.map(p=>p.t).filter(t=>!['q','aula','ler','t3d'].includes(t));if(somar)pula.push('rev','treino','corr','disc','erros','sim');
   let novos=somar||nT-gasto>=10||!feitos.length?M.gera(D.d,Math.max(nT-gasto,10),estado(),FILA,pula):[];
   const n=(D.n||0)+1;novos=novos.map((p,i)=>({...p,i:p.t+i+'v'+n}));
   aberto=null;grava({d:D.d,T:nT,n,p:feitos.concat(novos),ok:{...D.ok}});
@@ -33,10 +33,10 @@ function refaz(T,somar){
 function marca(id,v){
   const D=dia(),p=D.p.find(x=>x.i===id);if(!p||!!D.ok[id]===v)return;
   const ok={...D.ok};if(v)ok[id]=1;else delete ok[id];
-  const qf={...(st.qf||{})},lido={...(st.lido||{})},ativo={...(st.ativo||{})};if(v)ativo[D.d]=1;
+  const qf={...(st.qf||{})},lido={...(st.lido||{})},v3={...(st.v3||{})},ativo={...(st.ativo||{})};if(v)ativo[D.d]=1;
   if(p.t==='q')qf[p.c]=Math.max(0,(+qf[p.c]||0)+(v?p.n:-p.n));
-  if(p.t==='ler')lido[p.c]=v?1:0;
-  aberto=null;grava({...D,ok},{qf,lido,ativo});
+  if(p.t==='ler')lido[p.c]=v?1:0;if(p.t==='t3d')v3[p.c]=v?1:0;
+  aberto=null;grava({...D,ok},{qf,lido,v3,ativo});
   if(p.t==='aula'){const o={};p.a.forEach(k=>{o[k]=v?1:0;});dAu.set(o);}
   const n=p.t==='q'||p.t==='mix'?p.n:p.t==='treino'&&p.k==='port'?10:p.t==='sim'?60:0;
   if(n&&window.__dq)window.__dq.add(v?n:-n);
@@ -47,9 +47,13 @@ function marca(id,v){
 /* ---------- textos e botões de cada passo ---------- */
 const bt=(a,t,cls)=>`<button type="button" class="${cls||'xbtn2'}" ${a}>${t}</button>`;
 const lk=(u,t)=>`<a class="ps-go" href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`;
+/* 3D do capítulo: abre só as cenas dele, uma depois da outra. O 3D guarda no mesmo aparelho o que já foi visto */
+const DENTRO=/github\.io$|^(localhost|127\.0\.0\.1)$/.test(location.hostname),CH3={contabilidade:'contab',estatistica:'estat',logica:'logica',penal:'penal',processo:'processo'};
+const vistas=id=>{const[a,L]=M.T3[id];try{const s=JSON.parse(localStorage.getItem('pcpe3d-'+CH3[a])||'{}').cenas||{};return L.filter(x=>s[x]).length;}catch(e){return 0;}};
+const bt3=(id,t,cls)=>M.T3[id]?`<a class="${cls||'xbtn2'}" href="${DENTRO?'':'https://letslytherin.github.io/pcpe-estudo/'}3d-${M.T3[id][0]}.html#r=${M.T3[id][1].join(',')}"${DENTRO?'':' target="_blank" rel="noopener"'}>${t}</a>`:'';
 function leitura(id){
   const lv=window.__livros&&window.__livros.map[id];
-  return(window.__folhas&&window.__folhas[id]?bt(`data-folha="${id}"`,'Folha de revisão'):'')+(lv?bt(`data-livro="${lv[0]}:${lv[1]}"`,'Capítulo do livro'):'')+(window.__pod&&window.__pod[id]?bt(`data-pod="${id}"`,'Ouvir o podcast'):'');
+  return(window.__folhas&&window.__folhas[id]?bt(`data-folha="${id}"`,'Folha de revisão'):'')+(lv?bt(`data-livro="${lv[0]}:${lv[1]}"`,'Capítulo do livro'):'')+bt3(id,'Ver em 3D')+(window.__pod&&window.__pod[id]?bt(`data-pod="${id}"`,'Ouvir o podcast'):'');
 }
 function passo(p){
   const c=p.c&&!Array.isArray(p.c)?K[p.c]:null,cab=c?`${curto(c.d)}: ${nome(c)}`:'';
@@ -57,6 +61,8 @@ function passo(p){
   case'rev':return{t:'Revisar erros antigos',d:'Responda de cabeça e só depois vire o cartão. Passou de 10 minutos, pare: o resto volta amanhã.',peca:'rev'};
   case'aula':return{t:`Assistir ${pl(p.a.length,'aula','aulas')} no Gran`,s:cab,d:/^[NP]/.test(p.a[0])?'Veja em 1,5x. No fim de cada aula, pause e explique em voz alta, como se fosse para uma criança. Onde travar, volte.':'Veja em 1,5x, com papel na mão. Quando o professor começar uma conta, pause e tente antes.',
     x:`<ul class="ps-l">${p.a.map(k=>{const x=AK[k];return`<li><b>${esc(x[3])}</b><small>${MAT[x[0]]} · Tópico ${x[1]}, aula ${x[2]} · ${M.vmin(x)} min em 1,5x</small></li>`;}).join('')}</ul>${lk(CURSO,'Abrir o curso no Gran ↗')}`};
+  case't3d':{const n=M.T3[p.c][1].length,v=vistas(p.c);return{t:'Ver o assunto em 3D',s:cab,d:'Dê o seu palpite, veja a cena acontecer e leia a frase em voz alta. É o começo do capítulo: o resto fica mais fácil depois.',
+    x:`<div class="ps-b">${bt3(p.c,v&&v<n?'Continuar no 3D':'Abrir as cenas em 3D','ps-go')}</div><p class="xsmall muted">${pl(n,'cena','cenas')}${v?`, ${pl(v,'já vista','já vistas')}`:''}. Passou do tempo? Pare onde está e marque como feito: as cenas ficam guardadas.</p>`};}
   case'ler':return{t:'Estudar o capítulo',s:cab,d:'Leia a folha de revisão primeiro. Ficou dúvida? Aí sim abra o capítulo do livro.',x:`<div class="ps-b">${leitura(p.c)}</div>`};
   case'q':{const u=window.__gqUrl?window.__gqUrl(p.c):'';return{t:`Fazer ${p.n} questões`,s:cab,d:p.f?'Leia a última frase do enunciado antes de tudo. Ao terminar, este capítulo fica concluído.':'Só do assunto que você acabou de ver, para fixar.',
     x:`<div class="ps-b">${u?lk(u,'Abrir no Gran, já filtrado ↗'):''}${leitura(p.c)}</div>`};}
@@ -167,10 +173,10 @@ dSt=window.__st.docStore('progresso/plano',v=>{st=v||{};if(dSt)render();});
 const ant=window.__hoje;window.__hoje=()=>{ant&&ant();render();};
 /* um passo feito pelo widget num dia em que o app não foi aberto: entra no progresso, sem mexer na lista de hoje */
 function efeito(d,w,v){
-  const c=typeof w.c==='string'?'w'+w.c:'',qf={...(st.qf||{})},lido={...(st.lido||{})},ativo={...(st.ativo||{})};
-  if(v)ativo[d]=1;if(w.t==='q'&&K[c])qf[c]=Math.max(0,(+qf[c]||0)+(v?w.n:-w.n));if(w.t==='ler'&&K[c])lido[c]=v?1:0;
+  const c=typeof w.c==='string'?'w'+w.c:'',e3=/^t3d/.test(w.i||''),qf={...(st.qf||{})},lido={...(st.lido||{})},v3={...(st.v3||{})},ativo={...(st.ativo||{})};
+  if(v)ativo[d]=1;if(w.t==='q'&&K[c])qf[c]=Math.max(0,(+qf[c]||0)+(v?w.n:-w.n));if(w.t==='ler'&&K[c])(e3?v3:lido)[c]=v?1:0;
   if(w.t==='aula'&&K[c]){const L=(M.AULAS[c]||[]).map(M.ak),X=v?L.filter(k=>!au[k]).slice(0,w.n):L.filter(k=>au[k]).slice(-w.n),o={};X.forEach(k=>{o[k]=v?1:0;});dAu.set(o);}
-  dSt.set({qf,lido,ativo});
+  dSt.set({qf,lido,v3,ativo});
   const n=w.t==='q'||w.t==='mix'?w.n:w.t==='treino'&&w.k==='port'?10:w.t==='sim'?60:0;if(n&&window.__dq)window.__dq.add(v?n:-n,d);
   if(w.t==='q'&&w.f&&K[c])C.save(c,!!v);if(w.t==='sim'&&M.SIMS[w.s])C.save(M.SIMS[w.s][1],!!v);
   render();

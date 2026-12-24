@@ -760,8 +760,10 @@ const info=n=>{const c=cenasDo(n);return{feito:c.every(x=>S.cenas[x.id]),q:c.fil
 function tela3d(h){pan.innerHTML=h;pan.scrollTop=0;}
 function toque(sel,f){pan.querySelectorAll(sel).forEach(b=>b.onclick=()=>f(b));}
 
+/* roteiro: o app manda abrir só as cenas de um capítulo (#r=1a,1b) */
+let rota=null;const leRota=()=>{const m=/^#r=([\w,]+)$/.exec(location.hash);if(!m)return false;const l=[...new Set(m[1].split(','))].filter(cenaDe);history.replaceState(null,'',location.pathname+location.search);if(!l.length)return false;rota=l;abreCena(l.find(i=>!S.cenas[i])||l[0]);return true;};
 /* cidade */
-function cidade(cena){if(cena)return abreCena(cena);bar.hidden=true;M3.cidade(info);M3.toque(caso);$('#voltar3d').hidden=true;
+function cidade(cena){if(cena)return abreCena(cena);rota=null;bar.hidden=true;M3.cidade(info);M3.toque(caso);$('#voltar3d').hidden=true;
  const f=M.cenas.filter(c=>S.cenas[c.id]).length,prox=M.cenas.find(c=>!S.cenas[c.id]);
  tela3d(`<h1>${M.op}</h1><p>${M.abre}</p>
  <div class="prog"><i style="width:${f/M.cenas.length*100}%"></i></div><p class="mini">${f} de ${M.cenas.length} cenas vistas</p>
@@ -778,7 +780,7 @@ function caso(n){const c=M.casos[n-1];if(M3.info().modo!=='cidade'){M3.cidade(in
 /* cena */
 function abreCena(id){const c=cenaDe(id),n=casoDe(id),k=M.casos[n-1],ix=M.cenas.indexOf(c);if(tela!=='cidade'){vai('cidade',id);return;}
  M3.abre(c,n);M3.toque(null);bar.hidden=true;$('#voltar3d').hidden=false;$('#voltar3d').onclick=()=>caso(n);
- tela3d(`<p class="onde"><b class="mk">${n}</b> ${k.lugar} · ${k.nome}</p><h1>${esc(c.t)}</h1><p class="hist">${esc(c.hist)}</p>
+ tela3d(`${rota&&rota.includes(id)?`<p class="mini">Seu capítulo de hoje: cena ${rota.indexOf(id)+1} de ${rota.length}</p>`:''}<p class="onde"><b class="mk">${n}</b> ${k.lugar} · ${k.nome}</p><h1>${esc(c.t)}</h1><p class="hist">${esc(c.hist)}</p>
  <h2>Palavras novas</h2><dl>${c.termos.map(t=>`<dt>${esc(t[0])}</dt><dd>${esc(t[1])}</dd>`).join('')}</dl>
  <h2>A ideia</h2>${c.ens.map(e=>`<p>${esc(e)}</p>`).join('')}
  <h2>Seu palpite</h2><p class="perg">${esc(c.q.p)}</p><div class="alts">${c.q.o.map((o,i)=>`<button data-i="${i}">${esc(o)}</button>`).join('')}</div><div id="depois"></div>`);
@@ -786,10 +788,10 @@ function abreCena(id){const c=cenaDe(id),n=casoDe(id),k=M.casos[n-1],ix=M.cenas.
   $('#depois').innerHTML=`<p class="${ok?'ok':'nao'}">${ok?'Isso mesmo.':'Ainda não. A certa é: '+esc(c.q.o[c.q.g])+'.'} Agora veja acontecer.</p><button class="p" id="v3">Mostrar em 3D</button><div id="fim"></div>`;
   $('#v3').onclick=()=>{$('#v3').hidden=true;roda(c,ix);};$('#v3').scrollIntoView({block:'nearest',behavior:'smooth'});});}
 function roda(c,ix){const P=M3.palco,n=P.n;let i=-1,pend=-1;bar.hidden=false;
- const fecha=()=>{S.cenas[c.id]=S.cenas[c.id]||dia();salva();const f=$('#fim');if(f.innerHTML)return;const px=M.cenas[ix+1];
+ const fecha=()=>{S.cenas[c.id]=S.cenas[c.id]||dia();salva();const f=$('#fim');if(f.innerHTML)return;const ro=rota&&rota.includes(c.id),px=ro?cenaDe(rota[rota.indexOf(c.id)+1]):M.cenas[ix+1];
   f.innerHTML=`<div class="frase"><small>Para decorar</small>${esc(c.frase)}</div><div class="peg"><small>A pegadinha do Cebraspe</small>${esc(c.peg)}</div><p class="fonte">Base: ${esc(c.fonte)}</p>
-  <div class="lin">${px?`<button class="p" id="px">Próxima: ${esc(px.t)}</button>`:'<button class="p" id="px">Ir para o simulado</button>'}<button class="s" id="tq">Treinar este caso</button></div>`;
-  $('#px').onclick=()=>px?abreCena(px.id):vai('simulado');$('#tq').onclick=()=>vai('treino',{caso:casoDe(c.id)});f.scrollIntoView({block:'nearest',behavior:'smooth'});};
+  <div class="lin">${px?`<button class="p" id="px">Próxima: ${esc(px.t)}</button>`:ro&&window.VOLTA?'<button class="p" id="px">Capítulo visto. Voltar ao plano de hoje</button>':'<button class="p" id="px">Ir para o simulado</button>'}<button class="s" id="tq">Treinar este caso</button></div>`;
+  $('#px').onclick=()=>px?abreCena(px.id):ro&&window.VOLTA?location.href=window.VOLTA:vai('simulado');$('#tq').onclick=()=>vai('treino',{caso:casoDe(c.id)});f.scrollIntoView({block:'nearest',behavior:'smooth'});};
  const desenha=(cap,meio)=>{bar.innerHTML=`<p class="cap" aria-live="polite">${cap}</p>${meio||''}<div class="ctl"><button id="b0" ${i<=0&&pend<0?'disabled':''}>Voltar</button><span>${Math.max(i,pend)+1} de ${n}</span><button id="b1" class="p">${pend>=0?'Mostrar resposta':i<n-1?'Próximo':'Rever do começo'}</button></div>`;
   $('#b0').onclick=()=>{const k=pend>=0?i:i-1;pend=-1;if(k<0){i=-1;M3.passo(0);i=0;}else{i=k;M3.passo(k);}desenha(esc(P.cap(i)));};
   $('#b1').onclick=()=>{if(pend>=0)return responde(-1);if(i<n-1)avanca();else{i=-1;pend=-1;M3.abre(c,casoDe(c.id));avanca();}};};
@@ -887,7 +889,7 @@ try{M3.inicia({canvas:$('#c3'),caixa:area,rotulos:$('#rot'),legenda:$('#leg'),le
 catch(e){document.body.classList.add('sem3d');window.M3=new Proxy({},{get:(_,k)=>k==='info'?()=>({modo:''}):k==='palco'?null:()=>{}});recado('Este navegador não conseguiu abrir o 3D. O treino, o simulado e o edital funcionam.');}
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>{if(tela==='cidade'){M3.limpaCores();vai('cidade');}});
 window.__3d={vai,abreCena,caso,Q,QI,S,M};
-vai('cidade');if(!salvou)recado('Este navegador não deixou salvar o progresso.');
+addEventListener('hashchange',leRota);vai('cidade');leRota();if(!salvou)recado('Este navegador não deixou salvar o progresso.');
 })();
 </script>
 </body></html>

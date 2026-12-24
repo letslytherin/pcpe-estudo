@@ -38,6 +38,14 @@ const AULAS={
 'w4-3':[['N',3,1,'Furto',34],['N',3,2,'Furto II',35],['N',3,3,'Furto III',24],['N',3,4,'Furto IV',30],['N',3,5,'Furto V',35],['N',3,6,'Furto VI',31],['N',3,8,'Roubo',34],['N',3,9,'Roubo II',33],['N',3,10,'Roubo III',30],['N',3,11,'Roubo IV',36],['N',3,12,'Roubo V',25],['N',3,13,'Extorsão',29],['N',3,14,'Extorsão II',28]],
 'w8-4':[['N',5,1,'Introdução e art. 327',37],['N',5,2,'Peculato',26],['N',5,3,'Peculato II',36],['N',5,4,'Arts. 313-A a 315',34],['N',5,5,'Concussão',31],['N',5,6,'Corrupção Passiva',33],['N',5,8,'Prevaricação',27]],
 'w9-4':[['N',6,1,'Abuso de Autoridade',29],['N',6,2,'Abuso de Autoridade II',31],['N',6,3,'Abuso de Autoridade III',32],['N',6,4,'Abuso de Autoridade IV',38]]};
+/* roteiros dos 3Ds por capítulo: [arquivo, cenas], pedido dela em 24/12/2026 */
+const T3={};[['contabilidade',{'w1-12':'1a 1b 1c','w2-10':'2a 2b 2c','w2-11':'4a 4b 4c 5a 5b','w3-11':'6a 6b 6c 6d','w4-11':'3a 3b 3c 3d 6e','w5-11':'7a 7b 7c 7d 7e 7f 7g 7h','w8-11':'8a 8b 8c','w9-11':'9a 9b','w10-10':'10a 10b 10c 11b 11c','w11-11':'11a 11b'}],
+['estatistica',{'w1-13':'1a 1b 1c','w2-12':'2a 2b 2c','w3-12':'3a 3b 3c 3d 3e','w4-12':'4a 4b','w8-12':'5a 5b 5c 5d','w10-12':'11a 11b','w11-12':'6a 6b','w9-12':'9a 9b 9c 9d 9e 10a 10b 10c 10d','w5-12':'7a 7b 7c 7d 8a 8b 8c 8d'}],
+['logica',{'w1-11':'7c 7d','w2-8':'9a 9b 9c 9d 9f','w2-9':'9e','w3-10':'10a 10c 10d','w4-9':'10e','w4-10':'10b 10f','w5-10':'8a 8b 8c 8d','w8-9':'11a 11b','w8-10':'1a 1b 1c 1d 2a 2b 2c 2d 2e 3a 3b 3c 3d 4a 4b 4c 4d','w9-10':'5a 5b 5c 5d 6a 6b 6c 6d','w10-8':'8e 8f','w10-9':'7a 7b','w11-10':'11c 11d 11e 11f'}],
+['penal',{'w1-4':'1a 1b 1c 1d 1e 1f','w1-5':'2a 2b 2c 2d 2e 2f 2g 2h 2i','w2-2':'3a 3b 3c 3d 3e 3f 3g 3h 3i 3j 3k 3l 3m 3n 3o','w3-4':'4a 4b 4c 4d','w3-5':'4e 4f','w4-2':'4g','w4-3':'5a 5b 5c 5d','w5-4':'5e 5f 5g','w8-3':'6a 6b 6c 6d','w8-4':'7a 7b 7c','w9-3':'7d 7e 7f 7g','w9-4':'8a 8b 8c 8d 8e 8f','w10-3':'9a 9b 9c 11a 11b 11c 12c 12d','w11-3':'10a 10b 10c 10d 9d 11d 11e','w11-4':'12e 12a 12b 9e'}],
+['processo',{'w1-6':'1e 1g 1h','w2-3':'1a 1b 1c 1d 1f','w2-4':'2a 2b 2c 2d 2e 2f 2g','w3-6':'3a 3b 3c 3d 3e 3f 3g 3h 4a 4b 4c 4d','w4-4':'7e 7f 5a 5b 5c 5d 5e 5f 5g 5h 5i','w5-5':'6a 6b 6c 6d 6e 6f 6g 6h 6i 6j 7a 7b 7c 7d 7g','w5-6':'10e 10f 10g 10h','w8-5':'8a 8b 8c 8d 8e 8f 8g 8h 8i','w9-5':'9a 9b 9c 9d 9e 9f','w10-4':'11a 11b 11c 11d','w10-5':'10a 10b 10c 10d','w11-5':'12a 12b 12c 12d 12e 12f'}]
+].forEach(([a,m])=>Object.keys(m).forEach(k=>{T3[k]=[a,m[k].split(' ')];}));
+const min3=id=>Math.max(10,Math.min(25,Math.ceil(T3[id][1].length*1.5/5)*5));
 const SIMS=[['2027-01-09','w8-f0','Agente de Polícia Civil 2026, 1º Simulado'],['2027-01-23','w10-f0','Agente de Polícia 2024, 1º Simulado (refazer)'],['2027-02-06','w12-f2','Agente de Polícia 2024, 2º Simulado (o único inédito)'],['2027-02-20','w14-f0','60 questões novas, Cebraspe, múltipla escolha'],['2027-02-27','w15-f0','60 questões novas, Cebraspe, múltipla escolha']];
 const PROVA='2027-03-07',FIM_NOVO='2027-02-20';
 const EXA=['Raciocínio Lógico','Contabilidade Geral','Estatística'],PTI=['Português','Informática'];
@@ -60,6 +68,7 @@ const faltam=(c,S)=>(AULAS[c.id]||[]).filter(x=>!S.vis[ak(x)]);
 function aplica(p,S){
   if(p.t==='aula')p.a.forEach(k=>{S.vis[k]=1;});
   else if(p.t==='ler')S.lido[p.c]=1;
+  else if(p.t==='t3d')(S.v3=S.v3||{})[p.c]=1;
   else if(p.t==='q'){S.qf[p.c]=(+S.qf[p.c]||0)+p.n;if(p.f)S.done[p.c]=true;}
   else if(p.t==='sim')S.done[p.s]=true;
 }
@@ -85,13 +94,15 @@ function gera(dia,T,S,fila,pula){
     let vid=0;
     for(const c of fila){
       if(R<10||mats.length>=4)break;if(S.done[c.id])continue;
+      /* primeiro o 3D do capítulo, para chegar na aula já sabendo do que se trata */
+      const t3=T3[c.id],novo3=t3&&!(S.v3||{})[c.id]&&!(+S.qf[c.id]);if(novo3&&R>=min3(c.id))add({t:'t3d',c:c.id,m:min3(c.id)});const viu3=t3&&(S.v3||{})[c.id];
       let L=faltam(c,S);const tem=!!(AULAS[c.id]||[]).length;let usou=false;
       if(L.length){
         const V=[];let m=0;for(const x of L){if(m+vmin(x)<=R-5&&vid+m+vmin(x)<=90){V.push(x);m+=vmin(x);}else break;}
-        if(!V.length)continue;
+        if(!V.length){if(novo3&&viu3)mats.push(c);continue;}
         add({t:'aula',c:c.id,a:V.map(ak),m});vid+=m;usou=true;L=faltam(c,S);
         if(L.length){if(R>=10)add({t:'q',c:c.id,n:5,m:10});mats.push(c);continue;}
-      }else if(!tem&&!S.lido[c.id]){if(R<30)continue;add({t:'ler',c:c.id,m:30});usou=true;}
+      }else if(!tem&&!S.lido[c.id]){const ml=viu3?20:30;if(R<ml){if(novo3&&viu3)mats.push(c);continue;}add({t:'ler',c:c.id,m:ml});usou=true;}
       const falta=Math.max(5,c.q-(+S.qf[c.id]||0)),n=Math.min(falta,Math.floor(R/2));
       if(n>=5){add({t:'q',c:c.id,n,m:n*2,f:n===falta?1:0});usou=true;}
       if(usou)mats.push(c);
@@ -109,6 +120,6 @@ function projeta(de,S0,caps){
   for(let d=de;d<PROVA;d=soma(d,1))dias.push({d,p:gera(d,tempo(d),S,fila)});
   return{dias,S,sobra:fila.filter(c=>!S.done[c.id])};
 }
-const M={AULAS,SIMS,PROVA,FIM_NOVO,ordena,tempo,gera,aplica,projeta,faltam,ak,vmin,dif,iso,soma,dt,EXA};
+const M={AULAS,T3,SIMS,PROVA,FIM_NOVO,ordena,tempo,gera,aplica,projeta,faltam,ak,vmin,dif,iso,soma,dt,EXA};
 if(typeof module!=='undefined'&&module.exports)module.exports=M;else raiz.__motor=M;
 })(typeof window!=='undefined'?window:globalThis);

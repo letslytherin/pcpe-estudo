@@ -778,6 +778,7 @@ ol.ps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:
 .pn-c input{width:20px;height:20px;margin:2px 0 0;flex:none;accent-color:var(--accent)}.pn-c b{display:block}
 .xbtn2:not(#x){min-height:40px}
 #plano .pn-l,#passos .ps-l,#plano .ps-l{padding:0}
+a.xbtn2{text-decoration:none;display:inline-flex;align-items:center}
 /* ---------- tablet: em pé (abas numa linha só) e deitado (abas ao lado, Hoje em duas colunas) ---------- */
 @media (min-width:700px){.wrap{max-width:780px}.tabs{grid-template-columns:repeat(10,minmax(0,1fr))}.tabs button{font-size:13px}}
 @media (orientation:landscape) and (min-width:900px){
@@ -1316,6 +1317,7 @@ document.addEventListener('DOMContentLoaded',pinta);
   <div id="banco" role="tabpanel" aria-labelledby="tb-banco" hidden></div>
   <div id="livros" role="tabpanel" aria-labelledby="tb-livros" hidden></div>
   <div id="anim" role="tabpanel" aria-labelledby="tb-anim" hidden>
+    <section class="card tresd"><h2>Processo Penal em 3D: Operação Passo Certo</h2><p>Doze casos, do primeiro aviso do crime até a soltura. Em cada cena, uma pergunta: a polícia podia fazer isso? Com o artigo na tela e as mudanças de 2025 e 2026. Tem treino, simulado, banco de erro e redação.</p><p class="tresd-l"><a class="tresd-b" href="3d-processo.html">Abrir o 3D</a></p></section>
     <section class="card tresd"><h2>Direito Penal em 3D: Operação Fio da Lei</h2><p>Doze casos na cidade, um para cada parte do edital. Veja a cena, descubra que crime é e por quê, com o artigo na tela. Já traz as leis novas de 2026. Tem treino, simulado, banco de erro e redação.</p><p class="tresd-l"><a class="tresd-b" href="3d-penal.html">Abrir o 3D</a></p></section>
     <section class="card tresd"><h2>Raciocínio Lógico em 3D: Operação Álibi</h2><p>Descubra quais histórias dos suspeitos se encaixam. Primeiro a lógica, que é o que mais cai, depois a matemática do edital. Tem treino, simulado, banco de erro e redação.</p><p class="tresd-l"><a class="tresd-b" href="3d-logica.html">Abrir o 3D</a></p></section>
     <section class="card tresd"><h2>Estatística em 3D: Operação Ponto Quente</h2><p>Use os números para achar onde e quando a quadrilha age. Começa do zero e passa por tudo o que o edital pede. Tem treino, simulado, banco de erro e redação.</p><p class="tresd-l"><a class="tresd-b" href="3d-estatistica.html">Abrir o 3D</a></p></section>
@@ -2888,6 +2890,14 @@ const AULAS={
 'w4-3':[['N',3,1,'Furto',34],['N',3,2,'Furto II',35],['N',3,3,'Furto III',24],['N',3,4,'Furto IV',30],['N',3,5,'Furto V',35],['N',3,6,'Furto VI',31],['N',3,8,'Roubo',34],['N',3,9,'Roubo II',33],['N',3,10,'Roubo III',30],['N',3,11,'Roubo IV',36],['N',3,12,'Roubo V',25],['N',3,13,'Extorsão',29],['N',3,14,'Extorsão II',28]],
 'w8-4':[['N',5,1,'Introdução e art. 327',37],['N',5,2,'Peculato',26],['N',5,3,'Peculato II',36],['N',5,4,'Arts. 313-A a 315',34],['N',5,5,'Concussão',31],['N',5,6,'Corrupção Passiva',33],['N',5,8,'Prevaricação',27]],
 'w9-4':[['N',6,1,'Abuso de Autoridade',29],['N',6,2,'Abuso de Autoridade II',31],['N',6,3,'Abuso de Autoridade III',32],['N',6,4,'Abuso de Autoridade IV',38]]};
+/* roteiros dos 3Ds por capítulo: [arquivo, cenas], pedido dela em 24/12/2026 */
+const T3={};[['contabilidade',{'w1-12':'1a 1b 1c','w2-10':'2a 2b 2c','w2-11':'4a 4b 4c 5a 5b','w3-11':'6a 6b 6c 6d','w4-11':'3a 3b 3c 3d 6e','w5-11':'7a 7b 7c 7d 7e 7f 7g 7h','w8-11':'8a 8b 8c','w9-11':'9a 9b','w10-10':'10a 10b 10c 11b 11c','w11-11':'11a 11b'}],
+['estatistica',{'w1-13':'1a 1b 1c','w2-12':'2a 2b 2c','w3-12':'3a 3b 3c 3d 3e','w4-12':'4a 4b','w8-12':'5a 5b 5c 5d','w10-12':'11a 11b','w11-12':'6a 6b','w9-12':'9a 9b 9c 9d 9e 10a 10b 10c 10d','w5-12':'7a 7b 7c 7d 8a 8b 8c 8d'}],
+['logica',{'w1-11':'7c 7d','w2-8':'9a 9b 9c 9d 9f','w2-9':'9e','w3-10':'10a 10c 10d','w4-9':'10e','w4-10':'10b 10f','w5-10':'8a 8b 8c 8d','w8-9':'11a 11b','w8-10':'1a 1b 1c 1d 2a 2b 2c 2d 2e 3a 3b 3c 3d 4a 4b 4c 4d','w9-10':'5a 5b 5c 5d 6a 6b 6c 6d','w10-8':'8e 8f','w10-9':'7a 7b','w11-10':'11c 11d 11e 11f'}],
+['penal',{'w1-4':'1a 1b 1c 1d 1e 1f','w1-5':'2a 2b 2c 2d 2e 2f 2g 2h 2i','w2-2':'3a 3b 3c 3d 3e 3f 3g 3h 3i 3j 3k 3l 3m 3n 3o','w3-4':'4a 4b 4c 4d','w3-5':'4e 4f','w4-2':'4g','w4-3':'5a 5b 5c 5d','w5-4':'5e 5f 5g','w8-3':'6a 6b 6c 6d','w8-4':'7a 7b 7c','w9-3':'7d 7e 7f 7g','w9-4':'8a 8b 8c 8d 8e 8f','w10-3':'9a 9b 9c 11a 11b 11c 12c 12d','w11-3':'10a 10b 10c 10d 9d 11d 11e','w11-4':'12e 12a 12b 9e'}],
+['processo',{'w1-6':'1e 1g 1h','w2-3':'1a 1b 1c 1d 1f','w2-4':'2a 2b 2c 2d 2e 2f 2g','w3-6':'3a 3b 3c 3d 3e 3f 3g 3h 4a 4b 4c 4d','w4-4':'7e 7f 5a 5b 5c 5d 5e 5f 5g 5h 5i','w5-5':'6a 6b 6c 6d 6e 6f 6g 6h 6i 6j 7a 7b 7c 7d 7g','w5-6':'10e 10f 10g 10h','w8-5':'8a 8b 8c 8d 8e 8f 8g 8h 8i','w9-5':'9a 9b 9c 9d 9e 9f','w10-4':'11a 11b 11c 11d','w10-5':'10a 10b 10c 10d','w11-5':'12a 12b 12c 12d 12e 12f'}]
+].forEach(([a,m])=>Object.keys(m).forEach(k=>{T3[k]=[a,m[k].split(' ')];}));
+const min3=id=>Math.max(10,Math.min(25,Math.ceil(T3[id][1].length*1.5/5)*5));
 const SIMS=[['2027-01-09','w8-f0','Agente de Polícia Civil 2026, 1º Simulado'],['2027-01-23','w10-f0','Agente de Polícia 2024, 1º Simulado (refazer)'],['2027-02-06','w12-f2','Agente de Polícia 2024, 2º Simulado (o único inédito)'],['2027-02-20','w14-f0','60 questões novas, Cebraspe, múltipla escolha'],['2027-02-27','w15-f0','60 questões novas, Cebraspe, múltipla escolha']];
 const PROVA='2027-03-07',FIM_NOVO='2027-02-20';
 const EXA=['Raciocínio Lógico','Contabilidade Geral','Estatística'],PTI=['Português','Informática'];
@@ -2910,6 +2920,7 @@ const faltam=(c,S)=>(AULAS[c.id]||[]).filter(x=>!S.vis[ak(x)]);
 function aplica(p,S){
   if(p.t==='aula')p.a.forEach(k=>{S.vis[k]=1;});
   else if(p.t==='ler')S.lido[p.c]=1;
+  else if(p.t==='t3d')(S.v3=S.v3||{})[p.c]=1;
   else if(p.t==='q'){S.qf[p.c]=(+S.qf[p.c]||0)+p.n;if(p.f)S.done[p.c]=true;}
   else if(p.t==='sim')S.done[p.s]=true;
 }
@@ -2935,13 +2946,15 @@ function gera(dia,T,S,fila,pula){
     let vid=0;
     for(const c of fila){
       if(R<10||mats.length>=4)break;if(S.done[c.id])continue;
+      /* primeiro o 3D do capítulo, para chegar na aula já sabendo do que se trata */
+      const t3=T3[c.id],novo3=t3&&!(S.v3||{})[c.id]&&!(+S.qf[c.id]);if(novo3&&R>=min3(c.id))add({t:'t3d',c:c.id,m:min3(c.id)});const viu3=t3&&(S.v3||{})[c.id];
       let L=faltam(c,S);const tem=!!(AULAS[c.id]||[]).length;let usou=false;
       if(L.length){
         const V=[];let m=0;for(const x of L){if(m+vmin(x)<=R-5&&vid+m+vmin(x)<=90){V.push(x);m+=vmin(x);}else break;}
-        if(!V.length)continue;
+        if(!V.length){if(novo3&&viu3)mats.push(c);continue;}
         add({t:'aula',c:c.id,a:V.map(ak),m});vid+=m;usou=true;L=faltam(c,S);
         if(L.length){if(R>=10)add({t:'q',c:c.id,n:5,m:10});mats.push(c);continue;}
-      }else if(!tem&&!S.lido[c.id]){if(R<30)continue;add({t:'ler',c:c.id,m:30});usou=true;}
+      }else if(!tem&&!S.lido[c.id]){const ml=viu3?20:30;if(R<ml){if(novo3&&viu3)mats.push(c);continue;}add({t:'ler',c:c.id,m:ml});usou=true;}
       const falta=Math.max(5,c.q-(+S.qf[c.id]||0)),n=Math.min(falta,Math.floor(R/2));
       if(n>=5){add({t:'q',c:c.id,n,m:n*2,f:n===falta?1:0});usou=true;}
       if(usou)mats.push(c);
@@ -2959,7 +2972,7 @@ function projeta(de,S0,caps){
   for(let d=de;d<PROVA;d=soma(d,1))dias.push({d,p:gera(d,tempo(d),S,fila)});
   return{dias,S,sobra:fila.filter(c=>!S.done[c.id])};
 }
-const M={AULAS,SIMS,PROVA,FIM_NOVO,ordena,tempo,gera,aplica,projeta,faltam,ak,vmin,dif,iso,soma,dt,EXA};
+const M={AULAS,T3,SIMS,PROVA,FIM_NOVO,ordena,tempo,gera,aplica,projeta,faltam,ak,vmin,dif,iso,soma,dt,EXA};
 if(typeof module!=='undefined'&&module.exports)module.exports=M;else raiz.__motor=M;
 })(typeof window!=='undefined'?window:globalThis);
 /* ---------- HOJE em ordem de afazeres + aba Plano. As contas de cada dia ficam em plano_motor.js ---------- */
@@ -2979,7 +2992,7 @@ const pl=(n,a,b)=>n+' '+(n===1?a:b);
 const curto=d=>d.replace('Direito Processual Penal','Processo Penal').replace('Direito ','').replace(' Geral','');
 const nome=c=>c.c.replace(/^\d+[ab]?\.\s*/,'');
 let au={},st={},dAu=null,dSt=null,aberto=null,forca='';
-const estado=()=>JSON.parse(JSON.stringify({done:C.done||{},vis:au,lido:st.lido||{},qf:st.qf||{}}));
+const estado=()=>JSON.parse(JSON.stringify({done:C.done||{},vis:au,lido:st.lido||{},qf:st.qf||{},v3:st.v3||{}}));
 
 /* ---------- o dia: calculado na hora; vira fixo no primeiro toque ---------- */
 function dia(){
@@ -2989,7 +3002,7 @@ function dia(){
 function grava(D,mais){dSt.set({dia:D,...(mais||{})});}
 function refaz(T,somar){
   const D=dia(),feitos=D.p.filter(p=>D.ok[p.i]),gasto=feitos.reduce((a,p)=>a+p.m,0),nT=somar?gasto+somar:T;
-  const pula=feitos.map(p=>p.t).filter(t=>!['q','aula','ler'].includes(t));if(somar)pula.push('rev','treino','corr','disc','erros','sim');
+  const pula=feitos.map(p=>p.t).filter(t=>!['q','aula','ler','t3d'].includes(t));if(somar)pula.push('rev','treino','corr','disc','erros','sim');
   let novos=somar||nT-gasto>=10||!feitos.length?M.gera(D.d,Math.max(nT-gasto,10),estado(),FILA,pula):[];
   const n=(D.n||0)+1;novos=novos.map((p,i)=>({...p,i:p.t+i+'v'+n}));
   aberto=null;grava({d:D.d,T:nT,n,p:feitos.concat(novos),ok:{...D.ok}});
@@ -2997,10 +3010,10 @@ function refaz(T,somar){
 function marca(id,v){
   const D=dia(),p=D.p.find(x=>x.i===id);if(!p||!!D.ok[id]===v)return;
   const ok={...D.ok};if(v)ok[id]=1;else delete ok[id];
-  const qf={...(st.qf||{})},lido={...(st.lido||{})},ativo={...(st.ativo||{})};if(v)ativo[D.d]=1;
+  const qf={...(st.qf||{})},lido={...(st.lido||{})},v3={...(st.v3||{})},ativo={...(st.ativo||{})};if(v)ativo[D.d]=1;
   if(p.t==='q')qf[p.c]=Math.max(0,(+qf[p.c]||0)+(v?p.n:-p.n));
-  if(p.t==='ler')lido[p.c]=v?1:0;
-  aberto=null;grava({...D,ok},{qf,lido,ativo});
+  if(p.t==='ler')lido[p.c]=v?1:0;if(p.t==='t3d')v3[p.c]=v?1:0;
+  aberto=null;grava({...D,ok},{qf,lido,v3,ativo});
   if(p.t==='aula'){const o={};p.a.forEach(k=>{o[k]=v?1:0;});dAu.set(o);}
   const n=p.t==='q'||p.t==='mix'?p.n:p.t==='treino'&&p.k==='port'?10:p.t==='sim'?60:0;
   if(n&&window.__dq)window.__dq.add(v?n:-n);
@@ -3011,9 +3024,13 @@ function marca(id,v){
 /* ---------- textos e botões de cada passo ---------- */
 const bt=(a,t,cls)=>`<button type="button" class="${cls||'xbtn2'}" ${a}>${t}</button>`;
 const lk=(u,t)=>`<a class="ps-go" href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`;
+/* 3D do capítulo: abre só as cenas dele, uma depois da outra. O 3D guarda no mesmo aparelho o que já foi visto */
+const DENTRO=/github\.io$|^(localhost|127\.0\.0\.1)$/.test(location.hostname),CH3={contabilidade:'contab',estatistica:'estat',logica:'logica',penal:'penal',processo:'processo'};
+const vistas=id=>{const[a,L]=M.T3[id];try{const s=JSON.parse(localStorage.getItem('pcpe3d-'+CH3[a])||'{}').cenas||{};return L.filter(x=>s[x]).length;}catch(e){return 0;}};
+const bt3=(id,t,cls)=>M.T3[id]?`<a class="${cls||'xbtn2'}" href="${DENTRO?'':'https://letslytherin.github.io/pcpe-estudo/'}3d-${M.T3[id][0]}.html#r=${M.T3[id][1].join(',')}"${DENTRO?'':' target="_blank" rel="noopener"'}>${t}</a>`:'';
 function leitura(id){
   const lv=window.__livros&&window.__livros.map[id];
-  return(window.__folhas&&window.__folhas[id]?bt(`data-folha="${id}"`,'Folha de revisão'):'')+(lv?bt(`data-livro="${lv[0]}:${lv[1]}"`,'Capítulo do livro'):'')+(window.__pod&&window.__pod[id]?bt(`data-pod="${id}"`,'Ouvir o podcast'):'');
+  return(window.__folhas&&window.__folhas[id]?bt(`data-folha="${id}"`,'Folha de revisão'):'')+(lv?bt(`data-livro="${lv[0]}:${lv[1]}"`,'Capítulo do livro'):'')+bt3(id,'Ver em 3D')+(window.__pod&&window.__pod[id]?bt(`data-pod="${id}"`,'Ouvir o podcast'):'');
 }
 function passo(p){
   const c=p.c&&!Array.isArray(p.c)?K[p.c]:null,cab=c?`${curto(c.d)}: ${nome(c)}`:'';
@@ -3021,6 +3038,8 @@ function passo(p){
   case'rev':return{t:'Revisar erros antigos',d:'Responda de cabeça e só depois vire o cartão. Passou de 10 minutos, pare: o resto volta amanhã.',peca:'rev'};
   case'aula':return{t:`Assistir ${pl(p.a.length,'aula','aulas')} no Gran`,s:cab,d:/^[NP]/.test(p.a[0])?'Veja em 1,5x. No fim de cada aula, pause e explique em voz alta, como se fosse para uma criança. Onde travar, volte.':'Veja em 1,5x, com papel na mão. Quando o professor começar uma conta, pause e tente antes.',
     x:`<ul class="ps-l">${p.a.map(k=>{const x=AK[k];return`<li><b>${esc(x[3])}</b><small>${MAT[x[0]]} · Tópico ${x[1]}, aula ${x[2]} · ${M.vmin(x)} min em 1,5x</small></li>`;}).join('')}</ul>${lk(CURSO,'Abrir o curso no Gran ↗')}`};
+  case't3d':{const n=M.T3[p.c][1].length,v=vistas(p.c);return{t:'Ver o assunto em 3D',s:cab,d:'Dê o seu palpite, veja a cena acontecer e leia a frase em voz alta. É o começo do capítulo: o resto fica mais fácil depois.',
+    x:`<div class="ps-b">${bt3(p.c,v&&v<n?'Continuar no 3D':'Abrir as cenas em 3D','ps-go')}</div><p class="xsmall muted">${pl(n,'cena','cenas')}${v?`, ${pl(v,'já vista','já vistas')}`:''}. Passou do tempo? Pare onde está e marque como feito: as cenas ficam guardadas.</p>`};}
   case'ler':return{t:'Estudar o capítulo',s:cab,d:'Leia a folha de revisão primeiro. Ficou dúvida? Aí sim abra o capítulo do livro.',x:`<div class="ps-b">${leitura(p.c)}</div>`};
   case'q':{const u=window.__gqUrl?window.__gqUrl(p.c):'';return{t:`Fazer ${p.n} questões`,s:cab,d:p.f?'Leia a última frase do enunciado antes de tudo. Ao terminar, este capítulo fica concluído.':'Só do assunto que você acabou de ver, para fixar.',
     x:`<div class="ps-b">${u?lk(u,'Abrir no Gran, já filtrado ↗'):''}${leitura(p.c)}</div>`};}
@@ -3131,10 +3150,10 @@ dSt=window.__st.docStore('progresso/plano',v=>{st=v||{};if(dSt)render();});
 const ant=window.__hoje;window.__hoje=()=>{ant&&ant();render();};
 /* um passo feito pelo widget num dia em que o app não foi aberto: entra no progresso, sem mexer na lista de hoje */
 function efeito(d,w,v){
-  const c=typeof w.c==='string'?'w'+w.c:'',qf={...(st.qf||{})},lido={...(st.lido||{})},ativo={...(st.ativo||{})};
-  if(v)ativo[d]=1;if(w.t==='q'&&K[c])qf[c]=Math.max(0,(+qf[c]||0)+(v?w.n:-w.n));if(w.t==='ler'&&K[c])lido[c]=v?1:0;
+  const c=typeof w.c==='string'?'w'+w.c:'',e3=/^t3d/.test(w.i||''),qf={...(st.qf||{})},lido={...(st.lido||{})},v3={...(st.v3||{})},ativo={...(st.ativo||{})};
+  if(v)ativo[d]=1;if(w.t==='q'&&K[c])qf[c]=Math.max(0,(+qf[c]||0)+(v?w.n:-w.n));if(w.t==='ler'&&K[c])(e3?v3:lido)[c]=v?1:0;
   if(w.t==='aula'&&K[c]){const L=(M.AULAS[c]||[]).map(M.ak),X=v?L.filter(k=>!au[k]).slice(0,w.n):L.filter(k=>au[k]).slice(-w.n),o={};X.forEach(k=>{o[k]=v?1:0;});dAu.set(o);}
-  dSt.set({qf,lido,ativo});
+  dSt.set({qf,lido,v3,ativo});
   const n=w.t==='q'||w.t==='mix'?w.n:w.t==='treino'&&w.k==='port'?10:w.t==='sim'?60:0;if(n&&window.__dq)window.__dq.add(v?n:-n,d);
   if(w.t==='q'&&w.f&&K[c])C.save(c,!!v);if(w.t==='sim'&&M.SIMS[w.s])C.save(M.SIMS[w.s][1],!!v);
   render();
@@ -3151,7 +3170,8 @@ ler();P.inc=P.inc||{};
 let msg='',indo=false,deNovo=false,tm=0;
 const curto=id=>id.slice(1),wid=id=>'w'+id;
 /* passo do app <-> passo do widget */
-const enxuto=p=>{const o={i:p.i,t:p.t,m:p.m};if(p.t==='aula')o.n=p.a.length;else if(typeof p.n==='number')o.n=p.n;
+/* o widget não conhece o passo do 3D: para ele, é estudar o capítulo. O nome do passo (t3d...) diz a diferença na volta */
+const enxuto=p=>{const o={i:p.i,t:p.t==='t3d'?'ler':p.t,m:p.m};if(p.t==='aula')o.n=p.a.length;else if(typeof p.n==='number')o.n=p.n;
   if(p.t==='folhas')o.c=p.c.map(curto);else if(p.c)o.c=curto(p.c);if(p.f)o.f=1;if(p.k)o.k=p.k;if(p.t==='sim')o.s=M.SIMS.findIndex(s=>s[1]===p.s);return o;};
 const igual=(a,b)=>{const x=enxuto(a);return x.t===b.t&&String(x.c||'')===String(b.c||'')&&(x.s==null||x.s===b.s);};
 function S(){
@@ -3167,7 +3187,7 @@ function junta(r){
     const x=r.dias[d],I=P.inc[d]=P.inc[d]||{},meu=PL.guardado(d);
     Object.keys(x.m||{}).forEach(id=>{const v=x.m[id]?1:0,a=I[id]?1:0;if(v===a)return;
       const w=(x.p||[]).find(p=>p.i===id);
-      const D=d===h?PL.dia():meu,p=D&&w?(D.p.find(q=>q.i===id&&igual(q,w))||D.p.find(q=>igual(q,w))):null;
+      const D=d===h?PL.dia():meu,p=D&&w?(D.p.find(q=>q.i===id&&igual(q,w))||D.p.find(q=>q.t!=='t3d'&&igual(q,w))):null;
       if(p){const l=D.ok[p.i]?1:0;if(d===h){if(l===a&&l!==v){PL.marca(p.i,!!v);n++;}}else if(l!==v&&w){PL.efeito(d,w,v);n++;}I[id]=v;}
       else if(w){PL.efeito(d,w,v);n++;I[id]=v;}
       else I[id]=v;

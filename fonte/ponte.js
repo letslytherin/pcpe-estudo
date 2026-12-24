@@ -7,7 +7,8 @@ ler();P.inc=P.inc||{};
 let msg='',indo=false,deNovo=false,tm=0;
 const curto=id=>id.slice(1),wid=id=>'w'+id;
 /* passo do app <-> passo do widget */
-const enxuto=p=>{const o={i:p.i,t:p.t,m:p.m};if(p.t==='aula')o.n=p.a.length;else if(typeof p.n==='number')o.n=p.n;
+/* o widget não conhece o passo do 3D: para ele, é estudar o capítulo. O nome do passo (t3d...) diz a diferença na volta */
+const enxuto=p=>{const o={i:p.i,t:p.t==='t3d'?'ler':p.t,m:p.m};if(p.t==='aula')o.n=p.a.length;else if(typeof p.n==='number')o.n=p.n;
   if(p.t==='folhas')o.c=p.c.map(curto);else if(p.c)o.c=curto(p.c);if(p.f)o.f=1;if(p.k)o.k=p.k;if(p.t==='sim')o.s=M.SIMS.findIndex(s=>s[1]===p.s);return o;};
 const igual=(a,b)=>{const x=enxuto(a);return x.t===b.t&&String(x.c||'')===String(b.c||'')&&(x.s==null||x.s===b.s);};
 function S(){
@@ -23,7 +24,7 @@ function junta(r){
     const x=r.dias[d],I=P.inc[d]=P.inc[d]||{},meu=PL.guardado(d);
     Object.keys(x.m||{}).forEach(id=>{const v=x.m[id]?1:0,a=I[id]?1:0;if(v===a)return;
       const w=(x.p||[]).find(p=>p.i===id);
-      const D=d===h?PL.dia():meu,p=D&&w?(D.p.find(q=>q.i===id&&igual(q,w))||D.p.find(q=>igual(q,w))):null;
+      const D=d===h?PL.dia():meu,p=D&&w?(D.p.find(q=>q.i===id&&igual(q,w))||D.p.find(q=>q.t!=='t3d'&&igual(q,w))):null;
       if(p){const l=D.ok[p.i]?1:0;if(d===h){if(l===a&&l!==v){PL.marca(p.i,!!v);n++;}}else if(l!==v&&w){PL.efeito(d,w,v);n++;}I[id]=v;}
       else if(w){PL.efeito(d,w,v);n++;I[id]=v;}
       else I[id]=v;
