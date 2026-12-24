@@ -46,6 +46,7 @@ s=s.replace('href="https://letslytherin.github.io/pcpe-estudo/3d-penal.html" tar
 s=s.replace('href="https://letslytherin.github.io/pcpe-estudo/3d-processo.html" target="_blank" rel="noopener"','href="3d-processo.html"')
 s=s.replace('href="https://letslytherin.github.io/pcpe-estudo/3d-constitucional.html" target="_blank" rel="noopener"','href="3d-constitucional.html"')
 s=s.replace('href="https://letslytherin.github.io/pcpe-estudo/3d-administrativo.html" target="_blank" rel="noopener"','href="3d-administrativo.html"')
+s=s.replace('href="https://letslytherin.github.io/pcpe-estudo/3d-legislacao-estadual.html" target="_blank" rel="noopener"','href="3d-legislacao-estadual.html"')
 s=s.replace('href="https://letslytherin.github.io/pcpe-estudo/3d-portugues.html" target="_blank" rel="noopener"','href="3d-portugues.html"')
 body=s
 sw='''<script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));</script>'''
