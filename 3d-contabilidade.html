@@ -71,6 +71,7 @@ details{border:1px solid var(--lin);background:var(--papel);border-radius:10px;p
 @media (max-width:480px){body{font-size:16px}header{padding:4px 6px;gap:0 4px;flex-wrap:wrap}header a{width:100%;padding:4px 6px}nav{justify-content:space-between}nav button{padding:9px 5px;font-size:15px}#leve{font-size:13px;padding:7px 8px}#area{height:43dvh}}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 .tw{overflow-x:auto;margin:0 0 10px}table{border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{border:1px solid var(--lin);padding:5px 12px;text-align:left}td+td,th+th{text-align:right}
+.lb.val.forte{color:var(--mki);background:var(--mk);padding:0 6px;text-shadow:none}
 </style></head><body class="com3d">
 <header><a id="app" hidden>Voltar ao app</a><nav aria-label="Partes"><button data-t="cidade">Cidade</button><button data-t="treino">Treino</button><button data-t="simulado">Simulado</button><button data-t="erros">Erros<em hidden></em></button><button data-t="redacao">Redação</button><button data-t="edital">Edital</button></nav></header>
 <main><div id="palco"><div id="area"><canvas id="c3" aria-label="Cena em 3D. Arraste para girar."></canvas><div id="rot"></div><div id="leg" hidden></div><button id="leve" type="button" aria-pressed="false">Modo leve</button><button id="voltar3d" type="button" hidden>Voltar</button><div class="zoom"><button id="mais" type="button" aria-label="Aproximar">+</button><button id="menos" type="button" aria-label="Afastar">−</button><button id="cent" type="button">Centralizar</button></div></div><div id="barra" hidden></div></div><div id="painel"></div></main>
@@ -85,6 +86,8 @@ details{border:1px solid var(--lin);background:var(--papel);border-radius:10px;p
 <script>/* Contabilidade: 11 casos (um por tópico do edital). Personagens e empresa são inventados. */
 window.MAT={chave:'pcpe3d-contab',disc:'Contabilidade Geral',nome:'Contabilidade',op:'Operação Espuma Azul',
 abre:'A lavanderia Espuma Azul quase não tem clientes, mas declara uma fortuna. Você entra na investigação para seguir o dinheiro. Cada prédio é um tópico do edital.',
+sim:{n:8,min:24,ano:'Em 2024 a sua prova teve 8 questões desta matéria.'},
+bases:'Lei 6.404/1976, Código Civil, Lei 9.613/1998, ITG 2000 (R1), NBC TG Estrutura Conceitual, NBC TG 25 e NBC TG 51. Valeu a redação em vigor em 2 de outubro de 2026.',ficticio:'A Espuma Azul e os personagens são inventados.',
 casos:[
 {n:1,lugar:'Delegacia',cor:0x4f7cff,nome:'O que a contabilidade vê',ed:'Conceitos, objetivos e finalidades da contabilidade.',partes:[['Conceitos','1a'],['Objetivos','1a'],['Finalidades','1b'],['Técnicas contábeis','1c']]},
 {n:2,lugar:'Lavanderia',cor:0x27b3c9,nome:'O que a empresa tem e deve',ed:'Patrimônio: componentes, equação fundamental do patrimônio, situação líquida, representação gráfica.',partes:[['Componentes','2a'],['Equação fundamental do patrimônio','2b'],['Situação líquida','2c'],['Representação gráfica','2c']]},
@@ -471,9 +474,13 @@ const PR={
 8(g,c,k){B(g,5,3.4,4,k.parede);B(g,5.3,.3,4.3,c,0,3.4);B(g,4.2,1,.1,k.vidro,0,1.7,2.02,vidro());B(g,1.1,1.5,.1,k.escuro,0,0,2.02);const a=new T.Group(),r=pe(new T.Mesh(new T.TorusGeometry(.95,.16,12,32),mat(c)));a.add(r);const l=pe(new T.Mesh(gC,mat(0xbdeeff,{transparent:true,opacity:.55,roughness:.1})));l.scale.set(.9,.06,.9);l.rotation.x=Math.PI/2;a.add(l);const h=pe(new T.Mesh(gC,mat(k.escuro)));h.scale.set(.15,1.3,.15);h.position.set(1.12,-1.12,0);h.rotation.z=Math.PI/4;a.add(h);a.position.set(0,5.5,0);g.add(a);loops.push(t=>{a.rotation.y=Math.sin(t*.6)*.7;});},
 9(g,c,k){B(g,6.6,.5,5,k.base);B(g,5.4,2.6,3.6,k.parede,0,.5,-.3);for(let i=0;i<6;i++)C(g,.2,2.6,0xffffff,-2.5+i,.5,1.9);B(g,6.2,.35,4.8,k.parede,0,3.1);C(g,1.5,.8,k.parede,0,3.45);const d=pe(new T.Mesh(new T.SphereGeometry(1.5,28,14,0,Math.PI*2,0,Math.PI/2),mat(c,{metalness:.25,roughness:.4})));d.position.y=4.25;g.add(d);C(g,.08,.8,c,0,5.7);},
 10(g,c,k){B(g,2.6,2.4,3.6,k.parede,-2.2);B(g,1.6,1.3,.1,k.vidro,-2.2,.5,1.82,vidro());B(g,4.6,.4,4.4,c,1.3,3);[[-.2,1.6],[2.8,1.6],[2.8,-1.6]].forEach(p=>C(g,.12,3,0xffffff,p[0],0,p[1]));[.6,2].forEach(x=>{B(g,.6,1.4,.5,c,x,0,.3);B(g,.4,.35,.06,k.vidro,x,.85,.58,vidro());});},
+12(g,c,k){B(g,6.8,2.2,4.6,k.parede);B(g,7,.25,4.8,c,0,2.2);[-2.4,-1.2,0,1.2,2.4].forEach(x=>{B(g,.8,.9,.1,k.escuro,x,.8,2.32);[-.2,0,.2].forEach(d=>B(g,.06,.9,.06,0xdfe8ee,x+d,.8,2.4));});[[-3.1,-2],[3.1,-2],[-3.1,2],[3.1,2]].forEach(p=>{C(g,.5,3.6,k.base,p[0],0,p[1]);C(g,.75,.7,k.vidro,p[0],3.6,p[1],vidro());C(g,.85,.18,c,p[0],4.3,p[1]);});},
+13(g,c,k){B(g,5.2,2.6,3.8,k.parede);B(g,5.5,.3,4.1,c,0,2.6);B(g,4.4,.9,.1,k.vidro,0,1.2,1.92,vidro());C(g,.1,3,k.escuro,1.5,2.9);[.8,1.5,2.2].forEach((y,i)=>B(g,1.2-.3*i,.07,.07,c,1.5,2.9+y));const d=pe(new T.Mesh(new T.SphereGeometry(1,24,10,0,Math.PI*2,0,Math.PI/2.6),mat(0xf4f7fa,{side:T.DoubleSide})));d.rotation.x=Math.PI*.8;d.position.set(-1.2,3.9,-.2);g.add(d);C(g,.12,.7,k.escuro,-1.2,2.9,-.2);const l=E(g,.16,0xff3b3b,1.5,6,0,{emissive:0xff2020});loops.push(t=>{l.visible=Math.floor(t*1.6)%2===0;});},
+14(g,c,k){B(g,7,.3,5,k.base);[-3,-1,1,3].forEach(x=>C(g,.12,2.7,0xffffff,x,.3,-1.6));[-3,3].forEach(x=>C(g,.12,2.7,0xffffff,x,.3,2));const t=B(g,7.4,.3,5.2,c,0,3);t.rotation.x=-.06;const o=new T.Group();B(o,3.6,1.3,1.4,0xffc83d,0,.3);B(o,3.3,.5,1.44,k.vidro,0,.85,0,vidro());[-1.1,1.1].forEach(x=>[-.6,.6].forEach(z=>{const w=C(o,.3,.12,0x1b2530,x,.24,z);w.rotation.x=Math.PI/2;}));o.position.set(0,.3,.9);g.add(o);},
 11(g,c,k){[[5,1.8],[4,1.8],[3,1.8],[2,1.4]].forEach((v,i)=>{B(g,v[0],v[1]-.2,v[0]*.8,k.parede,0,i*1.8);B(g,v[0]+.3,.2,v[0]*.8+.3,c,0,i*1.8+v[1]-.2);B(g,v[0]*.75,.6,.1,k.vidro,0,i*1.8+.5,v[0]*.4+.02,vidro());});C(g,.06,1.4,c,0,6.8);}
 };
-function predio(n){const g=new T.Group();PR[n](g,M.casos[n-1].cor,claro());return g;}
+const pid=n=>M.casos[n-1].p||n;
+function predio(n){const g=new T.Group();PR[pid(n)](g,M.casos[n-1].cor,claro());return g;}
 function marcador(){const g=new T.Group();const m=pe(new T.Mesh(gK,mat(0xffc83d,{emissive:0xffa800,emissiveIntensity:noite()?.45:.1})));m.scale.set(.75,1.1,.75);m.rotation.y=Math.PI/4;g.add(m);return g;}
 
 /* ---------- cena base ---------- */
@@ -499,7 +506,7 @@ function cidade(info){modo='cidade';palco=null;nova();const nt=noite();cena.fog=
   const b=predio(n);b.position.set(x,.25,z-.4);b.userData.n=n;g.add(b);
   const m=marcador();m.position.set(x+3.1,.85,z+3.1);g.add(m);const f=info(n);
   if(f.feito){const k=C(g,.7,.12,0x2fbf71,x+3.1,.27,z+3.1,{emissive:0x1f9f55,emissiveIntensity:.6});}
-  const l=L('',x,b_alt[n]+.9,z,'pin'+(f.feito?' ok':''),'button');l.el.type='button';l.el.innerHTML='<b>'+n+'</b><i>'+M.casos[n-1].lugar+'</i>';l.el.setAttribute('aria-label','Caso '+n+': '+M.casos[n-1].nome);l.el.onclick=()=>aoTocar&&aoTocar(n);});
+  const l=L('',x,b_alt[pid(n)]+.9,z,'pin'+(f.feito?' ok':''),'button');l.el.type='button';l.el.innerHTML='<b>'+n+'</b><i>'+M.casos[n-1].lugar+'</i>';l.el.setAttribute('aria-label','Caso '+n+': '+M.casos[n-1].nome);l.el.onclick=()=>aoTocar&&aoTocar(n);});
  // vizinhança
  const im=new T.InstancedMesh(gB,mat(nt?0x2b4054:0xd7e1e8,nt?{emissiveMap:janelas(),emissive:0xffffff,emissiveIntensity:.75}:{}),leve?26:64);im.castShadow=im.receiveShadow=true;
  const mt=new T.Matrix4();let s=11,i=0;const rnd=()=>(s=(s*7919+13)%10007)/10007;
@@ -512,7 +519,7 @@ function cidade(info){modo='cidade';palco=null;nova();const nt=noite();cena.fog=
   g.add(k);const hz=c%2===0,f=c<2?-1:1;loops.push(t=>{const u=((t*(3.2+c*.5)+c*13)%44)-22;if(hz){k.position.set(u*f,0,-5+(c?10:0)+f*.9);k.rotation.y=f>0?0:Math.PI;}else{k.position.set((c-2)*10+f*.9,0,u*.75*f);k.rotation.y=f>0?-Math.PI/2:Math.PI/2;}});}
  Object.assign(orb,{azMin:-9,azMax:9,poMin:.3,poMax:1.25,dMin:16,dMax:110,fit:{w:37,h:27,d:30}});orb.c.set(0,1,0);
  ajusta(true);sujo=true;}
-const b_alt={1:5.4,2:4.2,3:3.8,4:5.2,5:5.8,6:4.4,7:4.2,8:6.8,9:6.8,10:3.8,11:8.4};
+const b_alt={1:5.4,2:4.2,3:3.8,4:5.2,5:5.8,6:4.4,7:4.2,8:6.8,9:6.8,10:3.8,11:8.4,12:4.8,13:6.6,14:3.9};
 function arvore(g,x,z,k){C(g,.14*k,.8*k,0x7a5636,x,.3,z);E(g,.75*k,noite()?0x2f7d56:0x58a868,x,1.55*k,z);E(g,.5*k,noite()?0x3a9166:0x6dbd7a,x+.3*k,2*k,z+.1);}
 function foca(n){if(modo!=='cidade')return;labs.forEach((l,i)=>{l.on=i===n-1;});const l=lotes[n-1],d0=orb.d,c0=orb.c.clone(),c1=new T.Vector3(l[0],1.8,l[1]),a0=orb.az,p0=orb.po,d1=W/H<1?24:20;anima(1.1,t=>{const e=ease(t);orb.c.lerpVectors(c0,c1,e);orb.d=d0+(d1-d0)*e;orb.az=a0+(.45-a0)*e;orb.po=p0+(1.05-p0)*e;});}
 
@@ -563,6 +570,42 @@ razao(g,p){const n=p.contas.length,ret=W/H<1.35,col=ret?2:Math.min(3,n),lin=Math
   const cred=()=>K.forEach(v=>{const a=ac(v[1]);a.C.push([v[2]]);des(a,'C');}),deb=()=>D.forEach(v=>{const a=ac(v[1]);a.D.push([v[2]]);des(a,'D');});
   if(!an){cred();deb();return;}
   cred();moe.forEach((m,j)=>{const a=ac(K[j%K.length][1]),b=ac(D[j%D.length][1]);m.visible=false;anima(.8,t=>{const e=ease(t);m.visible=t>0&&t<1;m.position.set(a.x+pw/4+(b.x-pw/4-a.x-pw/4)*e,a.y+(b.y-a.y)*e+Math.sin(e*Math.PI)*.5,.35+Math.sin(e*Math.PI)*1.1);},j*.07);});anima(.01,()=>{},1.15,deb);}};},
+barras(g,p){const e=p.e,n=p.x.length,sx=Math.min(2,8.6/n),lb=p.junto?sx*.985:sx*.62,fmt=v=>(Math.round(v*100)/100).toLocaleString('pt-BR');
+ const cols=p.x.map((t,i)=>{const x=(i-(n-1)/2)*sx;B(g,sx*(p.junto?1:.9),.14,1.9,mat(css('--calcada')),x,0,0);const b=B(g,lb,1,1.1,mat(0x3f8ef0).clone(),x,.14,0);b.visible=false;L(t,x,-.05,1.35+(p.alt&&i%2?1.45:0),'mes');const l=L('',x,1,0,'val');l.on=false;return{b,l,x,h:0,v:0};});
+ const mk=[0,1,2].map(()=>{const h=C(g,.05,1,0xffc83d,0,0,.75,{emissive:0xffa800,emissiveIntensity:.35});h.visible=false;const l=L('',0,1,.75,'on');l.on=false;return{h,l};});
+ return{n:e.length,cap:i=>e[i].cap,w:n*sx+.5,h:e.some(s=>s.m)?6.4:5.4,cy:e.some(s=>s.m)?2.35:2,passo(i,an){const s=e[i],U=3.1/Math.max(...s.v),on=s.on||[];const de=cols.map(c=>[c.h,c.v]);
+  const fn=t=>{const k=ease(t);cols.forEach((c,j)=>{c.h=de[j][0]+(s.v[j]*U-de[j][0])*k;c.v=de[j][1]+(s.v[j]-de[j][1])*k;c.b.visible=c.h>.01;c.b.scale.y=Math.max(c.h,.01);c.b.position.y=.14+c.h/2;c.l.on=s.v[j]>0||!!p.z;c.l.p.set(c.x,c.h+.4,.2);c.l.set(fmt(t>=1?s.v[j]:c.v)+(s.u||''));});};
+  cols.forEach((c,j)=>{c.b.material.color.set(on.includes(j)?0xffb02e:0x3f8ef0);c.l.el.classList.toggle('forte',on.includes(j));});
+  mk.forEach((m,j)=>{const q=(s.m||[])[j];m.h.visible=m.l.on=!!q;if(q){const x=(q[0]-1-(n-1)/2)*sx,h=4.15+j*.46;m.h.scale.y=h;m.h.position.set(x,h/2,.75);m.l.p.set(x,h+.1,.75);m.l.set(q[1]);}});
+  an?anima(.9,fn):fn(1);}};},
+regua(g,p){const e=p.e,n=e[0].p.length,LX=8.4,X=v=>((v-p.min)/(p.max-p.min)-.5)*LX,r=Math.min(.27,LX/(p.max-p.min)*.46+.06);
+ const v=new T.Group();g.add(v);B(v,LX+.7,.16,1.1,0x4b6378,0,.9);for(let a=p.min;a<=p.max;a+=p.tique){B(v,.05,.02,1.1,0xeaf3f9,X(a),1.06);L(String(a),X(a),.72,.62,'mes');}
+ const bs=e[0].p.map(()=>{const b=E(v,r,0x3f8ef0,0,1.06+r,0);b.material=b.material.clone();return b;});let at=null;
+ const mk=[0,1,2].map(()=>{const c=pe(new T.Mesh(gK,mat(0xffc83d,{emissive:0xffa800,emissiveIntensity:.3})));c.scale.set(.36,.85,.36);g.add(c);const h=C(g,.035,1,0xffc83d,0,0,0,{emissive:0xffa800,emissiveIntensity:.35});const l=L('',0,1,0,'on');l.on=c.visible=h.visible=false;return{c,h,l};});
+ const f=B(g,1,.12,.12,0x2fb37a,0,2.2,0),fa=B(g,.08,.5,.12,0x2fb37a),fb=B(g,.08,.5,.12,0x2fb37a),fl=L('',0,2.7,0,'item');fl.on=f.visible=fa.visible=fb.visible=false;
+ const cx=new T.Group();cx.visible=false;g.add(cx);
+ return{n:e.length,cap:i=>e[i].cap,w:LX+1,h:4.6,cy:1.8,passo(i,an){const s=e[i],de=at||s.p,on=s.on||[];
+  bs.forEach((b,j)=>b.material.color.set(on.includes(j)?0xffb02e:0x3f8ef0));
+  const fn=t=>{const k=ease(t);bs.forEach((b,j)=>{b.position.x=X(de[j]+(s.p[j]-de[j])*k);let z=0;for(let q=0;q<j;q++)if(s.p[q]===s.p[j])z++;b.position.y=1.06+r+z*2*r+(at?0:(1-k)*3)+(de[j]!==s.p[j]?Math.sin(k*Math.PI)*.6:0);});};
+  an?anima(at?.9:.7,fn):fn(1);at=s.p;
+  mk.forEach((m,j)=>{const q=(s.m||[])[j];m.c.visible=m.h.visible=m.l.on=!!q;if(q){const x=X(q[0]),h=1.5+j*.45;m.c.position.set(x,.45,0);m.h.scale.y=h;m.h.position.set(x,1.06+h/2,-.4);m.l.p.set(x,1.15+h,-.4);m.l.set(q[1]);}});
+  const F=s.f;f.visible=fa.visible=fb.visible=fl.on=!!F;if(F){const a=X(F[0]),b=X(F[1]),y=s.m?3.35:2.1;f.scale.x=b-a;f.position.set((a+b)/2,y,0);fa.position.set(a,y,0);fb.position.set(b,y,0);fl.p.set((a+b)/2,y+.45,0);fl.set(F[2]);}
+  while(cx.children.length)cx.remove(cx.children[0]);cx.visible=!!s.cx;if(s.cx){const [a,b,c,d,z]=s.cx.map(X),y=1.95;const o={transparent:true,opacity:.8};B(cx,d-b,.75,.5,0x2fb37a,(b+d)/2,y,-.3,o);B(cx,.09,.85,.6,0xffffff,c,y-.05,-.28);B(cx,b-a,.07,.07,0x2fb37a,(a+b)/2,y+.34,-.3);B(cx,z-d,.07,.07,0x2fb37a,(d+z)/2,y+.34,-.3);[a,z].forEach(q=>B(cx,.07,.45,.07,0x2fb37a,q,y+.15,-.3));}}};},
+gente(g,p){const lin=p.lin||1,G=p.grupos,cel=p.obj==='cel',pg=Math.ceil(G.length/lin),pads=[],it=[];const cols=G.map(q=>q[1]>24?8:q[1]>9?4:q[1]>4?3:q[1]>2?2:1),pas=.72;
+ for(let l=0;l<lin;l++){const gs=G.slice(l*pg,(l+1)*pg),cs=cols.slice(l*pg,(l+1)*pg),W0=cs.reduce((a,c)=>a+Math.max(c*pas+.35,1.5),0)+(gs.length-1)*.25;let x=-W0/2;const zc=lin>1?(l?1.5:-1.5):0;p._w=Math.max(p._w||0,W0);
+  gs.forEach((q,j)=>{const w=Math.max(cs[j]*pas+.35,1.5),rows=Math.ceil(q[1]/cs[j]),d=rows*pas+.35,cxx=x+w/2;B(g,w,.12,d,mat(css('--calcada')),cxx,0,zc);pads.push(L(q[0],cxx,.05,zc+d/2+(lin>1?.32:.45),'mes'));p._d=Math.max(p._d||0,d);
+   for(let k=0;k<q[1];k++){const o=new T.Group(),m=mat(q[2]).clone();if(cel){B(o,.4,.72,.09,m,0,0);B(o,.32,.54,.02,noite()?0x9fdcf2:0xdff4fc,0,.09,.05);}else{const c=pe(new T.Mesh(gC,m));c.scale.set(.17,.42,.17);c.position.y=.21;o.add(c);const h=pe(new T.Mesh(gS,m));h.scale.setScalar(.17);h.position.y=.58;o.add(h);}
+    const an=C(o,.3,.04,0xffc83d,0,0,0,{emissive:0xffa800,emissiveIntensity:.6});an.visible=false;o.position.set(cxx+(k%cs[j]-(cs[j]-1)/2)*pas,.12,zc+(Math.floor(k/cs[j])-(rows-1)/2)*pas);g.add(o);it.push({o,m,an,c:new T.Color(q[2]),y:0,s:1});}x+=w+.25;});}
+ const e=p.e;return{n:e.length,cap:i=>e[i].cap,w:p._w+.6,h:lin>1?5.4:Math.max(3.6,p._d*.8+1.6),cy:lin>1?.4:.5,alto:1,passo(i,an){const s=e[i],on=s.on||[],fo=s.fora||[];it.forEach((q,j)=>{const O=on.includes(j),F=fo.includes(j),y0=q.y,s0=q.s,y1=O?.42:0,s1=F?.45:O?1.12:1;q.y=y1;q.s=s1;q.an.visible=O;q.m.color.copy(q.c);if(O&&!cel)q.m.color.set(0xffb02e);if(F)q.m.color.lerp(new T.Color(css('--chao')),.75);if(O){q.m.emissive.copy(q.m.color);q.m.emissiveIntensity=.25;}else q.m.emissive.set(0);
+   const fn=t=>{const k=ease(t);q.o.position.y=.12+y0+(y1-y0)*k;q.o.scale.setScalar(s0+(s1-s0)*k);};an?anima(.45,fn,(O?on.indexOf(j)*Math.min(.12,.8/on.length):0)):fn(1);});}};},
+venn(g,p){const R0=2,D=1.15,ds=[[-D,0x3f8ef0],[D,0xffb02e]].map(([x,c],i)=>{const m=pe(new T.Mesh(new T.CylinderGeometry(R0,R0,.3,64),mat(c,{transparent:true,opacity:.62}).clone()));m.position.set(x,.35+i*.02,0);m.castShadow=false;g.add(m);return m;});
+ const sh=new T.Shape(),an=Math.acos(D/R0);sh.absarc(-D,0,R0,-an,an,false);sh.absarc(D,0,R0,Math.PI-an,Math.PI+an,false);const le=pe(new T.Mesh(new T.ExtrudeGeometry(sh,{depth:.5,bevelEnabled:false}),mat(0x2fb37a).clone()));le.rotation.x=-Math.PI/2;le.position.y=.2;le.visible=false;g.add(le);
+ const ch=B(g,7.4,.14,5.2,mat(css('--calcada')).clone(),0,0,0);ch.receiveShadow=true;L(p.a,-D-1.1,.5,-2.35,'tit');L(p.b,D+1.1,.5,-2.35,'tit');const la=L('',-D-.95,.6,0,'item'),lb=L('',D+.95,.6,0,'item'),li=L('',0,.8,0,'item'),lf=L('',2.9,.3,2.2,'item');[la,lb,li,lf].forEach(l=>l.on=false);
+ const e=p.e;return{n:e.length,cap:i=>e[i].cap,w:8,h:5,cy:.2,alto:1,passo(i,anm){const s=e[i],f=s.foco;[[la,s.a],[lb,s.b],[li,s.i],[lf,s.f]].forEach(([l,t])=>{l.on=!!t;l.set(t||'');});le.visible=!!s.i||f==='i';le.material.color.set(f==='u'?0x3f8ef0:0x2fb37a);ch.material.color.set(f==='f'?0xe0604f:css('--calcada'));
+  ds[0].material.color.set(0x3f8ef0);ds[1].material.color.set(f==='u'?0x3f8ef0:0xffb02e);const o=f==='i'||f==='f'?.3:.75;ds.forEach(d=>d.material.opacity=o);const alt=f==='f'?0:.35,ob=f==='i'?[le]:f==='f'?[]:[...ds,le],b0=[[ds[0],.35],[ds[1],.37],[le,.2]];const fn=t=>b0.forEach(([m,y])=>{m.position.y=y+(ob.includes(m)?Math.sin(ease(t)*Math.PI)*alt:0);});anm?anima(.8,fn):fn(1);}};},
+pontos(g,p){const S=.5,X=v=>(v-4.5)*S*1.7,Y=v=>v*S+.3;B(g,7.2,.12,1.4,mat(css('--calcada')),0,0,0);B(g,7.2,4.6,.08,mat(css('--papel')),0,.12,-.6);B(g,.07,4.4,.07,0x7f9bb8,X(.4),.2,-.5);B(g,6.8,.07,.07,0x7f9bb8,0,.2,-.5);L(p.eixo[1],X(.4),4.95,-.5,'tit');L(p.eixo[0],2.6,-.1,.85,'tit');
+ const e=p.e,bs=e[0].p.map(()=>E(g,.17,0x3f8ef0,0,0,0)),rt=B(g,1,.06,.06,0xffb02e,0,0,-.3,{emissive:0xffa800,emissiveIntensity:.4});rt.visible=false;let at=e[0].p.map(q=>[q[0],0]);
+ return{n:e.length,cap:i=>e[i].cap,w:8,h:5.6,cy:2.4,passo(i,an){const s=e[i],de=at;at=s.p;const fn=t=>{const k=ease(t);bs.forEach((b,j)=>b.position.set(X(de[j][0]+(s.p[j][0]-de[j][0])*k),Y(de[j][1]+(s.p[j][1]-de[j][1])*k),0));};rt.visible=!!s.reta;if(s.reta){const a=[X(s.reta[0]),Y(s.reta[1])],b=[X(s.reta[2]),Y(s.reta[3])];rt.scale.x=Math.hypot(b[0]-a[0],b[1]-a[1])+.6;rt.position.set((a[0]+b[0])/2,(a[1]+b[1])/2,-.25);rt.rotation.z=Math.atan2(b[1]-a[1],b[0]-a[0]);}an?anima(1,fn):fn(1);}};},
 tempo(g,p){const n=p.meses.length,sx=2,mx=Math.max(...p.ev.flatMap(e=>[...e.comp,...e.caixa].map(v=>v[1]))),U=2.6/mx,fx=[[-.75,0x3f8ef0,'comp'],[.95,0xffb02e,'caixa']];
  p.meses.forEach((m,i)=>{const x=(i-(n-1)/2)*sx;B(g,1.8,.18,3.6,mat(css('--calcada')),x,0,.1);L(m,x,.1,2.35,'mes');});
  leg.hidden=false;leg.innerHTML='<span style="--c:#3f8ef0">Competência: quando aconteceu</span><span style="--c:#ffb02e">Caixa: quando o dinheiro andou</span>';
@@ -579,14 +622,14 @@ function abre(c,caso){modo='palco';const s=nova();s.position.set(6,14,10);if(!le
  const g=new T.Group();cena.add(g);const d=C(g,8.5,.3,mat(css('--chao')),0,-.32);d.castShadow=false;const an=pe(new T.Mesh(new T.TorusGeometry(8.5,.08,8,90),mat(M.casos[caso-1].cor)));an.rotation.x=Math.PI/2;an.position.y=-.05;g.add(an);
  palco={caso,k:-1,c};const o=PAL[c.palco.tipo](g,c.palco);Object.assign(palco,o);
  if(!o.plano){const b=predio(caso);b.scale.setScalar(.72);b.position.set(0,-.02,-5.4);g.add(b);b.traverse(m=>{if(m.isMesh){m.material=m.material.clone();m.material.color.lerp(new T.Color(css('--ceu')),.62);m.material.emissiveIntensity*=.25;m.castShadow=false;}});}
- Object.assign(orb,{azMin:-.6,azMax:.6,poMin:.75,poMax:1.5,dMin:4,dMax:40,fit:{w:o.w,h:o.h,d:2}});orb.c.set(0,o.cy,0);ajusta(true);sujo=true;return palco;}
+ Object.assign(orb,{azMin:-.6,azMax:.6,poMin:.5,poMax:1.5,dMin:4,dMax:40,fit:{w:o.w,h:o.h,d:2}});orb.c.set(0,o.cy,0);ajusta(true);sujo=true;return palco;}
 function passo(k){if(!palco)return;if(k===palco.k+1){termina();palco.passo(k,true);palco.k=k;}else{const c=palco.c,q=palco.caso,az=orb.az,po=orb.po,d=orb.d;abre(c,q);for(let i=0;i<=k;i++){palco.passo(i,false);palco.k=i;}Object.assign(orb,{az,po,d});}sujo=true;}
 function mostra(i){if(palco&&palco.mostra){termina();palco.mostra(i);}}
 
 /* ---------- câmera, desenho e toque ---------- */
 function ajusta(zera){if(!orb.fit)return;const f=orb.fit,a=W/H,tv=Math.tan(cam.fov*Math.PI/360);
  if(modo==='cidade'){if(zera){orb.az=a<1?.0:.5;orb.po=a<1?.72:.9;}orb.d=Math.max(f.w/2/(tv*a),f.h/2/tv)*(a<1?1.14:1.3)+4;}
- else{if(zera){orb.az=palco&&palco.plano?0:.16;orb.po=palco&&palco.plano?1.42:1.22;}orb.d=Math.max(f.w/2/(tv*a),(f.h+.5)/2/tv)*1.04+1.2;}}
+ else{if(zera){orb.az=palco&&palco.plano?0:.16;orb.po=palco&&palco.plano?1.42:palco&&palco.alto?.86:1.22;}orb.d=Math.max(f.w/2/(tv*a),(f.h+.5)/2/tv)*1.04+1.2;}}
 function mede(){const r=cx.getBoundingClientRect();W=Math.max(1,r.width);H=Math.max(1,r.height);R.setPixelRatio(leve?1:Math.min(devicePixelRatio||1,2));R.setSize(W,H,false);cam.aspect=W/H;cam.updateProjectionMatrix();cx.classList.toggle('estreito',W<600);ajusta(false);sujo=true;}
 const v3=new T.Vector3();
 function rotulos(){const ls={e:[],d:[]};labs.forEach(l=>{v3.copy(l.p).project(cam);const vis=l.on&&v3.z<1;if(l.vis!==vis){l.vis=vis;l.el.style.visibility=vis?'visible':'hidden';}if(!vis)return;const w=l.el.offsetWidth,h=l.el.offsetHeight;let x=(v3.x+1)/2*W,y=(1-v3.y)/2*H;
@@ -622,7 +665,7 @@ window.M3={
 <script>/* Interface: casos, cenas, treino, simulado, erros, redação e edital */
 (function(){
 'use strict';
-const M=window.MAT,$=s=>document.querySelector(s),pan=$('#painel'),bar=$('#barra'),area=$('#area');
+const M=window.MAT,NS=M.sim.n,META=Math.ceil(NS/2),$=s=>document.querySelector(s),pan=$('#painel'),bar=$('#barra'),area=$('#area');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const cenaDe=id=>M.cenas.find(c=>c.id===id),casoDe=id=>parseInt(id,10),cenasDo=n=>M.cenas.filter(c=>casoDe(c.id)===n);
 /* ---- dados salvos ---- */
@@ -634,9 +677,9 @@ const br=d=>d.slice(8)+'/'+d.slice(5,7);
 /* ---- questões ---- */
 const Q=[],QI={};
 function poe(q){if(QI[q.id])return;QI[q.id]=q;Q.push(q);}
-function reais(l){l.forEach(q=>{if(!M.mapa[q.id]||!q.o)return;poe({id:q.id,real:1,org:q.p,n:q.n,cena:M.mapa[q.id],s:[].concat(q.s),o:q.o,g:q.g,c:q.c,k:q.k,w:q.w||{},nota:q.nota,it:q.it});});}
+function reais(l,tx){l.forEach(q=>{if(!M.mapa[q.id]||!q.o)return;const ap=q.tx&&(q.apoio||(tx||{})[q.tx]);poe({id:q.id,real:1,org:q.p,n:q.n,cena:M.mapa[q.id],s:[].concat(ap||[],q.s),o:q.o,g:q.g,c:q.c,k:q.k,w:q.w||{},nota:q.nota,it:q.it});});}
 if(window.REAIS)reais(window.REAIS);
-else try{const L=JSON.parse(localStorage.getItem('pcpe-banco-q')||'{}');Object.values(L).forEach(p=>p&&p.q&&reais(p.q));}catch(e){}
+else try{const L=JSON.parse(localStorage.getItem('pcpe-banco-q')||'{}');Object.values(L).forEach(p=>p&&p.q&&reais(p.q,p.textos));}catch(e){}
 M.criadas.forEach(q=>{const w={};q.o.forEach((x,i)=>{if(i!==q.g)w['ABCDE'[i]]=x[1];});poe({id:q.id,real:0,cena:q.cena,s:[q.s],o:q.o.map(x=>x[0]),g:q.g,c:q.o[q.g][1],k:cenaDe(q.cena).frase,w});});
 const nReais=()=>Q.filter(q=>q.real).length;
 /* ---- telas ---- */
@@ -654,7 +697,7 @@ function cidade(cena){if(cena)return abreCena(cena);bar.hidden=true;M3.cidade(in
  tela3d(`<h1>${M.op}</h1><p>${M.abre}</p>
  <div class="prog"><i style="width:${f/M.cenas.length*100}%"></i></div><p class="mini">${f} de ${M.cenas.length} cenas vistas</p>
  ${prox?`<button class="p" id="cont">${f?'Continuar':'Começar'}: ${esc(prox.t)}</button>`:'<p class="ok">Você viu todas as cenas. Agora faça o simulado.</p>'}
- <h2>Os 11 casos</h2><p class="mini">Toque em um prédio da cidade ou escolha aqui.</p>
+ <h2>Os ${M.casos.length} casos</h2><p class="mini">Toque em um prédio da cidade ou escolha aqui.</p>
  <div class="casos">${M.casos.map(c=>{const i=info(c.n);return`<button data-n="${c.n}"><b class="mk">${c.n}</b><span>${c.nome}<small>${c.lugar} · ${i.q} de ${i.t}</small></span>${i.feito?'<u>Visto</u>':''}</button>`;}).join('')}</div>`);
  const b=$('#cont');if(b)b.onclick=()=>abreCena(prox.id);toque('.casos button',b=>caso(+b.dataset.n));}
 function caso(n){const c=M.casos[n-1];if(M3.info().modo!=='cidade'){M3.cidade(info);M3.toque(caso);}M3.foca(n);bar.hidden=true;$('#voltar3d').hidden=false;$('#voltar3d').onclick=()=>cidade();
@@ -716,20 +759,20 @@ function treino(f){if(f)filtro=Object.assign({tipo:'todas',caso:0},f);const pass
 /* simulado */
 const mist=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
 function simulado(){const h=S.sim.slice(-6).reverse();
- pan.innerHTML=`<div class="col"><h1>Simulado de ${M.nome}</h1><p>São 8 questões, de A a E, em 24 minutos. Em 2024 a sua prova teve 8 questões desta matéria.</p>
- <dl class="regras"><dt>Pontos</dt><dd>Cada acerto vale 1,00. Erro vale zero e não desconta. Nunca deixe em branco.</dd><dt>Tempo</dt><dd>A prova inteira tem 60 questões e a redação em 4 horas. Se você guardar 1 hora para a redação, sobram 3 minutos por questão.</dd><dt>Mínimo</dt><dd>O edital pede 30 pontos em 60 no total. Não há mínimo por matéria. Aqui, a meta de 4 em 8 é só uma referência minha.</dd></dl>
- <button class="p" id="ini">Começar o simulado</button>${h.length?`<h2>Seus resultados</h2><ul class="hist2">${h.map(x=>`<li><b>${x.p} de 8</b> <span>${br(x.d)} · ${Math.floor(x.s/60)} min ${x.s%60} s</span></li>`).join('')}</ul>`:''}</div>`;$('#ini').onclick=prova;}
+ pan.innerHTML=`<div class="col"><h1>Simulado de ${M.nome}</h1><p>São ${NS} questões, de A a E, em ${M.sim.min} minutos. ${M.sim.ano}</p>
+ <dl class="regras"><dt>Pontos</dt><dd>Cada acerto vale 1,00. Erro vale zero e não desconta. Nunca deixe em branco.</dd><dt>Tempo</dt><dd>A prova inteira tem 60 questões e a redação em 4 horas. Se você guardar 1 hora para a redação, sobram 3 minutos por questão.</dd><dt>Mínimo</dt><dd>O edital pede 30 pontos em 60 no total. Não há mínimo por matéria. Aqui, a meta de ${META} em ${NS} é só uma referência minha.</dd></dl>
+ <button class="p" id="ini">Começar o simulado</button>${h.length?`<h2>Seus resultados</h2><ul class="hist2">${h.map(x=>`<li><b>${x.p} de ${NS}</b> <span>${br(x.d)} · ${Math.floor(x.s/60)} min ${x.s%60} s</span></li>`).join('')}</ul>`:''}</div>`;$('#ini').onclick=prova;}
 function prova(){const usado=new Set(),l=[],vez=q=>S.resp[q.id]?1:0,poe=(f,n)=>{for(const q of mist(Q.filter(f)).sort((a,b)=>vez(a)-vez(b))){if(n<=0)break;if(l.includes(q))continue;const c=casoDe(q.cena);if(usado.has(c))continue;usado.add(c);l.push(q);n--;}};
- poe(q=>q.real,6);poe(q=>true,8-l.length);for(const q of mist(Q)){if(l.length>=8)break;if(!l.includes(q))l.push(q);}
- const r=Array(8).fill(null),ini=Date.now(),lim=24*60;let k=0,fim=false;
- const des=()=>{const q=l[k];pan.innerHTML=`<div class="col"><div class="topo"><b id="tm" role="timer"></b><div class="nums">${l.map((_,i)=>`<button data-k="${i}" class="${r[i]!=null?'f':''}${i===k?' at':''}" aria-label="Questão ${i+1}">${i+1}</button>`).join('')}</div></div>${cartao(q)}<div class="lin">${k?'<button class="s" id="an">Anterior</button>':''}${k<7?'<button class="p" id="pr">Próxima</button>':''}<button class="${k===7?'p':'s'}" id="en">Entregar</button></div><div id="cf"></div></div>`;pan.scrollTop=0;tic();
+ poe(q=>q.real,NS-2);poe(q=>true,NS-l.length);for(const q of mist(Q)){if(l.length>=NS)break;if(!l.includes(q))l.push(q);}
+ const r=Array(NS).fill(null),ini=Date.now(),lim=M.sim.min*60;let k=0,fim=false;
+ const des=()=>{const q=l[k];pan.innerHTML=`<div class="col"><div class="topo"><b id="tm" role="timer"></b><div class="nums">${l.map((_,i)=>`<button data-k="${i}" class="${r[i]!=null?'f':''}${i===k?' at':''}" aria-label="Questão ${i+1}">${i+1}</button>`).join('')}</div></div>${cartao(q)}<div class="lin">${k?'<button class="s" id="an">Anterior</button>':''}${k<NS-1?'<button class="p" id="pr">Próxima</button>':''}<button class="${k===NS-1?'p':'s'}" id="en">Entregar</button></div><div id="cf"></div></div>`;pan.scrollTop=0;tic();
   const a=pan.querySelector('.q');a.querySelectorAll('.alts5 button').forEach((b,i)=>{b.classList.toggle('sel',r[k]===i);b.onclick=()=>{r[k]=i;a.querySelectorAll('.alts5 button').forEach((x,j)=>x.classList.toggle('sel',j===i));pan.querySelector('.nums .at').classList.add('f');};});
   toque('.nums button',b=>{k=+b.dataset.k;des();});if($('#an'))$('#an').onclick=()=>{k--;des();};if($('#pr'))$('#pr').onclick=()=>{k++;des();};
   $('#en').onclick=()=>{const v=r.filter(x=>x==null).length;if(!v)return entrega();$('#cf').innerHTML=`<p class="aviso">Há ${v} em branco. Erro não desconta: marque alguma coisa em todas.</p><div class="lin"><button class="p" id="vt">Ir para a que falta</button><button class="s" id="mm">Entregar assim</button></div>`;$('#vt').onclick=()=>{k=r.indexOf(null);des();};$('#mm').onclick=entrega;$('#cf').scrollIntoView({block:'nearest'});};};
  const tic=()=>{const f=lim-Math.floor((Date.now()-ini)/1000);if(f<=0&&!fim)return entrega();const t=$('#tm');if(t){t.textContent=String(Math.floor(f/60)).padStart(2,'0')+':'+String(f%60).padStart(2,'0');t.classList.toggle('pouco',f<180);}};
  const entrega=()=>{if(fim)return;fim=true;clearInterval(relogio);const p=l.filter((q,i)=>r[i]===q.g).length,s=Math.min(lim,Math.round((Date.now()-ini)/1000));l.forEach((q,i)=>anota(q,r[i]));S.sim.push({d:dia(),p,s});S.sim=S.sim.slice(-40);salva();
   const er=l.filter((q,i)=>r[i]!==q.g);
-  pan.innerHTML=`<div class="col"><h1>${p} de 8</h1><p class="${p>=4?'ok':'nao'}">${p>=4?'Você passou da metade nesta matéria.':'Ficou abaixo da metade. Cada cena abaixo explica um erro.'} Tempo: ${Math.floor(s/60)} min ${s%60} s.</p>${er.length?`<p>${er.length===1?'O erro foi':'Os '+er.length+' erros foram'} para a aba Erros. A primeira revisão é amanhã.</p>`:''}<h2>Correção</h2>${l.map((q,i)=>`<details data-i="${i}"><summary><b class="${r[i]===q.g?'ok':'nao'}">${i+1}. ${r[i]===q.g?'Certo':r[i]==null?'Em branco':'Errado'}</b> ${esc(cenaDe(q.cena).t)}</summary>${cartao(q)}${porque(q,r[i])}<button class="s cx" data-c="${q.cena}">Ver a cena que explica</button></details>`).join('')}<div class="lin"><button class="p" id="nv">Fazer outro</button></div></div>`;pan.scrollTop=0;
+  pan.innerHTML=`<div class="col"><h1>${p} de ${NS}</h1><p class="${p>=META?'ok':'nao'}">${p>=META?'Você passou da metade nesta matéria.':'Ficou abaixo da metade. Cada cena abaixo explica um erro.'} Tempo: ${Math.floor(s/60)} min ${s%60} s.</p>${er.length?`<p>${er.length===1?'O erro foi':'Os '+er.length+' erros foram'} para a aba Erros. A primeira revisão é amanhã.</p>`:''}<h2>Correção</h2>${l.map((q,i)=>`<details data-i="${i}"><summary><b class="${r[i]===q.g?'ok':'nao'}">${i+1}. ${r[i]===q.g?'Certo':r[i]==null?'Em branco':'Errado'}</b> ${esc(cenaDe(q.cena).t)}</summary>${cartao(q)}${porque(q,r[i])}<button class="s cx" data-c="${q.cena}">Ver a cena que explica</button></details>`).join('')}<div class="lin"><button class="p" id="nv">Fazer outro</button></div></div>`;pan.scrollTop=0;
   pan.querySelectorAll('details').forEach(d=>pinta(d,l[+d.dataset.i],r[+d.dataset.i]));toque('.cx',b=>vai('cidade',b.dataset.c));$('#nv').onclick=()=>vai('simulado');};
  relogio=setInterval(tic,1000);des();}
 
@@ -763,8 +806,8 @@ function redacao(id){if(!id){pan.innerHTML=`<div class="col"><h1>Redação</h1><
 
 /* edital */
 function edital(){const tot=M.casos.flatMap(c=>c.partes),ok=tot.filter(p=>S.cenas[p[1]]).length;
- pan.innerHTML=`<div class="col"><h1>O edital, item por item</h1><p>Todos os 11 tópicos de ${M.disc} estão aqui. Você viu ${ok} de ${tot.length} partes.</p>${M.casos.map(c=>`<section class="ed"><h2><b class="mk">${c.n}</b> ${esc(c.ed)}</h2><ul>${c.partes.map(p=>`<li><button data-c="${p[1]}"><i class="${S.cenas[p[1]]?'v':''}">${S.cenas[p[1]]?'Visto':'Falta'}</i>${esc(p[0])}</button></li>`).join('')}</ul></section>`).join('')}
- <h2>Bases usadas</h2><p>Lei 6.404/1976, Código Civil, Lei 9.613/1998, ITG 2000 (R1), NBC TG Estrutura Conceitual, NBC TG 25 e NBC TG 51. Valeu a redação em vigor em 2 de outubro de 2026.</p><p class="fonte">A Espuma Azul e os personagens são inventados. O 3D usa a biblioteca Three.js, de licença MIT.</p></div>`;toque('.ed button',b=>vai('cidade',b.dataset.c));}
+ pan.innerHTML=`<div class="col"><h1>O edital, item por item</h1><p>Tudo o que o edital pede em ${M.disc} está aqui. Você viu ${ok} de ${tot.length} partes.</p>${M.casos.map(c=>`<section class="ed"><h2><b class="mk">${c.n}</b> ${esc(c.ed)}</h2><ul>${c.partes.map(p=>`<li><button data-c="${p[1]}"><i class="${S.cenas[p[1]]?'v':''}">${S.cenas[p[1]]?'Visto':'Falta'}</i>${esc(p[0])}</button></li>`).join('')}</ul></section>`).join('')}
+ <h2>Bases usadas</h2><p>${M.bases}</p><p class="fonte">${M.ficticio} O 3D usa a biblioteca Three.js, de licença MIT.</p></div>`;toque('.ed button',b=>vai('cidade',b.dataset.c));}
 
 /* começo */
 const recado=t=>{const e=$('#recado');e.textContent=t;e.hidden=false;clearTimeout(e.t);e.t=setTimeout(()=>e.hidden=true,6000);};

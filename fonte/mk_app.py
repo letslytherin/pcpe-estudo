@@ -40,6 +40,7 @@ head='''<!doctype html>
 title=re.search(r'<title>.*?</title>',s).group(0)
 s=s.replace(title,'',1)
 s=s.replace('href="https://letslytherin.github.io/pcpe-estudo/3d-contabilidade.html" target="_blank" rel="noopener"','href="3d-contabilidade.html"')
+s=s.replace('href="https://letslytherin.github.io/pcpe-estudo/3d-estatistica.html" target="_blank" rel="noopener"','href="3d-estatistica.html"')
 body=s
 sw='''<script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));</script>'''
 html=head+title+'\n</head>\n<body>\n'+body+'\n'+sw+'\n</body>\n</html>\n'
