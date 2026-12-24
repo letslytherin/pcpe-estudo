@@ -481,7 +481,7 @@ function roda(c,ix){const P=M3.palco,n=P.n;let i=-1,pend=-1;bar.hidden=false;
   $('#b0').onclick=()=>{const k=pend>=0?i:i-1;pend=-1;if(k<0){i=-1;M3.passo(0);i=0;}else{i=k;M3.passo(k);}desenha(esc(P.cap(i)));};
   $('#b1').onclick=()=>{if(pend>=0)return responde(-1);if(i<n-1)avanca();else{i=-1;pend=-1;M3.abre(c,casoDe(c.id));avanca();}};};
  const responde=e=>{const q=pend,certa=P.certa(q);pend=-1;i=q;M3.toque(null);M3.passo(q);const t=esc(P.cap(q));desenha(e<0?t:e===certa?'<b class="ok">Certo.</b> '+t:'<b class="nao">Não é aí.</b> '+t);if(i===n-1)fecha();};
- const avanca=()=>{if(P.escolhe){pend=i+1;M3.mostra(pend);desenha('Onde vai: <b>'+esc(c.palco.itens[pend][0])+'</b>?',`<div class="chips">${P.escolhe.map((x,j)=>`<button data-j="${j}">${esc(x)}</button>`).join('')}</div>`);bar.querySelectorAll('.chips button').forEach(b=>b.onclick=()=>responde(+b.dataset.j));M3.toque(j=>pend>=0&&responde(j));}
+ const avanca=()=>{if(P.escolhe){pend=i+1;M3.mostra(pend);desenha('Onde vai: <b>'+esc(c.palco.itens[pend][0].replace(/\.$/,''))+'</b>?',`<div class="chips">${P.escolhe.map((x,j)=>`<button data-j="${j}">${esc(x)}</button>`).join('')}</div>`);bar.querySelectorAll('.chips button').forEach(b=>b.onclick=()=>responde(+b.dataset.j));M3.toque(j=>pend>=0&&responde(j));}
   else{i++;M3.passo(i);desenha(esc(P.cap(i)));if(i===n-1)fecha();}};
  avanca();}
 
