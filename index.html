@@ -1469,7 +1469,7 @@ function save(id,v){
 function saveMany(m){Object.assign(done,m);paint();if(!ref){local(true);return;}queue=queue.then(async()=>{try{if(exists)await ref.update({feito:m});else{await ref.set({feito:{...done},quando:{...quando}});exists=true;}statusEl.textContent='Progresso salvo.';}catch(e){statusEl.textContent='Não consegui salvar agora.';}});}
 window.__crono={weeks,get done(){return done},get quando(){return quando},hojeISO,save,saveMany,START};
 host.addEventListener('change',e=>{const t=e.target;if(t.matches('input[type=checkbox]'))save(t.id,t.checked);});
-local(false);paint();
+local(false);paint();addEventListener('storage',e=>{if(e.key==='crono-pcpe'||e.key==='crono-pcpe-quando'){local(false);paint();}});
 (async()=>{
   const db=window.claude&&window.claude.use?await window.claude.use('db'):null;
   if(!db){statusEl.textContent='Progresso salvo neste aparelho. Faça backup de vez em quando (aba Hoje).';return;}
@@ -1518,6 +1518,7 @@ function store(name,onChange){
       /* registros feitos antes da conexão sobem uma vez */
       for(const id in items)if(!n[id]){n[id]=items[id];c.doc(id).set(items[id]).catch(()=>{});}
       items=n;keep();onChange(items);},()=>{col=null;});});
+  addEventListener('storage',e=>{if(e.key!==key||!e.newValue)return;try{items=JSON.parse(e.newValue)||{};}catch(x){return;}onChange(items);});
   return{
     add(o){const id=Date.now().toString(36)+Math.random().toString(36).slice(2,6);items[id]=o;keep();onChange(items);if(col)col.doc(id).set(o).catch(()=>{});},
     del(id){delete items[id];keep();onChange(items);if(col)col.doc(id).delete().catch(()=>{});}
@@ -1529,6 +1530,7 @@ function docStore(path,onChange){
   onChange(val);
   getDb().then(db=>{if(!db)return;const r=db.doc(path);
     r.onSnapshot(s=>{ref=r;if(s.exists){val=s.data()||{};try{localStorage.setItem(key,JSON.stringify(val));}catch(e){}onChange(val);}},()=>{ref=null;});});
+  addEventListener('storage',e=>{if(e.key!==key||!e.newValue)return;try{val=JSON.parse(e.newValue)||{};}catch(x){return;}onChange(val);});
   return{set(o){val={...val,...o};try{localStorage.setItem(key,JSON.stringify(val));}catch(e){}onChange(val);if(ref)ref.set(val).catch(()=>{});}};
 }
 const sorted=items=>Object.entries(items).map(([id,v])=>({id,...v})).sort((a,b)=>String(a.d).localeCompare(String(b.d))||a.id.localeCompare(b.id));

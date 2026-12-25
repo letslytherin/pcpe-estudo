@@ -20,6 +20,7 @@ function store(name,onChange){
       /* registros feitos antes da conexão sobem uma vez */
       for(const id in items)if(!n[id]){n[id]=items[id];c.doc(id).set(items[id]).catch(()=>{});}
       items=n;keep();onChange(items);},()=>{col=null;});});
+  addEventListener('storage',e=>{if(e.key!==key||!e.newValue)return;try{items=JSON.parse(e.newValue)||{};}catch(x){return;}onChange(items);});
   return{
     add(o){const id=Date.now().toString(36)+Math.random().toString(36).slice(2,6);items[id]=o;keep();onChange(items);if(col)col.doc(id).set(o).catch(()=>{});},
     del(id){delete items[id];keep();onChange(items);if(col)col.doc(id).delete().catch(()=>{});}
@@ -31,6 +32,7 @@ function docStore(path,onChange){
   onChange(val);
   getDb().then(db=>{if(!db)return;const r=db.doc(path);
     r.onSnapshot(s=>{ref=r;if(s.exists){val=s.data()||{};try{localStorage.setItem(key,JSON.stringify(val));}catch(e){}onChange(val);}},()=>{ref=null;});});
+  addEventListener('storage',e=>{if(e.key!==key||!e.newValue)return;try{val=JSON.parse(e.newValue)||{};}catch(x){return;}onChange(val);});
   return{set(o){val={...val,...o};try{localStorage.setItem(key,JSON.stringify(val));}catch(e){}onChange(val);if(ref)ref.set(val).catch(()=>{});}};
 }
 const sorted=items=>Object.entries(items).map(([id,v])=>({id,...v})).sort((a,b)=>String(a.d).localeCompare(String(b.d))||a.id.localeCompare(b.id));

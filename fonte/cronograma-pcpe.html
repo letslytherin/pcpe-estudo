@@ -263,7 +263,7 @@ function save(id,v){
   });
 }
 host.addEventListener('change',e=>{const t=e.target;if(t.matches('input[type=checkbox]'))save(t.id,t.checked);});
-local(false);paint();
+local(false);paint();addEventListener('storage',e=>{if(e.key==='crono-pcpe'||e.key==='crono-pcpe-quando'){local(false);paint();}});
 (async()=>{
   const db=window.claude&&window.claude.use?await window.claude.use('db'):null;
   if(!db){statusEl.textContent='Progresso salvo só neste navegador.';return;}
