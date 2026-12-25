@@ -2,6 +2,93 @@
 # === código|disciplina|capítulo|título  S: história  P: o que pede  C: pista  A: alternativa traduzida (* = certa) >> por quê
 # E: explicação como para uma criança (opcional)
 # I: item de julgar (* = certo) >> por quê  N: na próxima  K: cartão pergunta|resposta  V: palavras do vocab.txt
+# --- erros do Gran 24/12 ---
+=== 1007002|DP|8.|Guardou o dinheiro do INSS dos empregados
+S: Pedro cuidava dos pagamentos de uma empresa. A empresa deu a ele o dinheiro da previdência dos empregados. Ele, de propósito, não repassou esse dinheiro. Pedro nunca foi condenado e tem bom passado.
+P: Dizer se o juiz PODE perdoar a pena, ou dar só multa, caso ele pague depois que a fiscalização começou e antes da denúncia.
+C: Divida em três momentos: antes da fiscalização, depois dela, e depois da denúncia. Em qual momento ele pagou?
+I: *Se ele pagar depois do começo da fiscalização e antes da denúncia, o juiz pode não dar pena ou dar só multa. >> É o que diz o art. 168-A, § 3º, I, do CP, para quem é primário e tem bons antecedentes. Pedro é as duas coisas.
+E: A turma deu a você o dinheiro do passeio, e você não entregou à professora. Se você entrega antes de ela começar a perguntar, o assunto acaba. Se só entrega depois que ela começou a perguntar, mas antes de ela ir à diretora, a diretora PODE perdoar ou dar um castigo pequeno. Pagar mais cedo ajuda mais.
+N: Desenhe a linha do tempo. Pagou ANTES da fiscalização = acaba a punição. Pagou DEPOIS dela e antes da denúncia = o juiz PODE perdoar ou dar só multa. "Primário e de bons antecedentes" no texto é pista.
+K: Não repassou a previdência e pagou depois do início da fiscalização, antes da denúncia: o que o juiz pode fazer?|Deixar de aplicar a pena ou aplicar só multa, se a pessoa é primária e de bons antecedentes (art. 168-A, § 3º, I, do CP). Se confessou e pagou por vontade própria ANTES da fiscalização, a punibilidade é extinta (§ 2º).
+V: adimplemento; numerário; ação fiscal; denúncia
+=== 1866771|DP|8.|O ladrão escapou da pena. E quem comprou?
+P: Dizer se quem recebe coisa roubada ou furtada pode ser punido mesmo quando o autor do primeiro crime fica sem pena.
+C: São duas pessoas e dois crimes. O perdão de uma passa para a outra?
+I: *A receptação é punida mesmo que quem cometeu o primeiro crime não receba pena. >> É a regra do art. 180, § 4º, do CP. Vale também quando ninguém sabe quem foi o primeiro autor.
+E: Seu primo pegou a bola do pai dele, e o pai resolveu não dar castigo. Você sabia que a bola foi pega escondido e, mesmo assim, ficou com ela. O perdão foi para o primo, não para você. Cada um responde pelo que fez.
+N: Pense no filho que furta o pai de 50 anos e vende a televisão. O filho pode ficar sem pena. O vizinho que comprou SABENDO responde por receptação. "Ainda que" quer dizer "mesmo que".
+K: O autor do furto é isento de pena ou desconhecido. Quem recebeu a coisa, sabendo, responde por receptação?|Sim. A receptação é punível mesmo se o autor do crime anterior é desconhecido ou isento de pena (art. 180, § 4º, do CP). O que tem de existir é o crime anterior.
+V: receptação; isenção de pena; ainda que
+=== 1882363|DP|7.|O roubo já valeu, mesmo com a vítima olhando
+P: Dizer se o roubo só fica completo quando a coisa sai da vista e do controle da vítima.
+C: A primeira metade da frase está boa. O perigo mora depois do "desde que". Essa condição existe mesmo?
+I: O roubo próprio se completa quando a coisa troca de mão, mas só se ela sair da vista da vítima. >> O começo está certo e a condição foi inventada. Basta a coisa trocar de mão, com violência ou ameaça, mesmo por pouco tempo e mesmo com perseguição logo depois (Súmula 582 do STJ).
+E: Um menino empurra você e toma seu boné. Você corre atrás, vendo o boné o tempo todo, e pega de volta em dez segundos. Ele tomou o boné? Tomou. Você não precisou perder o boné de vista para isso acontecer.
+N: Leu "desde que", "somente se" ou "é necessário que"? Pare e confira só essa condição. No roubo, trocou de mão, completou. A polícia recuperar a coisa na esquina não faz virar tentativa.
+K: Quando o roubo próprio se consuma?|Com a inversão da posse, usando violência ou ameaça, mesmo por pouco tempo e com perseguição imediata. Não precisa de posse tranquila nem de a coisa sair da vista da vítima (Súmula 582 do STJ).
+V: inversão da posse; esfera de vigilância; desde que; consumar
+=== 2070362|DP|8.|O aparelhinho que mexe no relógio da luz
+P: Dizer se instalar, dentro de casa, um aparelho que altera o medidor de energia é furto de energia.
+C: Esqueça se o relógio fica dentro ou fora do muro. A pergunta é: a pessoa puxou energia escondida ou enganou a CONTA?
+I: Instalar um aparelho que muda a marcação do medidor é furto de energia, um crime que continua no tempo. >> Alterar o medidor engana a companhia sobre o consumo. Para o STJ, isso é estelionato (art. 171 do CP). Furto é o "gato", o desvio escondido.
+E: Na festa, você paga por copo de suco. Se enche o copo escondido na cozinha, é furto. Se bebe na frente de todos, mas mexe no contador para marcar menos copos, você enganou quem cobra. O aparelhinho mexeu no contador da luz: é estelionato.
+N: É a mesma regra da questão "Enganou o relógio da luz". Ache o verbo: DESVIAR energia = furto. ALTERAR o medidor = estelionato. O muro e a palavra "permanente" só estão ali para distrair.
+K: Aparelho instalado para alterar o medidor de energia: furto ou estelionato?|Estelionato (art. 171 do CP), segundo o STJ, porque engana a companhia sobre o consumo. O lugar do medidor não muda nada. Furto é o "gato", o desvio escondido (art. 155, § 3º).
+V: estelionato; crime permanente
+=== 2070526|DP|7.|Quebrou o vidro para levar o próprio carro
+P: Dizer se quebrar o vidro do carro para levar o CARRO deixa o furto qualificado.
+C: Pergunte: ele queria levar o quê? O vidro protege essa coisa ou FAZ PARTE dela?
+I: Quem quebra o vidro para levar o próprio carro comete furto qualificado por romper obstáculo. >> A banca deu como errado. O vidro faz parte do carro que ele quer levar. O obstáculo tem de ser algo separado, que protege a coisa. Sem outra qualificadora, é furto simples.
+E: Você quer pegar um bombom. Se ele está dentro de um pote e você quebra o pote, quebrou a proteção. Mas, se você rasga o papel do bombom que está levando, o papel já fazia parte dele. O vidro é o papel do carro. Quando a pessoa quer só o rádio lá dentro, aí o carro é o pote.
+N: Troque a pergunta "quebrou algo?" por "quebrou para levar O QUÊ?". Levar o CARRO = o vidro é parte dele. Levar a BOLSA que está dentro = o vidro é obstáculo, e o furto é qualificado.
+K: Quebrar o vidro do carro qualifica o furto?|Depende do que se leva. Para levar o próprio carro, não: o vidro é parte da coisa. Para levar um objeto de DENTRO do carro, sim: é rompimento de obstáculo (art. 155, § 4º, I, do CP), segundo o STJ.
+V: rompimento de obstáculo; subtrair; incorrer
+=== 4029415|DA|10.|Risco integral no lugar do administrativo
+P: Dizer se a frase explica certo quando o Estado paga pelo dano que o seu agente causou.
+C: A frase é comprida e quase toda boa. Confira duas coisas: o NOME da teoria e a lista do que precisa ser provado.
+I: Em regra, o Estado paga sem precisar de culpa, pela teoria do risco integral, e basta provar o dano e a ação do agente. >> Tem dois erros. A regra do art. 37, § 6º, da CF é o risco ADMINISTRATIVO, que aceita desculpas. E faltou a LIGAÇÃO entre a ação e o dano.
+E: Duas mães têm regras diferentes. A primeira diz: "se meu filho quebrou seu brinquedo, eu pago, mas não pago se foi você que jogou o brinquedo nele". Essa é a regra do risco administrativo. A outra diz: "eu pago sempre, não quero saber". Essa é a do risco integral. O Estado, em regra, é a primeira mãe.
+N: Viu "integral"? Desconfie. Ele é exceção, como no dano nuclear. E conte nos dedos o que se prova: AÇÃO, DANO e LIGAÇÃO. Se a frase diz "basta" e só traz dois, está errada.
+K: Qual teoria a Constituição adota, em regra, para a responsabilidade do Estado?|Risco ADMINISTRATIVO (art. 37, § 6º, da CF): não precisa provar culpa, mas precisa de conduta, dano e nexo, e o Estado pode se defender. Risco INTEGRAL, sem desculpas, é exceção.
+V: risco integral; responsabilidade objetiva; comissiva; nexo causal
+=== 4558964|DA|10.|A viatura bateu no carro de Pedro
+S: José é policial militar do Distrito Federal. Dirigindo a viatura em serviço, ele bateu no carro particular de Pedro.
+P: Qual frase sobre a obrigação do Distrito Federal de pagar está certa.
+C: Separe duas contas. Primeira: Pedro cobra do Estado. Segunda: o Estado cobra de José. Em qual delas a culpa de José importa?
+A: O Distrito Federal só paga se José teve culpa ou quis bater. >> Na conta de Pedro com o Estado, não é preciso provar culpa do agente (art. 37, § 6º, da CF).
+A: Se o Distrito Federal pagar, pode cobrar de José, mesmo sem dolo nem culpa dele. >> É a armadilha. A cobrança contra o agente se chama regresso, e nela a culpa ou o dolo são obrigatórios.
+A: *Se Pedro também teve culpa, o Distrito Federal paga menos, mas ainda paga. >> É a culpa concorrente: os dois erraram, então o valor diminui. Só a culpa exclusiva de Pedro tiraria a obrigação.
+A: O Distrito Federal responde sem culpa, pela teoria do risco integral. >> O "sem culpa" está certo. O nome está errado: é risco ADMINISTRATIVO.
+A: Basta provar a ação ou a omissão de José e o dano de Pedro. >> Faltou a ligação entre a ação e o dano, o nexo causal.
+E: Dois meninos correm sem olhar e batem um no outro. O brinquedo de um quebra. Se só o outro correu, ele paga tudo. Se os dois correram, a conta é dividida, e ele paga uma parte. Dividir a conta não é o mesmo que não pagar nada.
+N: Monte duas setas. Vítima → Estado: SEM provar culpa. Estado → agente: só COM dolo ou culpa. A letra B misturou as duas. E desconfie de "apenas", "somente" e "integral".
+K: Acidente com viatura e culpa dos dois motoristas: o Estado paga?|Paga menos. A culpa concorrente ATENUA, e só a culpa exclusiva da vítima EXCLUI. Depois, o Estado cobra do agente só se houve dolo ou culpa.
+V: culpa concorrente; regresso; atenuar; risco integral
+=== 3910004|DA|2.|Princípio só vale se estiver escrito?
+P: Dizer se a administração só segue princípios que aparecem com o nome escrito na lei.
+C: A primeira parte fala da legalidade. A segunda tenta tirar uma conclusão dela. A conclusão é obrigatória?
+I: Como a administração só faz o que a lei permite, todos os princípios dela também estão escritos na lei. >> O começo é a ideia da legalidade. A conclusão é falsa: existem princípios implícitos, que não aparecem com o nome escrito, mas valem. Um exemplo é a supremacia do interesse público.
+E: Na parede da sala está escrito: "não corra" e "não grite". Não está escrito "não coloque chiclete no cabelo do colega". Mesmo assim, todo mundo sabe que não pode. A regra existe, só não está na parede. É um princípio implícito.
+N: Em frase com "uma vez que", confira as duas partes separadas e depois a ligação entre elas. Guarde: LIMPE está escrito no art. 37 da CF. Supremacia do interesse público é o exemplo clássico de princípio implícito.
+K: Todo princípio da administração está escrito na lei?|Não. Há princípios expressos, como o LIMPE (art. 37 da CF), e implícitos, como a supremacia do interesse público. Os dois tipos valem.
+V: princípio implícito; supremacia do interesse público
+=== 4029397|DC|13.|O estado quis furar o teto do salário
+P: Dizer se é verdade que uma lei estadual NÃO pode deixar uma parte do salário dos servidores fora do teto.
+C: Olhe a palavra REMUNERATÓRIAS. É dinheiro de salário ou é devolução de um gasto?
+I: *Lei estadual não pode tirar do teto um pagamento que é salário. >> Tudo o que é remuneração entra no teto (art. 37, XI, da CF). Só ficam fora as parcelas INDENIZATÓRIAS previstas em lei nacional do Congresso (art. 37, § 11). Um estado não cria outra exceção.
+E: A regra da casa é: no máximo dez balas por dia. Um irmão diz: "estas três não contam, porque eu decidi". Não vale, bala é bala. Diferente é a mãe devolver o dinheiro do ônibus que você pagou. Isso não é bala, é devolução. Salário é bala e conta no limite.
+N: Duas perguntas. É salário ou devolução de gasto? Quem fez a lei, o Congresso ou o estado? E cuidado com a frase com "não pode": marcar Certo quer dizer "é verdade que não pode".
+K: O que fica fora do teto do serviço público, e quem pode dizer isso?|Só parcelas INDENIZATÓRIAS, previstas em lei ordinária nacional, aprovada pelo Congresso (art. 37, § 11, da CF, na redação da EC 135/2024). Lei estadual não pode tirar do teto verba remuneratória.
+V: verba remuneratória; verba indenizatória; teto constitucional
+=== 4591788|DC|13.|Cargo em comissão e a previdência errada
+P: Dizer se uma lei estadual pode colocar quem tem só cargo em comissão na previdência própria dos servidores.
+C: A frase dá duas desculpas bonitas: a competência do estado e a contribuição paga. Mas a Constituição já não escolheu a previdência dessa pessoa?
+I: O estado pode, por lei, colocar os comissionados na sua previdência própria, desde que eles contribuam. >> A Constituição já decidiu: quem ocupa EXCLUSIVAMENTE cargo em comissão fica no Regime Geral, o do INSS (art. 40, § 13). Lei estadual não muda isso, nem com contribuição.
+E: A escola tem duas filas de lanche. O diretor-geral escreveu: "visitante come na fila A". A professora de uma sala não pode mandar o visitante para a fila B, mesmo que ele pague. A regra de cima já escolheu a fila.
+N: Decore o par: cargo EFETIVO = regime próprio. SÓ cargo em comissão, temporário ou emprego público = INSS. "Desde que haja contribuição" tenta fazer a frase parecer justa. Justa não é o mesmo que certa.
+K: Quem ocupa só cargo em comissão fica em qual previdência?|No Regime Geral, o do INSS (art. 40, § 13, da CF). O mesmo vale para temporário e emprego público. O regime próprio é do servidor de cargo EFETIVO. Lei estadual não pode mudar isso.
+V: cargo em comissão; regime próprio de previdência; competência suplementar
 # --- erros do Gran 23/12 ---
 === 1864498|DP|7.|O falso sequestro da neta
 S: Jamil ligou para Lurdes e fingiu que a neta dela tinha sido sequestrada. Com medo, Lurdes mandou dinheiro para a conta de um comparsa. A neta nunca foi sequestrada.

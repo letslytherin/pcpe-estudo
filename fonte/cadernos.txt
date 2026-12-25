@@ -19,6 +19,10 @@ R: 8.|Quem é brasileiro nato|A lista de cargos só de nato é fechada. Governad
 R: 9.|Perder ou só suspender os direitos políticos|Cassar é sempre proibido: viu "cassação", risque.
 T: Perda => naturalização cancelada por sentença definitiva ;; Suspensão => incapacidade civil absoluta, condenação criminal definitiva (enquanto durar) e improbidade
 R: 9.|Idades para se eleger|18 vereador. 21 deputado, prefeito e juiz de paz. 30 governador. 35 presidente e senador.
+R: 13.|O que conta no teto do salário|Tudo o que é salário entra no teto. Só fica fora a verba INDENIZATÓRIA, que devolve um gasto, e só se estiver em lei nacional do Congresso. Lei estadual não cria exceção.
+T: Verba remuneratória => paga o trabalho: ENTRA no teto ;; Verba indenizatória => devolve um gasto: fica FORA, se a lei nacional previr
+R: 13.|Qual previdência é a de cada um|A Constituição já escolheu a fila. Lei estadual não pode trocar, nem se a pessoa contribuir (art. 40, § 13).
+T: Cargo EFETIVO => regime próprio dos servidores ;; SÓ cargo em comissão, temporário ou emprego público => Regime Geral, o do INSS
 R: 14.|Defesa, sítio e segurança pública|Os Conselhos só dão opinião: quem decreta é o Presidente. Policial civil não pode fazer greve.
 T: Estado de sítio => precisa de autorização ANTES, do Congresso ;; Estado de defesa => decreta primeiro, o Congresso analisa depois
 === DA|Os nomes vêm em pares e a banca inverte o par. Antes de marcar, diga o que cada nome do par significa.
@@ -26,6 +30,8 @@ R: 1.|Quem faz ou o que se faz|Pense numa escola. "Quem" são os professores. "O
 T: Formal, subjetivo ou orgânico => QUEM: órgãos, entidades e agentes ;; Material, objetivo ou funcional => O QUÊ: a atividade
 R: 1.|Estado manda, administração executa|Soberania é do Estado. O governo dá a direção. A Administração põe em prática e não tem soberania.
 T: Extroversa => para fora, com o cidadão ;; Introversa => para dentro, arrumando a própria casa
+R: 2.|Princípio escrito e princípio que não está escrito|Os dois valem. A administração só faz o que a lei permite, mas isso não quer dizer que todo princípio tenha o nome escrito na lei.
+T: Expressos => LIMPE, no art. 37 da CF: legalidade, impessoalidade, moralidade, publicidade e eficiência ;; Implícitos => valem sem o nome escrito, como a supremacia do interesse público
 R: 3.|Empresa pública e recursos|Empresa pública pode ser 100% da União: o capital é todo público, mas ela é de direito privado.
 T: Recurso hierárquico próprio => para o chefe, vem da hierarquia ;; Recurso impróprio => para quem não é chefe, só se a lei previr
 R: 4.|De qual poder é a punição|Pergunte: a pessoa tem um laço especial com a Administração? Se tem contrato ou cargo, é disciplinar.
@@ -38,8 +44,8 @@ R: 5.|Consertar, anular ou revogar|Convalidar é consertar o ato, valendo desde 
 T: Anular => porque é ilegal ;; Revogar => porque deixou de ser conveniente
 R: 9.|Empresa e agente público respondem diferente|É a mesma história de corrupção, com duas regras.
 T: Empresa (Lei Anticorrupção) => responde mesmo sem provar dolo ou culpa ;; Agente (improbidade) => só com DOLO
-R: 10.|O Estado paga, mesmo sem culpa|Bastam conduta, dano e ligação entre os dois. Depois, o Estado cobra do agente, só se houve dolo ou culpa.
-T: Culpa SÓ da vítima => o Estado não paga ;; Culpa dos DOIS => o Estado paga menos
+R: 10.|O Estado paga, mesmo sem culpa|Bastam conduta, dano e LIGAÇÃO entre os dois: se a frase esquece a ligação, está errada. A regra é o risco ADMINISTRATIVO, não o integral. Depois, o Estado cobra do agente, só se houve dolo ou culpa.
+T: Culpa SÓ da vítima => o Estado não paga ;; Culpa dos DOIS => o Estado paga menos ;; Risco administrativo => é a regra, e o Estado pode se defender ;; Risco integral => é exceção, paga sem desculpa, como no dano nuclear
 R: 11.|O que não se delega|CE-NO-RA: Competência Exclusiva, atos NOrmativos e Recursos Administrativos.
 R: 13.|Só um serve, não há disputa|Se só aquele imóvel atende, não dá para competir: é inexigibilidade, não dispensa.
 === DP|Crimes parecidos trocam de nome por um detalhe: a ordem dos fatos, o verbo ou quem é a vítima. Conte a história com suas palavras antes de dar o nome.
@@ -67,10 +73,12 @@ R: 7.|Falhou, desistiu ou era impossível|Fugir de medo da polícia não é desi
 T: Desistência voluntária => podia continuar e não quis ;; Tentativa => queria continuar e não conseguiu ;; Crime impossível => aquele meio NUNCA daria certo
 R: 7.|Violência contra quem ou contra o quê|Leu "violência"? Pergunte contra quem. Roubo pede PESSOA. Deixar a pessoa sem defesa, com remédio ou hipnose, também é roubo.
 T: Violência contra a pessoa => roubo ;; Violência contra a porta ou o cadeado => furto qualificado ;; Vítima posta sem defesa => roubo, por violência imprópria
+R: 7.|Quebrou o vidro para levar o quê|Pergunte se o que foi quebrado PROTEGE a coisa ou FAZ PARTE dela. O vidro faz parte do carro.
+T: Quebrou para levar o próprio CARRO => o vidro não qualifica o furto ;; Quebrou para levar algo de DENTRO do carro => furto qualificado por rompimento de obstáculo
 R: 7.|Pagou por medo ou por engano|No falso sequestro por telefone existe mentira, mas a vítima paga por MEDO. Então é extorsão. Cobrar propina com ameaça também é.
 T: Entregou com MEDO => extorsão ;; Entregou ENGANADA, achando que estava tudo certo => estelionato
-R: 7.|Quando o crime já está completo|Na extorsão, ninguém precisa receber o dinheiro (Súmula 96 do STJ). No roubo impróprio, o que completa é a violência ou a ameaça, logo depois de pegar.
-T: Extorsão => completa quando a vítima é obrigada a agir ;; Roubo impróprio => completa com a violência ou a ameaça ;; Só pegou, sem violência => ainda é furto
+R: 7.|Quando o crime já está completo|Na extorsão, ninguém precisa receber o dinheiro (Súmula 96 do STJ). No roubo impróprio, o que completa é a violência ou a ameaça, logo depois de pegar. No roubo próprio, basta a coisa trocar de mão, mesmo com a vítima vendo e correndo atrás (Súmula 582 do STJ).
+T: Roubo próprio => completa quando a coisa troca de mão ;; Extorsão => completa quando a vítima é obrigada a agir ;; Roubo impróprio => completa com a violência ou a ameaça ;; Só pegou, sem violência => ainda é furto
 R: 7.|Usar e devolver não é largar|No furto de uso, a pessoa só queria usar e DEVOLVE logo, inteiro, onde pegou. Se ABANDONOU em outro lugar, é furto.
 R: 7.|O perdão da família tem três furos|Filho que furta o pai ou a mãe, em regra, fica sem pena. Mas a regra cai se a vítima tem 60 ANOS ou mais, se houve violência ou ameaça à pessoa, e para o amigo de fora que ajudou.
 R: 7.|O que aumenta a pena do roubo|Arma BRANCA voltou à lei com o Pacote Anticrime, em 2019. Ônibus vazio não serve para aumentar a pena-base, segundo o STJ.
@@ -79,6 +87,9 @@ R: 8.|Gato de luz: escondido ou enganando|Pense no que a pessoa fez com a compan
 T: Desviar a energia escondido => furto ;; Mexer no medidor para enganar => estelionato
 R: 8.|Esquecido, perdido ou recebido|Coisa esquecida ainda tem dona, que sabe onde deixou. E só há receptação simples se a pessoa SABIA que a coisa veio de crime. Se a questão não diz que sabia, não invente.
 T: Levar coisa ESQUECIDA => furto ;; Ficar com coisa PERDIDA => apropriação de coisa achada ;; Receber SABENDO que veio de crime => receptação
+R: 8.|O perdão do ladrão não passa para quem recebeu|A receptação é punida mesmo se o autor do primeiro crime ficou sem pena ou se ninguém sabe quem ele é (art. 180, § 4º). Cada um responde pelo que fez.
+R: 8.|Não repassou a previdência: quando pagou|É a apropriação indébita previdenciária (art. 168-A). Veja em que momento a pessoa pagou. Quanto mais cedo, melhor para ela.
+T: Confessou e pagou ANTES da fiscalização => acaba a punição ;; Pagou DEPOIS da fiscalização e antes da denúncia => o juiz PODE perdoar ou dar só multa, se é primária e de bons antecedentes
 R: 8.|Policial não é sempre peculato|Veja se o dinheiro chegou por causa do CARGO. O policial de férias que inventou uma fiança enganou a vítima: é estelionato.
 T: Peculato => fica com o bem que tem por causa do cargo ;; Peculato por erro de outrem => a pessoa erra sozinha e ele recebe no exercício do cargo ;; Estelionato => ele cria a mentira
 R: 8.|Estelionato não depende mais da vítima|A Lei 15.397/2026 acabou com a regra da representação. Hoje a ação é pública INCONDICIONADA. Questão antiga ainda traz a regra velha.

@@ -420,3 +420,17 @@ dispositivo|parte de uma lei, como artigo, parágrafo ou inciso|O delegado citou
 pena-base|primeira etapa da conta da pena, de onde o juiz parte|O juiz fixou a pena-base no mínimo.
 esbulho possessório|invadir terreno ou prédio alheio para tomar a posse|O grupo armado que tomou o sítio respondeu por esbulho possessório.
 concausa|outra causa que se junta à ação para dar o resultado|O laudo mostrou que o incêndio no hospital foi uma concausa da morte.
+# --- palavras do Raio-X dos erros do Gran 24/12 ---
+adimplemento|pagar ou cumprir o que se deve|O contador era responsável pelo adimplemento dos impostos.
+numerário|dinheiro em mãos ou em conta|O cofre da delegacia guardava o numerário apreendido.
+ação fiscal|a fiscalização do governo para ver se o imposto ou a contribuição foi pago|O empresário só pagou depois que a ação fiscal começou.
+inversão da posse|a coisa sai da mão da vítima e vai para a mão do criminoso|Quando o assaltante pegou a mochila, houve a inversão da posse.
+esfera de vigilância|o espaço em que o dono ainda vê ou controla a coisa|O celular nem saiu da esfera de vigilância da vítima, que viu tudo.
+risco integral|teoria em que o Estado paga o dano sem poder dar desculpa|O dano nuclear costuma ser citado como caso de risco integral.
+atenuar|deixar mais leve ou menor, sem fazer sumir|A culpa do outro motorista pode atenuar o valor que o Estado paga.
+princípio implícito|ideia que vale como regra, mesmo sem aparecer com o nome escrito|A supremacia do interesse público é um princípio implícito.
+verba remuneratória|dinheiro que paga o trabalho, como salário e gratificação|A gratificação do agente é verba remuneratória.
+verba indenizatória|dinheiro que devolve um gasto feito por causa do trabalho|A diária da viagem do policial é verba indenizatória.
+teto constitucional|o valor máximo que um servidor pode receber por mês|O salário do delegado não pode passar do teto constitucional.
+regime próprio de previdência|a aposentadoria só dos servidores de cargo efetivo, separada do INSS|O agente concursado contribui para o regime próprio de previdência.
+competência suplementar|poder do estado de completar a lei nacional, sem contrariar|O estado usou a competência suplementar para detalhar a regra nacional.

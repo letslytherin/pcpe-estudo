@@ -388,3 +388,18 @@ delegado|q|policial de férias inventa uma fiança e embolsa o dinheiro: ;; pecu
 banca|t|coisa esquecida não é coisa perdida. a dona sabe onde deixou. levar é furto. e receptação simples exige saber que veio de crime
 #! w2-2
 delegado|q|vítima foge do assalto e morre atropelada longe dali. o assaltante, que não levou nada, responde por: ;; latrocínio ;; roubo e homicídio ;; *tentativa de roubo ;; =o atropelamento é causa nova que sozinha matou. art. 13, § 1º
+#! w5-4
+delegado|t|pagou a previdência que devia ANTES da fiscalização: acabou a punição. pagou depois dela e antes da denúncia: o juiz pode perdoar ou dar só multa, se a pessoa é primária e tem bons antecedentes. art. 168-A do CP
+banca|q|o filho furtou o pai e ficou isento de pena. o vizinho que comprou sabendo de tudo: ;; também fica isento ;; *responde por receptação ;; só responde se o filho for condenado ;; =o perdão não passa de um para o outro. art. 180, § 4º, do CP
+delegado|q|aparelho instalado para alterar o medidor de energia: ;; furto ;; *estelionato ;; dano ;; =mexeu na conta, enganou a companhia. furto é o "gato". e tanto faz se o relógio fica dentro ou fora do muro
+#! w4-3
+futura|t|o roubo se completa quando a coisa troca de mão, com violência ou ameaça. vítima vendo tudo, perseguição, polícia na esquina: nada disso faz virar tentativa. súmula 582 do STJ
+banca|q|quebrou o vidro para levar o próprio carro, sem mais nada. na prova, é furto: ;; *simples ;; qualificado por rompimento de obstáculo ;; =o vidro é parte do carro. se quebrasse para levar a bolsa de dentro, seria qualificado
+#! w9-1
+cf88|th|quando o Estado paga pelo dano do agente // regra: risco ADMINISTRATIVO, sem provar culpa // prove três coisas: ação, dano e ligação // risco integral é exceção
+delegado|q|viatura bateu e os dois motoristas tiveram culpa. o Estado: ;; não paga nada ;; *paga menos ;; paga tudo e cobra do agente mesmo sem culpa ;; =culpa concorrente atenua. só a culpa exclusiva da vítima exclui
+#! w1-3
+cf88|t|nem todo princípio da administração tem o nome escrito na lei. LIMPE está no art. 37. supremacia do interesse público é implícito, e vale do mesmo jeito
+#! w10-1
+cf88|q|lei estadual pode deixar uma gratificação de salário fora do teto? ;; pode, o estado tem autonomia ;; *não pode ;; =fora do teto, só verba indenizatória prevista em lei nacional do congresso. art. 37, § 11
+banca|t|só cargo em comissão = INSS. cargo efetivo = regime próprio. lei estadual não troca a fila, nem se a pessoa contribuir. art. 40, § 13, da CF

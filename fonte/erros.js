@@ -276,6 +276,18 @@ const GRAN14=[['1864498',DP,'7.','O falso sequestro da neta'],
 ['2582550',DP,'7.','Arrombou a casa do pai de 62 anos']
 ].map(g=>({id:'g'+g[0],q:g[0],disc:g[1],ch:g[2],a:g[3],o:'Questões erradas no Gran (23/12)',url:''}));
 G.push(...GRAN14);
+const GRAN15=[['1007002',DP,'8.','Guardou o dinheiro do INSS dos empregados'],
+['1866771',DP,'8.','O ladrão escapou da pena. E quem comprou?'],
+['1882363',DP,'7.','O roubo já valeu, mesmo com a vítima olhando'],
+['2070362',DP,'8.','O aparelhinho que mexe no relógio da luz'],
+['2070526',DP,'7.','Quebrou o vidro para levar o próprio carro'],
+['4029415',DA,'10.','Risco integral no lugar do administrativo'],
+['4558964',DA,'10.','A viatura bateu no carro de Pedro'],
+['3910004',DA,'2.','Princípio só vale se estiver escrito?'],
+['4029397',DC,'13.','O estado quis furar o teto do salário'],
+['4591788',DC,'13.','Cargo em comissão e a previdência errada']
+].map(g=>({id:'g'+g[0],q:g[0],disc:g[1],ch:g[2],a:g[3],o:'Questões erradas no Gran (24/12)',url:''}));
+G.push(...GRAN15);
 const DISCS=[DC,DA,DP,PP,LE,PT,IN,RL,CT,ES];
 const MOT=['','Não sabia o conteúdo','Confundi conceitos','Interpretei errado','Desatenção','Chutei'];
 let own={},stt={},filtro='prontas',fdisc='';
