@@ -21,8 +21,27 @@ function lista(){
   let h='<p class="hint">Os seus guias de estudo, os mesmos do Kindle. O app guarda onde você parou em cada livro, no celular, no tablet e no computador.</p>';
   if(ult){const p=st.p[ult.id]||{};h+=`<button type="button" class="lv-cont" data-lv="${ult.id}" data-c="${p.c||0}"><small>Continuar lendo</small><b>${esc(ult.n)}</b><span>${esc(ult.caps[p.c||0]||'')}</span></button>`;}
   h+='<div class="lv-grid">'+IDX.map(b=>{const p=st.p[b.id],v=pct(b.id);
-    return `<button type="button" class="lv-book" data-lv="${b.id}" data-c="${p?p.c||0:0}"><b>${esc(b.n)}</b><span>${p?`Capítulo ${(p.c||0)+1} de ${b.caps.length}`:`${b.caps.length} capítulos`}</span><i class="lv-bar"><i style="width:${v}%"></i></i></button>`;}).join('')+'</div>';
+    return `<div class="lv-cx"><button type="button" class="lv-book" data-lv="${b.id}" data-c="${p?p.c||0:0}"><b>${esc(b.n)}</b><span>${p?`Capítulo ${(p.c||0)+1} de ${b.caps.length}`:`${b.caps.length} capítulos`}</span><i class="lv-bar"><i style="width:${v}%"></i></i></button><button type="button" class="lv-qb" data-temas="${b.id}" aria-label="Questões do Gran: ${esc(b.n)}">Questões do Gran</button></div>`;}).join('')+'</div>';
   root.innerHTML=h;
+}
+/* questões do Gran já filtradas para o tema de cada capítulo */
+function granCap(id,c){
+  const L=window.__livros.map||{},G=window.__gq||{},vi=new Set(),o=[];
+  Object.keys(L).forEach(k=>{if(L[k][0]!==id||L[k][1]!==c||!window.__gqUrl)return;const u=window.__gqUrl(k);if(u&&!vi.has(u)){vi.add(u);o.push({u,nota:(G[k]||[])[3]||''});}});
+  return o;
+}
+const semN=t=>t.replace(/^\d+\.\s*/,'');
+function gFiltro(id){const p=window.__gqPref?window.__gqPref():{};return (id==='legislacao-estadual'?'Provas de qualquer banca':'Banca Cebraspe')+', de 2019 para cá'+(p.nr?', só as que você ainda não resolveu':'')+'.';}
+function gFim(b){
+  const g=granCap(b.id,cap);
+  if(!g.length)return `<section class="lv-gr"><b>Hora de treinar</b><p>Escolha um tema deste livro e responda no Gran.</p><button type="button" class="lv-go" data-acao="temas">Ver questões por tema</button></section>`;
+  return `<section class="lv-gr"><b>Leu? Agora responda</b><p>Questões do Gran só sobre ${esc(semN(b.caps[cap].t))}. ${gFiltro(b.id)}${g[0].nota?' '+esc(g[0].nota):''}</p>${g.map(x=>`<a class="lv-go" href="${esc(x.u)}" target="_blank" rel="noopener">Responder no Gran ↗</a>`).join('')}<button type="button" class="lv-ot" data-acao="temas">Outros temas do livro</button></section>`;
+}
+function temas(id){
+  const b=IDX.find(x=>x.id===id);if(!b)return;grava(true);aberto=null;root.classList.add('lv-lendo');
+  root.innerHTML=`<div class="lv-top"><button type="button" class="lv-x" data-acao="voltar">‹ Livros</button><span class="lv-tt">${esc(b.n)}</span></div>
+    <section class="lv-tm"><h2>Questões por tema</h2><p>${gFiltro(id)} Toque no nome para ler o capítulo ou em “Responder” para abrir o Gran.</p><ul>${b.caps.map((t,i)=>{const g=granCap(id,i);return g.length?`<li><button type="button" class="lv-tn" data-lv="${id}" data-c="${i}">${esc(t)}</button>${g.map(x=>`<a class="lv-go" href="${esc(x.u)}" target="_blank" rel="noopener" aria-label="Responder no Gran: ${esc(semN(t))}">Responder ↗</a>`).join('')}</li>`:'';}).join('')}</ul></section>`;
+  window.scrollTo({top:Math.max(0,root.offsetTop-(innerWidth<=440?140:70))});
 }
 function sumario(b){return `<details class="lv-sum"><summary>Sumário</summary><ol>${b.caps.map((c,i)=>`<li><button type="button" data-cap="${i}"${i===cap?' aria-current="true"':''}>${esc(c.t)}</button></li>`).join('')}</ol></details>`;}
 function abre(id,c,y){
@@ -36,8 +55,9 @@ function abre(id,c,y){
     root.innerHTML=`<div class="lv-top"><button type="button" class="lv-x" data-acao="voltar">‹ Livros</button><span class="lv-tt">${esc(b.n)}</span>
       <button type="button" class="lv-ic" data-acao="menos" aria-label="Diminuir letra">A−</button><button type="button" class="lv-ic" data-acao="mais" aria-label="Aumentar letra">A+</button>
       <button type="button" class="lv-ic" data-acao="tema" aria-label="Trocar cor do fundo">${pref.tema==='papel'?'☾':'☀'}</button></div>
-      ${sumario(b)}
+      ${sumario(b)}${granCap(id,cap).slice(0,1).map(x=>`<a class="lv-ini" href="${esc(x.u)}" target="_blank" rel="noopener">Questões deste tema no Gran ↗</a>`).join('')}
       <article class="lv-txt lv-${pref.tema}" style="font-size:${pref.fs}px"><h1>${esc(k.t)}</h1>${k.h}</article>
+      ${gFim(b)}
       <div class="lv-nav">${cap>0?`<button type="button" data-cap="${cap-1}">‹ ${esc(b.caps[cap-1].t)}</button>`:'<span></span>'}${cap<b.caps.length-1?`<button type="button" data-cap="${cap+1}">${esc(b.caps[cap+1].t)} ›</button>`:'<span></span>'}</div>`;
     const art=root.querySelector('.lv-txt');
     const alvo=y?art.offsetTop+(art.offsetHeight-innerHeight)*y:root.offsetTop-70;
@@ -60,9 +80,11 @@ addEventListener('pagehide',()=>grava(true));
 document.addEventListener('visibilitychange',()=>{if(document.hidden)grava(true);});
 root.addEventListener('click',ev=>{
   const b=ev.target.closest('button');if(!b)return;
+  if(b.dataset.temas){temas(b.dataset.temas);return;}
   if(b.dataset.lv){const p=st.p[b.dataset.lv];abre(b.dataset.lv,+b.dataset.c,p&&p.c===+b.dataset.c?p.y:0);return;}
   if(b.dataset.cap!=null){abre(aberto,+b.dataset.cap,0);return;}
   const a=b.dataset.acao;
+  if(a==='temas'){temas(aberto);return;}
   if(a==='voltar'){grava(true);lista();window.scrollTo({top:0});}
   else if(a==='mais'||a==='menos'){pref.fs=Math.max(14,Math.min(26,pref.fs+(a==='mais'?1:-1)));savePref();const t=root.querySelector('.lv-txt');if(t)t.style.fontSize=pref.fs+'px';}
   else if(a==='tema'){pref.tema=pref.tema==='papel'?'app':'papel';savePref();const t=root.querySelector('.lv-txt');if(t)t.className='lv-txt lv-'+pref.tema;b.textContent=pref.tema==='papel'?'☾':'☀';}
