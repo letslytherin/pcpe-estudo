@@ -40,3 +40,8 @@ button.bq-a{cursor:pointer}.bq-a>b{display:grid;place-items:center;width:30px;he
 #banco :focus-visible,.bq-ir:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 #banco .card>.xbtn2,#banco .card>.ps-ok{flex:none;width:100%}#banco .card>.xbtn2{min-height:50px}
 #banco *,.bq-ir{box-sizing:border-box}#banco .xbtn2{text-align:center;justify-content:center}
+#banco .fx-l{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}.fx h3{margin:4px 0 -4px;font-size:17px}
+.fx-l button{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:60px;padding:11px 14px;text-align:left;font:400 16px/1.4 var(--f-body);color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;cursor:pointer}
+.fx-l small{display:block;color:var(--muted);font-size:14px}.fx-l em{flex:none;font-style:normal;font-weight:700;font-size:14px;color:var(--accent);max-width:38%;text-align:right}
+.fx-t{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.fx-t p{margin:0;font-weight:600}.fx-b{display:flex;gap:8px}.fx-b i{width:26px;height:26px;border-radius:50%;border:2px solid var(--accent)}.fx-b i.on{background:var(--accent)}
+.fx-n{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}.fx-n button{min-height:52px;font:700 18px var(--f-body);color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:12px;cursor:pointer}

@@ -7,7 +7,7 @@ const dia=n=>{const d=new Date();d.setDate(d.getDate()+(n||0));return d.getFullY
 const CAP={};C.weeks.forEach(w=>w.items.forEach(i=>{if(i.kind==='cap'&&!CAP[i.id])CAP[i.id]=i;}));
 const nome=c=>String(c.c).replace(/^\d+[ab]?\.\s*/,''),LET='ABCDE',KEY='pcpe-banco-q',KS='pcpe-banco-sessao',KC='pcpe-banco-chave',KV='pcpe-banco-versao',BV='__BANCO_V__';
 const SALTO=[3,7];
-let L={},Q=[],M={},TX={},st={},ses=null,msg='',cfg={d:'',m:'novas',n:10,o:''},pronto=false;
+let L={},Q=[],M={},TX={},st={},ses=null,msg='',cfg={d:'',m:'novas',n:10,o:'prova'},pronto=false;
 function valida(p){if(!p||p.tipo!=='pcpe-banco'||!p.lote||!Array.isArray(p.q)||!p.q.length)return'Este arquivo não é o das questões.';
   return p.q.every(q=>q&&q.id&&CAP[q.cap]&&Array.isArray(q.s)&&Array.isArray(q.o)&&q.o.length>1&&q.g>=0&&q.g<q.o.length&&q.c)?'':'O arquivo parece incompleto. Baixe de novo e tente outra vez.';}
 function carrega(){try{L=JSON.parse(localStorage.getItem(KEY)||'{}')||{};}catch(e){L={};}
@@ -16,13 +16,13 @@ const R=id=>(st.r||{})[id]||{t:''};
 const errou=id=>R(id).t.includes('x');
 const seq=t=>t.length-1-t.lastIndexOf('x');            /* acertos seguidos depois do último erro */
 const venceu=id=>errou(id)&&seq(R(id).t)>SALTO.length;
-const devida=id=>errou(id)&&!venceu(id)&&(R(id).p||'')<=dia();
+const devida=id=>errou(id)&&!(M[id]||{}).ined&&!venceu(id)&&(R(id).p||'')<=dia();
 function grava(q,alt){const ok=alt===q.g,r=R(q.id),t=(r.t+(ok?'v':'x')).slice(-12),o={t,d:dia(),a:alt};
   if(t.includes('x')){const n=seq(t);if(n<=SALTO.length)o.p=dia(n?SALTO[n-1]:1);}
   doc.set({r:{...(st.r||{}),[q.id]:o}});if(window.__dq)window.__dq.add(1);}
 /* erros do banco entram nos cadernos, no "que mais erro" e na leitura da noite */
 window.__bancoErros=()=>Q.filter(q=>errou(q.id)).map(q=>({id:'b'+q.id,q:'',disc:q.cap.d,ch:String(q.cap.c).split(' ')[0],a:q.t,f:q.c,o:q.p+', questão '+q.n,dt:R(q.id).d||'',url:'',bok:R(q.id).t.endsWith('v'),rx:{x:q.k,tipo:''},bq:q.id}));
-window.__bancoCap=id=>Q.filter(q=>q.cap.id===id).length;
+window.__bancoCap=id=>Q.filter(q=>q.cap.id===id&&!q.ined).length;
 /* ordem: primeiro os assuntos em que você mais erra e os que a banca mais cobra */
 function pesos(){const m={};if(window.__errApi)window.__errApi.list().forEach(e=>{if(!e.ok&&e.chap)m[e.chap.id]=(m[e.chap.id]||0)+1;});
   const g=window.__gq||{};return q=>(m[q.cap.id]||0)*3+Math.log(1+((g[q.cap.id]||[])[1]||0));}
@@ -52,6 +52,73 @@ function questao(q,alt,ver){const tx=q.tx&&TX[q.lote+q.tx];
    <div class="bq-s">${q.s.map(bloco).join('')}</div>
    <div class="bq-o" role="${ver?'list':'radiogroup'}" aria-label="Alternativas">${q.o.map((o,i)=>{const cl=ver?(i===q.g?' v':i===alt?' x':''):i===alt?' m':'';
      return ver?`<div role="listitem" class="bq-a${cl}"><b>${LET[i]}</b><span>${esc(o)}${i===q.g?' <em>certa</em>':i===alt?' <em>sua resposta</em>':''}</span></div>`:`<button type="button" role="radio" aria-checked="${i===alt}" class="bq-a${cl}" data-bqa="${i}"><b>${LET[i]}</b><span>${esc(o)}</span></button>`;}).join('')}</div>`;}
+/* ----- fixar um tópico do edital: só questões que caíram em prova, uma atrás da outra, até acertar 4 seguidas.
+   Dois erros seguidos param o treino. Tópico fixado volta em 2, 7 e 15 dias. ----- */
+const META=4,TETO=15,VOLTA=[2,7,15],reais=id=>Q.filter(q=>q.cap.id===id&&!q.ined),FX=id=>(st.fx||{})[id]||{};
+const fxVence=id=>{const f=FX(id);return!!(f.f&&f.v&&f.v<=dia());},fxDevidos=()=>Object.keys(st.fx||{}).filter(id=>CAP[id]&&fxVence(id));
+const partes=c=>String(c.a||'').split(';').map(s=>s.trim()).filter(Boolean).join(', ');
+const ddmm=d=>d.slice(8,10)+'/'+d.slice(5,7);
+const bFolha=id=>window.__folhas&&window.__folhas[id]?`<button type="button" class="xbtn2" data-folha="${id}">Folha de revisão</button>`:'';
+function fxComeca(id,rever){const V=reais(id),peso=q=>!R(q.id).t?0:errou(q.id)&&!R(q.id).t.endsWith('v')?1:2;
+  const o=V.map((q,i)=>[q,peso(q),R(q.id).d||'',i]).sort((a,b)=>a[1]-b[1]||a[2].localeCompare(b[2])||a[3]-b[3]).map(x=>x[0].id);
+  ses={fx:id,rever:rever?1:0,ids:o.slice(0,1),fila:o.slice(1),i:0,r:{},seg:0,ruim:0,volta:[],log:[],tit:nome(CAP[id]),tela:o.length?'q':'gran'};aberto=true;salva();tela(true);}
+function fxGuarda(p){const id=ses.fx,f=FX(id);doc.set({fx:{...(st.fx||{}),[id]:{...f,...p}}});}
+function fxFixou(){const b=ses.rever?Math.min((FX(ses.fx).b||0)+1,VOLTA.length):0;ses.b=b;fxGuarda({f:dia(),b,v:b<VOLTA.length?dia(VOLTA[b]):''});ses.tela='fixou';}
+function fxResp(id,ok){const rep=ses.log.some(l=>l[0]===id);ses.log.push([id,ok?1:0]);
+  if(ok){ses.ruim=0;if(!rep)ses.seg++;}else{ses.seg=0;ses.ruim++;ses.volta.push([id,ses.log.length+3]);}
+  if(!FX(ses.fx).c)fxGuarda({c:dia()});}
+function fxVai(id){delete ses.r[id];ses.ids.push(id);ses.i=ses.ids.length-1;ses.v='';ses.tela='q';}
+function fxProx(){const n=ses.log.length,ult=ses.log[n-1]&&ses.log[n-1][0];
+  if(ses.rever){if(ses.log.some(l=>!l[1])){fxGuarda({f:'',v:'',b:0});ses.rever=0;}else if(n>=3){fxFixou();return;}}
+  if(!ses.rever&&ses.ruim>=2){ses.ruim=0;ses.tela='pausa';return;}
+  if(!ses.rever&&ses.seg>=META&&!ses.volta.length){fxFixou();return;}
+  if(n>=TETO){ses.tela='chega';return;}
+  const k=ses.volta.findIndex(v=>v[1]<=n||(ses.seg>=META&&v[0]!==ult));
+  if(k>=0){fxVai(ses.volta.splice(k,1)[0][0]);return;}
+  if(ses.fila.length){fxVai(ses.fila.shift());return;}
+  const j=ses.volta.findIndex(v=>v[0]!==ult);if(j>=0){fxVai(ses.volta.splice(j,1)[0][0]);return;}
+  ses.tela='gran';}
+/* depois da pausa, recomeça por uma que já acertou, para retomar o pé */
+function fxVolta(){const feitas=ses.log.map(l=>l[0]),boa=reais(ses.fx).find(q=>R(q.id).t.endsWith('v')&&!feitas.slice(-2).includes(q.id)&&!ses.volta.some(v=>v[0]===q.id));
+  if(boa){ses.fila=ses.fila.filter(x=>x!==boa.id);fxVai(boa.id);}else fxProx();}
+const bolas=()=>`<div class="fx-b" role="img" aria-label="${ses.seg} de ${META} acertos seguidos">${Array.from({length:META},(_,i)=>`<i class="${i<ses.seg?'on':''}"></i>`).join('')}</div>`;
+function fxHoje(){const P=window.__plano;if(!P)return'';const D=P.dia(),p=D.p.find(p=>p.t==='q'&&p.c===ses.fx&&!D.ok[p.i]);return p?`<button type="button" class="xbtn2" data-fxhoje="${esc(p.i)}">Marcar as questões de hoje como feitas</button>`:'';}
+function fxCorre(){const c=CAP[ses.fx],a=ses.log.filter(l=>l[1]).length,n=ses.log.length,u=window.__gqUrl?window.__gqUrl(ses.fx):'';
+  const top=`<div class="bq-top"><button type="button" data-bqgo="sai">‹ Sair</button><span>${ses.rever?'Rever':'Fixar'}</span><span>${n?a+' de '+n+' certas':''}</span></div>`;
+  const cab=`<p class="bq-m">${esc(curto(c.d))} · ${esc(nome(c))}</p>`,saiu='<button type="button" class="xbtn2" data-bqgo="fecha">Parar por aqui</button>';
+  if(ses.tela==='q'){const id=ses.ids[ses.i],q=M[id],alt=ses.r[id],ver=ses.v===id;
+    return top+`<div class="fx-t">${ses.rever?`<p>Acerte 3 para manter o tópico fixado.</p>`:bolas()+`<p>${ses.seg?`${pl(ses.seg,'acerto seguido','acertos seguidos')}. ${ses.seg>=META?'Falta só repetir a que você errou.':'Faltam '+(META-ses.seg)+'.'}`:'Meta: 4 acertos seguidos.'}</p>`}</div><section class="card bq-c">${ses.log.some((l,i)=>l[0]===id&&i<ses.log.length-(ver?1:0))?'<p class="bq-n">Esta você já viu hoje. Tente explicar a regra antes de marcar.</p>':''}${questao(q,alt,ver)}
+      ${ver?`<div class="bq-x">${comenta(q,alt)}</div><button type="button" class="ps-ok" data-bqgo="fxprox">Continuar</button>`:`<button type="button" class="ps-ok" data-bqgo="resp"${alt==null?' disabled':''}>Responder</button>`}</section>`;}
+  if(ses.tela==='pausa'){const er=[...new Set(ses.log.slice(-2).map(l=>l[0]))].map(i=>M[i]).filter(Boolean);
+    return top+`<section class="card">${cab}<h2>Pausa. Foram dois erros seguidos.</h2><p>Aqui é o ponto em que um erro puxa o outro. Não responda mais nada agora. Solte o ar devagar e leia as duas regras em voz alta:</p>
+      ${er.map(q=>`<div class="bq-k"><h4>${esc(q.t)}</h4><p>${esc(q.k)}</p></div>`).join('')}
+      <p>Ainda está confuso? Abra a folha e volte aqui. O treino fica guardado.</p><div class="ps-b">${bFolha(ses.fx)}</div>
+      <button type="button" class="ps-ok" data-bqgo="fxvolta">Entendi, continuar</button>${saiu}</section>`;}
+  if(ses.tela==='gran'){const m=ses.g;return top+`<section class="card">${cab}<h2>${m!=null?`${m} de 5 no Gran`:n?'As questões deste tópico no app acabaram':'Este tópico treina no Gran'}</h2>
+      <p>${m!=null?(m<=2?'Ainda não. Releia a folha antes de tentar mais 5: fazer mais sem entender só repete o erro.':'Quase. Leia o comentário das que errou e faça mais 5.'):'O link abre só este tópico, com questões da Cebraspe que você ainda não resolveu.'}</p>
+      ${m!=null&&m<=2?`<div class="ps-b">${bFolha(ses.fx)}</div>`:''}
+      <p><b>1.</b> Faça 5 questões.</p><div class="ps-b">${u?`<a class="ps-go" href="${esc(u)}" target="_blank" rel="noopener">Abrir este tópico no Gran ↗</a>`:''}</div>
+      <p><b>2.</b> Quantas você acertou? Com 4 ou 5, o tópico fica fixado.</p><div class="fx-n" role="group" aria-label="Quantas acertou">${[0,1,2,3,4,5].map(i=>`<button type="button" data-fxg="${i}">${i}</button>`).join('')}</div>${saiu}</section>`;}
+  if(ses.tela==='chega')return top+`<section class="card">${cab}<h2>Chega por hoje neste tópico</h2><p>Você fez ${n} questões e acertou ${a}. Ele ainda não fixou, e insistir com a cabeça cansada atrapalha. O sono ajuda a guardar: tente de novo amanhã, depois de ler a folha.</p><div class="ps-b">${bFolha(ses.fx)}</div>${fxHoje()}<button type="button" class="ps-ok" data-bqgo="fecha">Terminar</button></section>`;
+  const f=FX(ses.fx);return top+`<section class="card">${cab}<h2>${ses.rever?'Continua fixado ✓':'Tópico fixado ✓'}</h2><p>${ses.rever?'Você lembrou dias depois. Isso é aprender de verdade.':n?`Foram ${pl(n,'questão','questões')} até aqui.`:'Boa rodada no Gran.'} ${f.v?`Ele volta em ${ddmm(f.v)}, com 3 questões, para você não esquecer.`:'Já passou por todas as revisões.'}</p>${fxHoje()}<button type="button" class="ps-ok" data-bqgo="fecha">Terminar</button></section>`;}
+let fxD='';
+function fxInicio(){const V=Q.filter(q=>!q.ined),virou=V.filter(q=>errou(q.id)&&R(q.id).t.endsWith('v')).length,caps=Object.values(CAP),dv=fxDevidos(),fix=caps.filter(c=>FX(c.id).f&&!fxVence(c.id));
+  const P=window.__plano,D=P&&P.dia(),hj=D?[...new Set(D.p.filter(p=>p.t==='q'&&!D.ok[p.i]).map(p=>p.c))].filter(i=>CAP[i]&&!fix.includes(CAP[i])):[];
+  const li=(c,t)=>{const f=FX(c.id),n=reais(c.id).length,p=partes(c),e=fxVence(c.id)?'Rever hoje':f.f?'Fixado ✓'+(f.v?' · volta '+ddmm(f.v):''):f.c?'Em treino':'';
+    return`<li><button type="button" data-fx="${c.id}"${fxVence(c.id)?' data-rv="1"':''}><span><b>${esc(nome(c))}</b><small>${t?esc(curto(c.d))+' · ':''}${p&&p!==nome(c)?esc(p)+' · ':''}${n?pl(n,'questão de prova','questões de prova')+' aqui, depois Gran':'treino no Gran'}</small></span><em>${e||'Treinar ›'}</em></button></li>`;};
+  const ds=[...new Set(caps.map(c=>c.d))].sort((a,b)=>a.localeCompare(b));
+  return`<section class="card fx"><h2>Fixar um tópico do edital</h2><p>Um assunto só, com questões que já caíram, até acertar 4 seguidas. Errou duas seguidas? O treino para e explica.</p>
+    ${virou||fix.length?`<p class="fx-p">${virou?`Você já acerta <b>${pl(virou,'questão que antes errava','questões que antes errava')}</b>. `:''}${fix.length?`<b>${pl(fix.length,'tópico fixado','tópicos fixados')}</b>.`:''}</p>`:''}
+    ${dv.length?`<h3>Rever hoje</h3><ul class="fx-l">${dv.map(i=>li(CAP[i],1)).join('')}</ul>`:''}
+    ${hj.length?`<h3>Do seu plano de hoje</h3><ul class="fx-l">${hj.map(i=>li(CAP[i],1)).join('')}</ul>`:''}
+    <label class="bq-l">Escolher outro tópico<select id="fx-d"><option value="">Escolha a matéria</option>${ds.map(d=>`<option${fxD===d?' selected':''}>${esc(d)}</option>`).join('')}</select></label>
+    ${fxD?`<ul class="fx-l">${caps.filter(c=>c.d===fxD).sort((a,b)=>parseFloat(a.c)-parseFloat(b.c)||a.c.localeCompare(b.c)).map(c=>li(c)).join('')}</ul>`:''}</section>`;}
+function fxClique(D){
+  if(D.fx){if(window.__fechaCad)window.__fechaCad();window.__tab('banco');if(ses&&!ses.fim&&!ses.fx&&!confirm('Há um treino aberto. Trocar por este tópico?')){aberto=true;tela(true);return true;}
+    if(ses&&ses.fx===D.fx&&!['fixou','chega'].includes(ses.tela)){aberto=true;tela(true);}else fxComeca(D.fx,!!D.rv||fxVence(D.fx));return true;}
+  if(D.fxg!=null&&ses&&ses.fx){ses.g=+D.fxg;if(window.__dq)window.__dq.add(5);if(ses.g>=4)fxFixou();else if(ses.rever){fxGuarda({f:'',v:'',b:0});ses.rever=0;}else if(!FX(ses.fx).c)fxGuarda({c:dia()});salva();tela(true);return true;}
+  if(D.fxhoje){window.__plano.marca(D.fxhoje,true);tela();return true;}
+  return false;}
 /* ----- telas ----- */
 function vazio(){return`<section class="card"><h2>Meu banco de questões</h2><p>Aqui você resolve questões da Cebraspe com o gabarito oficial, e inéditas no mesmo estilo, todas com explicação, sem sair do app.</p>
    <p><b>Falta abrir o arquivo das questões neste aparelho.</b> É uma vez só. Ele fica guardado aqui e funciona sem internet.</p>${abrir('Abrir o arquivo')}
@@ -65,24 +132,24 @@ function inicio(){if(!Q.length)return vazio();
   const P=placar(),dv=Q.filter(q=>devida(q.id)).length,ds=[...new Set(Q.map(q=>q.cap.d))].sort((a,b)=>a.localeCompare(b)),n=escolhe({...cfg,n:0}).length;
   const ni=Q.filter(q=>q.ined).length,pv=[...new Set(Q.map(q=>q.p))].filter(p=>Q.filter(q=>q.p===p).length>=8),pin=pv.filter(p=>Q.some(q=>q.p===p&&q.ined)),bp=p=>{const c=Q.filter(q=>q.p===p).length;return`<button type="button" class="xbtn2" data-bqp="${esc(p)}">${esc(p.replace('Inéditas · ',''))}: ${c} questões, ${Math.floor(c*3/60)}h${String(c*3%60).padStart(2,'0')}</button>`;},SM=Object.values(st.sim||{}).sort((a,b)=>b.d.localeCompare(a.d));
   const seg=(k,v,t)=>`<button type="button" data-bqc="${k}:${v}" aria-pressed="${String(cfg[k])===String(v)}">${t}</button>`;
-  return`<section class="card"><h2>Meu banco de questões</h2><p class="bq-r">${P.f?`Você já fez <b>${P.f} de ${Q.length}</b> e acertou <b>${Math.round(P.ac/P.f*100)}%</b> na primeira vez. Meta: 78%.`:`<b>${Q.length} questões</b> com explicação.`}</p>${ni?`<p class="xsmall muted">São ${Q.length-ni} de provas da Cebraspe, com gabarito oficial, e ${ni} inéditas de Legislação Estadual, feitas para você e conferidas na lei.</p>`:`<p class="xsmall muted">Todas de provas da Cebraspe, com gabarito oficial.</p>`}${msg?`<p class="bq-msg">${esc(msg)}</p>`:''}
-    ${ses?`<button type="button" class="ps-ok" data-bqgo="volta">Continuar: ${esc(ses.tit)} (${ses.i+1} de ${ses.ids.length})</button>`:''}
+  return fxInicio()+`<section class="card"><h2>Meu banco de questões</h2><p class="bq-r">${P.f?`Você já fez <b>${P.f} de ${Q.length}</b> e acertou <b>${Math.round(P.ac/P.f*100)}%</b> na primeira vez. Meta: 78%.`:`<b>${Q.length} questões</b> com explicação.`}</p>${ni?`<p class="xsmall muted">São ${Q.length-ni} de provas da Cebraspe, com gabarito oficial. As outras ${ni} são inéditas de Legislação Estadual: servem para decorar a lei, não imitam a prova, e só aparecem se você escolher.</p>`:`<p class="xsmall muted">Todas de provas da Cebraspe, com gabarito oficial.</p>`}${msg?`<p class="bq-msg">${esc(msg)}</p>`:''}
+    ${ses?`<button type="button" class="ps-ok" data-bqgo="volta">Continuar: ${esc(ses.tit)}${ses.fx?'':` (${ses.i+1} de ${ses.ids.length})`}</button>`:''}
     ${dv?`<button type="button" class="${ses?'xbtn2':'ps-ok'}" data-bqgo="refazer">Refazer ${pl(dv,'questão que errei','questões que errei')}</button>`:''}</section>
   <section class="card"><h2>Montar um treino</h2>
     <label class="bq-l">Matéria<select id="bq-d"><option value="">Todas, começando pelo que mais preciso</option>${ds.map(d=>`<option${cfg.d===d?' selected':''}>${esc(d)}</option>`).join('')}</select></label>
     <div class="bq-l">Quais<div class="bq-seg" role="group" aria-label="Quais questões">${seg('m','novas','Novas')}${seg('m','todas','Todas')}</div></div>
-    ${ni?`<div class="bq-l">De onde<div class="bq-seg" role="group" aria-label="De onde vêm as questões">${seg('o','','Tudo')}${seg('o','prova','Provas')}${seg('o','ined','Inéditas')}</div></div>`:''}
+    ${ni?`<div class="bq-l">De onde<div class="bq-seg" role="group" aria-label="De onde vêm as questões">${seg('o','prova','Só provas')}${seg('o','','Tudo')}${seg('o','ined','Só inéditas')}</div></div>`:''}
     <div class="bq-l">Quantas<div class="bq-seg" role="group" aria-label="Quantas questões">${seg('n',5,'5')}${seg('n',10,'10')}${seg('n',20,'20')}${seg('n',0,'Tudo')}</div></div>
     ${n?`<button type="button" class="ps-ok" data-bqgo="treino">Começar com ${pl(cfg.n?Math.min(cfg.n,n):n,'questão','questões')}</button>`:`<p>Nada novo aqui. Escolha <b>Todas</b> para repetir.</p>`}</section>
   <section class="card"><h2>Fazer a prova inteira</h2><p class="xsmall muted">Como no dia: a correção aparece só no fim. As anuladas e as matérias fora do seu edital já saíram.</p>
     ${pv.filter(p=>!pin.includes(p)).map(bp).join('')}
-    ${pin.length?`<h3>Simulados inéditos</h3><p class="xsmall muted">Legislação Estadual, no estilo da Cebraspe. Estas não caíram em prova.</p>${pin.map(bp).join('')}`:''}
+    ${pin.length?`<details class="xmore"><summary>Inéditas de Legislação Estadual</summary><p class="xsmall muted">Não caíram em prova e não imitam bem o jeito da banca. Use só para decorar a lei.</p>${pin.map(bp).join('')}</details>`:''}
     ${SM.length?`<ul class="rd-h">${SM.map(s=>`<li><span>${esc(s.p)}<small>${s.d.slice(8,10)}/${s.d.slice(5,7)} · ${s.min} min</small></span><b>${s.a}/${s.n} (${Math.round(s.a/s.n*100)}%)</b></li>`).join('')}</ul>`:''}</section>
   <section class="card"><h2>Como estou em cada matéria</h2><div class="bq-ds">${P.by.map(b=>`<button type="button" data-bqd="${esc(b.d)}"><span>${esc(curto(b.d))}</span><b>${b.f?Math.round(b.a/b.f*100)+'%':'–'}</b><small>${b.f} de ${b.n} feitas</small><i style="width:${b.f?Math.round(b.a/b.f*100):0}%"></i></button>`).join('')}</div>
     <p class="xsmall muted">A porcentagem conta a primeira resposta. Com poucas questões, ela ainda oscila muito.</p></section>
   <section class="card"><details class="xmore"><summary>Arquivo das questões</summary>${Object.values(L).map(p=>`<p class="xsmall">${esc(p.fonte)} (${p.q.length} questões)</p>`).join('')}${guarda(KC)?'<p class="xsmall">As questões novas chegam sozinhas quando o app abre com internet.</p>':colar()}${abrir('Abrir outro arquivo')}</details></section>`;}
 let rel=0;
-function corre(){const id=ses.ids[ses.i],q=M[id],alt=ses.r[id],ver=!ses.sim&&ses.v===id,n=ses.ids.length,fim=ses.i===n-1;
+function corre(){if(ses.fx)return fxCorre();const id=ses.ids[ses.i],q=M[id],alt=ses.r[id],ver=!ses.sim&&ses.v===id,n=ses.ids.length,fim=ses.i===n-1;
   return`<div class="bq-top"><button type="button" data-bqgo="sai">‹ Sair</button><span>${ses.i+1} de ${n}</span>${ses.sim?`<span id="bq-rel" class="bq-rel"></span>`:'<span></span>'}</div><div class="bq-bar"><i style="width:${Math.round(100*(ses.i+(ver?1:0))/n)}%"></i></div>
    <section class="card bq-c">${questao(q,alt,ver)}
     ${ver?`<div class="bq-x">${comenta(q,alt)}</div><button type="button" class="ps-ok" data-bqgo="prox">${fim?'Ver o resultado':'Próxima questão'}</button>`:ses.sim?`<div class="ps-b">${ses.i?'<button type="button" class="xbtn2" data-bqgo="ant">Anterior</button>':''}<button type="button" class="ps-ok" data-bqgo="prox">${fim?'Entregar a prova':alt==null?'Pular':'Próxima'}</button></div>`:`<button type="button" class="ps-ok" data-bqgo="resp"${alt==null?' disabled':''}>Responder</button>`}</section>`;}
@@ -100,15 +167,17 @@ function termina(){if(ses.sim){const r={...(st.r||{})};let a=0;ses.ids.forEach(i
     doc.set({r,sim:{...(st.sim||{}),[Date.now().toString(36)]:{d:dia(),p:ses.tit,a,n:ses.ids.length,min:Math.max(1,Math.round((Date.now()-ses.ini)/6e4))}}});if(window.__dq)window.__dq.add(ses.ids.length);}
   ses.fim=1;avisa();try{localStorage.removeItem(KS);}catch(e){}tela(true);}
 const avisa=()=>window.__errRender&&window.__errRender();
-function cartao(){const c=$('bq-hoje');if(!c)return;const n=Q.filter(q=>devida(q.id)).length;c.hidden=!Q.length;if(!Q.length)return;
-  c.innerHTML=`<button type="button" class="bq-ir" data-bqgo="${n?'refazer':'aba'}"><span><b>${n?'Refazer '+pl(n,'questão que errei','questões que errei'):'Meu banco de questões'}</b><small>${n?'Do seu banco, com explicação':pl(Q.filter(q=>!R(q.id).t).length,'questão nova','questões novas')+' com explicação'}</small></span><i aria-hidden="true">›</i></button>`;}
+function cartao(){const c=$('bq-hoje');if(!c)return;const n=Q.filter(q=>devida(q.id)).length;c.hidden=!Q.length;if(!Q.length)return;const fd=fxDevidos();
+  c.innerHTML=(fd.length?`<button type="button" class="bq-ir" data-fx="${fd[0]}" data-rv="1"><span><b>Rever ${pl(fd.length,'tópico fixado','tópicos fixados')}</b><small>${esc(nome(CAP[fd[0]]))}: 3 questões para não esquecer</small></span><i aria-hidden="true">›</i></button>`:'')+`<button type="button" class="bq-ir" data-bqgo="${n?'refazer':'aba'}"><span><b>${n?'Refazer '+pl(n,'questão que errei','questões que errei'):'Meu banco de questões'}</b><small>${n?'Do seu banco, com explicação':pl(Q.filter(q=>!q.ined&&!R(q.id).t).length,'questão nova','questões novas')+' com explicação'}</small></span><i aria-hidden="true">›</i></button>`;}
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('button');if(!b)return;const D=b.dataset;
-  if(D.bqcap){if(window.__fechaCad)window.__fechaCad();window.__tab('banco');aberto=true;comeca({cap:D.bqcap,m:'todas',n:0});return;}
+  if(D.bqcap){if(window.__fechaCad)window.__fechaCad();window.__tab('banco');aberto=true;comeca({cap:D.bqcap,m:'todas',n:0,o:'prova'});return;}
   if(D.bqa!=null&&ses){ses.r[ses.ids[ses.i]]=+D.bqa;salva();tela(false,`[data-bqa="${D.bqa}"]`);return;}
   if(D.bqc){const[k,v]=D.bqc.split(':');cfg[k]=k==='n'?+v:v;tela(false,`[data-bqc="${D.bqc}"]`);return;}
-  if(D.bqd){cfg={...cfg,d:D.bqd};aberto=true;ses=null;comeca({d:D.bqd,m:escolhe({d:D.bqd,m:'novas',n:0}).length?'novas':'todas',n:cfg.n});return;}
+  if(D.bqd){cfg={...cfg,d:D.bqd};aberto=true;ses=null;comeca({d:D.bqd,m:escolhe({d:D.bqd,m:'novas',n:0,o:cfg.o}).length?'novas':'todas',n:cfg.n,o:cfg.o});return;}
   if(D.bqp){if(!confirm('Começar a prova inteira agora? O tempo começa a contar.'))return;aberto=true;prova(D.bqp);return;}
+  if(fxClique(D))return;
   const g=D.bqgo;if(!g)return;
+  if((g==='fxprox'||g==='fxvolta')&&ses&&ses.fx){g==='fxprox'?fxProx():fxVolta();salva();tela(true);return;}
   if(g==='link'){liga($('bq-lk').value);return;}
   if(g==='aba')window.__tab('banco');
   else if(g==='refazer'){window.__tab('banco');aberto=true;comeca({m:'refazer',n:0});}
@@ -117,11 +186,12 @@ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest
   else if(g==='sai'){aberto=false;tela(true);}
   else if(g==='fecha'){ses=null;aberto=false;salva();tela(true);}
   else if(g==='ant'){ses.i--;salva();tela(true);}
-  else if(g==='resp'){const id=ses.ids[ses.i];if(ses.r[id]==null||ses.v===id)return;ses.v=id;salva();grava(M[id],ses.r[id]);avisa();tela(false,'.bq-g');}
+  else if(g==='resp'){const id=ses.ids[ses.i];if(ses.r[id]==null||ses.v===id)return;ses.v=id;salva();grava(M[id],ses.r[id]);if(ses.fx){fxResp(id,ses.r[id]===M[id].g);salva();}avisa();tela(false,'.bq-g');}
   else if(g==='prox'){if(ses.i<ses.ids.length-1){ses.i++;ses.v='';salva();tela(true);}
     else{if(ses.sim){const f=ses.ids.filter(id=>ses.r[id]==null).length;if(!confirm(f?`Faltam ${f} sem resposta. Entregar mesmo assim?`:'Entregar a prova e ver a correção?'))return;}termina();}}
 });
-document.addEventListener('change',e=>{if(e.target.id==='bq-d'){cfg.d=e.target.value;tela(false,'#bq-d');return;}
+document.addEventListener('change',e=>{if(e.target.id==='fx-d'){fxD=e.target.value;tela(false,'#fx-d');return;}
+  if(e.target.id==='bq-d'){cfg.d=e.target.value;tela(false,'#bq-d');return;}
   if(e.target.id!=='bq-in')return;const f=e.target.files&&e.target.files[0];if(!f)return;
   f.text().then(t=>{let p=null;try{p=JSON.parse(t);}catch(_){}const er=valida(p);if(er){msg=er;tela();return;}
     const novo={...L,[p.lote]:p};try{localStorage.setItem(KEY,JSON.stringify(novo));}catch(_){msg='Não coube na memória do aparelho. Apague algo e tente de novo.';tela();return;}
@@ -148,5 +218,5 @@ window.addEventListener('hashchange',doLink);window.addEventListener('online',ba
 carrega();try{ses=JSON.parse(localStorage.getItem(KS)||'null');}catch(e){}
 const doc=ST.docStore('progresso/banco',v=>{st=v||{};if(pronto&&!aberto)tela();});
 pronto=true;tela();avisa();if(/^#banco=/.test(location.hash))doLink();else baixa();
-window.__banco={Q:()=>Q,st:()=>st};
+window.__banco={Q:()=>Q,st:()=>st,ses:()=>ses};
 })();

@@ -66,7 +66,7 @@ function passo(p){
     x:`<div class="ps-b">${bt3(p.c,v&&v<n?'Continuar no 3D':'Abrir as cenas em 3D','ps-go')}</div><p class="xsmall muted">${pl(n,'cena','cenas')}${v?`, ${pl(v,'já vista','já vistas')}`:''}. Passou do tempo? Pare onde está e marque como feito: as cenas ficam guardadas.</p>`};}
   case'ler':return{t:'Estudar o capítulo',s:cab,d:'Leia a folha de revisão primeiro. Ficou dúvida? Aí sim abra o capítulo do livro.',x:`<div class="ps-b">${leitura(p.c)}</div>`};
   case'q':{const u=window.__gqUrl?window.__gqUrl(p.c):'';return{t:`Fazer ${p.n} questões`,s:cab,d:p.f?'Leia a última frase do enunciado antes de tudo. Ao terminar, este capítulo fica concluído.':'Só do assunto que você acabou de ver, para fixar.',
-    x:`<div class="ps-b">${u?lk(u,'Abrir no Gran, já filtrado ↗'):''}${leitura(p.c)}</div>`};}
+    x:`${window.__bancoCap?`<p><b>Treine até fixar:</b> 4 acertos seguidos neste tópico, só com questões de prova. Fixou antes de chegar em ${p.n}? Pode marcar como feito.</p><div class="ps-b">${bt(`data-fx="${p.c}"`,'Treinar até fixar','ps-go')}</div>`:''}<div class="ps-b">${u?lk(u,'Abrir no Gran, já filtrado ↗'):''}${leitura(p.c)}</div>`};}
   case'treino':return p.k==='port'?{t:'Fazer 10 questões de Português',d:'É a sua melhor matéria: mantenha quente para garantir esses pontos.',x:`<div class="ps-b"><a class="ps-go" href="#" data-gqdyn="w8-dia0">Abrir no Gran, já filtrado ↗</a></div>`}
     :p.k==='casos'?{t:'Resolver 3 casos de Direito',d:'Siga os passos sem pular nenhum. Três casos bastam.',peca:'direito'}
     :{t:'Fazer 3 contas passo a passo',d:'Uma conta por vez, escrevendo cada passo. Três bastam.',peca:'contas'};
