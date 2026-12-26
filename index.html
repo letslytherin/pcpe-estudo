@@ -795,6 +795,7 @@ ol.ps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:
 .xbtn2:not(#x){min-height:40px}
 #plano .pn-l,#passos .ps-l,#plano .ps-l{padding:0}
 a.xbtn2{text-decoration:none;display:inline-flex;align-items:center}
+.ps-falta{margin-top:14px;padding:12px 14px;border:1px solid currentColor;border-radius:12px}.ps-falta p{margin:0 0 6px}.ps-falta ul{margin:0 0 8px;padding-left:20px}.ps-falta li{margin:4px 0}
 /* ---------- tablet: em pé (abas numa linha só) e deitado (abas ao lado, Hoje em duas colunas) ---------- */
 @media (min-width:700px){.wrap{max-width:780px}.tabs{grid-template-columns:repeat(10,minmax(0,1fr))}.tabs button{font-size:13px}}
 @media (orientation:landscape) and (min-width:900px){
@@ -3007,9 +3008,9 @@ function gera(dia,T,S,fila,pula){
   return P;
 }
 /* projeção de todos os dias, contando com o tempo padrão */
-function projeta(de,S0,caps){
+function projeta(de,S0,caps,T){
   const S=JSON.parse(JSON.stringify(S0)),fila=ordena(caps),dias=[];
-  for(let d=de;d<PROVA;d=soma(d,1))dias.push({d,p:gera(d,tempo(d),S,fila)});
+  for(let d=de;d<PROVA;d=soma(d,1))dias.push({d,p:gera(d,T||tempo(d),S,fila)});
   return{dias,S,sobra:fila.filter(c=>!S.done[c.id])};
 }
 const M={AULAS,T3,SIMS,PROVA,FIM_NOVO,ordena,tempo,gera,aplica,projeta,faltam,ak,vmin,dif,iso,soma,dt,EXA};
@@ -3053,7 +3054,8 @@ function marca(id,v){
   const qf={...(st.qf||{})},lido={...(st.lido||{})},v3={...(st.v3||{})},ativo={...(st.ativo||{})};if(v)ativo[D.d]=1;
   if(p.t==='q')qf[p.c]=Math.max(0,(+qf[p.c]||0)+(v?p.n:-p.n));
   if(p.t==='ler')lido[p.c]=v?1:0;if(p.t==='t3d')v3[p.c]=v?1:0;
-  aberto=null;grava({...D,ok},{qf,lido,v3,ativo});
+  const hist={};Object.keys(st.hist||{}).sort().slice(-14).forEach(k=>{hist[k]=st.hist[k];});hist[D.d]=[D.p.filter(x=>ok[x.i]).length,D.p.length];
+  aberto=null;grava({...D,ok},{qf,lido,v3,ativo,hist});
   if(p.t==='aula'){const o={};p.a.forEach(k=>{o[k]=v?1:0;});dAu.set(o);}
   const n=p.t==='q'||p.t==='mix'?p.n:p.t==='treino'&&p.k==='port'?10:p.t==='sim'?60:0;
   if(n&&window.__dq)window.__dq.add(v?n:-n);
@@ -3105,6 +3107,17 @@ function frase(D){
   if(M.dif(A,D.d)>=2)return'Que bom que você voltou. O plano já se ajustou: não tem atraso para pagar.';
   return FR[M.dif('2026-12-01',D.d)%FR.length];
 }
+/* dias que não deram certo: mostra que nada se acumulou e até onde o plano ainda cabe, em cada ritmo */
+let fK='',fH='';
+function faltas(D){
+  const pri=Object.keys(st.ativo||{}).filter(x=>st.ativo[x]).sort()[0];if(!pri||pri>=D.d||M.dif(D.d,M.FIM_NOVO)<1)return'';
+  const ruim=[1,2,3].map(n=>M.soma(D.d,-n)).filter(d=>{if(d<pri)return false;const x=(st.hist||{})[d];return x?x[0]<x[1]/2:!(st.ativo||{})[d];});
+  if(!ruim.length)return'';
+  const S=estado(),k=D.d+ruim+JSON.stringify(S);if(k===fK)return fH;
+  const L=[240,180,120].map(T=>{const r=M.projeta(D.d,S,caps,T),A=r.sobra.filter(c=>c.pr==='A').length;let u='';r.dias.forEach(x=>x.p.forEach(p=>{if(p.f)u=x.d;}));
+    return`<li><b>${T/60}h por dia:</b> ${!r.sobra.length?`dá tempo de ver tudo${u?', até '+dm(u):''}.`:A?`${pl(A,'capítulo que cai muito fica','capítulos que caem muito ficam')} de fora.`:`dá tempo de tudo que mais cai. ${pl(r.sobra.length,'capítulo menos cobrado fica','capítulos menos cobrados ficam')} só na folha de revisão.`}</li>`;});
+  fK=k;return fH=`<div class="ps-falta"><p><b>Dias que não deram certo?</b> Você não precisa pagar: a lista de hoje já é a certa. Contando de hoje até a prova:</p><ul>${L.join('')}</ul><p class="xsmall">Dia pesado? Escolha 1h aí em cima e faça só o que aparecer.</p></div>`;
+}
 function provas(){const P=['No simulado, você foi de 20 para 26 acertos em um mês.','Em Português, você foi de 5 para 10 acertos em 12.'],n=caps.filter(c=>C.done[c.id]).length,d=Object.values(st.ativo||{}).filter(Boolean).length;
   if(n>1)P.push(`Você já fechou ${n} capítulos do edital.`);if(d>1)P.push(`Você já seguiu o plano em ${d} dias.`);return P[(M.dif('2026-12-01',hoje())+P.length)%P.length];}
 
@@ -3121,6 +3134,7 @@ function render(){
     if(F>1)t+=`<p class="ps-q"><b>Quanto tempo você tem hoje?</b></p><div class="ps-t" role="group" aria-label="Tempo de hoje">${[[30,'30 min'],[60,'1h'],[120,'2h'],[180,'3h'],[240,'4h']].map(([m,x])=>`<button type="button" data-tempo="${m}" aria-pressed="${D.T===m}">${x}</button>`).join('')}</div><p class="xsmall muted">Dia difícil? Escolha 30 min. Conta como dia cumprido.</p>`;
     t+=`<div class="bar" aria-hidden="true"><i style="width:${D.p.length?fe/D.p.length*100:0}%"></i></div><p class="xsmall" aria-live="polite"><b>${fe} de ${D.p.length}</b> passos feitos${falta?` · faltam ${h(falta)}`:''}</p>`;
   }
+  if(F>1)t+=faltas(D);
   const topo=$('ps-topo');if(topo._h!==t){topo._h=t;topo.innerHTML=t;}
   const at=D.p.find(p=>!D.ok[p.i]),abre=aberto===null?(at?at.i:'fisico'):aberto,vis=[];
   let o='<ol class="ps">';

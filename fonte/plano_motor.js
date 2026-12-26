@@ -120,9 +120,9 @@ function gera(dia,T,S,fila,pula){
   return P;
 }
 /* projeção de todos os dias, contando com o tempo padrão */
-function projeta(de,S0,caps){
+function projeta(de,S0,caps,T){
   const S=JSON.parse(JSON.stringify(S0)),fila=ordena(caps),dias=[];
-  for(let d=de;d<PROVA;d=soma(d,1))dias.push({d,p:gera(d,tempo(d),S,fila)});
+  for(let d=de;d<PROVA;d=soma(d,1))dias.push({d,p:gera(d,T||tempo(d),S,fila)});
   return{dias,S,sobra:fila.filter(c=>!S.done[c.id])};
 }
 const M={AULAS,T3,SIMS,PROVA,FIM_NOVO,ordena,tempo,gera,aplica,projeta,faltam,ak,vmin,dif,iso,soma,dt,EXA};
