@@ -290,7 +290,7 @@
 4591813|Cabe arrependimento posterior no roubo com ameaça, se a coisa for devolvida?|Não. O art. 16 do CP só vale para crime sem violência ou grave ameaça à pessoa. Devolver pode, no máximo, contar como atenuante.
 3958599|Objeto comum, como cabo de vassoura, pode aumentar a pena do roubo como arma branca?|Pode (art. 157, § 2º, VII, do CP), se provado que podia machucar. Perícia e apreensão não são obrigatórias quando há outras provas.
 2582248|Arma que funciona, mas falha por munição molhada: crime impossível ou tentativa?|Tentativa. A falha foi um acaso (ineficácia relativa). Crime impossível só quando o meio NUNCA poderia dar certo (art. 17 do CP).
-2604638|Filho que furta a mãe de 60 anos fica isento de pena?|Não. A isenção do art. 181 do CP não vale se a vítima tem 60 anos ou mais (art. 183, III), se há violência ou grave ameaça, nem para o estranho que participa.
+2604638|Filho que furta a mãe de 60 anos fica isento de pena?|Não. Aos 60 anos ou mais, a isenção do art. 181 do CP já não valia (art. 183, III). E, desde 18/11/2026, ela acabou para todas as idades: o STF afastou os arts. 181 e 182 (ADPFs 1185 e 1241).
 2700781|O que é furto de uso, e ele é crime?|Usar coisa alheia por pouco tempo e devolver logo, inteira e por vontade própria. Não é crime de furto, porque falta a intenção de ficar com a coisa.
 2228102|Energia elétrica: quando é furto e quando é estelionato?|Furto: "gato", desvio escondido da energia (art. 155, § 3º, do CP). Estelionato: mexer no medidor para enganar a companhia sobre o consumo (STJ).
 3959022|Ato fraudulento na falência, que prejudica credores, é estelionato?|Não. É fraude a credores, art. 168 da Lei 11.101/2005, com reclusão de 3 a 6 anos e multa. A lei especial vence a geral.

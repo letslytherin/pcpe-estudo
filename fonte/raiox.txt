@@ -17,7 +17,7 @@ P: Dizer se quem recebe coisa roubada ou furtada pode ser punido mesmo quando o 
 C: São duas pessoas e dois crimes. O perdão de uma passa para a outra?
 I: *A receptação é punida mesmo que quem cometeu o primeiro crime não receba pena. >> É a regra do art. 180, § 4º, do CP. Vale também quando ninguém sabe quem foi o primeiro autor.
 E: Seu primo pegou a bola do pai dele, e o pai resolveu não dar castigo. Você sabia que a bola foi pega escondido e, mesmo assim, ficou com ela. O perdão foi para o primo, não para você. Cada um responde pelo que fez.
-N: Pense no filho que furta o pai de 50 anos e vende a televisão. O filho pode ficar sem pena. O vizinho que comprou SABENDO responde por receptação. "Ainda que" quer dizer "mesmo que".
+N: Pense no filho que furtou o pai de 50 anos e vendeu a televisão. Pela regra antiga, o filho ficava sem pena (o STF acabou com isso em 18/11/2026). O vizinho que comprou SABENDO responde por receptação. "Ainda que" quer dizer "mesmo que".
 K: O autor do furto é isento de pena ou desconhecido. Quem recebeu a coisa, sabendo, responde por receptação?|Sim. A receptação é punível mesmo se o autor do crime anterior é desconhecido ou isento de pena (art. 180, § 4º, do CP). O que tem de existir é o crime anterior.
 V: receptação; isenção de pena; ainda que
 === 1882363|DP|7.|O roubo já valeu, mesmo com a vítima olhando
@@ -196,7 +196,7 @@ A: O estelionato só vai para a Justiça se a vítima pedir, menos quando ela te
 A: *Roubar dentro de um ônibus VAZIO não é motivo para aumentar o começo da pena. >> O que pesa no roubo em ônibus é o perigo para muita gente. Vazio, esse perigo não existe. É o que decide o STJ.
 A: Quebrar o cadeado e a fechadura, armado, já basta para ser roubo. >> Ele ainda não ameaçou ninguém nem tentou pegar nada. Para o STJ, isso é só preparação.
 A: Quem toma um terreno à força responde SOMENTE por esse crime. >> A lei manda somar a pena da violência (art. 161, § 2º, do CP).
-A: Quem rouba a esposa com violência fica sem pena. >> O perdão da família cai quando há violência ou ameaça (art. 183, I, do CP).
+A: Quem rouba a esposa com violência fica sem pena. >> O perdão da família já caía com violência ou ameaça (art. 183, I, do CP). Desde 18/11/2026 ele nem existe mais (STF).
 E: Soltar uma bola na sala cheia é perigoso, porque pode acertar muita gente. Soltar a mesma bola na sala vazia não é tão perigoso. Quem dá o castigo tem de olhar se a sala estava cheia. No ônibus vazio, não dá para dizer "havia muita gente em perigo".
 N: Em questão de "assinale a correta", risque primeiro as frases com número trocado, "somente" e "ainda que haja violência". Sobra pouco para decidir.
 K: Hoje, o estelionato depende de representação da vítima?|Não. A Lei 15.397/2026 revogou o § 5º do art. 171 do CP. A ação é pública incondicionada. Questões antigas ainda trazem a regra velha.
@@ -219,9 +219,9 @@ S: Um homem de 35 anos arrombou a porta da casa do pai, de 62 anos, e levou a te
 P: Dizer se ele pode ser punido e por qual crime.
 C: Dois detalhes foram escritos de propósito: a IDADE do pai e a violência contra a PORTA.
 A: Furto simples. >> Ele arrombou a porta. Quebrar o que protege a coisa deixa o furto qualificado.
-A: *Furto qualificado. >> Houve rompimento de obstáculo (art. 155, § 4º, I, do CP). E o perdão da família não vale, porque o pai tem 60 anos ou mais (art. 183, III).
+A: *Furto qualificado. >> Houve rompimento de obstáculo (art. 155, § 4º, I, do CP). O perdão da família já não valia para pai de 60 anos ou mais (art. 183, III) e acabou para todos em 18/11/2026 (STF).
 A: Furto mais dano. >> Quebrar a porta já está dentro do furto qualificado. Não conta duas vezes.
-A: Não é punido, porque é filho. >> É a armadilha. Essa regra existe, mas cai quando a vítima tem 60 anos ou mais.
+A: Não é punido, porque é filho. >> É a armadilha. A regra antiga já caía com vítima de 60 anos ou mais, e o STF acabou com ela em 18/11/2026.
 A: Roubo. >> Roubo pede violência contra PESSOA. Aqui a violência foi contra a porta.
 E: Chutar a porta não é chutar o irmão. Se você quebra a porta do armário para pegar um doce, ninguém apanhou. É furto, só que mais grave, porque quebrou. E o "deixa para lá, é da família" não vale quando o dono do doce é o vovô de 60 anos ou mais.
 N: Viu "violência"? Complete a frase: contra QUEM ou contra O QUÊ? Contra pessoa = roubo. Contra coisa = furto qualificado. E esta é irmã da questão da loja da mãe de 60 anos: idade no texto é pista.
@@ -295,15 +295,15 @@ V: latrocínio; monossubsistente; ineficácia absoluta
 === 2604638|DP|7.|Furtou a loja da mãe de 60 anos
 S: João arrombou a loja em que trabalha e levou mercadorias. A loja é da mãe dele, que tem 60 anos.
 P: O que acontece com João.
-C: Filho que furta a mãe costuma ficar sem pena. Mas a questão disse a IDADE dela por um motivo.
-A: *Furto com pena maior por arrombar. >> O perdão da família não vale quando a vítima tem 60 anos ou mais (art. 183, III, do CP). Então ele responde.
+C: Pela regra antiga, filho que furtava a mãe ficava sem pena. Mas a questão disse a IDADE dela por um motivo.
+A: *Furto com pena maior por arrombar. >> O perdão da família já não valia com vítima de 60 anos ou mais (art. 183, III, do CP). Hoje não vale para ninguém (STF, 18/11/2026). Então ele responde.
 A: Só dano com grande prejuízo. >> Quebrar foi o meio para furtar. O crime principal é o furto.
 A: Furto de coisa comum, porque ele é herdeiro. >> A mãe está viva. A loja é só dela. Herdeiro não é dono antes da hora.
-A: Não responde, porque filho tem isenção de pena. >> Essa é a regra do art. 181, mas ela cai quando a vítima tem 60 anos ou mais. É a armadilha.
+A: Não responde, porque filho tem isenção de pena. >> Essa era a regra do art. 181, que já caía com vítima de 60 anos ou mais. O STF acabou com ela em 18/11/2026. É a armadilha.
 A: Apropriação indébita, por causa do emprego. >> Nesse crime, a coisa já estava na mão dele de forma permitida. Aqui ele arrombou para pegar.
 E: Em casa há uma regra: se você pega bala da sua mãe, ninguém chama o diretor. Mas existe um aviso embaixo: "com quem tem 60 anos ou mais, essa regra não vale". A mãe de João tem 60 anos, então ele responde como qualquer um.
-N: Quando a questão dá a idade, use a idade. Aos 60 exatos já conta. O perdão da família também cai com violência ou ameaça e não protege o amigo que ajudou.
-K: Filho que furta a mãe de 60 anos fica isento de pena?|Não. A isenção do art. 181 do CP não vale se a vítima tem 60 anos ou mais (art. 183, III), se há violência ou grave ameaça, nem para o estranho que participa.
+N: Quando a questão dá a idade, use a idade. Aos 60 exatos já conta. Isso vale para questão antiga: desde 18/11/2026, o parente responde em qualquer idade (STF, ADPFs 1185 e 1241).
+K: Filho que furta a mãe de 60 anos fica isento de pena?|Não. Aos 60 anos ou mais, a isenção do art. 181 do CP já não valia (art. 183, III). E, desde 18/11/2026, ela acabou para todas as idades: o STF afastou os arts. 181 e 182 (ADPFs 1185 e 1241).
 V: isenção de pena; rompimento de obstáculo
 === 2700781|DP|7.|Pegou o carro só para dar uma volta
 S: Um homem fingiu ser manobrista de um salão. A cliente entregou o carro para ele estacionar. Ele deu uma volta e devolveu horas depois, porque quis, sem nenhum estrago.
