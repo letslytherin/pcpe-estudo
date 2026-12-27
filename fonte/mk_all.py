@@ -39,6 +39,23 @@ def folhas_json():
             assert len(q['alts'])==5 and 0<=q['g']<5,(f,q['e'][:40])
         out[d['id']]=d
     return json.dumps(out,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
+def zero_json():
+    import json,glob,os
+    o={}
+    for f in ('trilha1.txt','trilha2.txt'):
+        for b in re.split(r'(?m)^@',rd(f))[1:]:
+            L=b.strip().splitlines();k=L[0].strip();assert k not in o,k
+            d={'z':[],'p':[],'q':[]}
+            for l in L[1:]:
+                t,x=l[0],l[3:].strip();assert l[1]==':',l
+                if t=='Z':d['z']=[y.strip() for y in x.split('¶')]
+                elif t=='P':d['p']=[[z.strip() for z in y.split(' = ',1)] for y in x.split(' | ')]
+                else:
+                    e,w=x.split(' :: ');d['q'].append([1 if t=='C' else 0,e.strip(),w.strip()])
+            assert d['z'] and len(d['p'])==3 and len(d['q'])>=3 and len({q[0] for q in d['q']})==2,k
+            o[k]=d
+    assert set(o)=={os.path.basename(f)[:-5] for f in glob.glob('folhas/w*.json')}
+    return json.dumps(o,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
 def cards_json():
     import json
     o={}
@@ -163,7 +180,7 @@ acss+='''
 .tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .links button{font:600 13px var(--f-body);color:var(--accent);background:var(--accent-soft);border:0;border-radius:999px;padding:6px 11px;cursor:pointer}
 [hidden]{display:none!important}
-'''+rd('abas_extra.css')+rd('redacao.css')+rd('erros.css')+rd('rodada.css')+rd('feed.css')+rd('caca.css')+rd('revisao.css')+rd('livros.css')+rd('folha.css')+rd('raiox.css')+rd('prep.css')+rd('contas.css')+rd('discursiva.css')+rd('plano.css')+rd('deitado.css')+rd('cadernos.css')+rd('banco.css')+rd('tema.css')
+'''+rd('abas_extra.css')+rd('redacao.css')+rd('erros.css')+rd('rodada.css')+rd('feed.css')+rd('caca.css')+rd('revisao.css')+rd('livros.css')+rd('folha.css')+rd('raiox.css')+rd('prep.css')+rd('contas.css')+rd('discursiva.css')+rd('plano.css')+rd('trilha.css').split('@media',1)[0]+rd('deitado.css').replace('repeat(10,','repeat(6,')+'@media (max-width:699px){.tabs{position:static}}'+rd('cadernos.css')+rd('banco.css')+rd('tema.css')
 
 # ---------- JS: motor + cenas de cada disciplina ----------
 js=re.search(r'<script>(.*?)</script>',base,re.S).group(1)
@@ -233,6 +250,7 @@ hdr_end=s.index('</header>')+len('</header>')
 tabs='''
   <div class="tabs" role="tablist" aria-label="Seções">
     <button type="button" role="tab" id="tb-hoje" aria-selected="true" aria-controls="hoje">Hoje</button>
+    <button type="button" role="tab" id="tb-trilha" aria-selected="false" aria-controls="trilha">Trilha</button>
     <button type="button" role="tab" id="tb-banco" aria-selected="false" aria-controls="banco">Questões</button>
     <button type="button" role="tab" id="tb-crono" aria-selected="false" aria-controls="tab-crono">Plano</button>
     <button type="button" role="tab" id="tb-raiox" aria-selected="false" aria-controls="aba-raiox">Erros</button>
@@ -248,6 +266,7 @@ s=s[:hdr_end]+tabs+s[hdr_end:]
 foot=s.index('  <footer>')
 abas='''  </div>
 '''+rd('abas_extra.html')+rd('redacao.html')+rd('feed.html')+'''
+  <div id="trilha" role="tabpanel" aria-labelledby="tb-trilha" hidden></div>
   <div id="banco" role="tabpanel" aria-labelledby="tb-banco" hidden></div>
   <div id="livros" role="tabpanel" aria-labelledby="tb-livros" hidden></div>
   <div id="anim" role="tabpanel" aria-labelledby="tb-anim" hidden>
@@ -271,7 +290,7 @@ s=s[:foot]+abas+s[foot:]
 tabjs='''
 <script>
 (function(){
-const T=['hoje','banco','crono','raiox','feed','red','livros','notas','taf','anim'],P={banco:'banco',livros:'livros',hoje:'hoje',raiox:'aba-raiox',crono:'tab-crono',notas:'notas',taf:'taf',red:'redacao',feed:'feed',anim:'anim'};
+const T=['hoje','trilha','banco','crono','raiox','feed','red','livros','notas','taf','anim'],P={trilha:'trilha',banco:'banco',livros:'livros',hoje:'hoje',raiox:'aba-raiox',crono:'tab-crono',notas:'notas',taf:'taf',red:'redacao',feed:'feed',anim:'anim'};
 function tab(w,disc){if(!T.includes(w))w='hoje';T.forEach(k=>{const on=k===w;document.getElementById('tb-'+k).setAttribute('aria-selected',on);document.getElementById(P[k]).hidden=!on;});
   try{localStorage.setItem('pcpe-aba',w)}catch(e){}
   if(w==='anim')requestAnimationFrame(()=>{window.__animShow&&window.__animShow(disc);});
@@ -322,6 +341,10 @@ window.__cards='''+cards_json()+''';
 <script>
 window.__feed='''+feed_json()+''';
 '''+rd('feed.js')+'''
+</script>
+<script>
+window.__zero='''+zero_json()+''';
+'''+rd('trilha_treinos.js')+rd('trilha.js')+'''
 </script>
 <script>
 '''+raiox_json()+'''

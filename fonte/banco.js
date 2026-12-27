@@ -6,12 +6,12 @@ const pl=(n,a,b)=>n+' '+(n===1?a:b),curto=d=>d.replace('Direito Processual Penal
 const dia=n=>{const d=new Date();d.setDate(d.getDate()+(n||0));return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');};
 const CAP={};C.weeks.forEach(w=>w.items.forEach(i=>{if(i.kind==='cap'&&!CAP[i.id])CAP[i.id]=i;}));
 const nome=c=>String(c.c).replace(/^\d+[ab]?\.\s*/,''),LET='ABCDE',KEY='pcpe-banco-q',KS='pcpe-banco-sessao',KC='pcpe-banco-chave',KV='pcpe-banco-versao',BV='__BANCO_V__';
-const SALTO=[3,7];
+const SALTO=[3,7],MEU='minhas';
 let L={},Q=[],M={},TX={},st={},ses=null,msg='',cfg={d:'',m:'novas',n:10,o:'prova'},pronto=false;
 function valida(p){if(!p||p.tipo!=='pcpe-banco'||!p.lote||!Array.isArray(p.q)||!p.q.length)return'Este arquivo não é o das questões.';
   return p.q.every(q=>q&&q.id&&CAP[q.cap]&&Array.isArray(q.s)&&Array.isArray(q.o)&&q.o.length>1&&q.g>=0&&q.g<q.o.length&&q.c)?'':'O arquivo parece incompleto. Baixe de novo e tente outra vez.';}
 function carrega(){try{L=JSON.parse(localStorage.getItem(KEY)||'{}')||{};}catch(e){L={};}
-  Q=[];M={};TX={};Object.values(L).forEach(p=>{Object.assign(TX,Object.fromEntries(Object.entries(p.textos||{}).map(([k,v])=>[p.lote+k,v])));p.q.forEach(q=>{const x={...q,cap:CAP[q.cap],lote:p.lote,fonte:p.fonte};if(!x.cap||M[q.id])return;Q.push(x);M[q.id]=x;});});}
+  Q=[];M={};TX={};Object.values(L).sort((a,b)=>(a.lote===MEU)-(b.lote===MEU)).forEach(p=>{Object.assign(TX,Object.fromEntries(Object.entries(p.textos||{}).map(([k,v])=>[p.lote+k,v])));p.q.forEach(q=>{const x={...q,cap:CAP[q.cap],lote:p.lote,fonte:p.fonte};if(!x.cap||M[q.id])return;Q.push(x);M[q.id]=x;});});}
 const R=id=>(st.r||{})[id]||{t:''};
 const errou=id=>R(id).t.includes('x');
 const seq=t=>t.length-1-t.lastIndexOf('x');            /* acertos seguidos depois do último erro */
@@ -35,7 +35,8 @@ function comeca(c){const V=escolhe(c);if(!V.length)return;ses={ids:V.map(q=>q.id
 function prova(p){const V=Q.filter(q=>q.p===p).sort((a,b)=>a.n-b.n);ses={ids:V.map(q=>q.id),i:0,r:{},sim:1,tit:p,ini:Date.now(),min:V.length*3};salva();tela(true);}
 /* ----- peças ----- */
 const bloco=x=>typeof x==='string'?`<p>${esc(x)}</p>`:`<div class="bq-tb"><table>${x.tab.map(l=>`<tr>${l.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div>`;
-function comenta(q,alt){const ok=alt===q.g,out=[`<div class="bq-g ${ok?'v':'x'}" role="status" tabindex="-1"><b>${alt==null?'Você deixou em branco.':ok?'Certo!':'Errado. Você marcou '+LET[alt]+'.'}</b> ${q.ined?'Gabarito':'Gabarito oficial'}: ${LET[q.g]}.</div>`];
+function comenta(q,alt){const ok=alt===q.g;if(q.min){const u=window.__gqUrl?window.__gqUrl(q.cap.id):'';return`<div class="bq-g ${ok?'v':'x'}" role="status" tabindex="-1"><b>${alt==null?'Você deixou em branco.':ok?'Certo!':'Errado. Você marcou '+LET[alt]+'.'}</b> Gabarito que você informou: ${LET[q.g]}.</div><p>Esta questão ainda não tem explicação. Na aba Questões, toque em “Copiar para o Claude comentar” e cole no chat.</p><div class="ps-b">${bFolha(q.cap.id)}${u?`<a class="ps-go" href="${esc(u)}" target="_blank" rel="noopener">Este assunto no Gran ↗</a>`:''}</div>`;}
+  const out=[`<div class="bq-g ${ok?'v':'x'}" role="status" tabindex="-1"><b>${alt==null?'Você deixou em branco.':ok?'Certo!':'Errado. Você marcou '+LET[alt]+'.'}</b> ${q.ined?'Gabarito':'Gabarito oficial'}: ${LET[q.g]}.</div>`];
   out.push(`<h4>Por que é a ${LET[q.g]}</h4><p>${esc(q.c)}</p>${q.base?`<p class="xsmall muted">Onde está na lei: ${esc(q.base)}.</p>`:''}`);
   if(q.it)out.push(`<h4>Item por item</h4><dl>${Object.entries(q.it).map(([k,v])=>`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>`);
   if(q.w&&Object.keys(q.w).length){const g=[];Object.keys(q.w).sort().forEach(k=>{const l=g.find(x=>x[1]===q.w[k]);l?l[0].push(k):g.push([[k],q.w[k]]);});
@@ -47,7 +48,7 @@ function comenta(q,alt){const ok=alt===q.g,out=[`<div class="bq-g ${ok?'v':'x'}"
   out.push(`<div class="ps-b">${window.__folhas&&window.__folhas[q.cap.id]?`<button type="button" class="xbtn2" data-folha="${q.cap.id}">Folha de revisão</button>`:''}${u?`<a class="ps-go" href="${esc(u)}" target="_blank" rel="noopener">Mais deste assunto no Gran ↗</a>`:''}</div>`);
   return out.join('');}
 function questao(q,alt,ver){const tx=q.tx&&TX[q.lote+q.tx];
-  return`<p class="bq-m">${esc(curto(q.cap.d))} · ${esc(nome(q.cap))}</p><p class="bq-f">${q.ined?`Inédita, no estilo da Cebraspe. Não caiu em prova.`:`Cebraspe · ${esc(q.p)} · questão ${q.n}`}</p>
+  return`<p class="bq-m">${esc(curto(q.cap.d))} · ${esc(nome(q.cap))}</p><p class="bq-f">${q.ined?`Inédita, no estilo da Cebraspe. Não caiu em prova.`:q.min?`Guardada por você · ${esc(q.p)}`:`Cebraspe · ${esc(q.p)} · questão ${q.n}`}</p>
    ${tx?`<details class="bq-tx"${ver?'':' open'}><summary>Texto da questão</summary>${tx.map(bloco).join('')}</details>`:''}
    <div class="bq-s">${q.s.map(bloco).join('')}</div>
    <div class="bq-o" role="${ver?'list':'radiogroup'}" aria-label="Alternativas">${q.o.map((o,i)=>{const cl=ver?(i===q.g?' v':i===alt?' x':''):i===alt?' m':'';
@@ -123,6 +124,42 @@ function fxClique(D){
 function vazio(){return`<section class="card"><h2>Meu banco de questões</h2><p>Aqui você resolve questões da Cebraspe com o gabarito oficial, e inéditas no mesmo estilo, todas com explicação, sem sair do app.</p>
    <p><b>Falta abrir o arquivo das questões neste aparelho.</b> É uma vez só. Ele fica guardado aqui e funciona sem internet.</p>${abrir('Abrir o arquivo')}
    <details class="xmore"><summary>Tenho o link das questões</summary>${colar()}</details></section>`;}
+/* ----- trazer questões de fora: você cola, o app separa enunciado e alternativas. Fica só neste aparelho ----- */
+let tz={t:'',d:'',c:'',p:'',L:null,msg:'',ab:false};
+function separa(t){const out=[];let e=[],o=[],g=null,sol=null;const fecha=()=>{if(e.length&&(o.length>=4||(o.length===2&&/^certo$/i.test(o[0]))))out.push({s:e,o,g:g!=null&&g<o.length?g:null});e=[];o=[];g=null;sol=null;};
+  String(t).replace(/\r/g,'').split('\n').forEach(l=>{l=l.replace(/\s+/g,' ').trim();if(!l)return;let m;
+    if(m=l.match(/^(?:gabarito|resposta)(?: oficial| correta)?\s*[:\-–]?\s*(?:letra |alternativa )?\(?(certo|errado|[A-E])\b\)?/i)){if(o.length){const x=m[1].toLowerCase();g=x==='certo'?0:x==='errado'?1:o.length===2&&'ce'.includes(x)?'ce'.indexOf(x):'abcde'.indexOf(x);}return;}
+    if((m=l.match(/^(?:\(?[A-E]\)?\s*[).\-–]?\s*)?(certo|errado)\.?$/i))&&e.length&&(o.length===0&&/certo/i.test(m[1])||o.length===1&&/errado/i.test(m[1]))){o.push(m[1][0].toUpperCase()+m[1].slice(1).toLowerCase());return;}
+    if(sol!=null){o[sol]=l;sol=null;return;}
+    if((m=l.match(/^\(?([A-Ea-e])\s*[).\-–:]\s*(.+)$/))&&'abcde'.indexOf(m[1].toLowerCase())===o.length&&e.length){o.push(m[2]);return;}
+    if((m=l.match(/^\(?([A-E])\)?$/))&&'ABCDE'.indexOf(m[1])===o.length&&e.length){sol=o.length;o.push('');return;}
+    if(o.length>=4||o.length===2&&/^certo$/i.test(o[0])){if(/^[a-zà-ú]/.test(l)&&g==null&&o.length>=4){o[o.length-1]+=' '+l;return;}fecha();}
+    else if(o.length){o[o.length-1]+=' '+l;return;}
+    e.push(l);});fecha();return out;}
+const minhas=()=>((L[MEU]||{}).q||[]);
+const hid=t=>{let h=5381;const s=t.toLowerCase().replace(/[^a-zà-ú0-9]/g,'');for(let i=0;i<s.length;i++)h=(h*33^s.charCodeAt(i))>>>0;return'm-'+h.toString(36)+s.length.toString(36);};
+function guardaMeu(q){const novo={...L};if(q.length)novo[MEU]={tipo:'pcpe-banco',lote:MEU,fonte:'Questões que você guardou',q};else delete novo[MEU];try{localStorage.setItem(KEY,JSON.stringify(novo));}catch(e){return false;}carrega();avisa();return true;}
+function trazLe(){const v=i=>$(i)?$(i).value:null;if(v('mq-t')!=null)tz.t=v('mq-t');if(v('mq-d')!=null)tz.d=v('mq-d');if(v('mq-c')!=null)tz.c=v('mq-c');if(v('mq-p')!=null)tz.p=v('mq-p');}
+function trazer(){const ds=[...new Set(Object.values(CAP).map(c=>c.d))].sort((a,b)=>a.localeCompare(b)),eu=minhas(),sem=eu.filter(q=>M[q.id]&&M[q.id].min).length;
+  return`<section class="card" id="mq"><details class="xmore"${tz.ab?' open':''}><summary>Guardar questões de fora</summary><p>Achou uma questão boa no Gran, de qualquer banca? Copie, cole aqui e ela entra no seu treino e na trilha. Fica só neste aparelho.</p>
+   ${tz.msg?`<p class="bq-msg" role="status">${esc(tz.msg)}</p>`:''}
+   ${tz.L?`<p><b>${pl(tz.L.length,'questão encontrada','questões encontradas')}.</b> Confira o gabarito de cada uma.</p>${tz.L.map((q,i)=>`<div class="mq-q"><p>${esc(q.s.join(' ').slice(0,170))}…</p><label class="bq-l">Gabarito<select data-mqg="${i}"><option value="">Escolha</option>${q.o.map((o,k)=>`<option value="${k}"${q.g===k?' selected':''}>${LET[k]}: ${esc(o.slice(0,50))}</option>`).join('')}</select></label></div>`).join('')}<button type="button" class="ps-ok" data-mq="guarda">Guardar</button><button type="button" class="xbtn2" data-mq="volta">Voltar ao texto</button>`
+   :`<label class="bq-l">Matéria<select id="mq-d"><option value="">Escolha</option>${ds.map(d=>`<option${tz.d===d?' selected':''}>${esc(d)}</option>`).join('')}</select></label>
+   ${tz.d?`<label class="bq-l">Tópico<select id="mq-c"><option value="">Escolha</option>${Object.values(CAP).filter(c=>c.d===tz.d).sort((a,b)=>parseFloat(a.c)-parseFloat(b.c)).map(c=>`<option value="${c.id}"${tz.c===c.id?' selected':''}>${esc(nome(c))}</option>`).join('')}</select></label>`:''}
+   <label class="bq-l">Banca e prova<input type="text" id="mq-p" class="mq-i" value="${esc(tz.p)}" placeholder="Ex.: FGV, PC-RJ 2022" autocomplete="off"></label>
+   <label class="bq-l">Questões<textarea id="mq-t" class="mq-i" rows="8" placeholder="Enunciado, alternativas de A a E e, se tiver, “Gabarito: C”. Pode colar várias de uma vez.">${esc(tz.t)}</textarea></label>
+   <button type="button" class="ps-ok" data-mq="le">Separar as questões</button>`}
+   ${eu.length?`<p><b>${pl(eu.length,'questão guardada','questões guardadas')}</b> por você.${sem?` ${pl(sem,'está','estão')} sem explicação.`:''}</p>${sem?`<button type="button" class="xbtn2" data-mq="copia">Copiar para o Claude comentar</button>`:''}<button type="button" class="xbtn2" data-mq="desfaz">Apagar a última guardada</button>`:''}</details></section>`;}
+function trazClique(D){const a=D.mq;tz.ab=true;tz.msg='';
+  if(a==='le'){trazLe();if(!CAP[tz.c])tz.msg='Escolha a matéria e o tópico.';else{const L2=separa(tz.t);if(!L2.length)tz.msg='Não achei uma questão completa. Preciso do enunciado e das alternativas, cada uma em uma linha.';else tz.L=L2;}}
+  else if(a==='volta')tz.L=null;
+  else if(a==='guarda'){if(tz.L.some(q=>q.g==null))tz.msg='Falta escolher o gabarito de alguma questão.';
+    else{const eu=minhas().slice(),tem=new Set([...eu.map(q=>q.id),...Q.map(q=>q.id)]);let n=0;tz.L.forEach(q=>{const id=hid(q.s.join(' ')+q.o.join(' '));if(tem.has(id))return;tem.add(id);n++;eu.push({id,p:tz.p.trim()||'prova não informada',n:0,cap:tz.c,t:q.s.join(' ').slice(0,60),s:q.s,o:q.o,g:q.g,c:'Sem explicação ainda.',k:'Leia a folha de revisão deste tópico.',min:1});});
+      if(!guardaMeu(eu))tz.msg='Não coube na memória do aparelho.';else{tz.msg=n?pl(n,'questão guardada.','questões guardadas.'):'Essas você já tinha guardado.';tz.L=null;tz.t='';}}}
+  else if(a==='desfaz'){if(!confirm('Apagar a última questão que você guardou?'))return;guardaMeu(minhas().slice(0,-1));tz.msg='Apagada.';}
+  else if(a==='copia'){const t='Comente estas questões para o meu app (gabarito, por que as outras estão erradas e explicação simples):\n\n'+minhas().filter(q=>M[q.id]&&M[q.id].min).map(q=>`[${q.id}|${q.cap}] ${CAP[q.cap].d}: ${nome(CAP[q.cap])} (${q.p})\n${q.s.join('\n')}\n${q.o.map((o,i)=>LET[i]+') '+o).join('\n')}\nGabarito: ${LET[q.g]}`).join('\n\n');
+    const ok=()=>{tz.msg='Copiado. Cole no chat com o Claude.';tela(false,'#mq');};if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,()=>{tz.msg='O aparelho não deixou copiar.';tela(false,'#mq');});return;}
+  tela(false,'#mq');}
 const colar=()=>`<div class="xform" style="grid-template-columns:1fr"><label>Cole o link aqui<input type="text" id="bq-lk" autocomplete="off" spellcheck="false"></label><button type="button" data-bqgo="link">Baixar as questões</button></div>`;
 const abrir=t=>`<label class="ps-ok bq-file">${t}<input type="file" id="bq-in"></label><p class="bq-msg" role="status">${esc(msg)}</p>`;
 function placar(){const F=Q.filter(q=>R(q.id).t),ac=F.filter(q=>R(q.id).t[0]==='v').length,by={};
@@ -147,6 +184,7 @@ function inicio(){if(!Q.length)return vazio();
     ${SM.length?`<ul class="rd-h">${SM.map(s=>`<li><span>${esc(s.p)}<small>${s.d.slice(8,10)}/${s.d.slice(5,7)} · ${s.min} min</small></span><b>${s.a}/${s.n} (${Math.round(s.a/s.n*100)}%)</b></li>`).join('')}</ul>`:''}</section>
   <section class="card"><h2>Como estou em cada matéria</h2><div class="bq-ds">${P.by.map(b=>`<button type="button" data-bqd="${esc(b.d)}"><span>${esc(curto(b.d))}</span><b>${b.f?Math.round(b.a/b.f*100)+'%':'–'}</b><small>${b.f} de ${b.n} feitas</small><i style="width:${b.f?Math.round(b.a/b.f*100):0}%"></i></button>`).join('')}</div>
     <p class="xsmall muted">A porcentagem conta a primeira resposta. Com poucas questões, ela ainda oscila muito.</p></section>
+  ${trazer()}
   <section class="card"><details class="xmore"><summary>Arquivo das questões</summary>${Object.values(L).map(p=>`<p class="xsmall">${esc(p.fonte)} (${p.q.length} questões)</p>`).join('')}${guarda(KC)?'<p class="xsmall">As questões novas chegam sozinhas quando o app abre com internet.</p>':colar()}${abrir('Abrir outro arquivo')}</details></section>`;}
 let rel=0;
 function corre(){if(ses.fx)return fxCorre();const id=ses.ids[ses.i],q=M[id],alt=ses.r[id],ver=!ses.sim&&ses.v===id,n=ses.ids.length,fim=ses.i===n-1;
@@ -166,10 +204,11 @@ function tela(sobe,foco){const h=$('banco');if(ses&&ses.ids.some(id=>!M[id]))ses
 function termina(){if(ses.sim){const r={...(st.r||{})};let a=0;ses.ids.forEach(id=>{const q=M[id],alt=ses.r[id],ok=alt===q.g;if(ok)a++;const t=((r[id]||{t:''}).t+(ok?'v':'x')).slice(-12),o={t,d:dia(),a:alt==null?-1:alt};if(t.includes('x')){const n=seq(t);if(n<=SALTO.length)o.p=dia(n?SALTO[n-1]:1);}r[id]=o;});
     doc.set({r,sim:{...(st.sim||{}),[Date.now().toString(36)]:{d:dia(),p:ses.tit,a,n:ses.ids.length,min:Math.max(1,Math.round((Date.now()-ses.ini)/6e4))}}});if(window.__dq)window.__dq.add(ses.ids.length);}
   ses.fim=1;avisa();try{localStorage.removeItem(KS);}catch(e){}tela(true);}
-const avisa=()=>window.__errRender&&window.__errRender();
+let ouve=null;const avisa=()=>{if(window.__errRender)window.__errRender();if(ouve)ouve();};
 function cartao(){const c=$('bq-hoje');if(!c)return;const n=Q.filter(q=>devida(q.id)).length;c.hidden=!Q.length;if(!Q.length)return;const fd=fxDevidos();
   c.innerHTML=(fd.length?`<button type="button" class="bq-ir" data-fx="${fd[0]}" data-rv="1"><span><b>Rever ${pl(fd.length,'tópico fixado','tópicos fixados')}</b><small>${esc(nome(CAP[fd[0]]))}: 3 questões para não esquecer</small></span><i aria-hidden="true">›</i></button>`:'')+`<button type="button" class="bq-ir" data-bqgo="${n?'refazer':'aba'}"><span><b>${n?'Refazer '+pl(n,'questão que errei','questões que errei'):'Meu banco de questões'}</b><small>${n?'Do seu banco, com explicação':pl(Q.filter(q=>!q.ined&&!R(q.id).t).length,'questão nova','questões novas')+' com explicação'}</small></span><i aria-hidden="true">›</i></button>`;}
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('button');if(!b)return;const D=b.dataset;
+  if(D.mq){trazClique(D);return;}
   if(D.bqcap){if(window.__fechaCad)window.__fechaCad();window.__tab('banco');aberto=true;comeca({cap:D.bqcap,m:'todas',n:0,o:'prova'});return;}
   if(D.bqa!=null&&ses){ses.r[ses.ids[ses.i]]=+D.bqa;salva();tela(false,`[data-bqa="${D.bqa}"]`);return;}
   if(D.bqc){const[k,v]=D.bqc.split(':');cfg[k]=k==='n'?+v:v;tela(false,`[data-bqc="${D.bqc}"]`);return;}
@@ -190,7 +229,9 @@ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest
   else if(g==='prox'){if(ses.i<ses.ids.length-1){ses.i++;ses.v='';salva();tela(true);}
     else{if(ses.sim){const f=ses.ids.filter(id=>ses.r[id]==null).length;if(!confirm(f?`Faltam ${f} sem resposta. Entregar mesmo assim?`:'Entregar a prova e ver a correção?'))return;}termina();}}
 });
-document.addEventListener('change',e=>{if(e.target.id==='fx-d'){fxD=e.target.value;tela(false,'#fx-d');return;}
+document.addEventListener('change',e=>{if(e.target.dataset&&e.target.dataset.mqg!=null){tz.L[+e.target.dataset.mqg].g=e.target.value===''?null:+e.target.value;return;}
+  if(e.target.id==='mq-d'){trazLe();tz.c='';tela(false,'#mq-d');return;}
+  if(e.target.id==='fx-d'){fxD=e.target.value;tela(false,'#fx-d');return;}
   if(e.target.id==='bq-d'){cfg.d=e.target.value;tela(false,'#bq-d');return;}
   if(e.target.id!=='bq-in')return;const f=e.target.files&&e.target.files[0];if(!f)return;
   f.text().then(t=>{let p=null;try{p=JSON.parse(t);}catch(_){}const er=valida(p);if(er){msg=er;tela();return;}
@@ -218,5 +259,5 @@ window.addEventListener('hashchange',doLink);window.addEventListener('online',ba
 carrega();try{ses=JSON.parse(localStorage.getItem(KS)||'null');}catch(e){}
 const doc=ST.docStore('progresso/banco',v=>{st=v||{};if(pronto&&!aberto)tela();});
 pronto=true;tela();avisa();if(/^#banco=/.test(location.hash))doLink();else baixa();
-window.__banco={Q:()=>Q,st:()=>st,ses:()=>ses};
+window.__banco={separa,Q:()=>Q,M:()=>M,st:()=>st,ses:()=>ses,questao,comenta,grava,muda:f=>{ouve=f;}};
 })();

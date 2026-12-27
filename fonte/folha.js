@@ -68,5 +68,5 @@ function abre(id){
 function fecha(fromPop){if(!ov||ov.hidden)return;ov.hidden=true;document.documentElement.classList.remove('fo-aberta');if(ultimoFoco&&ultimoFoco.focus)ultimoFoco.focus();if(!fromPop){try{if(history.state&&history.state.folha)history.back()}catch(e){}}}
 window.addEventListener('popstate',()=>fecha(true));
 document.addEventListener('click',ev=>{const b=ev.target.closest('[data-folha]');if(!b)return;ev.preventDefault();ev.stopPropagation();abre(b.dataset.folha);},true);
-window.__folhaAbre=abre;
+window.__folhaAbre=abre;window.__folhaPecas={miolo};
 })();
