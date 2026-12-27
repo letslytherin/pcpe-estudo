@@ -26,7 +26,7 @@ window.__bancoCap=id=>Q.filter(q=>q.cap.id===id&&!q.ined).length;
 /* ordem: primeiro os assuntos em que você mais erra e os que a banca mais cobra */
 function pesos(){const m={};if(window.__errApi)window.__errApi.list().forEach(e=>{if(!e.ok&&e.chap)m[e.chap.id]=(m[e.chap.id]||0)+1;});
   const g=window.__gq||{};return q=>(m[q.cap.id]||0)*3+Math.log(1+((g[q.cap.id]||[])[1]||0));}
-function escolhe(c){let V=Q.filter(q=>(!c.d||q.cap.d===c.d)&&(!c.cap||q.cap.id===c.cap)&&(!c.o||(c.o==='ined')===!!q.ined)&&(c.m==='novas'?!R(q.id).t:c.m==='refazer'?devida(q.id):true));
+function escolhe(c){let V=Q.filter(q=>(!c.d||q.cap.d===c.d)&&(!c.cap||q.cap.id===c.cap)&&(!c.o||(c.o==='ceb'?!q.ined&&!q.b&&!q.min:(c.o==='ined')===!!q.ined))&&(c.m==='novas'?!R(q.id).t:c.m==='refazer'?devida(q.id):true));
   const w=pesos();V=V.map(q=>[q,w(q)]).sort((a,b)=>b[1]-a[1]||(R(a[0].id).d||'').localeCompare(R(b[0].id).d||'')).map(x=>x[0]);
   if(!c.d&&!c.cap&&c.m!=='refazer'){const by={},o=[];V.forEach(q=>(by[q.cap.d]=by[q.cap.d]||[]).push(q));const G=Object.values(by);while(G.some(g=>g.length))G.forEach(g=>{if(g.length)o.push(g.shift());});V=o;}
   return c.n?V.slice(0,c.n):V;}
@@ -48,7 +48,7 @@ function comenta(q,alt){const ok=alt===q.g;if(q.min){const u=window.__gqUrl?wind
   out.push(`<div class="ps-b">${window.__folhas&&window.__folhas[q.cap.id]?`<button type="button" class="xbtn2" data-folha="${q.cap.id}">Folha de revisão</button>`:''}${u?`<a class="ps-go" href="${esc(u)}" target="_blank" rel="noopener">Mais deste assunto no Gran ↗</a>`:''}</div>`);
   return out.join('');}
 function questao(q,alt,ver){const tx=q.tx&&TX[q.lote+q.tx];
-  return`<p class="bq-m">${esc(curto(q.cap.d))} · ${esc(nome(q.cap))}</p><p class="bq-f">${q.ined?`Inédita, no estilo da Cebraspe. Não caiu em prova.`:q.min?`Guardada por você · ${esc(q.p)}`:`Cebraspe · ${esc(q.p)} · questão ${q.n}`}</p>
+  return`<p class="bq-m">${esc(curto(q.cap.d))} · ${esc(nome(q.cap))}</p><p class="bq-f">${q.ined?`Inédita, no estilo da Cebraspe. Não caiu em prova.`:q.min?`Guardada por você · ${esc(q.p)}`:`${esc(q.b||'Cebraspe')} · ${esc(q.p)} · questão ${q.n}`}</p>
    ${tx?`<details class="bq-tx"${ver?'':' open'}><summary>Texto da questão</summary>${tx.map(bloco).join('')}</details>`:''}
    <div class="bq-s">${q.s.map(bloco).join('')}</div>
    <div class="bq-o" role="${ver?'list':'radiogroup'}" aria-label="Alternativas">${q.o.map((o,i)=>{const cl=ver?(i===q.g?' v':i===alt?' x':''):i===alt?' m':'';
@@ -121,7 +121,7 @@ function fxClique(D){
   if(D.fxhoje){window.__plano.marca(D.fxhoje,true);tela();return true;}
   return false;}
 /* ----- telas ----- */
-function vazio(){return`<section class="card"><h2>Meu banco de questões</h2><p>Aqui você resolve questões da Cebraspe com o gabarito oficial, e inéditas no mesmo estilo, todas com explicação, sem sair do app.</p>
+function vazio(){return`<section class="card"><h2>Meu banco de questões</h2><p>Aqui você resolve questões que caíram em prova, com o gabarito oficial e explicação, sem sair do app. A maioria é da Cebraspe.</p>
    <p><b>Falta abrir o arquivo das questões neste aparelho.</b> É uma vez só. Ele fica guardado aqui e funciona sem internet.</p>${abrir('Abrir o arquivo')}
    <details class="xmore"><summary>Tenho o link das questões</summary>${colar()}</details></section>`;}
 /* ----- trazer questões de fora: você cola, o app separa enunciado e alternativas. Fica só neste aparelho ----- */
@@ -167,15 +167,15 @@ function placar(){const F=Q.filter(q=>R(q.id).t),ac=F.filter(q=>R(q.id).t[0]==='
   return{f:F.length,ac,by:Object.values(by).sort((a,b)=>b.n-a.n)};}
 function inicio(){if(!Q.length)return vazio();
   const P=placar(),dv=Q.filter(q=>devida(q.id)).length,ds=[...new Set(Q.map(q=>q.cap.d))].sort((a,b)=>a.localeCompare(b)),n=escolhe({...cfg,n:0}).length;
-  const ni=Q.filter(q=>q.ined).length,pv=[...new Set(Q.map(q=>q.p))].filter(p=>Q.filter(q=>q.p===p).length>=8),pin=pv.filter(p=>Q.some(q=>q.p===p&&q.ined)),bp=p=>{const c=Q.filter(q=>q.p===p).length;return`<button type="button" class="xbtn2" data-bqp="${esc(p)}">${esc(p.replace('Inéditas · ',''))}: ${c} questões, ${Math.floor(c*3/60)}h${String(c*3%60).padStart(2,'0')}</button>`;},SM=Object.values(st.sim||{}).sort((a,b)=>b.d.localeCompare(a.d));
+  const ni=Q.filter(q=>q.ined).length,no=Q.filter(q=>q.b).length,nc=Q.filter(q=>!q.ined&&!q.b&&!q.min).length,pv=[...new Set(Q.filter(q=>!q.b).map(q=>q.p))].filter(p=>Q.filter(q=>q.p===p).length>=8),pin=pv.filter(p=>Q.some(q=>q.p===p&&q.ined)),bp=p=>{const c=Q.filter(q=>q.p===p).length;return`<button type="button" class="xbtn2" data-bqp="${esc(p)}">${esc(p.replace('Inéditas · ',''))}: ${c} questões, ${Math.floor(c*3/60)}h${String(c*3%60).padStart(2,'0')}</button>`;},SM=Object.values(st.sim||{}).sort((a,b)=>b.d.localeCompare(a.d));
   const seg=(k,v,t)=>`<button type="button" data-bqc="${k}:${v}" aria-pressed="${String(cfg[k])===String(v)}">${t}</button>`;
-  return fxInicio()+`<section class="card"><h2>Meu banco de questões</h2><p class="bq-r">${P.f?`Você já fez <b>${P.f} de ${Q.length}</b> e acertou <b>${Math.round(P.ac/P.f*100)}%</b> na primeira vez. Meta: 78%.`:`<b>${Q.length} questões</b> com explicação.`}</p>${ni?`<p class="xsmall muted">São ${Q.length-ni} de provas da Cebraspe, com gabarito oficial. As outras ${ni} são inéditas de Legislação Estadual: servem para decorar a lei, não imitam a prova, e só aparecem se você escolher.</p>`:`<p class="xsmall muted">Todas de provas da Cebraspe, com gabarito oficial.</p>`}${msg?`<p class="bq-msg">${esc(msg)}</p>`:''}
+  return fxInicio()+`<section class="card"><h2>Meu banco de questões</h2><p class="bq-r">${P.f?`Você já fez <b>${P.f} de ${Q.length}</b> e acertou <b>${Math.round(P.ac/P.f*100)}%</b> na primeira vez. Meta: 78%.`:`<b>${Q.length} questões</b> com explicação.`}</p>${ni?`<p class="xsmall muted">${nc} são de provas da Cebraspe${no?` e ${no} de outras bancas (FGV, FCC e Vunesp) nos temas do seu edital`:''}, todas com gabarito oficial. Outras ${ni} são inéditas de Legislação Estadual: servem para decorar a lei, não imitam a prova, e só aparecem se você escolher.</p>`:`<p class="xsmall muted">${nc} são de provas da Cebraspe${no?` e ${no} de outras bancas`:''}, com gabarito oficial.</p>`}${msg?`<p class="bq-msg">${esc(msg)}</p>`:''}
     ${ses?`<button type="button" class="ps-ok" data-bqgo="volta">Continuar: ${esc(ses.tit)}${ses.fx?'':` (${ses.i+1} de ${ses.ids.length})`}</button>`:''}
     ${dv?`<button type="button" class="${ses?'xbtn2':'ps-ok'}" data-bqgo="refazer">Refazer ${pl(dv,'questão que errei','questões que errei')}</button>`:''}</section>
   <section class="card"><h2>Montar um treino</h2>
     <label class="bq-l">Matéria<select id="bq-d"><option value="">Todas, começando pelo que mais preciso</option>${ds.map(d=>`<option${cfg.d===d?' selected':''}>${esc(d)}</option>`).join('')}</select></label>
     <div class="bq-l">Quais<div class="bq-seg" role="group" aria-label="Quais questões">${seg('m','novas','Novas')}${seg('m','todas','Todas')}</div></div>
-    ${ni?`<div class="bq-l">De onde<div class="bq-seg" role="group" aria-label="De onde vêm as questões">${seg('o','prova','Só provas')}${seg('o','','Tudo')}${seg('o','ined','Só inéditas')}</div></div>`:''}
+    ${ni||no?`<div class="bq-l">De onde<div class="bq-seg" role="group" aria-label="De onde vêm as questões">${seg('o','prova','Todas as bancas')}${no?seg('o','ceb','Só Cebraspe'):''}${ni?seg('o','ined','Só inéditas'):''}</div></div>`:''}
     <div class="bq-l">Quantas<div class="bq-seg" role="group" aria-label="Quantas questões">${seg('n',5,'5')}${seg('n',10,'10')}${seg('n',20,'20')}${seg('n',0,'Tudo')}</div></div>
     ${n?`<button type="button" class="ps-ok" data-bqgo="treino">Começar com ${pl(cfg.n?Math.min(cfg.n,n):n,'questão','questões')}</button>`:`<p>Nada novo aqui. Escolha <b>Todas</b> para repetir.</p>`}</section>
   <section class="card"><h2>Fazer a prova inteira</h2><p class="xsmall muted">Como no dia: a correção aparece só no fim. As anuladas e as matérias fora do seu edital já saíram.</p>

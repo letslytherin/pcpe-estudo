@@ -20,7 +20,7 @@ function put(id,o){doc.set({t:{...(st.t||{}),[id]:{...N(id),...o}}});}
 /* ----- montar a bateria ----- */
 /* a ordem de dificuldade é uma regra (tamanho, itens I/II/III, caso, tribunal), não uma estatística de erros */
 function peso(q){const t=q.s.map(x=>typeof x==='string'?x:x.tab.flat().join(' ')).join(' '),o=q.o.join(' ');
-  return(t.length+o.length)/500+(/\b(I|II|III)\b/.test(t)?1:0)+(/hipot[ée]tic|Considere que|Suponha/.test(t)?1:0)+(/STF|STJ|jurisprud|entendimento/i.test(t+o)?1:0)+(q.tx?.7:0);}
+  return(t.length+o.length)/500+(/\b(I|II|III)\b/.test(t)?1:0)+(/hipot[ée]tic|Considere que|Suponha/.test(t)?1:0)+(/STF|STJ|jurisprud|entendimento/i.test(t+o)?1:0)+(q.tx?.7:0)-(q.b?1:0);}
 function reais(id,g){const V=B.Q().filter(q=>q.cap.id===id&&!q.ined).sort((a,b)=>peso(a)-peso(b)),n=V.length,a=Math.min(4,Math.floor(n/3)),b=a+Math.min(6,Math.ceil((n-a)/2));
   const L=g===1?V.slice(0,a):g===2?V.slice(a,b):V.slice(b),r=q=>((B.st().r||{})[q.id]||{t:''}).t;
   return L.map(q=>[r(q)===''?0:r(q).endsWith('x')?1:2,q]).sort((x,y)=>x[0]-y[0]).map(x=>({k:'rq',id:x[1].id}));}
