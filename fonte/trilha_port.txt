@@ -1,0 +1,878 @@
+# Trilha de Português: ordem dos assuntos e jeito de analisar seguem o método dos livros da Flávia Rita que a usuária tem; textos, frases e exercícios são próprios.
+# @capítulo | páginas do Português Descomplicado | páginas do PDF do Fichamento  ·  #degrau  ·  A aula · P passos · X exemplo :: raciocínio · G gravar · Q pergunta  ·  item => certa || erradas :: porquê
+@w2-6 | 18 a 43 | 21 a 40
+#1
+A: Acento não se decora palavra por palavra. Você acha a sílaba forte e olha como a palavra termina.
+P: Fale a palavra em voz alta e ache a sílaba mais forte. | Conte de trás para a frente: última (oxítona), penúltima (paroxítona) ou antepenúltima (proparoxítona). | Olhe o final da palavra. É ele que decide.
+X: armazém :: Sílaba forte: zém, a última. É oxítona. Termina em EM: leva acento.
+G: Antepenúltima forte: acento sempre. | Última forte: acento se termina em A, E, O, EM (com ou sem S). | Penúltima forte: acento quando NÃO termina em A, E, O, EM, AM (com ou sem S).
+Q: Onde está a sílaba forte?
+delegado => Penúltima (paroxítona) :: de-le-GA-do.
+polícia => Penúltima (paroxítona) :: po-LÍ-cia. O final “ia” conta como uma sílaba só.
+café => Última (oxítona) :: ca-FÉ.
+médico => Antepenúltima (proparoxítona) :: MÉ-di-co.
+armazém => Última (oxítona) :: ar-ma-ZÉM.
+lâmpada => Antepenúltima (proparoxítona) :: LÂM-pa-da.
+fuzil => Última (oxítona) :: fu-ZIL.
+fácil => Penúltima (paroxítona) :: FÁ-cil.
+Q: Por que esta palavra tem acento?
+jacaré => Oxítona terminada em E :: ja-ca-RÉ: última forte, final E.
+ninguém => Oxítona terminada em EM :: nin-GUÉM.
+trânsito => Toda proparoxítona tem acento :: TRÂN-si-to.
+táxi => Paroxítona terminada em I :: TÁ-xi: penúltima forte e final diferente de A, E, O, EM.
+móvel => Paroxítona terminada em L :: MÓ-vel.
+órgão => Paroxítona terminada em ÃO :: ÓR-gão.
+#2
+A: Agora os casos que mais derrubam: o I e o U sozinhos, os ditongos abertos e os acentos que o Acordo tirou.
+P: Tem I ou U que faz sílaba sozinho (ou com S) depois de outra vogal? Leva acento: sa-Í-da, ba-Ú. | Tem ÉI ou ÓI aberto? Só leva acento se for na última sílaba: herói sim, heroico não. | Tem vogal dobrada (oo, ee)? Perdeu o acento: voo, leem.
+X: ideia :: A parte forte é DEI, na penúltima. Ditongo aberto na penúltima perdeu o acento.
+G: Herói tem. Heroico não tem. | Ele tem, eles têm. | Ele vê, eles veem.
+Q: Qual é a grafia certa?
+Chegada de um avião => voo || vôo :: Vogal dobrada OO não tem mais acento.
+Pensamento => ideia || idéia :: Ditongo aberto na penúltima sílaba: sem acento.
+Pessoa corajosa => herói || heroi :: ÓI na última sílaba: continua com acento.
+Ato de coragem => heroico || heróico :: Na penúltima sílaba, ÓI perdeu o acento.
+Lugar por onde se sai => saída || saida :: sa-Í-da: o I fica sozinho na sílaba.
+Eles, verbo ter => eles têm || eles tem || eles teem :: Plural de TER leva circunflexo.
+Eles, verbo ler => eles leem || eles lêem || eles lêm :: EE sem acento.
+Aquele que julga, no plural => juízes || juizes :: ju-Í-zes: o I fica sozinho.
+Q: O singular e o plural: qual é a forma certa?
+O agente ___ razão. => tem || têm || teem :: Um só: tem.
+Os agentes ___ razão. => têm || tem || teem :: Mais de um: têm.
+O laudo ___ a prova. => contém || contêm || contem :: Verbo da família de TER no singular: agudo.
+Os laudos ___ a prova. => contêm || contém || conteem :: No plural: circunflexo.
+#3
+A: Os porquês, o hífen e as palavras de som igual. Aqui a regra é trocar por outra palavra e ver se cabe.
+P: PORQUE: troque por “pois”. | POR QUE: troque por “por qual motivo” ou “pelo qual”. | POR QUÊ: é o mesmo, mas encostado no ponto. | PORQUÊ: tem “o” ou “um” antes. É substantivo. | HÁ: troque por “faz” ou “existe”. Se não couber, é A.
+X: Não sei ___ ele saiu. :: “Não sei por qual motivo ele saiu.” Coube: por que, separado e sem acento.
+G: Hífen: letras iguais se afastam (micro-ondas), letras diferentes se juntam (autoescola). | Depois do prefixo, R e S dobram: antirroubo, minissaia. | Antes de H, sempre hífen: anti-herói.
+Q: Complete com a forma certa.
+___ você faltou ontem? => Por que || Porque || Por quê || Porquê :: Por qual motivo.
+Faltei ___ estava doente. => porque || por que || por quê || porquê :: Cabe “pois”.
+Você faltou ___? => por quê || porque || por que || porquê :: Encostado no ponto.
+Não entendi o ___ da demora. => porquê || porque || por que || por quê :: Tem “o” antes: é substantivo.
+O motivo ___ saí é simples. => por que || porque || por quê || porquê :: Cabe “pelo qual”.
+Saiu ___ dois anos. => há || a || à :: Faz dois anos.
+Voltará daqui ___ dois dias. => a || há || à :: É futuro: “faz” não cabe.
+Q: Qual é a grafia certa?
+micro + ondas => micro-ondas || microondas :: Letras iguais se afastam.
+auto + escola => autoescola || auto-escola :: Letras diferentes se juntam.
+anti + roubo => antirroubo || anti-roubo || antiroubo :: Vogal + R: junta e dobra o R.
+anti + higiênico => anti-higiênico || antihigiênico || antiigiênico :: Antes de H, hífen.
+co + operar => cooperar || co-operar :: O prefixo CO é exceção: junta.
+discutir (o substantivo) => discussão || discução || discursão :: Verbo em TIR: SS.
+deter (o substantivo) => detenção || detensão || detenssão :: Família de TER: Ç.
+@w3-8 | 120 a 124 | 41 a 48
+#1
+A: Uma palavra nasce de outra de dois jeitos. Derivação: uma palavra só, com pedaços colados. Composição: duas palavras que viram uma.
+P: Pergunte: quantas palavras com sentido próprio estão aí dentro? | Uma só: é derivação. | Duas ou mais: é composição.
+X: guarda-chuva :: Tem “guarda” e tem “chuva”. São duas palavras: composição.
+G: Prefixo vem antes. Sufixo vem depois. | Derivação = uma palavra. Composição = duas.
+Q: É derivação ou composição?
+infeliz => Derivação :: IN + feliz: uma palavra e um prefixo.
+girassol => Composição :: gira + sol: duas palavras.
+felizmente => Derivação :: feliz + MENTE.
+passatempo => Composição :: passa + tempo.
+planalto => Composição :: plano + alto, com perda de som.
+pedreiro => Derivação :: pedra + EIRO.
+Q: O que foi colado na palavra?
+refazer => Só prefixo :: RE + fazer.
+desleal => Só prefixo :: DES + leal.
+livraria => Só sufixo :: livro + ARIA.
+delegacia => Só sufixo :: A palavra ganhou um final novo.
+infelizmente => Prefixo e sufixo :: IN + feliz + MENTE.
+deslealdade => Prefixo e sufixo :: DES + leal + DADE.
+#2
+A: O caso mais cobrado: prefixo e sufixo juntos. Eles entraram um de cada vez ou os dois ao mesmo tempo?
+P: Tire só o prefixo. Sobrou palavra que existe? | Tire só o sufixo. Sobrou palavra que existe? | Se alguma sobra existe: prefixal e sufixal. | Se nenhuma existe: parassintética.
+X: entristecer :: Sem o prefixo: “tristecer” não existe. Sem o sufixo: “entriste” não existe. Entraram juntos: parassintética.
+G: Tirei um e a palavra morreu: parassíntese. | Regressiva: o verbo encolheu e virou nome da ação (atacar, o ataque). | Imprópria: não mudou nada, só a classe (o jantar).
+Q: Prefixal e sufixal, ou parassintética?
+infelizmente => Prefixal e sufixal :: “Infeliz” existe e “felizmente” também.
+entardecer => Parassintética :: Não existe “tardecer” nem “entarde”.
+deslealdade => Prefixal e sufixal :: “Desleal” e “lealdade” existem.
+emagrecer => Parassintética :: Não existe “magrecer” nem “emagro”.
+amanhecer => Parassintética :: Veio de “manhã”. Sozinho, “manhecer” não existe.
+reconsideração => Prefixal e sufixal :: “Reconsiderar” e “consideração” existem.
+envelhecer => Parassintética :: Não existe “velhecer” nem “envelho”.
+Q: Qual é o processo?
+o ataque (de atacar) => Derivação regressiva :: O verbo encolheu e virou o nome da ação.
+a venda (de vender) => Derivação regressiva :: Vender, a venda.
+o jantar foi bom => Derivação imprópria :: Verbo usado como nome, sem mudar a forma.
+um não bem dado => Derivação imprópria :: “Não” é advérbio e virou nome por causa do “um”.
+guarda-roupa => Composição por justaposição :: As duas palavras ficaram inteiras.
+aguardente => Composição por aglutinação :: água + ardente: perdeu som.
+#3
+A: Aqui a banca mistura os processos. Faça sempre as perguntas na mesma ordem.
+P: Duas palavras? Composição. Perdeu som? Aglutinação. Ficou inteira? Justaposição. | Uma palavra? Procure prefixo e sufixo. | Não tem nenhum dos dois? Mudou só a classe (imprópria) ou encolheu (regressiva).
+X: embora :: Veio de “em boa hora”. Eram palavras separadas que se juntaram e perderam som: aglutinação.
+G: Redução é apelido da palavra (foto, moto). Regressiva é nome de ação (compra, ataque). | Hibridismo: pedaços de línguas diferentes (automóvel, televisão).
+Q: Qual é o processo de formação?
+planalto => Aglutinação :: plano + alto perdeu som.
+girassol => Justaposição :: gira + sol. O S dobrou só na escrita. O som ficou.
+desalmado => Parassíntese :: Não existe “almado” nem “desalma” com esse sentido.
+foto => Redução :: Pedaço de “fotografia”.
+a compra => Derivação regressiva :: Ação de comprar.
+o andar dele => Derivação imprópria :: Verbo virou nome.
+televisão => Hibridismo :: Grego (tele) e latim (visão).
+tique-taque => Onomatopeia :: Imita o som.
+vinagre => Aglutinação :: vinho + agre (azedo).
+beija-flor => Justaposição :: As duas palavras inteiras.
+@w4-5 | 44 a 100 | 49 a 89
+#1
+A: Classe é o trabalho que a palavra faz NAQUELA frase. A mesma palavra pode ter classes diferentes. Por isso, olhe para quem está ao lado.
+P: Dá nome a algo e aceita “o” ou “a” antes? Substantivo. | Diz como é o substantivo? Adjetivo. | Mexe com o verbo, com um adjetivo ou com outro advérbio, e não varia? Advérbio. | Liga dois termos? Preposição. Liga orações? Quase sempre conjunção.
+X: Ele chegou cedo. :: “Cedo” mexe com o verbo “chegou” e diz quando. Não varia: advérbio.
+G: Pergunte: de quem esta palavra está falando? | Falou do nome, varia. Falou do verbo, não varia.
+Q: Qual é a classe da palavra entre aspas?
+O “delegado” assinou. => Substantivo :: Dá nome e tem “o” antes.
+Foi uma busca “rápida”. => Adjetivo :: Diz como é a busca.
+Eles agiram “rapidamente”. => Advérbio :: Diz como agiram.
+“Prenderam” o suspeito. => Verbo :: É a ação.
+O laudo está “incompleto”. => Adjetivo :: Diz como está o laudo.
+Ela trabalha “muito”. => Advérbio :: Mexe com o verbo e não varia.
+A “coragem” dela ajudou. => Substantivo :: Dá nome a uma qualidade.
+Q: A palavra entre aspas liga ou acompanha?
+Saiu “com” o colega. => Preposição :: Liga dois termos: saiu + colega.
+Correu, “mas” não alcançou. => Conjunção :: Liga duas orações.
+“O” agente chegou. => Artigo :: Acompanha o nome.
+Copo “de” água. => Preposição :: Liga dois nomes.
+Ficou “porque” quis. => Conjunção :: Liga duas orações.
+Encontrei “uma” testemunha. => Artigo :: Acompanha o nome, sem dizer qual.
+#2
+A: Agora a mesma palavra em trabalhos diferentes, e os pequenos: O, A, MUITO, BASTANTE, MEIO.
+P: O A está antes de um nome? Artigo. | O A está no lugar de um nome (não a vi)? Pronome. | O A liga e não some (começou a chorar)? Preposição. | MUITO, BASTANTE, MEIO: falam de nome ou de adjetivo/verbo?
+X: Não a vi hoje. :: Vi quem? “A” está no lugar da pessoa: pronome.
+G: Colocou “o” na frente, virou nome: o sim, o porquê, o andar. | Advérbio não varia: ela está meio cansada.
+Q: Qual é a classe do A?
+Chegou “a” chorar. => Preposição :: Liga dois verbos.
+Li “a” sentença. => Artigo :: Está antes do nome.
+Eu “a” encontrei. => Pronome :: Está no lugar de uma pessoa.
+“A” testemunha falou. => Artigo :: Está antes do nome.
+Foi “a” pé. => Preposição :: “Pé” é masculino: não pode ser artigo.
+Ninguém “a” ouviu. => Pronome :: Ouviu quem? Ela.
+Q: Qual é a classe da palavra entre aspas?
+“Muitos” agentes vieram. => Pronome indefinido :: Fala do nome e varia.
+Eles estão “muito” cansados. => Advérbio :: Fala do adjetivo e não varia.
+A porta está “meio” aberta. => Advérbio :: Quer dizer “um pouco”.
+Comeu “meia” pizza. => Numeral :: Quer dizer “metade”.
+O “sim” dela bastou. => Substantivo :: Tem “o” antes.
+Há “bastantes” provas. => Pronome indefinido :: Igual a “muitas”: varia.
+#3
+A: O valor dos tempos e das vozes do verbo. A banca pergunta o que a forma verbal quer dizer.
+P: Certeza? Indicativo. Dúvida ou desejo? Subjuntivo. Ordem ou pedido? Imperativo. | RA no fim (fizera) pode ser trocado por “tinha feito”. | Voz passiva: SER + particípio, ou verbo + SE com sujeito que sofre a ação.
+X: Quando chegamos, ele já saíra. :: “Saíra” = tinha saído. É um passado antes de outro passado: mais-que-perfeito.
+G: Fazia = costume ou ação que durava. Fez = acabou. | Faria = futuro do pretérito: hipótese ou dúvida. | Tivesse pede faria: se tivesse, faria.
+Q: Que valor tem o verbo entre aspas?
+Todo dia ele “caminhava”. => Hábito no passado :: Pretérito imperfeito.
+Ontem ele “caminhou”. => Fato já terminado :: Pretérito perfeito.
+Ele já “saíra” quando cheguei. => Passado antes de outro passado :: Igual a “tinha saído”.
+O suspeito “teria” fugido. => Fato não confirmado :: O futuro do pretérito tira a certeza.
+Talvez ele “venha”. => Dúvida ou possibilidade :: Presente do subjuntivo.
+A água “ferve” a 100 graus. => Verdade permanente :: Presente do indicativo.
+Q: Qual é a voz do verbo?
+O agente prendeu o suspeito. => Voz ativa :: O sujeito faz a ação.
+O suspeito foi preso. => Voz passiva analítica :: SER + particípio.
+Apreenderam-se as armas. => Voz passiva sintética :: As armas foram apreendidas.
+O preso feriu-se com a lâmina. => Voz reflexiva :: Fez e sofreu a ação.
+As armas foram periciadas. => Voz passiva analítica :: O sujeito sofre a ação.
+Ouviu-se um tiro. => Voz passiva sintética :: Um tiro foi ouvido.
+@w9-8 | 77 a 79 e 109 a 112 | 106
+#1
+A: Os pronomes átonos são fracos: me, te, se, o, a, lhe, nos, vos. Eles sempre se encostam no verbo. A pergunta é: antes ou depois?
+P: A frase começa com o verbo? Então o pronome vai DEPOIS. | Tem palavra que atrai antes do verbo? Então o pronome vai ANTES. | Não tem nada disso? Pode dos dois jeitos.
+X: Não me disseram a verdade. :: “Não” é palavra negativa e atrai. O “me” vai para antes do verbo.
+G: Próclise: antes. Ênclise: depois. Mesóclise: no meio. | Nunca comece frase com pronome átono. | NÃO, NUNCA, NINGUÉM puxam para perto.
+Q: Onde está o pronome?
+Não “me” avisaram. => Próclise (antes do verbo) :: Me + avisaram.
+Avisaram-“me” cedo. => Ênclise (depois do verbo) :: Avisaram + me.
+Avisar-“me”-ão amanhã. => Mesóclise (no meio do verbo) :: Avisar + me + ão.
+Ninguém “o” viu. => Próclise (antes do verbo) :: O + viu.
+Entregou-“lhe” o mandado. => Ênclise (depois do verbo) :: Entregou + lhe.
+Dir-“se”-ia que fugiu. => Mesóclise (no meio do verbo) :: Dir + se + ia.
+Q: Qual frase segue a norma culta?
+Negação => Não me chamaram. || Não chamaram-me. :: “Não” atrai o pronome.
+Começo de frase => Disseram-me tudo. || Me disseram tudo. :: Não se começa com pronome átono.
+Com “ninguém” => Ninguém se feriu. || Ninguém feriu-se. :: “Ninguém” atrai.
+Com “nunca” => Nunca lhe pedi nada. || Nunca pedi-lhe nada. :: “Nunca” atrai.
+Um pedido, no começo => Ajude-me, por favor. || Me ajude, por favor. :: Ordem no começo da frase: depois do verbo.
+Com “nada” => Nada nos impede. || Nada impede-nos. :: “Nada” atrai.
+Depois de ponto e vírgula => Parou; lembrou-se do fato. || Parou; se lembrou do fato. :: Depois do ponto e vírgula vale a regra do começo de frase.
+#2
+A: As outras palavras que atraem. Não é só o “não”. Aprenda a lista por grupos.
+P: QUE, QUEM, ONDE, CUJO (relativos) atraem. | SE, QUANDO, EMBORA, PORQUE, QUE (conjunções subordinativas) atraem. | Advérbio curto SEM vírgula atrai: já, sempre, aqui, talvez. | Advérbio COM vírgula perde a força: Aqui, vive-se bem. | TUDO, ALGUÉM, ISSO e as perguntas também atraem.
+X: Aqui, trabalha-se muito. :: Há vírgula depois de “aqui”. O ímã desligou: o pronome fica depois.
+G: Vírgula desliga o ímã. | EM + gerúndio: em se tratando. | Desejo: Deus te proteja.
+Q: Que palavra atrai o pronome para antes do verbo?
+O agente que me ligou saiu. => Pronome relativo :: “Que” = o qual.
+Quando se calou, saí. => Conjunção subordinativa :: “Quando” liga e subordina.
+Já nos avisaram. => Advérbio sem vírgula :: “Já”, sem pausa.
+Jamais me esqueci. => Palavra negativa :: “Jamais” é negação.
+Tudo se resolve. => Pronome indefinido :: “Tudo” atrai.
+Embora se esforce, falha. => Conjunção subordinativa :: “Embora”.
+Alguém te chamou. => Pronome indefinido :: “Alguém”.
+Sempre se atrasa. => Advérbio sem vírgula :: “Sempre”.
+Q: Qual frase segue a norma culta?
+Com “que” => Quero que me ouçam. || Quero que ouçam-me. :: “Que” atrai.
+Com vírgula => Hoje, fala-se muito disso. || Hoje, se fala muito disso. :: A vírgula desliga o ímã.
+Sem vírgula => Hoje se fala muito disso. || Hoje fala-se muito disso. :: Advérbio colado no verbo atrai.
+Com “se” => Se me chamarem, irei. || Se chamarem-me, irei. :: Conjunção subordinativa atrai.
+Pergunta => Quem te contou? || Quem contou-te? :: Pergunta com “quem” atrai.
+Com EM => Em se tratando de prova, estude. || Em tratando-se de prova, estude. :: EM + gerúndio: antes do verbo.
+#3
+A: Os casos avançados: futuro, particípio e dois verbos juntos.
+P: Verbo no futuro (rei, ria)? Nunca depois. | Tem ímã? Antes: não lhe direi. Não tem ímã e começa a frase? No meio: dir-lhe-ei. | Particípio (ado, ido, to, so)? Nunca depois dele. | Dois verbos: escolha um dos dois para encostar, mas respeite o ímã e o particípio.
+X: Entregar-lhe-ei o laudo. :: Futuro no começo da frase, sem ímã: o pronome vai no meio.
+G: O ímã vence a mesóclise. | Quatro proibições: começo de frase, depois de ponto e vírgula, depois de futuro, depois de particípio.
+Q: Qual frase segue a norma culta?
+Futuro no começo => Mostrar-te-ei a sala. || Mostrarei-te a sala. || Te mostrarei a sala. :: Futuro não aceita depois, e não se começa com pronome.
+Futuro com “não” => Não te mostrarei a sala. || Não mostrar-te-ei a sala. || Não mostrarei-te a sala. :: O ímã vence.
+Particípio => Tinha-se escondido no quintal. || Tinha escondido-se no quintal. || Se tinha escondido no quintal. :: Nunca depois do particípio.
+Particípio com ímã => Nunca me haviam visto. || Nunca haviam visto-me. :: Nunca depois do particípio.
+Dois verbos, sem ímã => Quero dizer-lhe algo. || Lhe quero dizer algo. :: No infinitivo pode ficar depois. No começo da frase não pode.
+Dois verbos, com ímã => Não lhe quero dizer nada. || Não quero-lhe dizer nada. :: Com ímã: antes do primeiro verbo ou depois do infinitivo.
+Com “talvez” => Talvez se fizesse justiça. || Talvez fizesse-se justiça. :: “Talvez” atrai.
+Q: Pode mudar o pronome de lugar?
+“Não me viram” para “Não viram-me” => Não pode: tem ímã :: “Não” atrai.
+“Os agentes se feriram” para “Os agentes feriram-se” => Pode: não há ímã :: Sujeito é nome e não atrai.
+“Tinha me visto” para “Tinha visto-me” => Não pode: é particípio :: Nunca depois do particípio.
+“Direi que se vá” para “Direi que vá-se” => Não pode: tem ímã :: “Que” atrai.
+“Ele me ligará” para “Ele ligará-me” => Não pode: é futuro :: Futuro não aceita ênclise.
+“Para se defender” para “Para defender-se” => Pode: não há ímã :: Infinitivo com “para” aceita os dois.
+@w4-6 | 130 a 163 | 111 a 134
+#1
+A: Análise sintática é um caminho com ordem. Sempre comece pelo verbo.
+P: Ache o verbo. | Pergunte ANTES do verbo: “quem é que” ou “o que é que”? A resposta é o sujeito. | Separe o que diz quando, onde, como, por quê. São os adjuntos adverbiais. | Só então procure o complemento.
+X: Faltam provas. :: Verbo: faltam. O que é que falta? Provas. “Provas” é o sujeito, mesmo depois do verbo.
+G: O núcleo do sujeito nunca tem preposição. | Verbo no plural, sem ninguém antes? Procure o sujeito depois.
+Q: Que tipo de sujeito a frase tem?
+O delegado assinou. => Simples :: Um núcleo: delegado.
+O delegado e o agente saíram. => Composto :: Dois núcleos.
+Saímos cedo. => Desinencial (oculto) :: O final do verbo mostra: nós.
+Roubaram o carro. => Indeterminado :: Alguém roubou, mas não se sabe quem.
+Choveu muito. => Inexistente :: Fenômeno da natureza.
+Havia três testemunhas. => Inexistente :: Haver = existir.
+Precisa-se de peritos. => Indeterminado :: Tem preposição “de”: ninguém é apontado.
+Q: Quem é o sujeito?
+Existem dúvidas no caso. => dúvidas || no caso || não há sujeito :: O que é que existe? Dúvidas.
+Chegou ontem o laudo. => o laudo || ontem || não há sujeito :: O que é que chegou? O laudo.
+A lista de nomes sumiu. => a lista de nomes || nomes || não há sujeito :: O que é que sumiu? A lista. O núcleo é “lista”.
+Faz dois anos. => não há sujeito || dois anos || ele :: Fazer indicando tempo não tem sujeito.
+Basta uma prova. => uma prova || não há sujeito || ele :: O que é que basta? Uma prova.
+#2
+A: Agora o que vem depois do verbo. Cuidado: nem tudo que tem preposição é objeto indireto.
+P: Tire primeiro o que diz quando, onde, como, por quê, com quem. | Sobrou algo sem preposição? Objeto direto. | Sobrou algo com preposição que o verbo pede? Objeto indireto. | Teste da passiva: se dá para passar, o verbo tem objeto direto.
+X: Viajou com o primo. :: “Com o primo” diz com quem. É circunstância: adjunto adverbial. Viajar é intransitivo.
+G: LHE é objeto indireto. O e A são objeto direto. | Verbo de ligação precisa de duas coisas: estar na lista e ter predicativo. | A sala continua cheia: ligação. O agente continua na sala: intransitivo.
+Q: Qual é a função do trecho entre aspas?
+Li “o processo”. => Objeto direto :: Li o quê? Sem preposição.
+Gosto “de café”. => Objeto indireto :: Quem gosta, gosta de.
+Moro “em Recife”. => Adjunto adverbial :: Diz onde.
+A sala está “vazia”. => Predicativo do sujeito :: Diz como está a sala.
+Obedeceu “à ordem”. => Objeto indireto :: Quem obedece, obedece a.
+Viajou “de avião”. => Adjunto adverbial :: Diz como.
+O perito permaneceu “calado”. => Predicativo do sujeito :: Diz como ele estava.
+Encontraram “a arma”. => Objeto direto :: A arma foi encontrada: a passiva cabe.
+Q: Adjunto adnominal ou complemento nominal?
+a apreensão “da carga” => Complemento nominal :: A carga foi apreendida: sofre a ação.
+a ofensa “do vizinho” => Adjunto adnominal :: O vizinho ofendeu: faz a ação.
+a ofensa “ao vizinho” => Complemento nominal :: O vizinho foi ofendido: sofre.
+a mesa “de Ana” => Adjunto adnominal :: “Mesa” é nome concreto: só pode ser adjunto.
+favorável “ao réu” => Complemento nominal :: Completa um adjetivo: sempre complemento.
+a prisão “do suspeito” => Complemento nominal :: O suspeito foi preso: sofre.
+#3
+A: Período composto. Conte os verbos e olhe a palavra que liga.
+P: Troque a oração por ISSO. Coube? É substantiva. | Troque o QUE por “o qual”. Coube? É adjetiva. | Diz tempo, causa, condição, finalidade? É adverbial. | As duas vivem sozinhas? São coordenadas.
+X: É preciso que ele venha. :: “Isso é preciso.” Coube ISSO no lugar da oração, e ISSO virou sujeito: substantiva subjetiva.
+G: Ele/É + adjetivo + que: subjetiva. | Causa pode vir para a frente. Explicação não pode. | Imperativo antes? A outra é explicativa: Corra, que vai chover.
+Q: Que tipo de oração está entre aspas?
+Sei “que ele mentiu”. => Substantiva :: Sei isso.
+O carro “que bateu” sumiu. => Adjetiva :: O qual bateu.
+“Quando anoiteceu”, saímos. => Adverbial :: Diz tempo.
+Correu, “mas caiu”. => Coordenada :: Vive sozinha: ele caiu.
+Convém “que você volte”. => Substantiva :: Isso convém.
+“Se chover”, adiamos. => Adverbial :: Diz condição.
+A cidade “onde nasci” cresceu. => Adjetiva :: Na qual nasci.
+Q: Que função a oração entre aspas exerce?
+Quero “que você passe”. => Objeto direto :: Quero isso.
+É certo “que ela virá”. => Sujeito :: Isso é certo.
+Preciso “de que me ajudem”. => Objeto indireto :: Preciso disso.
+Tenho medo “de que fujam”. => Complemento nominal :: Medo de quê? Completa o nome “medo”.
+A verdade é “que ele fugiu”. => Predicativo :: A verdade é essa.
+Só quero isto: “que falem”. => Aposto :: Explica o “isto”.
+Sabe-se “que ele mentiu”. => Sujeito :: Isso é sabido.
+@w5-8 | 220 a 222 e 230 a 233 | 137 a 148
+#1
+A: O QUE tem dois trabalhos principais. Um retoma um nome. O outro só liga.
+P: Troque o QUE por “o qual, a qual”. Coube? Pronome relativo. | Não coube? Troque tudo, do QUE em diante, por ISSO. Coube? Conjunção integrante.
+X: Disse que voltaria. :: “Disse isso.” Coube: conjunção integrante.
+G: Relativo retoma. Integrante só liga. | Antes do relativo tem um nome. Antes da integrante, quase sempre um verbo.
+Q: Que tipo de QUE é este?
+O livro que li sumiu. => Pronome relativo :: O qual li.
+Sei que ele vem. => Conjunção integrante :: Sei isso.
+A testemunha que falou chorou. => Pronome relativo :: A qual falou.
+Espero que passe. => Conjunção integrante :: Espero isso.
+As provas que temos bastam. => Pronome relativo :: As quais temos.
+É verdade que fugiu. => Conjunção integrante :: Isso é verdade.
+O dia em que nasci. => Pronome relativo :: No qual nasci.
+Ele disse que não viu. => Conjunção integrante :: Disse isso.
+Q: O QUE retoma qual palavra?
+Vi o carro que bateu no muro. => carro || muro || nenhuma :: O carro bateu.
+A amiga do réu que depôs ontem é médica. => amiga || réu || nenhuma :: Quem é médica é a amiga: foi ela que depôs.
+Acho que ele fugiu. => nenhuma || ele || acho :: É integrante: só liga.
+Os laudos que recebi são claros. => laudos || claros || nenhuma :: Recebi os laudos.
+#2
+A: Agora o SE. A conta é simples: olhe se o verbo pede preposição.
+P: O sujeito faz e sofre a ação? Reflexivo. | O verbo não pede preposição e dá para dizer “é feito”? Partícula apassivadora. O verbo concorda. | O verbo pede preposição, ou não tem complemento? Índice de indeterminação. O verbo fica no singular. | Troca por “caso”? Condição. Troca tudo por ISSO? Integrante.
+X: Vendem-se casas. :: “Casas são vendidas.” Coube a passiva: partícula apassivadora. “Casas” é o sujeito, e o verbo vai ao plural.
+G: Tem passiva: apassivadora, e o verbo concorda. | Tem preposição: indeterminação, e o verbo trava no singular.
+Q: Que tipo de SE é este?
+Apreendeu-se a arma. => Partícula apassivadora :: A arma foi apreendida.
+Precisa-se de provas. => Índice de indeterminação do sujeito :: Tem “de”.
+Se chover, não vou. => Conjunção condicional :: Caso chova.
+Não sei se ele vem. => Conjunção integrante :: Não sei isso.
+Ela se olhou no espelho. => Pronome reflexivo :: Olhou a si mesma.
+Vive-se bem aqui. => Índice de indeterminação do sujeito :: Verbo sem complemento.
+Ouviram-se gritos. => Partícula apassivadora :: Gritos foram ouvidos.
+Os dois se abraçaram. => Pronome reflexivo :: Um abraçou o outro: reflexivo recíproco.
+Q: Complete com a forma certa.
+___-se provas novas. (encontrar) => Encontraram || Encontrou :: Provas foram encontradas: plural.
+___-se de voluntários. (precisar) => Precisa || Precisam :: Tem “de”: singular.
+___-se os mandados. (cumprir) => Cumpriram || Cumpriu :: Os mandados foram cumpridos.
+___-se em boatos. (acreditar) => Acredita || Acreditam :: Tem “em”: singular.
+___-se a busca. (fazer) => Fez || Fizeram :: A busca foi feita: singular.
+#3
+A: Os outros QUE e SE, e a preposição que o relativo carrega.
+P: TÃO, TANTO, TAL antes? O QUE é de consequência. | MAIS, MENOS, MELHOR antes? É de comparação. | Dá para tirar e não faz falta? É de realce. | Relativo: devolva o nome à frase e veja que preposição o verbo pede.
+X: O filme a que assisti. :: Assisti AO filme. A preposição vai para antes do QUE.
+G: O QUE que sai sem fazer falta é de realce: Eu é que sei. | SE que não se separa do verbo é parte dele: queixar-se, arrepender-se. | CUJO nunca tem artigo depois.
+Q: Que tipo de QUE ou SE é este?
+Correu tanto que caiu. => Conjunção consecutiva :: “Tanto” + consequência.
+É mais forte que o irmão. => Conjunção comparativa :: “Mais” + comparação.
+Eu é que sei. => Partícula de realce :: Tire: “Eu sei”.
+Ela se queixou do barulho. => Parte integrante do verbo :: Não existe “queixar” sem SE.
+Entre, que está frio. => Conjunção explicativa :: Igual a “pois”.
+Tenho que sair. => Preposição acidental :: Tenho DE sair.
+Foi-se embora. => Partícula de realce :: “Foi embora” já basta.
+Ela se arrependeu. => Parte integrante do verbo :: Não existe sem o SE.
+Q: Qual é a forma certa?
+o cargo ___ aspiro (desejar) => a que || que || de que :: Aspirar A.
+a obra ___ gosto => de que || que || a que :: Gostar DE.
+o réu ___ advogado faltou => cujo || cujo o || que o :: CUJO não aceita artigo depois.
+a rua ___ moro => em que || que || a que :: Morar EM.
+o livro ___ li => que || de que || a que :: Ler não pede preposição.
+a lei ___ me refiro => a que || de que || que :: Referir-se A.
+@w10-6 | 204 a 219 | 150 a 161
+#1
+A: Vírgula não é pausa. Ela mostra que alguma coisa saiu da ordem ou foi encaixada. A ordem normal é: sujeito, verbo, complemento, circunstância.
+P: A frase está na ordem normal? Não precisa de vírgula. | A vírgula ficou entre sujeito e verbo? Errada. | Ficou entre verbo e complemento? Errada. | Tem chamamento, explicação, lista ou algo fora do lugar? Aí ela entra.
+X: O agente encontrou a arma ontem. :: Sujeito, verbo, complemento, tempo. Tudo no lugar: nenhuma vírgula.
+G: Sujeito e verbo não se separam. Verbo e complemento também não. | Uma vírgula sozinha no meio do caminho é suspeita.
+Q: Esta vírgula está certa?
+Os agentes da delegacia, chegaram cedo. => Errada: separa sujeito e verbo :: Quem chegou? Os agentes da delegacia.
+O perito analisou, a arma. => Errada: separa verbo e complemento :: Analisou o quê? A arma.
+Maria, feche a porta. => Certa :: Chamamento.
+Comprou papel, tinta e clipes. => Certa :: Lista.
+A equipe precisa, de reforço. => Errada: separa verbo e complemento :: Precisa de quê?
+Ontem à noite, prenderam o suspeito. => Certa :: O tempo veio para a frente.
+Quem estuda com método, passa. => Errada: separa sujeito e verbo :: “Quem estuda com método” é o sujeito.
+Q: Por que esta vírgula foi usada?
+Colegas, atenção! => Chamamento (vocativo) :: Está chamando os colegas.
+Recife, capital de Pernambuco, é linda. => Explicação (aposto) :: Explica o que é Recife.
+Levou o celular, a carteira e a chave. => Lista (enumeração) :: Itens da mesma função.
+Naquela manhã fria, saímos. => Circunstância deslocada :: O tempo veio antes.
+Doutor, o laudo chegou. => Chamamento (vocativo) :: Fala com o doutor.
+João, meu vizinho, viu tudo. => Explicação (aposto) :: Diz quem é João.
+#2
+A: Vírgula entre orações. Olhe a palavra que começa a oração.
+P: QUE = o qual, com vírgulas: explica, fala de todos. | QUE = o qual, sem vírgulas: restringe, fala de alguns. | Oração de tempo, causa ou condição veio antes? Vírgula. | MAS, PORÉM, PORTANTO, LOGO: vírgula antes.
+X: Os presos, que fugiram, voltaram. :: Com vírgulas: todos fugiram. Sem vírgulas: só voltaram os que fugiram.
+G: Com vírgula: todos. Sem vírgula: alguns. | Tirar a vírgula muda o sentido, mesmo quando a frase continua certa.
+Q: O que a frase quer dizer?
+Os agentes que estudaram passaram. => Só alguns :: Sem vírgulas: só os que estudaram.
+Os agentes, que estudaram, passaram. => Todos :: Com vírgulas: explica o grupo inteiro.
+As portas que estavam velhas caíram. => Só alguns :: Só as velhas.
+As portas, que estavam velhas, caíram. => Todos :: Todas estavam velhas.
+Q: Por que esta vírgula foi usada?
+Se precisar, ligue. => Oração adverbial antes da principal :: Condição veio na frente.
+Correu, mas não alcançou. => Orações coordenadas :: MAS liga duas orações.
+O réu, que é médico, calou-se. => Oração explicativa :: Que = o qual.
+Quando chegaram, era tarde. => Oração adverbial antes da principal :: Tempo veio na frente.
+Treinou muito, logo está pronta. => Orações coordenadas :: LOGO conclui.
+O carro, que era roubado, sumiu. => Oração explicativa :: Que = o qual.
+Embora tarde, saiu. => Oração adverbial antes da principal :: Concessão na frente.
+#3
+A: Os casos finos: vírgula antes do E, vírgula no lugar do verbo e os outros sinais.
+P: Antes do E, o sujeito mudou? A vírgula pode entrar. | O verbo sumiu? A vírgula marca o lugar dele. | PORÉM, PORTANTO no meio da oração? Entre duas vírgulas. | Dois-pontos: vem explicação, lista ou fala.
+X: Rita pediu café; Caio, suco. :: Sumiu “pediu”. A vírgula guarda o lugar do verbo.
+G: Uma vírgula abre, a outra fecha: não tire só uma. | Vírgulas de explicação podem virar travessões ou parênteses. | Vírgula do chamamento não vira parênteses.
+Q: Por que este sinal foi usado?
+Eu li o laudo; ela, o mandado. (a vírgula) => Marca verbo omitido :: Ela [leu] o mandado.
+O delegado saiu, e o agente ficou. (a vírgula) => E com sujeitos diferentes :: Um saiu, outro ficou.
+Não houve, portanto, erro. (as vírgulas) => Conjunção deslocada :: “Portanto” foi para o meio.
+Levou três coisas: arma, faca e corda. (dois-pontos) => Anuncia uma lista :: Diz quais são.
+Ele fugiu, ou seja, tinha medo. (as vírgulas) => Expressão explicativa :: “Ou seja” fica isolada.
+Havia, contudo, outra saída. (as vírgulas) => Conjunção deslocada :: “Contudo” foi para o meio.
+Q: A troca mantém a frase correta?
+O réu, médico, calou-se. / O réu (médico) calou-se. => Sim :: Explicação aceita parênteses.
+Ana, venha. / Ana (venha). => Não :: Chamamento não aceita.
+Correu, mas caiu. / Correu; mas caiu. => Sim :: Entre coordenadas cabe ponto e vírgula.
+Recife, capital, cresce. / Recife, capital cresce. => Não :: Abriu e não fechou a vírgula.
+Recife, a capital, cresce. / Recife – a capital – cresce. => Sim :: Explicação aceita travessões.
+Eles saíram ontem. / Eles, saíram ontem. => Não :: Separou sujeito e verbo.
+@w8-7 | 164 a 179 | 163 a 167
+#1
+A: Regência é a preposição que a palavra pede. Descubra com uma pergunta só.
+P: Diga: “quem ___, ___ o quê? de quê? a quê?” | A resposta natural traz a preposição ou mostra que ela não existe. | Verbo de movimento pede A. Verbo de ficar parado pede EM.
+X: obedecer :: Quem obedece, obedece A alguém. Obedeço ao chefe.
+G: Chegar A. Ir A. Morar EM. | Namorar alguém, sem “com”. | Preferir uma coisa A outra. Nunca “do que”.
+Q: Que preposição a palavra pede?
+gostar => de :: Gosto de você.
+obedecer => a :: Obedeço à lei.
+morar => em :: Moro em Olinda.
+chegar => a :: Cheguei a Recife.
+confiar => em :: Confio em você.
+namorar => nenhuma :: Namoro a Ana.
+precisar (ter necessidade) => de :: Preciso de ajuda.
+simpatizar => com :: Simpatizo com ela, sem “me”.
+Q: Qual frase segue a norma culta?
+Ir => Fui ao cinema. || Fui no cinema. :: Movimento pede A.
+Preferir => Prefiro café a chá. || Prefiro mais café do que chá. :: Preferir X a Y, sem “mais”.
+Obedecer => Obedeça ao sinal. || Obedeça o sinal. :: Obedecer A.
+Namorar => Ela namora o Pedro. || Ela namora com o Pedro. :: Sem preposição.
+Chegar => Cheguei a casa. || Cheguei em casa. :: Destino pede A.
+Implicar (ter como resultado) => Isso implica multa. || Isso implica em multa. :: Sem preposição.
+#2
+A: Verbos que mudam de sentido quando ganham preposição. São poucos e caem muito.
+P: Leia a frase e diga o sentido com outra palavra. | Sentido de desejo (aspirar, visar) ou de ver (assistir): pede A. | Coisa ou pessoa? Pagar e perdoar: a coisa sem preposição, a pessoa com A.
+X: Paguei a dívida ao banco. :: A dívida é a coisa. O banco é quem recebe: ao.
+G: Assistir o doente = ajudar. Assistir ao jogo = ver. | Esquecer algo. Esquecer-se DE algo. Ou os dois, ou nenhum. | Perdoei o erro ao colega.
+Q: Que sentido tem o verbo?
+Assisti ao julgamento. => Ver :: Com A.
+O médico assistiu o ferido. => Ajudar :: Sem preposição.
+Aspiro ao cargo. => Desejar :: Com A.
+Aspirei a fumaça. => Puxar o ar :: Sem preposição.
+Ele visou o cheque. => Dar visto :: Sem preposição.
+Ele visa ao lucro. => Desejar :: Com A.
+Quero aos meus pais. => Gostar, estimar :: Com A.
+Quero um café. => Desejar :: Querer sem preposição.
+Q: Qual frase segue a norma culta?
+Esquecer => Esqueci a senha. || Esqueci da senha. :: Sem SE, sem DE.
+Esquecer-se => Esqueci-me da senha. || Esqueci-me a senha. :: Com SE, com DE.
+Pagar a pessoa => Paguei ao perito. || Paguei o perito. :: Pessoa com A.
+Perdoar a coisa => Perdoei a dívida. || Perdoei à dívida. :: Coisa sem preposição.
+Assistir (ver) => Assisti ao filme. || Assisti o filme. :: Ver pede A.
+Informar => Informei o fato ao juiz. || Informei ao juiz do fato. :: Um complemento sem preposição e outro com.
+#3
+A: Regência com pronome. O LHE só serve para quem pede A, e nem sempre.
+P: O verbo não pede preposição? Use O, A. | O verbo pede A e fala de pessoa? Use LHE. | Assistir (ver), aspirar e visar (desejar), referir-se: não aceitam LHE. Use “a ele”. | Com QUE, leve a preposição para antes.
+X: Assisti ao filme. Assisti ___. :: Assistir com sentido de ver não aceita LHE: assisti a ele.
+G: Vi-o. Obedeci-lhe. Assisti a ele. | Este é o cargo A que aspiro.
+Q: Complete com o pronome certo.
+Encontrei a testemunha. Encontrei-___. => a || lhe || a ela :: Encontrar não pede preposição.
+Obedeço ao delegado. Obedeço-___. => lhe || o || no :: Obedecer A alguém.
+Assisti ao julgamento. Assisti ___. => a ele || o || lhe :: Ver não aceita LHE.
+Aspiro à vaga. Aspiro ___. => a ela || a || lhe :: Desejar não aceita LHE.
+Entreguei a arma ao perito. Entreguei-___ a arma. => lhe || o || ele :: O perito recebe.
+Avisei o agente do risco. Avisei-___ do risco. => o || lhe || a ele :: “Do risco” já tem preposição. Então a pessoa fica sem.
+Q: Complete com a preposição certa.
+A regra ___ que obedeço é clara. => a || de || em :: Obedecer A.
+O fato ___ que me lembrei é grave. => de || a || em :: Lembrar-se DE.
+O caso ___ que confio é este. => em || de || a :: Confiar EM.
+A pessoa ___ quem falei chegou. (assunto) => de || em || por :: Falar DE alguém.
+O resultado ___ que me referi saiu. => a || de || em :: Referir-se A.
+A tese ___ que discordo é essa. => de || a || em :: Discordar DE.
+@w9-7 | 180 a 187 | 168 a 171
+#1
+A: Crase é um encontro: A + A. O primeiro é a preposição que alguém pede. O segundo é o artigo da palavra feminina. Faltou um, não tem crase.
+P: Olhe para trás: a palavra anterior pede A? | Olhe para a frente: a palavra é feminina e aceita “a”? | Prova: troque por uma palavra masculina. Virou AO? Crase. Ficou A ou O? Sem crase.
+X: Obedeço à lei. :: Troque: obedeço AO regulamento. Virou AO: tem crase.
+G: Antes de masculino, crase é pepino. | Antes de verbo, crase não serve. | Vou A, volto DA: crase há. Vou A, volto DE: crase pra quê?
+Q: Tem crase ou não?
+Fui a (?) feira. => Tem crase: à :: Fui ao mercado.
+Começou a (?) chover. => Não tem: a :: Antes de verbo.
+Andou a (?) cavalo. => Não tem: a :: Palavra masculina.
+Referiu-se a (?) testemunha. => Tem crase: à :: Referiu-se ao réu.
+Li a (?) sentença. => Não tem: a :: Li o processo: só artigo.
+Disse a (?) ela. => Não tem: a :: “Ela” não aceita artigo.
+Entregou a (?) diretora o ofício. => Tem crase: à :: Entregou ao diretor.
+Visitou a (?) prima. => Não tem: a :: Visitou o primo.
+Q: Lugar: tem crase ou não?
+Vou a (?) Bahia. => Tem crase: à :: Volto DA Bahia.
+Vou a (?) Recife. => Não tem: a :: Volto DE Recife.
+Vou a (?) Itália. => Tem crase: à :: Volto DA Itália.
+Vou a (?) Olinda. => Não tem: a :: Volto DE Olinda.
+Vou a (?) Olinda dos carnavais. => Tem crase: à :: Volto DA Olinda dos carnavais: ficou especificada.
+#2
+A: Casos de tradição e casos proibidos. Aqui não adianta trocar por masculino. É preciso conhecer a lista.
+P: É hora certa? Crase: às 8 horas. | É expressão feminina de tempo, modo ou lugar? Crase: à noite, às pressas, à direita. | É palavra repetida? Sem crase: cara a cara. | A no singular e palavra no plural? Sem crase: a pessoas.
+X: Chegou à noite. :: Expressão feminina que diz quando. Sem a crase, seria “a noite chegou”.
+G: Das 8 às 10. De 8 a 10. O par anda igual. | A + plural: sem crase. ÀS + plural: com crase. | À moda de, mesmo escondido: bife à milanesa.
+Q: Tem crase ou não?
+Saiu a (?) pressas. => Tem crase: às :: Expressão feminina de modo.
+Ficaram cara a (?) cara. => Não tem: a :: Palavra repetida.
+A reunião é a (?) 14 horas. => Tem crase: às :: Hora certa.
+Referiu-se a (?) pessoas. (só A) => Não tem: a :: A no singular e palavra no plural.
+Vire a (?) direita. => Tem crase: à :: Expressão feminina de lugar.
+Falou a (?) uma testemunha. => Não tem: a :: Antes de “uma” não há artigo.
+Entendia melhor a (?) medida que lia. => Tem crase: à :: Locução de proporção.
+Dirigiu-se a (?) Vossa Excelência. => Não tem: a :: Tratamento não aceita artigo.
+Trabalha de segunda a (?) sexta. => Não tem: a :: O par: DE … A.
+Q: Por que não tem crase?
+a partir de hoje => Antes de verbo :: Partir é verbo.
+gota a gota => Palavra repetida :: gota a gota.
+a prazo => Palavra masculina :: O prazo.
+a esta hora => Pronome que não aceita artigo :: Não se diz “a esta”, com artigo.
+a cada um => Pronome que não aceita artigo :: “Cada” não aceita artigo.
+a pé => Palavra masculina :: O pé.
+a definir => Antes de verbo :: Definir é verbo.
+#3
+A: Os casos que dependem de olhar melhor: pode ou não pode, casa, terra, AQUELE e A QUAL.
+P: Minha, tua, sua no singular, ou depois de ATÉ: pode escolher. | CASA (a própria) e TERRA (chão firme) sozinhas: sem crase. Com detalhe: com crase. | AQUELE: troque por “a este”. Coube? Crase. | A QUAL: troque o nome antes por um masculino. Virou AO QUAL? Crase.
+X: Refiro-me àquele fato. :: “Refiro-me a este fato.” Coube o A: crase em àquele.
+G: Facultativa: até a, a minha, a Maria. | O “a sua” que esconde palavra é obrigatório: minha ideia é igual à sua.
+Q: A crase é obrigatória, proibida ou facultativa?
+Fui até a (?) porta. => Facultativa :: Depois de ATÉ.
+Refiro-me a (?) sua ideia. => Facultativa :: Possessivo feminino no singular.
+Voltou a (?) casa cansado. => Proibida :: Casa própria, sem detalhe.
+Voltou a (?) casa dos pais. => Obrigatória :: Casa com detalhe.
+Minha tese é igual a (?) sua. => Obrigatória :: Esconde a palavra: à (tese) sua.
+Os marinheiros desceram a (?) terra. => Proibida :: Terra = chão firme.
+Escrevi a (?) Joana. => Facultativa :: Nome próprio feminino.
+Q: Complete com a forma certa.
+Refiro-me ___ documento. => àquele || aquele || a aquele :: Refiro-me a este.
+Vi ___ documento. => aquele || àquele || a aquele :: Vi este: não pede A.
+A lei ___ me refiro é nova. => à qual || a qual || a que a :: O decreto ao qual me refiro.
+A lei ___ li é nova. => a qual || à qual || ao qual :: O decreto o qual li.
+A cena ___ assisti foi triste. => a que || à que || que :: Antes de QUE, só a preposição: o filme A que assisti.
+Prefiro isto ___. => àquilo || aquilo || do que aquilo :: Preferir X a Y.
+@w8-6 | 188 a 203 | 173 a 182
+#1
+A: Concordância começa sempre no mesmo lugar: ache o núcleo do sujeito. O que vem depois de “de” engana.
+P: Ache o verbo e pergunte: o que é que…? | No sujeito, risque tudo que tem preposição. Sobrou o núcleo. | Ele é singular ou plural? O verbo copia.
+X: A lista de suspeitos ___. (sumir) :: Risque “de suspeitos”. Sobrou “a lista”: sumiu.
+G: HAVER com sentido de existir: sempre singular. | FAZER para tempo: sempre singular. | EXISTIR varia: existem provas.
+Q: Complete com a forma certa.
+A lista de nomes ___ pronta. => está || estão :: Núcleo: lista.
+Os laudos do perito ___. => chegaram || chegou :: Núcleo: laudos.
+___ duas testemunhas. (haver) => Havia || Haviam :: Haver = existir.
+___ duas testemunhas. (existir) => Existiam || Existia :: Existir varia.
+___ dez anos que saí. (fazer) => Faz || Fazem :: Tempo: singular.
+A chegada dos agentes ___ todos. => surpreendeu || surpreenderam :: Núcleo: chegada.
+___ poucos dias para a prova. (faltar) => Faltam || Falta :: O que falta? Poucos dias.
+O barulho das sirenes ___. => assustou || assustaram :: Núcleo: barulho.
+Q: Por que o verbo está certo assim?
+Houve brigas. => Haver = existir: fica no singular :: Verbo sem sujeito.
+Faz dois dias. => Tempo: fica no singular :: Verbo sem sujeito.
+Chegaram os mandados. => Concorda com o núcleo do sujeito :: O que chegou? Os mandados.
+Choveu ontem. => Fenômeno da natureza: fica no singular :: Verbo sem sujeito.
+A caixa de provas sumiu. => Concorda com o núcleo do sujeito :: Núcleo: caixa.
+#2
+A: Agora os casos em que as duas formas valem, e os que parecem valer mas não valem.
+P: “A maioria de”, “grande parte de” + plural: pode singular ou plural. | Sujeito composto depois do verbo: pode concordar com todos ou com o mais próximo. | CADA UM e NENHUM DE: só singular. | HAVER com ajudante: o ajudante também fica no singular.
+X: Deve haver provas. :: “Haver” não varia e passa isso para “deve”. Nunca “devem haver”.
+G: Devem existir, mas deve haver. | Fui eu que fiz. Fui eu quem fez (ou quem fiz). | VENDEM-SE casas, PRECISA-SE de casas.
+Q: O verbo: só singular, só plural ou os dois?
+A maioria dos agentes (concordar) => Os dois :: Concordou ou concordaram.
+Cada um dos agentes (concordar) => Só singular :: Cada um concordou.
+Nenhum de nós (saber) => Só singular :: Nenhum sabe.
+(Chegar) o delegado e o agente. => Os dois :: Sujeito composto depois do verbo.
+O delegado e o agente (chegar). => Só plural :: Sujeito composto antes do verbo.
+Os 30% da verba (sumir) => Só plural :: “Os” antes do número manda.
+(Dever) haver erros. => Só singular :: Deve haver.
+(Dever) existir erros. => Só plural :: Devem existir.
+Q: Complete com a forma certa.
+Fomos nós que ___ isso. => fizemos || fez :: QUE: concorda com “nós”.
+___-se mandados. (cumprir) => Cumpriram || Cumpriu :: Mandados foram cumpridos.
+___-se de mandados. (tratar) => Trata || Tratam :: Tem “de”: singular.
+Mais de um agente ___. => faltou || faltaram :: “Um” manda: singular.
+Os Estados Unidos ___ o acordo. => assinaram || assinou :: Com “os”: plural.
+Vossa Excelência ___ convidada. => está || estais :: Tratamento usa terceira pessoa.
+#3
+A: Concordância do adjetivo e palavras que ora variam, ora não.
+P: A palavra fala do nome? Varia. Fala do verbo ou do adjetivo? Não varia. | É PROIBIDO, É NECESSÁRIO: sem artigo, não varia. Com artigo, varia. | MENOS nunca varia.
+X: É proibido entrada. É proibida a entrada. :: Sem “a”, fica no masculino. Com “a”, concorda.
+G: Meio cansada (um pouco). Meia hora (metade). | Anexo e obrigado variam. EM ANEXO não varia. | Bastantes = muitos.
+Q: Complete com a forma certa.
+Ela está ___ nervosa. => meio || meia :: Um pouco: não varia.
+Seguem ___ as fotos. => anexas || anexo || anexos :: Concorda com fotos.
+Seguem ___ as fotos. (com EM) => em anexo || em anexas :: EM ANEXO não varia.
+Há ___ pessoas hoje. => menos || menas :: “Menas” não existe.
+É ___ paciência. => necessário || necessária :: Sem artigo: não varia.
+É ___ a paciência. => necessária || necessário :: Com artigo: concorda.
+Havia ___ provas. => bastantes || bastante :: Igual a “muitas”.
+Eles estavam ___ cansados. => bastante || bastantes :: Igual a “muito”: não varia.
+Ela mesma disse: muito ___! => obrigada || obrigado :: Concorda com quem fala.
+Q: Está certo ou errado?
+Hoje são nove de julho. => Certo :: Data: concorda com o número.
+Fazem dois meses. => Errado :: Faz dois meses.
+Ele e ela saíram cansados. => Certo :: Homem e mulher: masculino plural.
+Vende-se casas, na regra que as gramáticas ensinam. => Errado :: Vendem-se casas: casas são vendidas.
+Haviam saído todos. => Certo :: Aqui HAVER é ajudante (= tinham): varia.
+Podem haver falhas. => Errado :: Pode haver falhas.
+@w2-5 | 31 a 41 e 242 a 247 | 37 a 40
+#1
+A: O sentido vem da frase, não da palavra solta. Primeiro pergunte: é o sentido do dicionário ou é figurado?
+P: Leia ao pé da letra. É possível no mundo real? Denotação. | Não é possível, é imagem? Conotação (figurado). | Troca de palavra: coloque a nova na frase inteira e leia de novo.
+X: Ele tem um coração de pedra. :: Ao pé da letra é impossível. É figurado: conotação.
+G: Denotação: Dicionário. As duas com D. | Sinônimo perfeito é raro. Teste sempre na frase.
+Q: Sentido real ou figurado?
+A cobra picou o cão. => Real (denotação) :: Acontece ao pé da letra.
+Aquela vizinha é uma cobra. => Figurado (conotação) :: Pessoa não é cobra.
+O fogo destruiu a casa. => Real (denotação) :: Fogo de verdade.
+Os olhos dela pegavam fogo. => Figurado (conotação) :: É imagem.
+O caso esfriou. => Figurado (conotação) :: Caso não tem temperatura.
+O café esfriou. => Real (denotação) :: Temperatura mesmo.
+Q: Qual palavra mantém o sentido?
+O agente “examinou” o local. => inspecionou || abandonou || cercou :: Examinar = olhar com cuidado.
+A decisão foi “unânime”. => de todos || de poucos || rápida :: Todos concordaram.
+O réu “negou” o fato. => rejeitou como falso || confirmou || esqueceu :: Disse que não era verdade.
+Um risco “iminente”. => prestes a acontecer || muito grande || imaginário :: Iminente: está para acontecer.
+Teve atitude “prudente”. => cautelosa || ousada || lenta :: Prudente: com cuidado.
+#2
+A: Palavras parecidas com sentidos diferentes. A banca troca uma letra e muda tudo.
+P: Pare na palavra. | Diga o sentido com palavras simples. | Veja se esse sentido cabe na frase.
+X: O juiz ___ a pena de um mandado. (infringir ou infligir) :: Infligir é aplicar castigo. Infringir é desrespeitar a lei.
+G: Infringir a lei. Infligir a pena. | Flagrante: pego na hora. Fragrante: cheiroso. | Ratificar: confirmar. Retificar: corrigir.
+Q: Complete com a palavra certa.
+Preso em ___. => flagrante || fragrante :: Pego na hora.
+O juiz ___ o réu: era inocente. => absolveu || absorveu :: Absolver = inocentar.
+Expediram um ___ de prisão. => mandado || mandato :: Mandado = ordem. Mandato = tempo no cargo.
+Errei o nome e vou ___ o ofício. => retificar || ratificar :: Corrigir.
+O chefe concordou e ___ a ordem. => ratificou || retificou :: Confirmou.
+Quem ___ a lei responde por isso. => infringe || inflige :: Desrespeita.
+Falou ___ do crime. => acerca || a cerca || há cerca :: Acerca de = sobre.
+Agiu com ___, sem chamar atenção. => discrição || descrição :: Ser discreto.
+Q: O que quer dizer?
+mandato => Tempo de um cargo político :: O mandato do prefeito.
+mandado => Ordem do juiz :: Mandado de busca.
+eminente => Pessoa importante :: Eminente jurista.
+iminente => Que vai acontecer logo :: Perigo iminente.
+tráfego => Movimento de carros :: Tráfego intenso.
+tráfico => Comércio ilegal :: Tráfico de drogas.
+#3
+A: Figuras de linguagem. Pergunte o que o autor fez: comparou, trocou, exagerou ou suavizou?
+P: Comparou com COMO: comparação. Sem COMO: metáfora. | Trocou por algo ligado (autor pela obra, copo pela água): metonímia. | Contrários lado a lado: antítese. Contrários na mesma coisa, impossível: paradoxo. | Suavizou: eufemismo. Exagerou: hipérbole.
+X: Li Machado de Assis. :: Leu o livro, não a pessoa. Autor no lugar da obra: metonímia.
+G: Antítese: dia e noite. Paradoxo: silêncio que grita. | Coisa com ação de gente: personificação. | Ironia diz o contrário do que pensa.
+Q: Qual é a figura?
+Ela é um anjo. => Metáfora :: Compara sem “como”.
+Ela é boa como um anjo. => Comparação :: Tem “como”.
+Bebeu dois copos. => Metonímia :: Bebeu o que estava dentro.
+Já falei um milhão de vezes. => Hipérbole :: Exagero.
+Ele partiu desta vida. => Eufemismo :: Suaviza “morreu”.
+O vento gemia na janela. => Personificação :: Vento com ação de gente.
+Uns riam, outros choravam. => Antítese :: Contrários lado a lado.
+É um silêncio que grita. => Paradoxo :: Contrários na mesma coisa.
+O braço do sofá rasgou. => Catacrese :: Falta outro nome, e ninguém mais percebe a imagem.
+Que inteligente: perdeu a chave de novo. => Ironia :: Diz o contrário do que pensa.
+@w1-9 | 57 a 58, 66 a 72, 113 e 256 a 258 | 73 a 76 e 101 a 104
+#1
+A: Coesão é a costura do texto. Uma parte dela aponta para trás ou para a frente. Outra parte liga ideias.
+P: Achou ELE, ISSO, ESTE, QUE, LÁ? Pergunte: quem? o quê? onde? | Volte e ache a palavra. Troque uma pela outra e leia. | Fez sentido? É o referente.
+X: O perito leu o laudo e o devolveu. :: Devolveu o quê? O laudo. O segundo “o” retoma laudo.
+G: ESSE e ISSO: já falei. ESTE e ISTO: vou falar. | Anáfora volta. Catáfora avança.
+Q: A palavra entre aspas retoma o quê?
+Ana viu o réu e “o” chamou. => o réu || Ana || nada :: Chamou quem? O réu.
+O delegado ouviu a testemunha. “Ela” chorou. => a testemunha || o delegado || nada :: Feminino singular.
+Fui a Olinda. “Lá” chovia. => Olinda || chovia || nada :: Onde? Em Olinda.
+Roubaram o banco. “Isso” assustou a cidade. => o roubo || a cidade || o banco :: “Isso” retoma o fato inteiro.
+João e Pedro brigaram. “Este” fugiu. => Pedro || João || os dois :: ESTE retoma o mais próximo.
+João e Pedro brigaram. “Aquele” fugiu. => João || Pedro || os dois :: AQUELE retoma o mais distante.
+Q: Aponta para trás ou para a frente?
+Só quero “isto”: respeito. => Para a frente (catáfora) :: Respeito vem depois.
+Respeito: é “isso” que quero. => Para trás (anáfora) :: Respeito veio antes.
+O réu chegou. “Ele” estava calmo. => Para trás (anáfora) :: Ele = o réu.
+“Ela” chegou, a tão esperada chuva. => Para a frente (catáfora) :: A chuva vem depois.
+Comprei um carro “que” não anda. => Para trás (anáfora) :: Que = o carro.
+#2
+A: Os conectores. Não decore só a lista. Descubra a relação entre as duas ideias.
+P: Leia as duas ideias sem o conector. | Pergunte: a segunda soma, se opõe, conclui, explica a causa, impõe condição? | Só então olhe o conector e veja se combina.
+X: Estava cansado, porém terminou. :: Cansado faz esperar que ele pare, e ele não parou. Quebrou a expectativa: oposição.
+G: Concessão: EMBORA, CONQUANTO, AINDA QUE, POSTO QUE (apesar de). | Causa: PORQUE, JÁ QUE, VISTO QUE, PORQUANTO. | CONTUDO se opõe. CONTANTO QUE é condição.
+Q: Que ideia o conector entre aspas traz?
+“Embora” cansado, terminou. => Concessão :: Apesar de.
+Estudou, “portanto” passou. => Conclusão :: Logo.
+Saiu, “contudo” voltou. => Oposição :: Mas.
+“Já que” insiste, eu vou. => Causa :: Porque.
+Vou, “contanto que” você vá. => Condição :: Desde que.
+Falou baixo “para que” ninguém ouvisse. => Finalidade :: A fim de que.
+Agiu “conforme” a lei. => Conformidade :: De acordo com.
+“À medida que” lia, entendia. => Proporção :: Quanto mais lia, mais entendia.
+“Conquanto” chovesse, saiu. => Concessão :: Igual a “embora”.
+Q: Qual conector pode ficar no lugar?
+Chovia, “mas” saímos. => entretanto || portanto || porque :: Oposição.
+Não veio “porque” adoeceu. => visto que || embora || contudo :: Causa.
+Estudou; “logo”, passou. => portanto || todavia || ainda que :: Conclusão.
+“Caso” chova, ligue. (pode mudar o verbo) => se || embora || porquanto :: Condição.
+“Ainda que” doa, continue. => mesmo que || já que || para que :: Concessão.
+#3
+A: Conectores que mudam de valor. Aqui o nome engana: só a frase decide.
+P: COMO: troque por “já que” (causa), “conforme” ou “igual a”. | POIS: antes do verbo explica. Depois do verbo conclui. | E: às vezes vale “mas”. | DESDE QUE: com verbo no subjuntivo é condição. Com data é tempo.
+X: Como chovia, ficamos. :: “Já que chovia, ficamos.” Coube: causa.
+G: Pois depois do verbo e entre vírgulas = portanto. | POSTO QUE é “embora”, não é “porque”. | ENQUANTO pode ser tempo ou contraste.
+Q: Que valor tem o conector entre aspas?
+“Como” estava tarde, saí. => Causa :: Já que.
+Fiz “como” o manual manda. => Conformidade :: Conforme.
+Ele corre “como” um atleta. => Comparação :: Igual a.
+Não grite, “pois” ele dorme. => Explicação :: Antes do verbo, depois de uma ordem.
+Estudou; passou, “pois”. => Conclusão :: Depois do verbo.
+Acendeu a luz “e” não viu nada. => Oposição :: Igual a “mas”.
+“Desde que” estude, passa. => Condição :: Com verbo no subjuntivo.
+“Desde que” chegou, não parou. => Tempo :: A partir de quando.
+“Posto que” cansado, venceu. => Concessão :: Embora.
+@w1-8 | 235 a 241 e 258 a 264 | nenhuma
+#1
+A: Interpretar não é achar. É provar com o texto. Se você não consegue pôr o dedo na linha, a opção não serve.
+P: Leia primeiro a pergunta, depois o texto. | Para cada opção, pergunte: onde isso está escrito? | Encontrou a linha? Compare palavra por palavra. | Não encontrou? Elimine, mesmo que seja verdade na vida.
+X: Texto: “Alguns presos trabalham.” Opção: “Os presos trabalham.” :: O texto diz ALGUNS. A opção diz todos. Aumentou: errada.
+G: Três erros da banca: falta, inversão e acréscimo. | Cuidado com só, sempre, nunca, todos.
+Q: O texto diz isso? Texto: “Muitas vítimas não registram a ocorrência por medo.”
+O medo impede registros. => Sim, o texto permite :: É a mesma ideia.
+Nenhuma vítima registra a ocorrência. => Não: exagerou :: “Muitas” não é todas.
+As vítimas não confiam no juiz. => Não: acrescentou :: O juiz não aparece no texto.
+As vítimas ficam com medo porque não registram. => Não: inverteu :: No texto, o medo vem primeiro e impede o registro.
+Há vítimas que deixam de registrar. => Sim, o texto permite :: Mesma ideia.
+O medo é a única causa da falta de registro. => Não: exagerou :: O texto não diz “única”.
+Q: Que tipo de texto é este?
+Ferva a água e junte o pó. => Injuntivo (manda fazer) :: Dá instrução.
+Ele entrou, olhou e saiu correndo. => Narrativo (conta) :: Ações em sequência.
+A sala era fria, de paredes verdes. => Descritivo (mostra como é) :: Pinta um retrato.
+A pena deve educar, porque punir não basta. => Argumentativo (defende ideia) :: Tem opinião e razão.
+O inquérito é um procedimento administrativo. => Expositivo (explica) :: Informa sem defender.
+#2
+A: Implícitos. Às vezes o texto não diz, mas uma palavrinha entrega.
+P: Procure a palavra que entrega: PAROU, AINDA, JÁ, DE NOVO, ATÉ. | Pergunte: o que tem de ser verdade para essa palavra estar aí? | Isso é pressuposto: está preso na palavra. | Se é só uma indireta que dá para negar, é subentendido.
+X: Ele parou de fumar. :: Só para quem começou. Pressuposto: ele fumava.
+G: Compreender: está escrito. Inferir: está na pista. | A tese é a opinião. O argumento é o porquê.
+Q: O que a frase deixa pressuposto?
+Ele voltou a mentir. => Ele já mentiu antes || Ele nunca mentiu || Ele vai parar :: VOLTOU A entrega.
+Ela ainda trabalha lá. => Ela já trabalhava lá || Ela saiu || Ela vai começar :: AINDA entrega.
+Até o chefe chorou. => Não se esperava que o chefe chorasse || Só o chefe chorou || O chefe sempre chora :: ATÉ entrega.
+O novo delegado chegou. => Havia outro delegado antes || Nunca houve delegado || O delegado é jovem :: NOVO, antes do nome, entrega.
+Pararam de investigar. => Havia investigação || Nunca investigaram || Vão investigar :: PARARAM entrega.
+Q: É tese ou é argumento?
+É preciso investir em perícia, => Tese :: É a opinião defendida.
+pois o laudo reduz condenações injustas. => Argumento :: É a razão.
+A pena longa não resolve o crime, => Tese :: É a opinião defendida.
+já que muitos voltam a cometer delitos. => Argumento :: É a razão.
+Segundo dados oficiais, os casos caíram. => Argumento :: É prova para apoiar uma ideia.
+#3
+A: Função da linguagem, discurso e gênero. Olhe para onde o texto aponta.
+P: Aponta para quem fala: emotiva. Para quem ouve: apelativa. Para o assunto: referencial. | Para o próprio código: metalinguística. Para testar o canal: fática. Para a beleza da mensagem: poética. | Discurso direto: a fala inteira. Indireto: alguém conta a fala.
+X: Alô, está me ouvindo? :: Só testa se o canal funciona: função fática.
+G: Tipo é o jeito (narrar, explicar). Gênero é o formato (carta, notícia). | Direto vira indireto: “Vou” vira “disse que ia”.
+Q: Qual é a função da linguagem?
+Vacine-se hoje! => Apelativa :: Quer mover quem lê.
+Estou triste demais. => Emotiva :: Fala do sentimento de quem escreve.
+Foram registrados 20 casos em maio. => Referencial :: Só informa.
+Verbo é palavra que indica ação. => Metalinguística :: A língua fala da língua.
+Oi, tudo bem? Então tá. => Fática :: Só mantém o contato.
+Vento, vela, vida que voa. => Poética :: Cuida do som e da forma.
+Q: Que tipo de discurso é este?
+Ele disse: “Eu vi o carro.” => Direto :: A fala aparece inteira.
+Ele disse que tinha visto o carro. => Indireto :: Alguém conta a fala.
+A testemunha afirmou que não sabia. => Indireto :: Com QUE.
+“Não sei de nada”, afirmou. => Direto :: A fala entre aspas.
+Ele andava pela sala. E agora? Fugiria? Que tolice! => Indireto livre :: O pensamento entra sem aviso.
+@w11-7 | 97 a 100, 158 a 163 e 205 a 209 | 89 e 130 a 135
+#1
+A: Questão de reescrita tem duas perguntas. A frase nova está certa? E diz a mesma coisa? São respostas separadas.
+P: Marque só o que mudou. | Pergunta 1: a gramática continua certa? | Pergunta 2: o sentido continua o mesmo? | Leia o comando: ele pede correção, sentido ou os dois?
+X: “Alguns fugiram” / “Todos fugiram” :: A segunda está certa na gramática. O sentido mudou.
+G: Certo não quer dizer igual. | Ativa para passiva: o objeto vira sujeito, e o tempo do verbo não muda.
+Q: O que aconteceu com a segunda frase?
+O agente prendeu o réu. / O réu foi preso pelo agente. => Mantém correção e sentido :: Ativa virou passiva.
+Alguns viram. / Todos viram. => Correta, mas mudou o sentido :: Alguns não são todos.
+Chegaram os laudos. / Chegou os laudos. => Tem erro de gramática :: Os laudos chegaram.
+Saiu porque quis. / Saiu, embora quisesse. => Correta, mas mudou o sentido :: Causa virou concessão.
+Existem dúvidas. / Há dúvidas. => Mantém correção e sentido :: Existir varia, haver não.
+Existem dúvidas. / Hão dúvidas. => Tem erro de gramática :: Haver fica no singular.
+Q: Passe para a voz passiva.
+O perito analisou a arma. => A arma foi analisada pelo perito. || A arma é analisada pelo perito. || O perito foi analisado pela arma. :: Passado continua passado: foi.
+O juiz solta os réus. => Os réus são soltos pelo juiz. || Os réus foram soltos pelo juiz. || O réu é solto pelo juiz. :: Presente: são.
+A equipe cumprirá o mandado. => O mandado será cumprido pela equipe. || O mandado foi cumprido pela equipe. || O mandado seria cumprido pela equipe. :: Futuro: será.
+#2
+A: Troca de conectores e de orações. Aqui o verbo costuma mudar junto.
+P: Veja a ideia do conector antigo. | O novo tem a mesma ideia? | O verbo precisa mudar? EMBORA, CASO e AINDA QUE pedem subjuntivo.
+X: Se ele vier, avise. / Caso ele venha, avise. :: A ideia é a mesma, condição. O verbo mudou de “vier” para “venha”.
+G: AO + infinitivo = quando. POR + infinitivo = porque. A + infinitivo no começo = se. APESAR DE = embora.
+Q: Que ideia a parte entre aspas traz?
+“Ao chegar”, ligou. => Tempo :: Quando chegou.
+“Por estar doente”, faltou. => Causa :: Porque estava doente.
+“A continuar assim”, perde. => Condição :: Se continuar assim.
+“Apesar de cansado”, foi. => Concessão :: Embora cansado.
+Veio “para ajudar”. => Finalidade :: Para que ajudasse.
+“Terminada a busca”, saíram. => Tempo :: Quando terminou.
+Q: Qual reescrita está certa e mantém o sentido?
+Se ele vier, avise. => Caso ele venha, avise. || Caso ele vier, avise. || Embora ele venha, avise. :: CASO pede “venha”.
+Estava cansado, mas foi. => Embora estivesse cansado, foi. || Embora estava cansado, foi. || Porque estava cansado, foi. :: EMBORA pede subjuntivo.
+Faltou porque adoeceu. => Faltou por ter adoecido. || Faltou apesar de ter adoecido. || Faltou para adoecer. :: POR + infinitivo é causa.
+Ao sair, apague a luz. => Quando sair, apague a luz. || Embora saia, apague a luz. || Porque saiu, apague a luz. :: AO + infinitivo é tempo.
+#3
+A: Trocas pequenas que mudam muito: vírgula, pronome, posição da palavra.
+P: Tirou a vírgula do QUE? De “todos” passou para “alguns”. | Mudou o adjetivo de lado? Pode mudar o sentido. | Trocou nome por pronome? Confira O ou LHE, e a posição.
+X: Um grande agente / Um agente grande :: Antes do nome: importante. Depois: de tamanho.
+G: LO e LA depois de R, S, Z: prender + o = prendê-lo. | NO e NA depois de som nasal: viram + o = viram-no.
+Q: O que aconteceu com a segunda frase?
+Os réus, que mentiram, saíram. / Os réus que mentiram saíram. => Correta, mas mudou o sentido :: De todos para alguns.
+Encontrei uma velha amiga. / Encontrei uma amiga velha. => Correta, mas mudou o sentido :: Amizade antiga ou idade.
+Ontem ele fugiu. / Ele fugiu ontem. => Mantém correção e sentido :: Só mudou a ordem.
+Vão prender o réu. / Vão prendê-lo. => Mantém correção e sentido :: Prender + o = prendê-lo.
+Vão prender o réu. / Vão prender-lhe. => Tem erro de gramática :: Prender não pede preposição: O, e não LHE.
+Só ele viu o carro. / Ele viu só o carro. => Correta, mas mudou o sentido :: Só ele, ou só o carro.
+O réu saiu. / O réu, saiu. => Tem erro de gramática :: Separou sujeito e verbo.
+Q: Troque o trecho entre aspas por pronome.
+Viram “o suspeito”. => Viram-no. || Viram-lo. || Viram-lhe. :: Final nasal: NO.
+Vou ler “a carta”. => Vou lê-la. || Vou ler-lhe. || Vou lê-na. :: Final R: cai e vira LA.
+Entreguei o laudo “ao juiz”. => Entreguei-lhe o laudo. || Entreguei-o o laudo. || Entreguei-no o laudo. :: A quem? LHE.
+Não vi “a testemunha”. => Não a vi. || Não vi-a. || Não lhe vi. :: “Não” atrai, e ver pede A sem preposição.
+@w11-8 | 455 a 463 | nenhuma
+#1
+A: Quem escreve o texto oficial é o órgão, não a pessoa. Por isso ele é impessoal, claro e padronizado. As regras aqui são as do Manual de Redação da Presidência em vigor, que mudou depois do livro.
+P: Tem opinião ou intimidade? Tire. | Tem gíria, enfeite ou frase longa? Troque por algo direto. | Alguém de fora entenderia? Então está claro.
+X: “Venho por meio desta, com muito carinho, pedir…” :: Tem enfeite e intimidade. O certo: “Solicito…”
+G: Impessoal, claro, conciso, formal, padronizado. | Conciso é dizer tudo com poucas palavras. Não é cortar informação.
+Q: Que qualidade foi desrespeitada?
+“Eu, pessoalmente, adorei a proposta.” => Impessoalidade :: Quem fala é o órgão.
+“Mano, manda aí o relatório.” => Formalidade e norma padrão :: Gíria não cabe.
+“Vimos, por meio deste, através da presente comunicação, informar…” => Concisão :: Palavras demais.
+“O documento dele que ele viu deve ser mudado.” => Clareza :: Dele, quem?
+“Um beijo a todos os colegas.” => Impessoalidade :: Intimidade não cabe.
+Q: Cabe em texto oficial?
+Informo que a reunião foi adiada. => Cabe :: Claro e direto.
+Fiquei muito chateado com a demora. => Não cabe :: Sentimento pessoal.
+Solicito o envio do laudo até sexta-feira. => Cabe :: Pedido claro.
+Segue o laudo que você queria, tá? => Não cabe :: Linguagem de conversa.
+Encaminho cópia do inquérito. => Cabe :: Direto.
+#2
+A: O padrão ofício. Ofício, aviso e memorando viraram um só: ofício. O que muda é para quem vai.
+P: Quem recebe é autoridade superior a quem assina? Respeitosamente. | É da mesma hierarquia ou de hierarquia inferior? Atenciosamente. | Tratamento: verbo na terceira pessoa. O adjetivo combina com o sexo da pessoa.
+X: Vossa Excelência ___ convidada. (para uma ministra) :: Terceira pessoa: está. Mulher: convidada.
+G: Superior: Respeitosamente. Os demais: Atenciosamente. | VOSSA: falo com a pessoa. SUA: falo da pessoa.
+Q: Qual é o fecho?
+Do delegado para o ministro => Respeitosamente :: Autoridade superior.
+De um chefe para outro da mesma hierarquia => Atenciosamente :: Mesma hierarquia.
+Do diretor para quem trabalha no setor dele => Atenciosamente :: Hierarquia inferior.
+De um ministro para o Presidente da República => Respeitosamente :: Autoridade superior.
+Q: Complete com a forma certa.
+Vossa Excelência ___ o convite? => recebeu || recebestes || recebeste :: Terceira pessoa.
+Vossa Senhoria e ___ equipe estão convidados. => sua || vossa || tua :: Terceira pessoa: sua.
+Falei ontem com ___ Excelência, o governador. => Sua || Vossa || Tua :: Falo DELE: Sua.
+Senhora Ministra, Vossa Excelência será ___. => informada || informado :: Combina com a pessoa.
+#3
+A: As partes do ofício e as pegadinhas de cargo e forma.
+P: Ordem: cabeçalho, identificação (tipo, número, órgão), local e data, endereçamento, assunto, texto, fecho, assinatura. | Texto: introdução com o objetivo, desenvolvimento, conclusão. | Se só encaminha um documento, basta a introdução.
+X: “Encaminho, para análise, cópia do laudo.” :: Já disse o objetivo e o documento. Mero encaminhamento não precisa de desenvolvimento.
+G: Não se assina em página isolada: leve junto ao menos a última frase. | DOUTOR é título de quem tem doutorado, não forma de tratamento. | “Digníssimo” e “Ilustríssimo” saíram de uso.
+Q: Está de acordo com o Manual?
+Memorando e aviso ainda são tipos separados do ofício. => Errado :: Foram unificados no padrão ofício.
+O assunto resume, em poucas palavras, o tema do documento. => Certo :: É a função do assunto.
+“Digníssimo” deve abrir a comunicação. => Errado :: Forma abolida.
+Mero encaminhamento pode ter só a introdução. => Certo :: O desenvolvimento é opcional.
+O fecho “Cordialmente” é o indicado para autoridade superior. => Errado :: Respeitosamente.
+Com Vossa Excelência, o verbo vai para a terceira pessoa. => Certo :: Vossa Excelência sabe.
+A assinatura deve ficar sozinha na última página. => Errado :: Leve ao menos a última frase do texto.
+O texto oficial usa a norma padrão da língua. => Certo :: É uma das qualidades exigidas.
+Formal quer dizer cheio de palavras difíceis. => Errado :: O texto deve ser simples e claro.
+Ser conciso é cortar informação importante. => Errado :: É dizer tudo com menos palavras.

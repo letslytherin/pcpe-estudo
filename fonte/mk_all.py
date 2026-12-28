@@ -56,6 +56,10 @@ def zero_json():
             o[k]=d
     assert set(o)=={os.path.basename(f)[:-5] for f in glob.glob('folhas/w*.json')}
     return json.dumps(o,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
+def port_json():
+    import json,sys;sys.path.insert(0,'.');sys.dont_write_bytecode=True
+    from port import port
+    return json.dumps(port(rd('trilha_port.txt')),ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
 def cards_json():
     import json
     o={}
@@ -344,7 +348,7 @@ window.__feed='''+feed_json()+''';
 </script>
 <script>
 window.__zero='''+zero_json()+''';
-'''+rd('trilha_treinos.js')+rd('trilha.js')+'''
+'''+'window.__port='+port_json()+';\n'+rd('trilha_treinos.js')+rd('trilha.js')+'''
 </script>
 <script>
 '''+raiox_json()+'''
