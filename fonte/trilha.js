@@ -6,17 +6,19 @@ const pl=(n,a,b)=>n+' '+(n===1?a:b),mix=a=>a.map(x=>[Math.random(),x]).sort((x,y
 const num=x=>{const r=Math.round(x*100)/100;return(r<0?'−':'')+Math.abs(r).toLocaleString('pt-BR');};
 const dia=n=>{const d=new Date();d.setDate(d.getDate()+(n||0));return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');},ddmm=d=>d.slice(8,10)+'/'+d.slice(5,7);
 const curto=d=>d.replace('Direito Processual Penal','Processo Penal').replace('Direito ','').replace(' Geral',''),nome=c=>String(c.c).replace(/^\d+[ab]?\.\s*/,'');
-Object.keys(PT).forEach(k=>TR[k]=PT[k].t);
+/* Lógica: primeiro reconhecer o tipo (exercícios do texto), depois as contas e frases sorteadas */
+Object.keys(PT).forEach(k=>TR[k]=PT[k].rl?PT[k].t.concat((TR[k]||[]).filter(t=>t.g||t.m)):PT[k].t);
 const CAP={};C.weeks.forEach(w=>w.items.forEach(i=>{if(i.kind==='cap'&&!CAP[i.id]&&Z[i.id])CAP[i.id]=i;}));
 const D1=['Contabilidade Geral','Raciocínio Lógico','Estatística'],DS=[...new Set(Object.values(CAP).map(c=>c.d))].sort((a,b)=>(D1.includes(b)-D1.includes(a))||(D1.includes(a)?D1.indexOf(a)-D1.indexOf(b):a.localeCompare(b)));
 const POR={};DS.forEach(d=>{POR[d]=Object.values(CAP).filter(c=>c.d===d).sort((a,b)=>parseFloat(a.c)-parseFloat(b.c)||a.c.localeCompare(b.c));});
-/* Português: a ordem do livro. Primeiro a palavra, depois a frase, depois o texto */
+/* Português e Lógica: a ordem do livro */
 const OP=Object.keys(PT);DS.forEach(d=>{if(POR[d].every(c=>PT[c.id]))POR[d].sort((a,b)=>OP.indexOf(a.id)-OP.indexOf(b.id));});
 const GR=['','Básico','Médio','Avançado'],TAM=[0,12,14,14],MIN=[0,.7,.75,.8],VOLTA=[2,7,15],KS='pcpe-trilha-sessao',LET='ABCDE';
+const LIVRE=['w1-8','w9-8','w2-8','w8-10'];
 let st={},ses=null,disc='',pronto=false,rodando=false;
 const N=id=>(st.t||{})[id]||{n:0},vence=id=>{const x=N(id);return x.n>2&&!!x.v&&x.v<=dia();};
 const doPlano=()=>{const P=window.__plano;if(!P)return[];const D=P.dia();return[...new Set(D.p.filter(p=>typeof p.c==='string'&&CAP[p.c]).map(p=>p.c))];};
-function aberto(id){const L=POR[CAP[id].d],k=L.indexOf(CAP[id]);return k===0||id==='w1-8'||id==='w9-8'||N(L[k-1].id).n>2||N(id).n>0||!!N(id).c||doPlano().includes(id);}
+function aberto(id){const L=POR[CAP[id].d],k=L.indexOf(CAP[id]);return k===0||LIVRE.includes(id)||N(L[k-1].id).n>2||N(id).n>0||!!N(id).c||doPlano().includes(id);}
 const feitos=d=>POR[d].reduce((a,c)=>a+Math.min(3,N(c.id).n),0);
 function salva(){try{ses?localStorage.setItem(KS,JSON.stringify(ses)):localStorage.removeItem(KS);}catch(e){}}
 function put(id,o){doc.set({t:{...(st.t||{}),[id]:{...N(id),...o}}});}
@@ -37,12 +39,13 @@ function cartoes(id){const cs=F[id].cards;return cs.map(c=>{const pista=seco(c.k
 function consertos(id){const p=F[id].peg;return p.map(x=>mc('Esta frase está errada. Qual é o conserto?',seco(x[0]),seco(x[1]),p.filter(y=>y!==x).map(y=>seco(y[1])),`O certo é: ${seco(x[1])}`));}
 const simula=(id,a,b)=>F[id].sim.slice(a,b).map(q=>{const o=mix(q.alts);return{k:'mc',lab:'Questão de treino',e:seco(q.e),o:o.map(seco),g:o.indexOf(q.alts[q.g]),c:seco(q.com).replace(/\b([Aa])s? op(ção|ções) [A-E](( e|,) [A-E])*/g,(m,a)=>(a==='A'?'Uma':'uma')+' das opções'),sm:1};});
 function treino(id,i){const t=TR[id][i];if(t.p){const x=pk(t.p),o=x[3]||mix([...new Set(t.p.map(y=>y[1]))]).filter(y=>y!==x[1]).slice(0,4);return{...mc(t.q,x[0],x[1],o,`${x[1].replace(/[.!?]$/,'')}. ${x[2]}`),tr:i};}
+  if(t.m){const x=t.m();return{...mc(t.q,x[0],x[1],x[2],`${x[1].replace(/[.!?]$/,'')}. ${x[3]}`),tr:i};}
   const q=t.g(),L=q.s[q.s.length-1][1],it={k:'ct',tr:i,n:t.n,t:q.t,q:q.q,s:q.s,v:t.v,alt:(q.alt||[]).filter(a=>Math.abs(a[0]-L)>.006)};
   if(t.v>2){const o=[[L,'']];it.alt.forEach(a=>{if(o.length<5&&(a[0]>=0||L<0)&&!o.some(z=>num(z[0])===num(a[0])))o.push([a[0],a[1]]);});const pas=Number.isInteger(L)?Math.max(1,Math.round(Math.abs(L)*.1)):Math.max(.05,Math.round(Math.abs(L)*10)/100);let k=1;
     while(o.length<5&&k<40){const v=L+(k%2?1:-1)*pas*Math.ceil(k/2);if((v>=0||L<0)&&!o.some(z=>num(z[0])===num(v)))o.push([v,'Esse número não sai da conta. Veja o caminho.']);k++;}it.o=o.sort((a,b)=>a[0]-b[0]);}
   return it;}
 function treinos(id,g,n){const L=(TR[id]||[]).map((t,i)=>[t,i]).filter(x=>x[0].v===g).map(x=>x[1]);if(!L.length)return[];const out=[],viu=new Set();let k=0;while(out.length<n&&k<n*8){const it=treino(id,L[k%L.length]),c=it.e||it.t+it.q;k++;if(viu.has(c))continue;viu.add(c);out.push(it);}return out;}
-/* Português: sem jogo de significado. Só o assunto, com o mesmo teste repetido em frases novas, e depois as questões de prova */
+/* Português e Lógica: sem jogo de significado. Só o assunto, com o mesmo teste repetido em frases novas, e depois as questões de prova */
 function bateriaPT(id,g){const R=reais(id,g).slice(0,[0,2,6,9][g]),t=treinos(id,g,Math.max(g===1?10:g===2?8:5,TAM[g]-R.length));return[...(g===1?t.sort((a,b)=>a.tr-b.tr):t),...R];}
 function bateria(id,g){if(PT[id])return bateriaPT(id,g);const ex=!!TR[id],T=TAM[g],r=reais(id,g);let A=[];
   if(g===1){A=[...mix(certoErrado(id)),...mix(palavras(id)).slice(0,ex?1:3)];const R=r.slice(0,ex?2:4),fal=T-A.length-R.length;
@@ -52,7 +55,7 @@ function bateria(id,g){if(PT[id])return bateriaPT(id,g);const ex=!!TR[id],T=TAM[
   return A;}
 const revisao=id=>PT[id]?[...mix(reais(id,3).concat(reais(id,2))).slice(0,3),...treinos(id,3,5)].slice(0,5):[...mix(reais(id,3).concat(reais(id,2))).slice(0,3),...treinos(id,3,2),...mix(consertos(id)),...simula(id,4,6)].slice(0,5);
 /* errou: a mesma ideia volta com outros números ou em outra ordem */
-function denovo(it){if(it.tr!=null)return{...treino(ses.c,it.tr),rep:(it.rep||0)+1};if(it.k==='mc'&&!it.fx){const c=it.o[it.g],o=mix(it.o);return{...it,o,g:o.indexOf(c),rep:(it.rep||0)+1};}return{...it,rep:(it.rep||0)+1};}
+function denovo(it){const t=it.tr!=null&&(TR[ses.c]||[])[it.tr];if(t&&(it.k==='ct'?t.g&&t.n===it.n:t.q===it.lab))return{...treino(ses.c,it.tr),rep:(it.rep||0)+1};if(it.k==='mc'&&!it.fx){const c=it.o[it.g],o=mix(it.o);return{...it,o,g:o.indexOf(c),rep:(it.rep||0)+1};}return{...it,rep:(it.rep||0)+1};}
 /* ----- andamento ----- */
 function comeca(id,g){if(ses&&ses.log.length&&!(ses.c===id&&ses.g===g)&&!ses.fim&&!confirm(`Você está no meio de “${nome(CAP[ses.c])}”. Trocar e perder essa bateria?`)){rodando=true;tela(true);return;}
   if(ses&&ses.c===id&&ses.g===g&&!ses.fim){rodando=true;tela(true);return;}
@@ -82,8 +85,8 @@ const passos=(id,g)=>`<ol class="tr-o">${PT[id].g[g].p.map(p=>`<li>${esc(p)}</li
 function aulaPT(id,g,bt){const c=CAP[id],p=PT[id],x=p.g[g],f=F[id],m=Math.ceil(f.cards.length/2);
   const mais=g===1?f.cards.slice(0,m).map(cartao).join(''):g===2?f.cards.slice(m).map(cartao).join(''):f.avancado.map(a=>`<div class="tr-c"><h4>${md(a[0])}</h4><p>${md(a[1])}</p></div>`).join('')+`<h3>As pegadinhas</h3><dl class="tr-pg">${f.peg.map(q=>`<div><dt>✗ ${md(q[0])}</dt><dd>✓ ${md(q[1])}</dd></div>`).join('')}</dl>`;
   return`<section class="card"><p class="bq-m">${esc(curto(c.d))} · ${GR[g]}</p><h2>${esc(nome(c))}</h2><p class="tr-z">${esc(x.a)}</p><h3>Faça nesta ordem</h3>${passos(id,g)}</section>
-   <section class="card"><h3>Veja um caso</h3><p class="tr-z"><b>${esc(x.x[0])}</b></p><details class="xmore"><summary>Pense primeiro. Depois abra o raciocínio</summary><p>${esc(x.x[1])}</p></details></section>
-   <section class="card"><h3>Para gravar</h3><ul class="tr-o">${x.g.map(y=>`<li>${esc(y)}</li>`).join('')}</ul><p class="tr-m"><b>Sua ficha:</b> feche os olhos e diga os passos em voz alta. Se travar, volte ao começo da aula.</p><p class="xsmall muted">Quer ler mais? Português Descomplicado, da Flávia Rita: páginas ${esc(p.pg[0])}.${p.pg[1]?` Fichamento para preencher: ${/ /.test(p.pg[1])?'páginas':'página'} ${esc(p.pg[1])} do PDF.`:''}</p></section>
+   <section class="card"><h3>Veja um caso</h3><p class="tr-z"><b>${esc(x.x[0])}</b></p><details class="xmore"><summary>Pense primeiro. Depois abra o raciocínio</summary><p>${esc(x.x[1])}</p></details></section>${p.rl?exemplo(id,g):''}
+   <section class="card"><h3>Para gravar</h3><ul class="tr-o">${x.g.map(y=>`<li>${esc(y)}</li>`).join('')}</ul><p class="tr-m"><b>Sua ficha:</b> feche os olhos e diga os passos em voz alta. Se travar, volte ao começo da aula.</p><p class="xsmall muted">Quer ler mais? ${p.rl?esc(x.l)+(x.l.startsWith('PDF')?', do professor Pedro Campos.':'.'):`Português Descomplicado, da Flávia Rita: páginas ${esc(p.pg[0])}.${p.pg[1]?` Fichamento para preencher: ${/ /.test(p.pg[1])?'páginas':'página'} ${esc(p.pg[1])} do PDF.`:''}`}</p></section>
    <section class="card">${bt}</section><section class="card"><details class="xmore"><summary>Ver a regra completa</summary>${mais}</details></section>`;}
 function aula(){const id=ses.c,g=ses.g,c=CAP[id],f=F[id],z=ZE(id),m=Math.ceil(f.cards.length/2),P=window.__folhaPecas,bt=`<button type="button" class="ps-ok" data-tr="vai">${ses.log.length?'Voltar às questões':`Entendi. Praticar com ${pl(ses.tot,'questão','questões')}`}</button>`;
   if(PT[id])return aulaPT(id,g,bt);
@@ -127,7 +130,7 @@ function mapa(){const d=disc&&POR[disc]?disc:'',rv=Object.keys(CAP).filter(vence
    ${rv.length?`<h3>Rever hoje</h3><ul class="fx-l">${rv.map(i=>bt(i,'r',esc(nome(CAP[i])),esc(curto(CAP[i].d))+' · 5 questões')).join('')}</ul>`:''}
    ${hj.length?`<h3>Do seu plano de hoje</h3><ul class="fx-l">${hj.map(li).join('')}</ul>`:''}</section>`;
   h+=`<section class="card"><h2>Escolha a matéria</h2><div class="bq-ds">${DS.map(x=>{const n=feitos(x),t=POR[x].length*3;return`<button type="button" data-trd="${esc(x)}" aria-pressed="${x===d}"><span>${esc(curto(x))}</span><b>${Math.round(n/t*100)}%</b><small>${D1.includes(x)?'Prioridade · ':''}${POR[x].filter(c=>N(c.id).n>2).length} de ${POR[x].length} tópicos</small><i style="width:${n/t*100}%"></i></button>`;}).join('')}</div></section>`;
-  if(d){const at=prox(d);h+=`<section class="card" id="tr-mapa"><h2>${esc(curto(d))}</h2>${PT[POR[d][0].id]?'<p>A ordem e o jeito de analisar seguem os livros da Flávia Rita: primeiro a palavra, depois a frase, depois o texto. As aulas e os exercícios foram escritos para o app. Colocação pronominal e Interpretação ficam sempre abertas.</p>':''}<ol class="tr-l">${POR[d].map((c,k)=>{const x=N(c.id),ab=aberto(c.id),on=at&&at.id===c.id,n=B.Q().filter(q=>q.cap.id===c.id&&!q.ined).length;
+  if(d){const at=prox(d);h+=`<section class="card" id="tr-mapa"><h2>${esc(curto(d))}</h2>${(PT[POR[d][0].id]||{}).rl?'<p>A ordem e o jeito de pensar seguem os seus 12 PDFs do professor Pedro Campos: primeiro reconhecer o tipo do problema, só depois fazer a conta. As aulas e os exercícios foram escritos para o app. Razão e proporção e Lógica proposicional ficam sempre abertas.</p>':PT[POR[d][0].id]?'<p>A ordem e o jeito de analisar seguem os livros da Flávia Rita: primeiro a palavra, depois a frase, depois o texto. As aulas e os exercícios foram escritos para o app. Colocação pronominal e Interpretação ficam sempre abertas.</p>':''}<ol class="tr-l">${POR[d].map((c,k)=>{const x=N(c.id),ab=aberto(c.id),on=at&&at.id===c.id,n=B.Q().filter(q=>q.cap.id===c.id&&!q.ined).length;
     return`<li class="${x.n>2?'dom':on?'on':ab?'':'fec'}"><span class="tr-n" aria-hidden="true">${x.n>2?'✓':k+1}</span><div><b>${esc(nome(c))}</b><small>${x.n>2?`Dominado${x.v?` · volta ${ddmm(x.v)}`:''}`:ab?`${n?pl(n,'questão real','questões reais')+' no app':'questões reais no Gran'}`:`Abre quando você dominar o tópico ${k}`}</small>
      ${ab?`<div class="tr-g">${[1,2,3].map(g=>{const f=x.n>=g,l=g<=x.n+1;return`<button type="button" class="${f?'ok':l?'ag':''}" data-tri="${c.id}" data-g="${g}"${l?'':' disabled'}>${f?'✓ ':''}${GR[g]}</button>`;}).join('')}</div>`:''}</div></li>`;}).join('')}</ol></section>`;}
   return h+`<section class="card"><details class="xmore"><summary>Como a trilha funciona</summary><p>São cerca de 40 exercícios por tópico: 12 no básico, 14 no médio e 14 no avançado.</p><p>As questões de prova aparecem com o nome do concurso. Os outros são exercícios de treino, feitos para aprender, e trazem esse aviso.</p><p>A divisão das questões de prova em fáceis e difíceis é uma regra do app: tamanho, itens para julgar, caso para analisar. Não é estatística de erros.</p><p>O que você erra volta algumas questões depois. O tópico do seu plano de hoje fica sempre aberto.</p></details></section>`;}
@@ -164,5 +167,5 @@ host.addEventListener('submit',e=>{e.preventDefault();const x=it(),v=leNum(e.tar
 const doc=ST.docStore('progresso/trilha',v=>{st=v||{};if(pronto&&!rodando)tela();});
 try{ses=JSON.parse(localStorage.getItem(KS)||'null');}catch(e){}
 pronto=true;tela();if(B.muda)B.muda(()=>{if(!rodando)tela();});if(window.__plano&&window.__plano.aoMudar)window.__plano.aoMudar(()=>{if(!rodando)tela();});
-window.__trilha={bateria,ses:()=>ses,N,POR,aberto,revisao};
+window.__trilha={treino,TR,bateria,ses:()=>ses,N,POR,aberto,revisao};
 })();

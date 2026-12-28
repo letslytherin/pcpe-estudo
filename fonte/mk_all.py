@@ -59,7 +59,9 @@ def zero_json():
 def port_json():
     import json,sys;sys.path.insert(0,'.');sys.dont_write_bytecode=True
     from port import port
-    return json.dumps(port(rd('trilha_port.txt')),ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
+    o=port(rd('trilha_port.txt'));l=port(rd('trilha_rl.txt'),6,'l');assert not set(o)&set(l) and len(l)==13
+    for c in l.values():c['rl']=1
+    return json.dumps({**o,**l},ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
 def cards_json():
     import json
     o={}
@@ -348,7 +350,7 @@ window.__feed='''+feed_json()+''';
 </script>
 <script>
 window.__zero='''+zero_json()+''';
-'''+'window.__port='+port_json()+';\n'+rd('trilha_treinos.js')+rd('trilha.js')+'''
+'''+'window.__port='+port_json()+';\n'+rd('trilha_treinos.js')+rd('trilha_rl.js')+rd('trilha.js')+'''
 </script>
 <script>
 '''+raiox_json()+'''

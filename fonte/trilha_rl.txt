@@ -1,0 +1,724 @@
+# Trilha de Raciocínio Lógico: a ordem e o jeito de pensar (reconhecer o tipo antes da conta) seguem os PDFs do professor Pedro Campos que a usuária tem; textos, contas e exercícios são próprios.
+# @capítulo  ·  #degrau  ·  L onde ler · A aula · P passos · X caso :: raciocínio · G gravar · Q pergunta  ·  item => certa || erradas :: porquê. As contas sorteadas ficam em trilha_rl.js
+@w1-11
+#1
+L: PDF “Números Reais”, páginas 6 a 15 e 19 a 23
+A: Antes de qualquer conta, você precisa de três coisas: a ordem das operações, a potência e a raiz.
+P: Resolva primeiro o que está entre parênteses. | Depois, potências e raízes. | Depois, vezes e dividir, da esquerda para a direita. | Por último, mais e menos.
+X: 2 + 3 × 4 :: O vezes vem antes: 3 × 4 = 12. Só depois soma: 2 + 12 = 14. Quem soma primeiro acha 20 e erra.
+G: Potência: repete a multiplicação. 2³ = 2 × 2 × 2. | Raiz: é o caminho de volta. | Número diferente de zero elevado a 0 vale 1.
+Q: O que se faz primeiro?
+5 + 2 × 6 => O vezes || O mais || Tanto faz :: Vezes vem antes de mais. Dá 5 + 12 = 17.
+(5 + 2) × 6 => O mais || O vezes || Tanto faz :: Está entre parênteses. Dá 7 × 6 = 42.
+10 − 3² => A potência || O menos || Tanto faz :: Potência vem antes de menos. Dá 10 − 9 = 1.
+√16 + 9 => A raiz || O mais || Tanto faz :: Só o 16 está dentro da raiz. Dá 4 + 9 = 13.
+√(16 + 9) => O mais || A raiz || Tanto faz :: A soma está dentro da raiz. Dá √25 = 5.
+Q: Qual é o sinal do resultado?
+(−3)² => Positivo :: Menos vezes menos dá mais: 9.
+−3² => Negativo :: Sem parênteses, o quadrado pega só o 3: −9.
+(−2)³ => Negativo :: Três vezes o menos: −8.
+(−5) × (−4) => Positivo :: Sinais iguais: +20.
+(−5) × 4 => Negativo :: Sinais diferentes: −20.
+(−5) + (−4) => Negativo :: Dívida mais dívida: −9.
+#2
+L: PDF “Números Reais”, páginas 12 a 22
+A: Agora duas coisas que a banca adora: saber se o número vira fração e juntar potências da mesma base.
+P: Olhe o número escrito com vírgula. | Ele acaba, ou repete um pedaço? É racional: vira fração. | Não acaba e não repete? É irracional. | Nas potências de mesma base: vezes soma os expoentes, dividir subtrai, potência de potência multiplica.
+X: 0,121212… é racional? :: Não acaba, mas repete o 12. Repetiu, vira fração: 12/99. É racional.
+G: Repetiu ou acabou: racional. | Raiz que não dá certinho: irracional. | Expoente negativo: vira “1 sobre”. 2⁻³ = 1/8.
+Q: Racional ou irracional?
+0,333… => Racional :: Repete o 3: é 1/3.
+√2 => Irracional :: Não dá certinho, não acaba e não repete.
+√49 => Racional :: Dá 7. Raiz exata é racional.
+π => Irracional :: Não acaba e não repete.
+2,75 => Racional :: Acaba. É 275/100.
+√10 => Irracional :: Fica entre 3 e 4 e não repete.
+−5 => Racional :: Inteiro também é fração: −5/1.
+1,414 => Racional :: Acaba. √2 só parece com ele.
+Q: O que se faz com os expoentes?
+2⁵ × 2³ => Soma :: 5 + 3: fica 2⁸.
+2⁵ ÷ 2³ => Subtrai :: 5 − 3: fica 2².
+(2⁵)³ => Multiplica :: 5 × 3: fica 2¹⁵.
+2⁵ + 2³ => Nada: calcula cada uma :: Não há regra para soma. 32 + 8 = 40.
+#3
+L: PDF “Números Reais”, páginas 16 a 18, 21 a 30 e 36 a 40
+A: Aqui entram a dízima que demora a repetir, o expoente que é fração, a notação científica e o módulo.
+P: Dízima 0,abbb…: junte até o fim do primeiro pedaço que repete, tire o que não repete. | Embaixo: um 9 para cada algarismo que repete, um 0 para cada um que não repete. | Expoente fração: o de baixo é a raiz, o de cima é a potência. | Módulo é distância: nunca dá negativo.
+X: 0,2333… vira qual fração? :: Junta até o 3: 23. Tira o 2: 21. Embaixo: um 9 e um 0, 90. Fica 21/90 = 7/30.
+G: 8 elevado a 2/3: raiz cúbica de 8 é 2; 2² = 4. | Notação científica: um só algarismo antes da vírgula, vezes 10 elevado a algo. | |x| = 5 tem duas respostas: 5 e −5.
+Q: Certo ou errado?
+√(9 + 16) = √9 + √16 => Errado :: √25 = 5, mas 3 + 4 = 7. Raiz não se separa na soma.
+√(9 × 16) = √9 × √16 => Certo :: √144 = 12 e 3 × 4 = 12. Na multiplicação, pode.
+A soma de dois irracionais é sempre irracional => Errado :: √2 + (−√2) = 0, que é racional.
+45 × 10³ já está em notação científica => Errado :: Tem dois algarismos antes da vírgula. O certo é 4,5 × 10⁴.
+0,00032 = 3,2 × 10⁻⁴ => Certo :: A vírgula andou 4 casas para a direita.
+|x| = −3 não tem solução => Certo :: Distância nunca é negativa.
+|−7| = −7 => Errado :: A distância até o zero é 7.
+0,999… = 1 => Certo :: Pela regra, 9/9 = 1.
+@w2-8
+#1
+L: PDF “Razão e Proporção”, páginas 6 a 11
+A: Razão é comparar duas quantidades dividindo uma pela outra. “2 para 3” quer dizer: de cada 5 partes, 2 são de um e 3 são do outro.
+P: Escreva a razão na ordem em que o texto fala. | Some as partes para saber o total de partes. | Ache quanto vale uma parte. | Multiplique pelas partes de quem a questão pede.
+X: Numa delegacia, há 2 mulheres para cada 3 homens. São 40 pessoas. Quantas mulheres? :: Total de partes: 5. Uma parte: 40 ÷ 5 = 8. Mulheres: 2 × 8 = 16.
+G: Ache UMA parte e o resto sai. | A ordem do texto é a ordem da razão. | 2 para 3 não é 2 de 3. É 2 de 5.
+Q: Que fração do total?
+Razão de homens para mulheres: 1 para 3. Os homens são… => 1/4 do total || 1/3 do total || 3/4 do total :: 1 + 3 = 4 partes. Os homens são 1 delas.
+Razão de homens para mulheres: 2 para 3. As mulheres são… => 3/5 do total || 2/3 do total || 2/5 do total :: 5 partes ao todo, 3 são delas.
+Razão de casos resolvidos para pendentes: 3 para 1. Os resolvidos são… => 3/4 do total || 1/3 do total || 1/4 do total :: 4 partes, 3 resolvidas.
+Dois terços da turma são mulheres. A razão de mulheres para homens é… => 2 para 1 || 2 para 3 || 1 para 2 :: 2 partes de mulheres, sobra 1 de homens.
+Razão de carros para motos: 5 para 2. Para cada 10 carros há… => 4 motos || 2 motos || 7 motos :: Dobrou o 5, dobra o 2.
+Q: Que razão é igual a esta?
+6 para 9 => 2 para 3 || 3 para 2 || 6 para 15 :: Divida os dois por 3.
+10 para 4 => 5 para 2 || 2 para 5 || 10 para 14 :: Divida os dois por 2.
+12 para 36 => 1 para 3 || 3 para 1 || 1 para 4 :: Divida os dois por 12.
+#2
+L: PDF “Razão e Proporção”, páginas 11 a 18
+A: Não comece pela conta. Comece pela cena. Se uma coisa aumenta, a outra aumenta junto ou diminui?
+P: Separe as duas grandezas do problema. | Imagine: aumentou uma, o que acontece com a outra? | Sobem juntas: direta. Multiplica cruzado. | Uma sobe e a outra desce: inversa. Multiplica em linha. | Antes de calcular, diga se a resposta deve ser maior ou menor.
+X: 4 agentes fazem um serviço em 6 dias. E 8 agentes? :: Mais gente, menos dias: inversa. Total de serviço: 4 × 6 = 24. Dividido por 8 agentes: 3 dias. Faz sentido, porque diminuiu.
+G: Mais gente, menos tempo: inversa. | Mais compra, mais dinheiro: direta. | Escala 1:1.000: 1 cm no papel são 1.000 cm de verdade.
+Q: Direta ou inversa?
+Número de agentes e dias para terminar o mesmo serviço => Inversa :: Mais gente, menos dias.
+Litros de gasolina e preço pago => Direta :: Mais litros, mais dinheiro.
+Velocidade e tempo para fazer o mesmo caminho => Inversa :: Mais rápido, menos tempo.
+Velocidade e distância feita em uma hora => Direta :: Mais rápido, mais longe.
+Número de torneiras e tempo para encher o tanque => Inversa :: Mais torneiras, menos tempo.
+Horas de trabalho e laudos prontos => Direta :: Mais horas, mais laudos.
+Número de presos e dias que a mesma comida dura => Inversa :: Mais gente comendo, acaba antes.
+Páginas impressas e folhas gastas => Direta :: Mais páginas, mais folhas.
+Q: A resposta deve ser maior ou menor?
+5 máquinas levam 12 horas. Quanto levam 3 máquinas? => Maior que 12 horas :: Menos máquinas, mais tempo.
+5 máquinas levam 12 horas. Quanto levam 10 máquinas? => Menor que 12 horas :: Mais máquinas, menos tempo.
+A 60 km/h, a viatura leva 12 horas. E a 40 km/h? => Maior que 12 horas :: Mais devagar, mais tempo.
+#3
+L: PDF “Razão e Proporção”, páginas 19 a 24
+A: Quando há três ou mais grandezas, descubra primeiro o tamanho do trabalho: pessoas × horas × dias. Depois tudo vira divisão.
+P: Diga: quem faz, o que é feito, em quanto tempo. | Multiplique quem faz pelo tempo: é o trabalho total. | Veja quanto sai de cada unidade de trabalho. | Aplique na situação nova. | Confira se faz sentido.
+X: 3 peritos, 4 horas por dia, fazem 24 laudos em 2 dias. Quantos fazem 5 peritos, 6 horas, em 1 dia? :: Trabalho: 3 × 4 × 2 = 24 horas de perito para 24 laudos. Cada hora dá 1 laudo. Agora: 5 × 6 × 1 = 30 horas. São 30 laudos.
+G: Horas de pessoa = pessoas × horas × dias. | Partes inversas a 2 e 3: troque e divida em 3 e 2. | Escala em área: o número vai ao quadrado.
+Q: Qual é o primeiro passo?
+Dividir 100 em partes inversas a 2 e 3. => Trocar: dividir em 3 e 2 || Dividir em 2 e 3 || Dividir por 2 e por 3 :: Na inversa, quem tem o número menor leva mais.
+Uma torneira enche em 3 h, outra em 6 h. Quanto tempo as duas juntas? => Ver quanto cada uma enche em 1 hora || Somar 3 + 6 || Tirar a média de 3 e 6 :: Em 1 hora: 1/3 + 1/6 = 1/2. Juntas, 2 horas.
+4 agentes, 6 h por dia, 5 dias. Mudou tudo, menos o serviço. => Achar o total de horas: 4 × 6 × 5 || Somar 4 + 6 + 5 || Dividir 6 por 5 :: 120 horas de agente é o tamanho do serviço.
+A razão de homens para mulheres é 3 para 5 e há 40 pessoas. => Somar as partes: 8 || Multiplicar 3 por 5 || Dividir 40 por 5 :: 8 partes. Cada uma vale 5.
+Q: Certo ou errado?
+Se 2 agentes levam 6 dias, 4 agentes levam 12 dias. => Errado :: Mais gente, menos tempo: 3 dias.
+Escala 1:100. Uma sala de 1 cm² no papel tem 1 m² de verdade. => Certo :: 1 cm vira 1 m. O quadrado vira 1 m por 1 m.
+Duas torneiras juntas podem demorar mais que a mais rápida sozinha. => Errado :: Com ajuda, sempre enche antes.
+Se dobrar os agentes e dobrar o serviço, os dias ficam iguais. => Certo :: O dobro de gente faz o dobro no mesmo tempo.
+@w2-9
+#1
+L: PDF “Porcentagem”, páginas 5 a 8
+A: Por cento é “de cada cem”. A pergunta que resolve quase tudo é: quem é o 100% desta história?
+P: Diga em voz alta quem é o 100%. | Ache 10%: ande a vírgula uma casa. | Monte o que falta: 5% é metade de 10%, 20% é o dobro. | Para saber quantos por cento é: parte dividida pelo todo, vezes 100.
+X: Quanto é 35% de 200? :: 10% é 20. 30% é 60. 5% é 10. Junta: 70.
+G: 50% é metade. 25% é a quarta parte. | 10%: ande a vírgula. 1%: ande duas casas. | Parte ÷ todo × 100.
+Q: Quem é o 100%?
+De 80 presos, 20 são reincidentes. Qual a porcentagem de reincidentes? => 80 || 20 || 60 || 100 :: É o total de presos. 20 ÷ 80 = 25%.
+O preço foi de 50 para 60 reais. Quanto subiu, em %? => 50 || 60 || 10 || 110 :: É o valor do começo. 10 ÷ 50 = 20%.
+O preço caiu de 60 para 45 reais. Quanto caiu, em %? => 60 || 45 || 15 || 105 :: É o valor do começo. 15 ÷ 60 = 25%.
+Dos 30 casos de furto, 12 foram resolvidos. Que % dos furtos foi resolvida? => 30 || 12 || 18 || 42 :: A pergunta fala “dos furtos”. São 30.
+Q: Que número é igual?
+25% => 0,25 || 2,5 || 0,025 || 25 :: 25 dividido por 100.
+7% => 0,07 || 0,7 || 7 || 0,007 :: 7 dividido por 100: duas casas.
+120% => 1,2 || 0,12 || 12 || 120 :: Mais que 100% é mais que 1.
+3/4 => 75% || 34% || 43% || 25% :: 3 ÷ 4 = 0,75.
+0,5% => 0,005 || 0,5 || 0,05 || 5 :: 0,5 dividido por 100.
+#2
+L: PDF “Porcentagem”, páginas 8 a 13
+A: Aumento e desconto viram um só número, o fator. Você multiplica por ele e pronto.
+P: Subiu? O fator é 1 mais a taxa. 20% a mais: 1,20. | Caiu? O fator é 1 menos a taxa. 20% a menos: 0,80. | Valor novo = valor antigo × fator. | Quer o valor antigo? Divida pelo fator.
+X: Depois de um aumento de 25%, o colete custa 500 reais. Quanto custava? :: 500 não é o 100%. É 125%. 500 ÷ 1,25 = 400 reais.
+G: Subiu p%: 1 + p. Caiu p%: 1 − p. | Para voltar, divida pelo fator. | Nunca tire a porcentagem do valor já aumentado.
+Q: Por quanto se multiplica?
+Aumento de 15% => 1,15 || 0,15 || 0,85 || 15 :: 100% + 15% = 115%.
+Desconto de 15% => 0,85 || 0,15 || 1,15 || 15 :: 100% − 15% = 85%.
+Aumento de 8% => 1,08 || 1,8 || 0,08 || 0,92 :: 100% + 8% = 108%.
+Desconto de 40% => 0,6 || 0,4 || 1,4 || 0,04 :: Sobram 60%.
+Aumento de 100% => 2 || 1 || 100 || 1,1 :: Subir 100% é dobrar.
+Aumento de 150% => 2,5 || 1,5 || 15 || 0,5 :: 100% + 150% = 250%.
+Q: O que aconteceu com o preço?
+Foi multiplicado por 1,3 => Subiu 30% || Subiu 130% || Subiu 3% || Caiu 30% :: 1,3 é 100% + 30%.
+Foi multiplicado por 0,78 => Caiu 22% || Caiu 78% || Subiu 78% || Caiu 0,78% :: Ficou em 78%. Faltam 22%.
+Foi multiplicado por 3 => Subiu 200% || Subiu 300% || Subiu 3% || Subiu 30% :: 3 é 300%. Tirando o 100% do começo, subiu 200%.
+Foi multiplicado por 0,05 => Caiu 95% || Caiu 5% || Subiu 5% || Caiu 0,5% :: Ficou em 5%.
+#3
+L: PDF “Porcentagem”, páginas 10, 11 e 13 a 19
+A: Dois aumentos seguidos não se somam: se multiplicam. O segundo pega o valor que já mudou.
+P: Escreva o fator de cada mudança. | Multiplique os fatores. | Compare com 1: passou é aumento, faltou é queda. | O texto só tem porcentagens? Finja que o total é 100.
+X: Subiu 20% e depois caiu 20%. Voltou ao começo? :: 1,20 × 0,80 = 0,96. Ficou em 96%: caiu 4%. Não voltou.
+G: Sucessivos: multiplique, não some. | De 10% para 15%: subiu 5 pontos, mas 50% da taxa. | Só porcentagem no texto? Finja 100.
+Q: No final, o que aconteceu?
+Subiu 10% e depois subiu 10% => Subiu 21% || Subiu 20% || Subiu 11% || Subiu 100% :: 1,1 × 1,1 = 1,21.
+Subiu 50% e depois caiu 50% => Caiu 25% || Ficou igual || Subiu 25% || Caiu 50% :: 1,5 × 0,5 = 0,75.
+Caiu 10% e depois caiu 20% => Caiu 28% || Caiu 30% || Caiu 2% || Caiu 72% :: 0,9 × 0,8 = 0,72.
+Subiu 25% e depois caiu 20% => Ficou igual || Subiu 5% || Caiu 5% || Subiu 45% :: 1,25 × 0,8 = 1.
+Subiu 100% e depois caiu 50% => Ficou igual || Subiu 50% || Caiu 50% || Subiu 150% :: 2 × 0,5 = 1.
+Q: Onde está o erro?
+“A taxa foi de 20% para 25%: subiu 5%.” => Subiu 5 pontos percentuais, ou 25% || Subiu 20% || Não há erro || Subiu 45% :: 5 ÷ 20 = 25%.
+“Subiu 25%. Para voltar, basta cair 25%.” => Para voltar, basta cair 20% || Não há erro || Precisa cair 50% || Precisa cair 75% :: 1 ÷ 1,25 = 0,80.
+“Subiu 30% e depois 20%: foram 50%.” => Foram 56% || Foram 10% || Não há erro || Foram 60% :: 1,3 × 1,2 = 1,56.
+“São 5 furtos para cada roubo, então roubos são 1/5 do total.” => Roubos são 1/6 do total || Roubos são 1/4 do total || Não há erro || Roubos são 5/6 :: 1 + 5 = 6 partes.
+@w3-10
+#1
+L: PDF “Equações e Sistemas”, páginas 5 a 10
+A: Equação é uma balança. O que você faz de um lado, faz do outro. O x é só o número escondido.
+P: Diga o que a pergunta quer. Chame isso de x. | Troque cada pedaço da frase por conta. | Junte os x de um lado e os números do outro. | Trocou de lado, troca a operação. | Ponha a resposta na frase e confira.
+X: Um número mais o seu dobro dá 27. Qual é? :: Número: x. Dobro: 2x. Juntos: 3x = 27. x = 9. Confere: 9 + 18 = 27.
+G: Mais vira menos, vezes vira dividir. | Dobro: 2x. Triplo: 3x. Metade: x/2. | Conferir leva 5 segundos.
+Q: Como se escreve?
+O dobro de um número => 2x || x + 2 || x² || x/2 :: Dobro é duas vezes.
+Um número aumentado em 5 => x + 5 || 5x || x − 5 || x⁵ :: Aumentar é somar.
+A metade de um número => x/2 || 2x || x − 2 || 2/x :: Metade é dividir por 2.
+O triplo de um número, menos 4 => 3x − 4 || 3(x − 4) || x³ − 4 || 4 − 3x :: Primeiro o triplo, depois tira 4.
+O triplo da diferença entre um número e 4 => 3(x − 4) || 3x − 4 || x − 12 || 3 − 4x :: A diferença vem inteira, entre parênteses.
+O quadrado de um número => x² || 2x || x + 2 || √x :: É ele vezes ele mesmo.
+Q: Qual é o próximo passo?
+x + 7 = 12 => Tirar 7 dos dois lados || Somar 7 dos dois lados || Dividir por 7 :: x = 5.
+3x = 21 => Dividir por 3 || Tirar 3 || Multiplicar por 3 :: x = 7.
+x/4 = 5 => Multiplicar por 4 || Dividir por 4 || Tirar 4 :: x = 20.
+x − 9 = 1 => Somar 9 dos dois lados || Tirar 9 dos dois lados || Dividir por 9 :: x = 10.
+#2
+L: PDF “Equações e Sistemas”, páginas 8 a 10 e 20 a 24
+A: Agora o x aparece dos dois lados, dentro de fração, ou vem com um y junto.
+P: Tem fração? Multiplique tudo pelo número de baixo. | Tem parênteses? O número de fora multiplica todos de dentro. | x dos dois lados? Leve todos para um lado só. | Duas letras? Você precisa de duas equações: some, subtraia ou troque uma pela outra.
+X: x + y = 10 e x − y = 4 :: Some as duas: o y some. 2x = 14, x = 7. Então y = 3.
+G: 3(x + 2) = 3x + 6, e não 3x + 2. | Duas letras, duas equações. | Somar elimina quando os sinais são opostos.
+Q: Está certo ou tem erro?
+4(x + 3) = 4x + 3 => Tem erro :: O 4 multiplica o 3 também: 4x + 12.
+2x + 3x = 5x => Está certo :: São da mesma família.
+2x + 3 = 5x => Tem erro :: 3 não tem x. Não se junta com 2x.
+−(x − 5) = −x + 5 => Está certo :: O menos troca o sinal de todos.
+−(x + 2) = −x + 2 => Tem erro :: O certo é −x − 2.
+x/2 + x/2 = x => Está certo :: Duas metades fazem um inteiro.
+Q: Qual é o caminho mais curto?
+x + y = 20 e x − y = 6 => Somar as duas || Subtrair e dividir por 3 || Chutar valores :: O y some: 2x = 26.
+y = 2x e x + y = 30 => Trocar y por 2x || Somar as duas || Multiplicar tudo por 30 :: x + 2x = 30, x = 10.
+3x + y = 17 e x + y = 7 => Subtrair as duas || Somar as duas || Multiplicar as duas :: O y some: 2x = 10.
+#3
+L: PDF “Equações e Sistemas”, páginas 10 a 26
+A: O avançado é montar o sistema a partir da história. E, na equação com x², olhar o delta antes de sair calculando.
+P: Dê uma letra para cada coisa escondida. | Escreva uma equação para cada informação. | Antes de resolver, veja se somar ou subtrair já dá o que se pede. | Se tem x²: ache a, b e c. Delta = b² − 4ac. | Confira se a resposta cabe na história (idade não é negativa).
+X: 2 coletes e 3 rádios custam 130. 3 coletes e 2 rádios custam 120. Quanto custa 1 colete com 1 rádio? :: Some tudo: 5 coletes e 5 rádios, 250. Divida por 5: 50. Nem precisou achar cada preço.
+G: Inequação: multiplicou ou dividiu por negativo, o sinal vira. | Delta positivo: duas raízes. Zero: uma. Negativo: nenhuma real. | Soma das raízes: −b/a. Produto: c/a. | Às vezes a questão pede a soma, não cada um.
+Q: Quantas soluções reais?
+x² − 9 = 0 => Duas :: x = 3 e x = −3.
+x² + 9 = 0 => Nenhuma :: Quadrado nunca dá −9.
+x² − 6x + 9 = 0 => Uma :: Delta = 36 − 36 = 0. x = 3.
+x² − 5x + 6 = 0 => Duas :: Delta = 25 − 24 = 1. São 2 e 3.
+x² + x + 1 = 0 => Nenhuma :: Delta = 1 − 4 = −3.
+x² − 7x = 0 => Duas :: x(x − 7) = 0. São 0 e 7.
+Q: Inequação: qual é a solução?
+2x > 10 => x > 5 || x < 5 || x > 8 || x = 5 :: Divide por 2. Número positivo não vira o sinal.
+−2x > 10 => x < −5 || x > −5 || x < 5 || x > 5 :: Dividiu por número negativo, o sinal vira.
+x − 3 < 4 => x < 7 || x > 7 || x < 1 || x > 1 :: Soma 3 dos dois lados.
+5 − x > 2 => x < 3 || x > 3 || x < −3 || x > −3 :: −x > −3. Troca o sinal de tudo e vira o maior em menor.
+Q: O que diz este sistema?
+x + y = 5 e 2x + 2y = 10 => Tem infinitas soluções :: A segunda é a primeira dobrada. É a mesma coisa.
+x + y = 5 e x + y = 8 => Não tem solução :: A mesma soma não pode dar 5 e 8.
+x + y = 5 e x − y = 1 => Tem uma solução :: x = 3 e y = 2.
+x + y = 5 e 3x + 3y = 20 => Não tem solução :: A primeira triplicada daria 15, não 20.
+@w4-9
+#1
+L: PDF “Funções – Parte I”, páginas 6 a 10 e 16
+A: Função é uma máquina. Entra um número, sai um número. E para cada entrada sai uma resposta só.
+P: Veja a regra da máquina: f(x) = 3x + 2. | Troque o x pelo número que entrou. | Faça o vezes primeiro. | Depois some ou tire.
+X: f(x) = 3x + 2. Quanto é f(5)? :: Entrou 5. 3 × 5 = 15. 15 + 2 = 17. Então f(5) = 17.
+G: f(5) quer dizer “a saída quando entra 5”. | O número sozinho é o ponto de partida: f(0). | Cada entrada tem uma saída só.
+Q: É função?
+Cada pessoa e a sua data de nascimento => É função :: Cada pessoa tem uma data só.
+Cada mãe e os seus filhos => Não é função :: Uma mãe pode ter vários: várias saídas.
+Cada produto e o seu preço na loja => É função :: Um produto, um preço.
+Cada número e o seu dobro => É função :: Só existe um dobro.
+Cada mês e as pessoas que nasceram nele => Não é função :: Um mês leva a várias pessoas.
+Dois alunos com a mesma nota: aluno e nota => É função :: Entradas diferentes podem ter a mesma saída.
+Q: Um táxi cobra 6 reais fixos e 3 reais por km. O que é cada número?
+O 6 => A parte fixa, paga até com 0 km :: Não depende de quanto anda.
+O 3 => O quanto aumenta a cada km :: Vai junto com o x.
+O x => A quantidade de km :: É o que entra na máquina.
+#2
+L: PDF “Funções – Parte I”, páginas 16 a 23
+A: Na função afim, f(x) = ax + b, o a é o ritmo e o b é a partida. O desenho é uma reta.
+P: Olhe o a: positivo sobe, negativo desce. | Olhe o b: é onde a reta corta o eixo y. | Quer onde corta o eixo x? Faça a conta dar zero. | Tem dois pontos? Ritmo = quanto y mudou ÷ quanto x mudou.
+X: A reta passa por (1, 5) e (3, 11). Qual é o ritmo? :: y foi de 5 para 11: mudou 6. x foi de 1 para 3: mudou 2. 6 ÷ 2 = 3.
+G: a é o ritmo, b é a partida. | Raiz: onde f(x) = 0. | Ritmo = mudança de y ÷ mudança de x.
+Q: A reta sobe ou desce?
+f(x) = 4x − 10 => Sobe :: O número do x é positivo.
+f(x) = 10 − 2x => Desce :: O número do x é −2.
+f(x) = −x + 100 => Desce :: O número do x é −1.
+f(x) = x/2 − 3 => Sobe :: O número do x é meio, positivo.
+f(x) = 7 => Fica reta, sem subir nem descer :: Não tem x: é constante.
+Q: Onde a reta corta o eixo y?
+f(x) = 6x − 12 => Em −12 || Em 6 || Em 12 || Em 2 :: Com x = 0, sobra −12.
+f(x) = 9 − 3x => Em 9 || Em −3 || Em 3 || Em −9 :: Com x = 0, sobra 9.
+f(x) = 3x => Em 0 || Em 3 || Em 1 || Em −3 :: Com x = 0, dá 0.
+f(x) = 2(x + 4) => Em 8 || Em 4 || Em 2 || Em −4 :: Com x = 0: 2 × 4.
+#3
+L: PDF “Funções – Parte I”, páginas 11 a 15 e 24 a 30
+A: Função composta é uma máquina ligada na outra: a saída da primeira entra na segunda. A inversa é a máquina que desfaz.
+P: Composta f(g(x)): comece pela de dentro. | Pegue a resposta e coloque na de fora. | Inversa: o que foi feito por último é desfeito primeiro. | Dois planos para comparar? Iguale as duas contas.
+X: f(x) = 2x e g(x) = x + 3. f(g(4)) é igual a g(f(4))? :: f(g(4)): 4 + 3 = 7, vezes 2 = 14. g(f(4)): 8 + 3 = 11. Não é igual. A ordem importa.
+G: De dentro para fora. | f(g(x)) quase nunca é g(f(x)). | Inversa desfaz de trás para a frente. Não é 1 dividido por f.
+Q: Qual é a inversa?
+f(x) = x + 4 => x − 4 || x + 4 || 4 − x || 1/(x + 4) :: Desfaz o mais 4.
+f(x) = 3x => x/3 || 3/x || −3x || x − 3 :: Desfaz o vezes 3.
+f(x) = 2x + 6 => (x − 6)/2 || x/2 − 6 || 6 − 2x || (x + 6)/2 :: Primeiro tira 6, depois divide por 2.
+f(x) = x/5 => 5x || 5/x || x − 5 || x/25 :: Desfaz o dividir por 5.
+f(x) = x/2 − 1 => 2(x + 1) || 2x + 1 || 2x − 1 || (x + 1)/2 :: Primeiro soma 1, depois dobra.
+Q: Certo ou errado?
+Se f(3) = 10, então a inversa leva 10 de volta ao 3. => Certo :: A inversa faz o caminho de volta.
+Para ter inversa, duas entradas podem ter a mesma saída. => Errado :: Na volta, a máquina não saberia para qual ir.
+Em f(x) = 1/(x − 2), o x não pode ser 2. => Certo :: Daria divisão por zero.
+Se f sempre sobe, então x maior dá f(x) maior. => Certo :: É isso que “crescente” quer dizer.
+f(g(x)) quer dizer f(x) vezes g(x). => Errado :: Quer dizer: a saída de g entra em f.
+@w4-10
+#1
+L: PDF “Funções – Parte II”, páginas 5, 6, 12, 13, 19 e 20
+A: São três ideias. Com x², o desenho é uma curva em U. Com x no expoente, o número multiplica sem parar. O logaritmo pergunta: qual é o expoente?
+P: Ache onde está o x. | x²: é quadrática, curva em U. | x no alto, como expoente: é exponencial. | log: leia “qual expoente?”. log de 8 na base 2: 2 elevado a quanto dá 8?
+X: Quanto é log de 81 na base 3? :: 3 elevado a quanto dá 81? 3, 9, 27, 81: quatro vezes. A resposta é 4.
+G: x²: U. Número do x² positivo: U de sorriso. Negativo: U virado, triste. | Log é expoente. | Log de 1 é sempre 0.
+Q: Que tipo de função é?
+f(x) = 2ˣ => Exponencial :: O x está no expoente.
+f(x) = x² => Quadrática :: O x está ao quadrado.
+f(x) = 5 − 3x + x² => Quadrática :: O maior expoente do x é 2.
+f(x) = 100 × 1,1ˣ => Exponencial :: O x está no expoente.
+f(x) = 2x + 1 => Afim :: O x está sozinho, sem quadrado.
+f(x) = 3ˣ⁺¹ => Exponencial :: O x está no expoente.
+Q: Curva de sorriso ou curva triste?
+f(x) = x² − 4x => Sorriso: tem valor mínimo :: Número do x² positivo.
+f(x) = −x² + 6x => Triste: tem valor máximo :: Número do x² negativo.
+f(x) = 8 − 2x² => Triste: tem valor máximo :: O x² vem com −2.
+f(x) = 3x² − 100 => Sorriso: tem valor mínimo :: O −100 não manda na curva. Manda o 3.
+#2
+L: PDF “Funções – Parte II”, páginas 6 a 10, 13 a 16 e 20 a 22
+A: Na curva, procure as raízes (onde corta o chão) e o vértice (a ponta). Na exponencial, olhe a base. No log, use as três regras.
+P: Raízes: iguale a zero e use o delta. | Vértice: o x da ponta fica em −b ÷ 2a. | Base maior que 1 cresce. Entre 0 e 1, cai. | Log: vezes vira mais, dividir vira menos, expoente desce para a frente.
+X: Em f(x) = x² − 6x + 5, em que x fica a ponta? :: −b é 6. 2a é 2. 6 ÷ 2 = 3. E as raízes, 1 e 5, ficam à mesma distância do 3.
+G: A ponta fica no meio das raízes. | log(a × b) = log a + log b. | log(a + b) NÃO se separa.
+Q: Certo ou errado?
+log(3 × 5) = log 3 + log 5 => Certo :: Vezes vira mais.
+log(3 + 5) = log 3 + log 5 => Errado :: Não existe regra para a soma. É log 8.
+log(7²) = 2 × log 7 => Certo :: O expoente desce para a frente.
+log(20 ÷ 4) = log 20 − log 4 => Certo :: Dividir vira menos.
+Log de número negativo não existe nos reais => Certo :: Potência de base positiva nunca dá negativo.
+Se as raízes são 2 e 8, a ponta está em x = 6 => Errado :: Fica no meio: x = 5.
+Q: Cresce ou diminui quando o x aumenta?
+f(x) = 3ˣ => Cresce :: A base é maior que 1.
+f(x) = (1/2)ˣ => Diminui :: Vai pela metade a cada passo.
+f(x) = 100 × 0,9ˣ => Diminui :: Perde 10% a cada passo.
+f(x) = 50 × 1,05ˣ => Cresce :: Ganha 5% a cada passo.
+f(x) = 2⁻ˣ => Diminui :: É o mesmo que (1/2)ˣ.
+#3
+L: PDF “Funções – Parte II”, páginas 7 a 12 e 16 a 23
+A: Na prova, o tema vem numa história: lucro máximo, bactérias, temperatura do corpo. Primeiro descubra o que pedem: a ponta, a raiz ou o expoente.
+P: “Máximo” ou “mínimo”: procure a ponta. | “Quando zera”: procure as raízes. | “A cada tanto tempo multiplica por”: é exponencial. Conte quantos passos cabem. | Mesma altura em dois pontos? A ponta está no meio deles. | Bases iguais? Iguale os expoentes.
+X: Uma população dobra a cada 3 horas. Em 12 horas, fica quantas vezes maior? :: 12 ÷ 3 = 4 passos. 2 × 2 × 2 × 2 = 16 vezes. Não é 8, porque dobrar 4 vezes não é multiplicar por 8.
+G: Passos = tempo ÷ tamanho do passo. | Dois aumentos de 20%: 1,2 × 1,2 = 1,44. | Curva é espelhada em volta da ponta.
+Q: O que a questão está pedindo?
+“Em que instante a bola atinge a altura máxima?” => O x da ponta :: O instante é o x.
+“Qual é a altura máxima da bola?” => O valor na ponta :: A altura é o y da ponta.
+“Quando a bola toca o chão?” => A raiz :: No chão, a altura é zero.
+“Qual é a altura no momento do chute?” => O valor em x = 0 :: É o começo.
+“Que preço dá o maior lucro?” => O x da ponta :: O preço é o que entra.
+“Qual é o maior lucro possível?” => O valor na ponta :: O lucro é o que sai.
+Q: Qual é o caminho?
+2ˣ = 32 => Escrever 32 como 2⁵ || Dividir 32 por 2 || Tirar a raiz de 32 :: Bases iguais: x = 5.
+4ˣ = 8 => Escrever tudo na base 2 || Dividir 8 por 4 || Não tem solução :: 2²ˣ = 2³. x = 1,5.
+2ˣ = 7 => Usar logaritmo || Dividir 7 por 2 || Não tem solução :: 7 não é potência exata de 2.
+2ˣ = −4 => Não tem solução real || x = −2 || Usar logaritmo :: Potência de 2 nunca é negativa.
+@w5-10
+#1
+L: PDF “Análise Combinatória”, páginas 6 a 20
+A: Contar sem listar: desenhe um quadradinho para cada escolha e escreva dentro quantas opções há.
+P: Quantas escolhas vou fazer? Desenhe um espaço para cada. | O que é cada escolha? | Quantas opções há em cada espaço? | As escolhas acontecem juntas (E)? Multiplique. | É uma ou outra (OU)? Some.
+X: 3 camisas, 2 calças e 2 sapatos. Quantas roupas? :: Três espaços: 3, 2 e 2. Usa camisa E calça E sapato: 3 × 2 × 2 = 12.
+G: E multiplica. OU soma. | 5! = 5 × 4 × 3 × 2 × 1 = 120. | 0! = 1.
+Q: Soma ou multiplica?
+Escolher um agente E um escrivão para o plantão => Multiplica :: As duas escolhas acontecem.
+Escolher um agente OU um escrivão para falar => Soma :: Só uma pessoa será escolhida.
+Montar um prato com arroz, uma carne e uma salada => Multiplica :: Tudo vai no mesmo prato.
+Beber um suco ou um refrigerante => Soma :: Só uma bebida.
+Senha com uma letra e depois um número => Multiplica :: A senha tem os dois.
+Ir de ônibus (3 linhas) ou de metrô (2 linhas) => Soma :: Vai por um só.
+Ir por uma de 3 estradas e voltar por uma de 2 => Multiplica :: Vai E volta.
+Q: Quanto é?
+3! => 6 || 3 || 9 || 12 :: 3 × 2 × 1.
+4! => 24 || 16 || 12 || 10 :: 4 × 3 × 2 × 1.
+0! => 1 || 0 || 10 || Não existe :: É 1 por convenção.
+5! ÷ 4! => 5 || 1 || 20 || 1,25 :: 5 × 4! ÷ 4!. Sobra o 5.
+#2
+L: PDF “Análise Combinatória”, páginas 20 a 30
+A: Agora o teste da troca. Escolhi Ana e Bia. Se eu trocar as duas de lugar, muda alguma coisa?
+P: Vou usar todos? É permutação: fatorial. | Vou usar só alguns? Faça o teste da troca. | Trocou e mudou: a ordem importa. Multiplique as opções (arranjo). | Trocou e deu na mesma: a ordem não importa. Multiplique e divida pelas repetições (combinação).
+X: 5 agentes. Quantas duplas de ronda? :: Ana e Bia é a mesma dupla que Bia e Ana. A ordem não importa. 5 × 4 = 20, dividido por 2 = 10.
+G: Todos em ordem: permutação. | Alguns, com cargo ou lugar: arranjo. | Alguns, só um grupo: combinação.
+Q: Permutação, arranjo ou combinação?
+Colocar 6 pessoas em fila => Permutação :: Usa todas, e a ordem importa.
+Escolher 3 de 10 peritos para uma comissão => Combinação :: Trocar os três não muda a comissão.
+Dar ouro, prata e bronze entre 8 atletas => Arranjo :: Usa 3, e a ordem muda o prêmio.
+Escolher chefe e vice entre 7 agentes => Arranjo :: Trocar os dois muda tudo.
+Escolher 4 livros, entre 9, para levar na viagem => Combinação :: Só importa quais livros.
+Embaralhar as letras da palavra VIDA => Permutação :: Usa todas as letras.
+Senha de 3 algarismos diferentes => Arranjo :: 123 não é 321.
+Escolher 5 jogadores de um grupo de 12, sem posição => Combinação :: É só um grupo.
+Q: Qual é a conta?
+Dupla entre 6 pessoas => 6 × 5 ÷ 2 || 6 × 5 || 6 × 6 || 6 + 5 :: A ordem não importa.
+Chefe e vice entre 6 pessoas => 6 × 5 || 6 × 5 ÷ 2 || 6 × 6 || 6! :: A ordem importa, e ninguém ocupa os dois.
+Senha de 2 algarismos, podendo repetir => 10 × 10 || 10 × 9 || 10 × 9 ÷ 2 || 10 + 10 :: Pode repetir: 10 de novo.
+#3
+L: PDF “Análise Combinatória”, páginas 13 a 18, 21, 22 e 30 a 32
+A: Aqui a banca põe condições: juntos, separados, pelo menos um, letra repetida. Cada uma tem um truque.
+P: Juntos: amarre e conte como um só. Depois, embaralhe por dentro. | Separados: total menos os juntos. | Pelo menos um: total menos nenhum. | Letra repetida: divida pelo fatorial de cada repetição. | Mesa redonda: um senta e trava. Embaralhe os outros.
+X: Ana, Beto, Caio e Duda em fila, com Ana e Beto juntos. Quantas filas? :: Amarre os dois: viram 3 blocos, 3! = 6. Por dentro, AB ou BA: 2. Total: 12.
+G: Difícil contar o que quero? Conte o contrário e tire do total. | Banana: 6! ÷ (3! × 2!). | Mesa redonda com n: (n − 1)!.
+Q: Qual é o truque?
+“… de modo que Ana e Bia fiquem juntas” => Amarrar as duas e contar como uma :: Depois multiplica por 2.
+“… de modo que Ana e Bia não fiquem juntas” => Total menos os casos em que estão juntas :: É o contrário.
+“… com pelo menos uma mulher” => Total menos os grupos sem mulher :: O contrário de pelo menos uma é nenhuma.
+“Quantos anagramas tem ARARA?” => Dividir pelas letras repetidas :: Trocar um A por outro A não muda nada.
+“… ao redor de uma mesa redonda” => Travar um e embaralhar os outros :: Girar todos não cria mesa nova.
+“… em que Ana não participa da equipe” => Tirar Ana e escolher entre os outros :: Um a menos na lista.
+“… em que Ana participa com certeza” => Colocar Ana e escolher só os que faltam :: Um lugar já está ocupado.
+Q: Quantos são?
+Anagramas de OVO => 3 || 6 || 2 || 9 :: 3! ÷ 2! = 3: OVO, OOV, VOO.
+4 pessoas em mesa redonda => 6 || 24 || 4 || 12 :: (4 − 1)! = 6.
+Duplas entre 4 pessoas, com Ana certa => 3 || 6 || 4 || 12 :: Falta só o par dela: 3 opções.
+@w8-9
+#1
+L: PDF “Raciocínio Sequencial”, páginas 6 a 15
+A: Antes de testar contas, olhe a sequência inteira: ela sobe, desce, repete ou balança?
+P: Sobe, desce, repete ou balança? | Escreva a diferença entre um número e o próximo. | Diferença igual: é soma (PA). | Não é igual? Veja se está multiplicando (PG). | Teste a regra em todos os números, até no último.
+X: 3, 6, 12, 24, … :: Diferenças: 3, 6, 12. Não são iguais. Mas cada um é o dobro do anterior. O próximo é 48.
+G: PA: soma sempre o mesmo. | PG: multiplica sempre pelo mesmo. | Regra boa explica TODOS os números.
+Q: PA, PG ou nenhuma?
+4, 7, 10, 13 => PA :: Soma 3 sempre.
+2, 6, 18, 54 => PG :: Multiplica por 3 sempre.
+1, 4, 9, 16 => Nenhuma :: As diferenças são 3, 5 e 7. São os quadrados.
+20, 15, 10, 5 => PA :: Tira 5 sempre: razão −5.
+80, 40, 20, 10 => PG :: Vai pela metade: razão 1/2.
+1, 1, 2, 3, 5 => Nenhuma :: Cada um é a soma dos dois anteriores.
+5, 5, 5, 5 => PA e PG ao mesmo tempo :: Soma 0 e multiplica por 1.
+Q: Qual é o próximo?
+A, C, E, G, … => I || H || J || F :: Pula uma letra.
+Z, X, V, T, … => R || S || Q || U :: Volta pulando uma.
+2, 3, 5, 8, 12, … => 17 || 16 || 15 || 18 :: Soma 1, 2, 3, 4 e agora 5.
+1, 2, 4, 7, 11, … => 16 || 15 || 14 || 22 :: Soma 1, 2, 3, 4 e agora 5.
+100, 90, 81, 73, … => 66 || 64 || 63 || 65 :: Tira 10, 9, 8 e agora 7.
+#2
+L: PDF “Raciocínio Sequencial”, páginas 14 a 20 e 24 a 30
+A: Agora três ferramentas: pular direto para um termo distante, separar duas filas misturadas e usar o resto da divisão quando repete.
+P: Termo distante da PA: primeiro + (posição − 1) × razão. | Sequência estranha? Separe as posições ímpares das pares. | Repete um bloco? Divida a posição pelo tamanho do bloco e olhe o resto. | Resto zero é o ÚLTIMO do bloco.
+X: Azul, branco, cinza, azul, branco, cinza… Qual é a 50ª cor? :: O bloco tem 3. 50 ÷ 3 = 16 e sobra 2. A segunda cor é branco.
+G: Do 1º ao 10º são 9 pulos, não 10. | Resto 0: último do bloco. | Balançou? São duas filas.
+Q: O bloco é A, B, C, D e se repete. Qual é a letra?
+Posição 9 => A :: 9 ÷ 4 sobra 1.
+Posição 10 => B :: 10 ÷ 4 sobra 2.
+Posição 15 => C :: 15 ÷ 4 sobra 3.
+Posição 20 => D :: Sobra 0: é o último do bloco.
+Posição 101 => A :: 101 ÷ 4 sobra 1.
+Posição 78 => B :: 78 ÷ 4 sobra 2.
+Posição 44 => D :: Sobra 0: é o último.
+Q: Que ferramenta usar?
+“Qual é o 100º termo de 5, 8, 11, …?” => Fórmula do termo da PA :: Soma sempre 3.
+“1, 10, 3, 20, 5, 30, …” => Separar em duas filas :: 1, 3, 5 e 10, 20, 30.
+“Hoje é terça. Que dia será daqui a 100 dias?” => Resto da divisão :: A semana repete de 7 em 7.
+“Verde, amarelo, vermelho, verde, …: qual é a 80ª cor?” => Resto da divisão :: Repete de 3 em 3.
+“2, 50, 4, 45, 6, 40, …” => Separar em duas filas :: 2, 4, 6 e 50, 45, 40.
+#3
+L: PDF “Raciocínio Sequencial”, páginas 14 a 18, 21 a 23 e 28 a 33
+A: No avançado, a banca pede somas longas ou dá uma regra em que cada número nasce do anterior.
+P: Leia a regra e escreva os primeiros termos no papel. | “Ao todo” pede a SOMA. “No 10º dia” pede o TERMO. | Soma da PA: (primeiro + último) × quantos ÷ 2. | Regra que usa o anterior: vá um por um, sem pular. | Procure se algo começa a repetir.
+X: Some 1 + 2 + 3 + … + 100. :: Primeiro mais último: 101. São 100 números, 50 pares. 101 × 50 = 5.050.
+G: Quantos termos: (último − primeiro) ÷ razão + 1. | Termo do meio × quantos = soma, na PA. | Regra que depende do anterior: escreva tudo.
+Q: A questão pede o termo ou a soma?
+“Quantos boletins fez no 12º dia?” => O termo :: É um dia só.
+“Quantos boletins fez nos 12 primeiros dias?” => A soma :: São todos os dias juntos.
+“Quanto pagou ao todo nas 10 parcelas?” => A soma :: “Ao todo” junta tudo.
+“Qual foi o valor da última parcela?” => O termo :: É uma parcela só.
+“Quantas emissões haverá em junho?” => O termo :: É um mês só.
+“Quantas emissões haverá de janeiro a junho?” => A soma :: São seis meses juntos.
+Q: Qual é o próximo?
+1, 3, 7, 15, 31, … => 63 || 62 || 47 || 61 :: Dobra e soma 1.
+3, 6, 7, 14, 15, 30, … => 31 || 60 || 45 || 32 :: Dobra, soma 1, dobra, soma 1.
+2, 3, 6, 18, 108, … => 1.944 || 324 || 216 || 126 :: Cada um é o produto dos dois anteriores: 18 × 108.
+1, 4, 9, 16, 25, … => 36 || 34 || 30 || 49 :: São os quadrados: 6 × 6.
+2, 6, 12, 20, 30, … => 42 || 40 || 36 || 44 :: As diferenças são 4, 6, 8, 10 e agora 12.
+@w8-10
+#1
+L: PDF “Lógica Proposicional”, páginas 4 a 14
+A: Proposição é uma frase que dá para julgar: verdade ou mentira. Os conectivos juntam frases, e cada um tem uma regra só.
+P: Pergunte: posso julgar esta frase como certa ou falsa? Se pode, é proposição. | Ache a palavra que junta: e, ou, se… então, se e somente se. | Dê V ou F para cada parte. | Aplique a regra do conectivo.
+X: “Se chover, eu levo guarda-chuva.” Choveu e eu não levei. A frase é V ou F? :: É uma promessa. A condição aconteceu e eu não cumpri. Promessa quebrada: falsa. É o único caso em que o “se… então” é falso.
+G: E: uma falsa já derruba tudo. | OU: uma verdadeira já salva. | SE… ENTÃO: só cai na promessa quebrada (V na frente, F atrás). | SE E SOMENTE SE: as duas iguais, verdadeira. | OU… OU: as duas diferentes, verdadeira.
+Q: Isto é proposição?
+O laudo ficou pronto ontem. => É proposição :: Dá para julgar.
+Entregue o laudo hoje! => Não é proposição :: É uma ordem.
+O laudo já ficou pronto? => Não é proposição :: É uma pergunta.
+Sete é maior que dez. => É proposição :: É falsa, mas dá para julgar.
+Que laudo bonito! => Não é proposição :: É exclamação.
+x + 2 = 5 => Não é proposição :: Depende do x. É sentença aberta.
+Recife é a capital de Pernambuco. => É proposição :: Dá para julgar: é verdadeira.
+Ele é o culpado. => Não é proposição :: Sem saber quem é “ele”, não dá para julgar.
+Q: Que conectivo está escondido?
+“Quando chove, a rua alaga.” => Se… então :: Se chove, então a rua alaga.
+“Chove, mas faz calor.” => E :: O “mas” junta as duas: as duas acontecem.
+“Quem estuda passa.” => Se… então :: Se a pessoa estuda, então passa.
+“Não foi Ana nem Beto.” => E :: Não foi Ana E não foi Beto.
+“A rua alaga, já que choveu.” => Se… então :: Se choveu, então a rua alaga.
+#2
+L: PDF “Lógica Proposicional”, páginas 15 a 24
+A: Negar é dizer exatamente o que faz a frase ficar falsa. Não é dizer o oposto extremo.
+P: Ache o conectivo principal. | É “e”? Negue as duas e troque por “ou”. | É “ou”? Negue as duas e troque por “e”. | É “se… então”? Mantenha a primeira, ponha “e”, negue a segunda. O “se” some. | É “todo”? Vira “algum não”. É “nenhum”? Vira “algum”.
+X: Negue: “Se o réu confessou, então foi solto.” :: A frase só é falsa se ele confessou e não foi solto. Essa é a negação: “O réu confessou e não foi solto.”
+G: Negação de “se… então” NÃO tem “se”. | “Todos” não vira “nenhum”: vira “algum não”. | Negar duas vezes volta ao começo.
+Q: Qual é a negação?
+Todo agente é pontual. => Algum agente não é pontual || Nenhum agente é pontual || Todo agente não é pontual || Algum agente é pontual :: Basta um que não seja.
+Nenhuma porta estava aberta. => Alguma porta estava aberta || Todas as portas estavam abertas || Alguma porta não estava aberta || Nenhuma porta estava fechada :: Basta uma aberta.
+Algum preso fugiu. => Nenhum preso fugiu || Algum preso não fugiu || Todo preso fugiu || Todos os presos menos um fugiram :: Se é mentira que algum fugiu, não fugiu nenhum.
+Alguém não assinou. => Todos assinaram || Ninguém assinou || Alguém assinou || Alguém não leu :: Se é mentira que faltou alguém, todos assinaram.
+O suspeito é alto. => O suspeito não é alto || O suspeito é baixo || O suspeito é magro || Algum suspeito é alto :: Não ser alto não obriga a ser baixo.
+A viatura é azul. => A viatura não é azul || A viatura é branca || A viatura é vermelha || Alguma viatura é azul :: Pode ser de qualquer outra cor.
+#3
+L: PDF “Lógica Proposicional”, páginas 21, 22 e 24 a 27
+A: Frase equivalente diz a mesma coisa com outras palavras. O “se… então” tem duas formas prontas. Cuidado: equivalência não é negação.
+P: A questão pede EQUIVALENTE ou NEGAÇÃO? Circule a palavra. | Equivalente 1: inverta e negue as duas (continua “se… então”). | Equivalente 2: negue a primeira, ponha “ou”, mantenha a segunda. | Frase longa? Ache o conectivo principal e trate cada lado como um bloco.
+X: Diga de outro jeito: “Se há prova, então há prisão.” :: Forma 1: “Se não há prisão, então não há prova.” Forma 2: “Não há prova ou há prisão.” As duas dizem o mesmo.
+G: Só inverter NÃO vale. Só negar NÃO vale. Tem que fazer os dois. | Equivalente ao “se”: ou “se” virado e negado, ou “ou” com a primeira negada. | Sempre V: tautologia. Sempre F: contradição. Depende: contingência.
+Q: Tautologia, contradição ou contingência?
+Chove ou não chove. => Tautologia :: Uma das duas sempre acontece.
+Chove e não chove. => Contradição :: As duas juntas nunca acontecem.
+Se chove, então chove. => Tautologia :: Nunca falha.
+Chove e faz frio. => Contingência :: Depende do dia.
+Se chove, então faz frio. => Contingência :: Pode falhar ou não.
+Chove se, e somente se, não chove. => Contradição :: Os dois lados são sempre diferentes.
+Se chove e faz frio, então chove. => Tautologia :: Quem tem os dois tem o primeiro.
+Q: É equivalente, é a negação ou não é nenhum dos dois? A frase é: “Se corre, então cansa.”
+Se não cansa, então não corre. => Equivalente :: Inverteu e negou as duas.
+Se cansa, então corre. => Nenhum dos dois :: Só inverteu.
+Se não corre, então não cansa. => Nenhum dos dois :: Só negou.
+Não corre ou cansa. => Equivalente :: Negou a primeira, pôs “ou”, manteve a segunda.
+Corre e não cansa. => Negação :: É a promessa quebrada.
+Corre ou não cansa. => Nenhum dos dois :: Negou a parte errada.
+Corre e cansa. => Nenhum dos dois :: É só um dos casos em que a frase é verdadeira.
+@w9-10
+#1
+L: PDF “Lógica de Argumentação”, páginas 6 a 9 e 13 a 18
+A: Argumento é: pistas (premissas) e uma conclusão. Ele é válido quando as pistas OBRIGAM a conclusão. Não importa se as pistas são verdade no mundo real.
+P: Finja que as pistas são verdadeiras, mesmo as absurdas. | Desenhe: “todo A é B” é a bola A dentro da bola B. | “Nenhum” são bolas separadas. “Algum” são bolas que se cruzam. | A conclusão é obrigada pelo desenho? Válido. | Dá para desenhar de um jeito em que ela falha? Inválido.
+X: Todo gato voa. Mimi é gato. Logo, Mimi voa. :: Gato não voa, mas isso não importa. Se as duas pistas fossem verdade, Mimi voaria? Sim, obrigatoriamente. O argumento é válido.
+G: Válido não é o mesmo que verdadeiro. | “Todo A é B” não diz que todo B é A. | “Talvez” não serve. Tem que ser obrigado.
+Q: Dá para virar a frase ao contrário?
+“Todo agente é servidor.” Então todo servidor é agente. => Não dá :: Há servidor que não é agente.
+“Nenhum gato é peixe.” Então nenhum peixe é gato. => Dá :: Bolas separadas: vale para os dois lados.
+“Algum réu é médico.” Então algum médico é réu. => Dá :: É a mesma pessoa, no cruzamento.
+“Algum médico não é réu.” Então algum réu não é médico. => Não dá :: Pode ser que todo réu seja médico.
+“Todo recifense é pernambucano.” Então todo pernambucano é recifense. => Não dá :: Há quem seja de Olinda.
+Q: Como se desenha?
+Todo A é B => Bola A dentro da bola B :: Quem está em A já está em B.
+Nenhum A é B => Bolas separadas :: Não há ninguém nos dois.
+Algum A é B => Bolas que se cruzam, com alguém no meio :: Pelo menos um nos dois.
+Algum A não é B => Alguém em A, fora de B :: Pelo menos um ficou de fora.
+Não existe A que não seja B => Bola A dentro da bola B :: É outro jeito de dizer “todo”.
+#2
+L: PDF “Lógica de Argumentação”, páginas 18, 19, 31, 32 e 33
+A: Com o “se… então”, só dois caminhos são seguros. Os outros dois são armadilhas.
+P: Ache o “se A, então B”. | A outra pista confirma o A? Conclua B. Seguro. | A outra pista nega o B? Conclua não A. Seguro. | Ela confirma o B ou nega o A? Pare. Não dá para concluir nada.
+X: Se é flagrante, há prisão. Houve prisão. Então foi flagrante? :: Não dá para saber. Pode ter sido prisão por mandado. A pista confirmou o B, e isso não prova o A.
+G: Confirma o A: anda para a frente. | Nega o B: anda para trás. | Com “ou”: se uma é falsa, a outra é verdadeira.
+Q: É válido ou inválido?
+Todo perito é formado. Léo é perito. Logo, Léo é formado. => Válido :: Léo está na bola de dentro.
+Todo perito é formado. Léo é formado. Logo, Léo é perito. => Inválido :: Ele pode estar só na bola de fora.
+Todo perito é formado. Léo não é formado. Logo, Léo não é perito. => Válido :: Fora da bola grande, fora da pequena.
+Nenhum réu é juiz. Rui é juiz. Logo, Rui não é réu. => Válido :: Bolas separadas.
+Algum agente é alto. Rui é agente. Logo, Rui é alto. => Inválido :: “Algum” pode ser outra pessoa.
+Todo perito é formado. Léo não é perito. Logo, Léo não é formado. => Inválido :: Pode ser formado em outra coisa.
+#3
+L: PDF “Lógica de Argumentação”, páginas 20 a 31
+A: Agora várias pistas juntas. O segredo é começar pela pista mais curta e puxar o fio.
+P: Comece pela frase simples, a que não tem “se” nem “ou”. | Use-a para resolver a próxima. | Anote V ou F em cada pedaço. | Com “todo” e “algum”: junte as bolas pelo termo que se repete. | Conclusão nunca é mais forte que as pistas: com “algum” na pista, não sai “todo”.
+X: Se Ana foi, Beto ficou. Se Beto ficou, Caio saiu. Caio não saiu. E Ana? :: Comece pela curta: Caio não saiu. Então Beto não ficou. Então Ana não foi.
+G: Duas pistas negativas: nada se conclui. | Duas pistas com “algum”: nada se conclui. | Corrente: se A leva a B e B leva a C, A leva a C.
+Q: O que se conclui com certeza?
+Todo A é B. Todo B é C. => Todo A é C || Todo C é A || Nenhum A é C || Nada se conclui :: Uma bola dentro da outra.
+Algum A é B. Todo B é C. => Algum A é C || Todo A é C || Nenhum A é C || Todo C é A :: Quem está em A e B está em C.
+Todo A é B. Nenhum B é C. => Nenhum A é C || Algum A é C || Todo C é B || Nada se conclui :: A está dentro de B, longe de C.
+Algum A é B. Algum B é C. => Nada se conclui || Algum A é C || Todo A é C || Nenhum A é C :: Podem ser pessoas diferentes.
+Nenhum A é B. Nenhum B é C. => Nada se conclui || Nenhum A é C || Algum A é C || Todo A é C :: Duas negativas não ligam A com C.
+Algum A é B. Nenhum B é C. => Algum A não é C || Nenhum A é C || Todo A é C || Algum A é C :: Esse A que é B não pode ser C.
+Todo A é B. Algum C não é B. => Algum C não é A || Algum C é A || Nenhum C é A || Todo B é A :: Esse C está fora de B, e A está dentro.
+Q: Certo ou errado?
+Um argumento válido pode ter conclusão falsa no mundo real. => Certo :: Se alguma pista for falsa, pode.
+Argumento válido com todas as pistas verdadeiras: a conclusão só pode ser verdadeira. => Certo :: É isso que “válido” garante.
+Se a conclusão é verdadeira, o argumento é válido. => Errado :: Pode ter acertado por sorte.
+Com pistas verdadeiras e conclusão falsa, o argumento é inválido. => Certo :: Válido nunca deixa isso acontecer.
+@w10-8
+#1
+L: PDF “Probabilidade”, páginas 5 a 11
+A: Chance é: o que eu quero, dividido por tudo o que pode acontecer. Conte primeiro o tudo.
+P: Liste tudo o que pode acontecer. Conte: é o número de baixo. | Conte o que você quer: é o número de cima. | Divida. | A resposta fica entre 0 e 1, ou entre 0% e 100%. Passou disso? Refaça.
+X: Um dado é lançado. Qual a chance de sair mais que 4? :: Tudo: 6 faces. O que quero: 5 e 6, duas. 2/6 = 1/3.
+G: Quero ÷ tudo. | Impossível: 0. Certeza: 1. | Chance de não acontecer: 1 menos a chance de acontecer.
+Q: Num dado comum, qual é a chance?
+Sair número par => 1/2 || 1/3 || 1/6 || 2/3 :: 2, 4 e 6: 3 em 6.
+Sair o número 5 => 1/6 || 5/6 || 1/5 || 1/2 :: 1 em 6.
+Sair número menor que 3 => 1/3 || 1/2 || 2/3 || 1/6 :: 1 e 2: o 3 não entra.
+Sair número menor que 7 => 1 || 6/7 || 0 || 1/6 :: Sempre acontece.
+Sair o número 8 => 0 || 1/8 || 1/6 || 1 :: Não existe no dado.
+Não sair o 6 => 5/6 || 1/6 || 1/5 || 6/5 :: 1 − 1/6.
+Q: Quantos resultados existem ao todo?
+Uma moeda lançada 2 vezes => 4 || 2 || 3 || 8 :: 2 × 2. Cara-coroa é diferente de coroa-cara.
+Uma moeda lançada 3 vezes => 8 || 6 || 3 || 9 :: 2 × 2 × 2.
+Dois dados => 36 || 12 || 6 || 30 :: 6 × 6.
+Um dado e uma moeda => 12 || 8 || 6 || 36 :: 6 × 2.
+#2
+L: PDF “Probabilidade”, páginas 11 a 18
+A: Duas palavrinhas mandam aqui. E: multiplica. OU: soma, e desconta quem entrou nas duas contas.
+P: É “um E o outro”? Multiplique as chances. | O primeiro muda o segundo? Corrija o segundo antes de multiplicar. | É “um OU o outro”? Some. | Os dois podem acontecer juntos? Tire uma vez essa parte. | É “pelo menos um”? Faça 1 menos nenhum.
+X: Num dado, chance de sair par ou maior que 4? :: Par: 2, 4, 6. Maior que 4: 5, 6. O 6 está nos dois. Juntando sem repetir: 2, 4, 5, 6. Dá 4/6 = 2/3.
+G: E multiplica, OU soma. | OU com repetição: tire uma vez. | Pelo menos um = 1 − nenhum.
+Q: O que se faz com as chances?
+Sair cara na primeira E na segunda moeda => Multiplica :: Os dois acontecem.
+Sair 1 OU 2 num dado => Soma, sem tirar nada :: Não saem juntos.
+Sair carta de copas OU ás => Soma e tira a repetição :: O ás de copas está nos dois.
+Pelo menos um dos três alarmes tocar => 1 menos a chance de nenhum :: É mais curto pelo contrário.
+O primeiro E o segundo agente chegarem no horário => Multiplica :: Os dois acontecem.
+Sair número par OU número primo num dado => Soma e tira a repetição :: O 2 é par e primo.
+Sair pelo menos uma cara em 5 moedas => 1 menos a chance de nenhum :: Nenhuma cara é um caso só.
+Q: Um resultado muda a chance do outro?
+Tirar duas bolas, devolvendo a primeira => Não muda :: A urna volta a ser igual.
+Tirar duas bolas, sem devolver => Muda :: Fica uma bola a menos.
+Lançar um dado duas vezes => Não muda :: O dado não tem memória.
+Sortear duas pessoas para uma dupla => Muda :: A mesma pessoa não sai de novo.
+#3
+L: PDF “Probabilidade”, páginas 13 a 15 e 18 a 25
+A: “Sabendo que” muda o tudo. Jogue fora quem não cumpre a condição e recomece a conta com quem sobrou.
+P: Achou “sabendo que” ou “dado que”? Circule o que vem depois. | Fique só com esse grupo: ele é o novo tudo. | Conte, dentro dele, quem você quer. | Só tem porcentagem? Finja 100 ou 1.000 pessoas. | Divida.
+X: De 100 presos, 40 são reincidentes. Desses 40, 10 trabalham. Sabendo que é reincidente, qual a chance de trabalhar? :: O novo tudo é 40, não 100. 10 ÷ 40 = 25%.
+G: “Sabendo que” troca o número de baixo. | Finja 100 pessoas e a conta fica de contar. | Chance de A sabendo B não é a de B sabendo A.
+Q: Quem é o novo “tudo”?
+Sabendo que a pessoa é mulher, qual a chance de ser perita? => As mulheres :: Vem depois de “sabendo que”.
+Dentre os peritos, qual a chance de sortear uma mulher? => Os peritos :: “Dentre” também restringe.
+Se o sorteado é policial, qual a chance de ser casado? => Os policiais :: É o que já se sabe.
+Qual a chance de sortear uma mulher perita? => Todas as pessoas :: Não há condição. As duas coisas são pedidas.
+Dado que o teste deu positivo, qual a chance de a pessoa ter usado a droga? => Os que deram positivo :: É o que já se sabe.
+Entre as mulheres, qual é a parte de peritas? => As mulheres :: “Entre as mulheres” restringe.
+Q: Certo ou errado?
+Com um dado: sabendo que saiu par, a chance de ser 6 é 1/3. => Certo :: Pares: 2, 4, 6. Um deles é 6.
+Com um dado: sabendo que saiu 6, a chance de ser par é 1/3. => Errado :: 6 é par: a chance é 1.
+Se dois eventos não podem acontecer juntos, eles são independentes. => Errado :: Se um acontece, o outro fica impossível. Isso é depender muito.
+Se são independentes, saber de um não muda a chance do outro. => Certo :: É o que “independente” quer dizer.
+Tirar duas bolas juntas é o mesmo que tirar uma e depois a outra, sem devolver. => Certo :: Nos dois casos, a mesma bola não sai de novo.
+@w10-9
+#1
+L: PDF “Operações com Conjuntos”, páginas 6 a 13
+A: Conjunto é um grupo. Desenhe duas bolas que se cruzam. O meio é de quem está nas duas.
+P: Desenhe um retângulo: é todo mundo. | Dentro, duas bolas que se cruzam. | Comece pelo meio: quem está nos dois. | Depois os lados: total da bola menos o meio. | Quem não está em nenhuma fica no retângulo, fora das bolas.
+X: 30 gostam de café, 12 desses também gostam de chá. Quantos só gostam de café? :: O meio é 12. O 30 já inclui o meio. Só café: 30 − 12 = 18.
+G: “Gosta de café” inclui quem gosta dos dois. | “Só café” não inclui. | União: um, outro ou os dois. Interseção: os dois.
+Q: Que parte do desenho é?
+Quem fala inglês e espanhol => O meio :: Está nas duas bolas.
+Quem fala só inglês => Um lado, sem o meio :: O “só” tira o meio.
+Quem fala inglês => Uma bola inteira, com o meio :: Não disse “só”.
+Quem não fala nenhum dos dois => Fora das bolas :: Está no retângulo.
+Quem fala pelo menos um => As duas bolas inteiras :: Um, outro ou os dois.
+Quem fala inglês, mas não espanhol => Um lado, sem o meio :: É o mesmo que só inglês.
+Q: Qual símbolo?
+3 está no conjunto {1, 2, 3} => ∈ (pertence) :: Elemento com conjunto.
+{1, 2} faz parte de {1, 2, 3} => ⊂ (está contido) :: Conjunto com conjunto.
+7 não está em {1, 2, 3} => ∉ (não pertence) :: Elemento que ficou de fora.
+Juntar tudo de A e de B => ∪ (união) :: Une.
+O que A e B têm em comum => ∩ (interseção) :: É o meio.
+#2
+L: PDF “Operações com Conjuntos”, páginas 13 a 17
+A: Se você soma os dois grupos, o meio é contado duas vezes. Por isso, tira uma.
+P: Some os dois grupos. | Tire o meio uma vez. Isso é a união. | Total de pessoas menos a união: quem está fora. | Falta o meio? Some tudo (os dois grupos e os de fora) e veja quanto passou do total.
+X: 50 pessoas: 30 têm carro, 25 têm moto e 5 não têm nada. Quantas têm os dois? :: Com algum veículo: 45. Somando: 30 + 25 = 55. Passou 10. São os que têm os dois.
+G: União = A + B − meio. | O que passou do total é o meio. | Confira: só A + meio + só B + fora = total.
+Q: Que conta resolve?
+Tenho A, B e o meio. Quero quem está em pelo menos um. => A + B − meio :: Tira a repetição.
+Tenho A e o meio. Quero só A. => A − meio :: Tira quem está nos dois.
+Tenho o total e a união. Quero quem está fora. => Total − união :: O resto.
+Tenho A, B e a união. Quero o meio. => A + B − união :: É o que passou.
+Tenho o total, A e os de fora. Quero só B. => Total − fora − A :: Tirando A inteiro, sobra só B.
+Q: Certo ou errado?
+Se A tem 10 e B tem 8, a união sempre tem 18. => Errado :: Só se ninguém estiver nos dois.
+A interseção nunca é maior que o menor dos dois grupos. => Certo :: O meio cabe dentro dos dois.
+Se A está dentro de B, a união é o próprio B. => Certo :: B já tem todo mundo.
+A − B é o mesmo que B − A. => Errado :: Só A é diferente de só B.
+Se todos de A estão em B, o meio é o próprio A. => Certo :: A inteiro está nos dois.
+#3
+L: PDF “Operações com Conjuntos”, páginas 17 a 27
+A: Com três bolas, a ordem salva: do centro para fora. Primeiro os três, depois os pares, por último os sozinhos.
+P: Escreva no centro quem está nos três. | Em cada par, tire o centro. | Em cada bola, tire tudo o que já foi escrito dentro dela. | Some todos os pedaços. | Leia com calma: “exatamente dois” não inclui o centro.
+X: 10 leem A e B, e 4 leem A, B e C. Quantos leem A e B, mas não C? :: Os 10 já incluem os 4 do centro. 10 − 4 = 6.
+G: Do centro para fora. | “Dois” inclui o centro. “Exatamente dois” não inclui. | Três grupos: soma os três, tira os três pares, devolve o centro.
+Q: O centro (quem está nos três) entra na conta?
+“Exatamente dois cursos” => Não entra :: Quem tem três não tem exatamente dois.
+“Pelo menos dois cursos” => Entra :: Três também é pelo menos dois.
+“Tiro e socorro” => Entra :: Não disse “só”.
+“Só tiro e socorro” => Não entra :: O “só” tira quem tem o terceiro.
+“No máximo dois cursos” => Não entra :: Três passa de dois.
+“Os três cursos” => Entra :: É o próprio centro.
+“Pelo menos um curso” => Entra :: Três também conta.
+Q: Certo ou errado?
+Um conjunto com 3 elementos tem 8 subconjuntos. => Certo :: 2 × 2 × 2: cada um entra ou não.
+O conjunto vazio é subconjunto de qualquer conjunto. => Certo :: É uma das escolhas: não pegar ninguém.
+Quem não está em “A ou B” está fora de A e fora de B. => Certo :: Negar o “ou” vira “e”.
+Quem não está em “A e B” está fora dos dois. => Errado :: Basta estar fora de um.
+{2} ∈ {1, 2, 3} => Errado :: {2} é conjunto. O certo é {2} ⊂ {1, 2, 3} ou 2 ∈ {1, 2, 3}.
+@w11-10
+#1
+L: A sua folha de revisão no app. Os 12 PDFs de lógica não trazem este tópico
+A: Aqui o desenho resolve. Faça o risco no papel, escreva as medidas e só depois pense na conta.
+P: Desenhe e escreva as medidas. | Contorno? Some os lados (perímetro). | O chão, a parede? Multiplique base por altura (área). | O que cabe dentro? Multiplique as três medidas (volume). | Veja se tudo está na mesma unidade.
+X: Quero passar fita em volta de uma cena de 6 m por 4 m. Quantos metros? :: Em volta é o contorno: 6 + 4 + 6 + 4 = 20 metros. Se fosse lona para cobrir, seria a área: 24 m².
+G: Volta: soma. Cobrir: base × altura. Encher: três medidas. | 1 m³ = 1.000 litros. | Matriz 2 × 3: 2 linhas e 3 colunas.
+Q: Perímetro, área ou volume?
+Passar fita de isolamento em volta do local => Perímetro :: É o contorno.
+Colocar piso na sala => Área :: É cobrir.
+Encher uma caixa-d’água => Volume :: É o que cabe dentro.
+Pintar uma parede => Área :: É cobrir.
+Cercar um terreno => Perímetro :: É a volta.
+Guardar areia numa caçamba => Volume :: É o que cabe dentro.
+Q: Quantos lados ou quantos graus?
+Soma dos ângulos de um triângulo => 180° || 360° || 90° || 270° :: Sempre.
+Soma dos ângulos de um retângulo => 360° || 180° || 90° || 270° :: Quatro de 90°.
+Ângulo reto => 90° || 180° || 45° || 60° :: É o canto da parede.
+Meia-volta => 180° || 90° || 360° || 270° :: Uma volta inteira tem 360°.
+#2
+L: A sua folha de revisão no app e o PDF “Raciocínio Lógico, Parte 5”, que está em Downloads (matrizes)
+A: Agora triângulo, média e matriz. Cada um tem uma receita curta.
+P: Triângulo com canto reto: lado² + lado² = o maior². | Área do triângulo: base × altura ÷ 2. | Média: soma de tudo ÷ quantos são. | Determinante 2 × 2: multiplica em X e subtrai. | Produto de matrizes: linha da primeira com coluna da segunda.
+X: Uma escada de 5 m está com o pé a 3 m da parede. A que altura ela chega? :: A escada é o lado maior. 5² − 3² = 25 − 9 = 16. Raiz: 4 metros.
+G: 3, 4, 5. | O lado maior fica na frente do canto reto. | Média × quantos = soma.
+Q: Dá para multiplicar as matrizes?
+2 × 3 por 3 × 4 => Dá, e fica 2 × 4 :: Os do meio são iguais: 3 e 3.
+2 × 3 por 2 × 3 => Não dá :: Os do meio são 3 e 2.
+3 × 1 por 1 × 3 => Dá, e fica 3 × 3 :: Os do meio são 1 e 1.
+2 × 2 por 3 × 2 => Não dá :: Os do meio são 2 e 3.
+4 × 2 por 2 × 4 => Dá, e fica 4 × 4 :: Os do meio são 2 e 2.
+Q: O triângulo tem canto reto?
+Lados 3, 4 e 5 => Tem :: 9 + 16 = 25.
+Lados 4, 5 e 6 => Não tem :: 16 + 25 = 41, e não 36.
+Lados 6, 8 e 10 => Tem :: 36 + 64 = 100.
+Lados 5, 12 e 13 => Tem :: 25 + 144 = 169.
+Lados 2, 3 e 4 => Não tem :: 4 + 9 = 13, e não 16.
+#3
+L: A sua folha de revisão no app. Os 12 PDFs de lógica não trazem este tópico
+A: O avançado mistura: recorta uma área, muda a média ou pergunta quantos preciso para ter certeza.
+P: Figura estranha? Corte em pedaços ou tire do inteiro. | Média mudou? Volte para a soma, mexa nela e divida de novo. | “Para garantir”: imagine o maior azar possível e some 1. | Dobrou o lado? A área vai a 4 vezes, e o volume a 8.
+X: Na gaveta há meias pretas e azuis, no escuro. Quantas tirar para garantir um par da mesma cor? :: Maior azar: uma de cada cor, 2 meias. A próxima repete uma cor. 2 + 1 = 3.
+G: Garantir = pior azar + 1. | Lado × k: área × k², volume × k³. | Média nova sai da soma nova.
+Q: O que acontece?
+O lado do quadrado dobra. A área… => fica 4 vezes maior || dobra || fica 8 vezes maior || não muda :: 2 × 2.
+O lado do cubo dobra. O volume… => fica 8 vezes maior || dobra || fica 4 vezes maior || fica 6 vezes maior :: 2 × 2 × 2.
+O raio do círculo triplica. A área… => fica 9 vezes maior || triplica || fica 6 vezes maior || dobra :: 3 × 3.
+A base do retângulo dobra e a altura cai pela metade. A área… => não muda || dobra || cai pela metade || fica 4 vezes maior :: 2 × 1/2 = 1.
+Todos ganham 5 pontos na prova. A média… => sobe 5 || não muda || sobe 5% || dobra :: Todos subiram igual.
+Q: Quantos tirar, no escuro, para garantir?
+2 meias da mesma cor, com 3 cores na gaveta => 4 || 2 || 3 || 6 :: Azar: 3 cores diferentes. Mais 1.
+2 pessoas que fazem aniversário no mesmo mês => 13 || 12 || 24 || 2 :: Azar: 12 meses diferentes. Mais 1.
+1 bola azul, em uma caixa com 4 azuis e 6 pretas => 7 || 1 || 5 || 6 :: Azar: saem as 6 pretas. Mais 1.
+1 bola de cada cor, com 4 azuis e 6 pretas => 7 || 2 || 5 || 10 :: Azar: saem as 6 pretas. A próxima é azul.
