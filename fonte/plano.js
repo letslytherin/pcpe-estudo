@@ -18,8 +18,15 @@ let au={},st={},dAu=null,dSt=null,aberto=null,forca='';
 const estado=()=>JSON.parse(JSON.stringify({done:C.done||{},vis:au,lido:st.lido||{},qf:st.qf||{},v3:st.v3||{}}));
 
 /* ---------- o dia: calculado na hora; vira fixo no primeiro toque ---------- */
+/* dia já montado com o passo antigo do 3D: o que não foi feito vira trilha, sem mexer no resto */
+function sem3d(D){
+  if(!D.p.some(p=>p.t==='t3d'&&!D.ok[p.i]))return D;const p=[];
+  D.p.forEach(x=>{if(x.t!=='t3d'||D.ok[x.i]){p.push({...x});return;}
+    if(!D.p.some(y=>y.t==='ler'&&y.c===x.c))p.push({...x,t:'ler'});});
+  return{...D,p};
+}
 function dia(){
-  const d=hoje();if(st.dia&&st.dia.d===d)return st.dia;
+  const d=hoje();if(st.dia&&st.dia.d===d)return sem3d(st.dia);
   const T=M.tempo(d);return{d,T,p:M.gera(d,T,estado(),FILA).map((p,i)=>({...p,i:p.t+i})),ok:{}};
 }
 function grava(D,mais){dSt.set({dia:D,...(mais||{})});}
@@ -54,7 +61,7 @@ const vistas=id=>{const[a,L]=M.T3[id];try{const s=JSON.parse(localStorage.getIte
 const bt3=(id,t,cls)=>M.T3[id]?`<a class="${cls||'xbtn2'}" href="${DENTRO?'':'https://letslytherin.github.io/pcpe-estudo/'}3d-${M.T3[id][0]}.html#r=${M.T3[id][1].join(',')}"${DENTRO?'':' target="_blank" rel="noopener"'}>${t}</a>`:'';
 function leitura(id){
   const lv=window.__livros&&window.__livros.map[id];
-  return(window.__folhas&&window.__folhas[id]?bt(`data-folha="${id}"`,'Folha de revisão'):'')+(lv?bt(`data-livro="${lv[0]}:${lv[1]}"`,'Capítulo do livro'):'')+bt3(id,'Ver em 3D')+(window.__pod&&window.__pod[id]?bt(`data-pod="${id}"`,'Ouvir o podcast'):'');
+  return(window.__folhas&&window.__folhas[id]?bt(`data-folha="${id}"`,'Folha de revisão'):'')+(lv?bt(`data-livro="${lv[0]}:${lv[1]}"`,'Capítulo do livro'):'')+(window.__pod&&window.__pod[id]?bt(`data-pod="${id}"`,'Ouvir o podcast'):'');
 }
 function passo(p){
   const c=p.c&&!Array.isArray(p.c)?K[p.c]:null,cab=c?`${curto(c.d)}: ${nome(c)}`:'';
@@ -64,7 +71,7 @@ function passo(p){
     x:`<ul class="ps-l">${p.a.map(k=>{const x=AK[k];return`<li><b>${esc(x[3])}</b><small>${MAT[x[0]]} · Tópico ${x[1]}, aula ${x[2]} · ${M.vmin(x)} min em 1,5x</small></li>`;}).join('')}</ul>${lk(CURSO,'Abrir o curso no Gran ↗')}`};
   case't3d':{const n=M.T3[p.c][1].length,v=vistas(p.c);return{t:'Ver o assunto em 3D',s:cab,d:'Dê o seu palpite, veja a cena acontecer e leia a frase em voz alta. É o começo do capítulo: o resto fica mais fácil depois.',
     x:`<div class="ps-b">${bt3(p.c,v&&v<n?'Continuar no 3D':'Abrir as cenas em 3D','ps-go')}</div><p class="xsmall muted">${pl(n,'cena','cenas')}${v?`, ${pl(v,'já vista','já vistas')}`:''}. Passou do tempo? Pare onde está e marque como feito: as cenas ficam guardadas.</p>`};}
-  case'ler':return{t:'Estudar o capítulo',s:cab,d:'Comece pela aula da trilha, que explica do zero. Ficou dúvida? Aí sim abra a folha ou o capítulo do livro.',x:`<div class="ps-b">${bt(`data-tri="${p.c}"`,'Começar pela trilha','ps-go')}${leitura(p.c)}</div>`};
+  case'ler':return{t:'Aprender pela trilha',s:cab,d:M.AULAS[p.c]?'Comece do zero: aula curta e as questões do Básico. Depois disso, a videoaula fica bem mais fácil.':'Comece pela aula da trilha, que explica do zero. Ficou dúvida? Aí sim abra a folha ou o capítulo do livro.',x:`<div class="ps-b">${bt(`data-tri="${p.c}"`,'Abrir na trilha','ps-go')}${leitura(p.c)}</div>`};
   case'q':{const u=window.__gqUrl?window.__gqUrl(p.c):'';return{t:`Fazer ${p.n} questões`,s:cab,d:p.f?'Leia a última frase do enunciado antes de tudo. Ao terminar, este capítulo fica concluído.':'Só do assunto que você acabou de ver, para fixar.',
     x:`${window.__bancoCap?`<p><b>Pela trilha:</b> aula curta e uma bateria só deste assunto, no degrau em que você está. Terminou a bateria? Pode marcar como feito.</p><div class="ps-b">${bt(`data-tri="${p.c}"`,'Abrir na trilha','ps-go')}${bt(`data-fx="${p.c}"`,'Só questões de prova')}</div>`:''}<div class="ps-b">${u?lk(u,'Abrir no Gran, já filtrado ↗'):''}${leitura(p.c)}</div>`};}
   case'treino':return p.k==='port'?{t:'Fazer 10 questões de Português',d:'É a sua melhor matéria: mantenha quente para garantir esses pontos.',x:`<div class="ps-b"><a class="ps-go" href="#" data-gqdyn="w8-dia0">Abrir no Gran, já filtrado ↗</a></div>`}

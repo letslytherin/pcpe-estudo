@@ -2964,7 +2964,6 @@ const T3={};[['contabilidade',{'w1-12':'1a 1b 1c','w2-10':'2a 2b 2c','w2-11':'4a
 ['portugues',{'w1-8':'1a 1b 1c 1d 1e 1f 2a 2b 2c 2d 2e 2f','w1-9':'4a 4b 4c 4d 4e 4f 4g 4h 4i','w2-5':'11e 11f','w2-6':'3a 3b 3c 3d 3e 3f 3g','w3-8':'3h','w4-5':'5a 5b 5c 5d 5e 5f 5g 6a 6b 6c','w4-6':'7a 7b 7c 7d 7e 7f 7g 7h 7i','w5-8':'6d 6e 6f 6g','w8-6':'9a 9b 9c 9d 9e 9f 9g 9h','w8-7':'10a 10b 10c 10d 10e','w9-7':'10f 10g 10h 10i 10j','w9-8':'11a 11b 11c 11d','w10-6':'8a 8b 8c 8d 8e 8f 8g 8h','w11-7':'11g 11h 11i 11j','w11-8':'12a 12b 12c 12d 12e 12f 12g 12h 12i'}],
 ['processo',{'w1-6':'1e 1g 1h','w2-3':'1a 1b 1c 1d 1f','w2-4':'2a 2b 2c 2d 2e 2f 2g','w3-6':'3a 3b 3c 3d 3e 3f 3g 3h 4a 4b 4c 4d','w4-4':'7e 7f 5a 5b 5c 5d 5e 5f 5g 5h 5i','w5-5':'6a 6b 6c 6d 6e 6f 6g 6h 6i 6j 7a 7b 7c 7d 7g','w5-6':'10e 10f 10g 10h','w8-5':'8a 8b 8c 8d 8e 8f 8g 8h 8i','w9-5':'9a 9b 9c 9d 9e 9f','w10-4':'11a 11b 11c 11d','w10-5':'10a 10b 10c 10d','w11-5':'12a 12b 12c 12d 12e 12f'}]
 ].forEach(([a,m])=>Object.keys(m).forEach(k=>{T3[k]=[a,m[k].split(' ')];}));
-const min3=id=>Math.max(10,Math.min(25,Math.ceil(T3[id][1].length*1.5/5)*5));
 const SIMS=[['2027-01-09','w8-f0','Agente de Polícia Civil 2026, 1º Simulado'],['2027-01-23','w10-f0','Agente de Polícia 2024, 1º Simulado (refazer)'],['2027-02-06','w12-f2','Agente de Polícia 2024, 2º Simulado (o único inédito)'],['2027-02-20','w14-f0','60 questões novas, Cebraspe, múltipla escolha'],['2027-02-27','w15-f0','60 questões novas, Cebraspe, múltipla escolha']];
 const PROVA='2027-03-07',FIM_NOVO='2027-02-20';
 const EXA=['Raciocínio Lógico','Contabilidade Geral','Estatística'],PTI=['Português','Informática'];
@@ -3013,15 +3012,15 @@ function gera(dia,T,S,fila,pula){
     let vid=0;
     for(const c of fila){
       if(R<10||mats.length>=4)break;if(S.done[c.id])continue;
-      /* primeiro o 3D do capítulo, para chegar na aula já sabendo do que se trata */
-      const t3=T3[c.id],novo3=t3&&!(S.v3||{})[c.id]&&!(+S.qf[c.id]);if(novo3&&R>=min3(c.id))add({t:'t3d',c:c.id,m:min3(c.id)});const viu3=t3&&(S.v3||{})[c.id];
-      let L=faltam(c,S);const tem=!!(AULAS[c.id]||[]).length;let usou=false;
+      /* capítulo com videoaula começa pelo Básico da trilha (28/12/2026: entrou no lugar do 3D, que não ajudava) */
+      let L=faltam(c,S);const tem=!!(AULAS[c.id]||[]).length;let usou=false,ini=false;
+      if(L.length&&!S.lido[c.id]&&!(+S.qf[c.id])&&R>=20){add({t:'ler',c:c.id,m:20});ini=true;}
       if(L.length){
         const V=[];let m=0;for(const x of L){if(m+vmin(x)<=R-5&&vid+m+vmin(x)<=90){V.push(x);m+=vmin(x);}else break;}
-        if(!V.length){if(novo3&&viu3)mats.push(c);continue;}
+        if(!V.length){if(ini)mats.push(c);continue;}
         add({t:'aula',c:c.id,a:V.map(ak),m});vid+=m;usou=true;L=faltam(c,S);
         if(L.length){if(R>=10)add({t:'q',c:c.id,n:5,m:10});mats.push(c);continue;}
-      }else if(!tem&&!S.lido[c.id]){const ml=viu3?20:30;if(R<ml){if(novo3&&viu3)mats.push(c);continue;}add({t:'ler',c:c.id,m:ml});usou=true;}
+      }else if(!tem&&!S.lido[c.id]){if(R<30)continue;add({t:'ler',c:c.id,m:30});usou=true;}
       const falta=Math.max(5,c.q-(+S.qf[c.id]||0)),n=Math.min(falta,Math.floor(R/2));
       if(n>=5){add({t:'q',c:c.id,n,m:n*2,f:n===falta?1:0});usou=true;}
       if(usou)mats.push(c);
@@ -3062,8 +3061,15 @@ let au={},st={},dAu=null,dSt=null,aberto=null,forca='';
 const estado=()=>JSON.parse(JSON.stringify({done:C.done||{},vis:au,lido:st.lido||{},qf:st.qf||{},v3:st.v3||{}}));
 
 /* ---------- o dia: calculado na hora; vira fixo no primeiro toque ---------- */
+/* dia já montado com o passo antigo do 3D: o que não foi feito vira trilha, sem mexer no resto */
+function sem3d(D){
+  if(!D.p.some(p=>p.t==='t3d'&&!D.ok[p.i]))return D;const p=[];
+  D.p.forEach(x=>{if(x.t!=='t3d'||D.ok[x.i]){p.push({...x});return;}
+    if(!D.p.some(y=>y.t==='ler'&&y.c===x.c))p.push({...x,t:'ler'});});
+  return{...D,p};
+}
 function dia(){
-  const d=hoje();if(st.dia&&st.dia.d===d)return st.dia;
+  const d=hoje();if(st.dia&&st.dia.d===d)return sem3d(st.dia);
   const T=M.tempo(d);return{d,T,p:M.gera(d,T,estado(),FILA).map((p,i)=>({...p,i:p.t+i})),ok:{}};
 }
 function grava(D,mais){dSt.set({dia:D,...(mais||{})});}
@@ -3098,7 +3104,7 @@ const vistas=id=>{const[a,L]=M.T3[id];try{const s=JSON.parse(localStorage.getIte
 const bt3=(id,t,cls)=>M.T3[id]?`<a class="${cls||'xbtn2'}" href="${DENTRO?'':'https://letslytherin.github.io/pcpe-estudo/'}3d-${M.T3[id][0]}.html#r=${M.T3[id][1].join(',')}"${DENTRO?'':' target="_blank" rel="noopener"'}>${t}</a>`:'';
 function leitura(id){
   const lv=window.__livros&&window.__livros.map[id];
-  return(window.__folhas&&window.__folhas[id]?bt(`data-folha="${id}"`,'Folha de revisão'):'')+(lv?bt(`data-livro="${lv[0]}:${lv[1]}"`,'Capítulo do livro'):'')+bt3(id,'Ver em 3D')+(window.__pod&&window.__pod[id]?bt(`data-pod="${id}"`,'Ouvir o podcast'):'');
+  return(window.__folhas&&window.__folhas[id]?bt(`data-folha="${id}"`,'Folha de revisão'):'')+(lv?bt(`data-livro="${lv[0]}:${lv[1]}"`,'Capítulo do livro'):'')+(window.__pod&&window.__pod[id]?bt(`data-pod="${id}"`,'Ouvir o podcast'):'');
 }
 function passo(p){
   const c=p.c&&!Array.isArray(p.c)?K[p.c]:null,cab=c?`${curto(c.d)}: ${nome(c)}`:'';
@@ -3108,7 +3114,7 @@ function passo(p){
     x:`<ul class="ps-l">${p.a.map(k=>{const x=AK[k];return`<li><b>${esc(x[3])}</b><small>${MAT[x[0]]} · Tópico ${x[1]}, aula ${x[2]} · ${M.vmin(x)} min em 1,5x</small></li>`;}).join('')}</ul>${lk(CURSO,'Abrir o curso no Gran ↗')}`};
   case't3d':{const n=M.T3[p.c][1].length,v=vistas(p.c);return{t:'Ver o assunto em 3D',s:cab,d:'Dê o seu palpite, veja a cena acontecer e leia a frase em voz alta. É o começo do capítulo: o resto fica mais fácil depois.',
     x:`<div class="ps-b">${bt3(p.c,v&&v<n?'Continuar no 3D':'Abrir as cenas em 3D','ps-go')}</div><p class="xsmall muted">${pl(n,'cena','cenas')}${v?`, ${pl(v,'já vista','já vistas')}`:''}. Passou do tempo? Pare onde está e marque como feito: as cenas ficam guardadas.</p>`};}
-  case'ler':return{t:'Estudar o capítulo',s:cab,d:'Comece pela aula da trilha, que explica do zero. Ficou dúvida? Aí sim abra a folha ou o capítulo do livro.',x:`<div class="ps-b">${bt(`data-tri="${p.c}"`,'Começar pela trilha','ps-go')}${leitura(p.c)}</div>`};
+  case'ler':return{t:'Aprender pela trilha',s:cab,d:M.AULAS[p.c]?'Comece do zero: aula curta e as questões do Básico. Depois disso, a videoaula fica bem mais fácil.':'Comece pela aula da trilha, que explica do zero. Ficou dúvida? Aí sim abra a folha ou o capítulo do livro.',x:`<div class="ps-b">${bt(`data-tri="${p.c}"`,'Abrir na trilha','ps-go')}${leitura(p.c)}</div>`};
   case'q':{const u=window.__gqUrl?window.__gqUrl(p.c):'';return{t:`Fazer ${p.n} questões`,s:cab,d:p.f?'Leia a última frase do enunciado antes de tudo. Ao terminar, este capítulo fica concluído.':'Só do assunto que você acabou de ver, para fixar.',
     x:`${window.__bancoCap?`<p><b>Pela trilha:</b> aula curta e uma bateria só deste assunto, no degrau em que você está. Terminou a bateria? Pode marcar como feito.</p><div class="ps-b">${bt(`data-tri="${p.c}"`,'Abrir na trilha','ps-go')}${bt(`data-fx="${p.c}"`,'Só questões de prova')}</div>`:''}<div class="ps-b">${u?lk(u,'Abrir no Gran, já filtrado ↗'):''}${leitura(p.c)}</div>`};}
   case'treino':return p.k==='port'?{t:'Fazer 10 questões de Português',d:'É a sua melhor matéria: mantenha quente para garantir esses pontos.',x:`<div class="ps-b"><a class="ps-go" href="#" data-gqdyn="w8-dia0">Abrir no Gran, já filtrado ↗</a></div>`}
