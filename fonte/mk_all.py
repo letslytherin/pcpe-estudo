@@ -61,7 +61,7 @@ def port_json():
     from port import port
     o=port(rd('trilha_port.txt'))
     # (arquivo, tópicos, mínimo por degrau, professor dos PDFs)
-    for f,q,mi,pr in [('trilha_rl.txt',13,6,'Pedro Campos'),('trilha_ct.txt',11,6,'Claudio Zorzo'),('trilha_et.txt',9,6,'Thiago Cardoso'),('trilha_pn.txt',15,6,'Douglas Vargas e Thiago Pacheco'),('trilha_pp.txt',12,6,'Douglas Vargas e Thiago Pacheco'),('trilha_co.txt',14,6,'Aragonê Fernandes')]:
+    for f,q,mi,pr in [('trilha_rl.txt',13,6,'Pedro Campos'),('trilha_ct.txt',11,6,'Claudio Zorzo'),('trilha_et.txt',9,6,'Thiago Cardoso'),('trilha_pn.txt',15,6,'Douglas Vargas e Thiago Pacheco'),('trilha_pp.txt',12,6,'Douglas Vargas e Thiago Pacheco'),('trilha_co.txt',14,6,'Aragonê Fernandes'),('trilha_ad.txt',14,6,'Diogo Surdi')]:
         l=port(rd(f),mi,'l');assert not set(o)&set(l) and len(l)==q,(f,len(l))
         for c in l.values():c['rl']=1;c['pr']=pr
         o.update(l)
