@@ -61,7 +61,7 @@ def port_json():
     from port import port
     o=port(rd('trilha_port.txt'))
     # (arquivo, tópicos, mínimo por degrau, professor dos PDFs)
-    for f,q,mi,pr in [('trilha_rl.txt',13,6,'Pedro Campos'),('trilha_ct.txt',11,6,'Claudio Zorzo')]:
+    for f,q,mi,pr in [('trilha_rl.txt',13,6,'Pedro Campos'),('trilha_ct.txt',11,6,'Claudio Zorzo'),('trilha_et.txt',9,6,'Thiago Cardoso')]:
         l=port(rd(f),mi,'l');assert not set(o)&set(l) and len(l)==q,(f,len(l))
         for c in l.values():c['rl']=1;c['pr']=pr
         o.update(l)
@@ -354,7 +354,7 @@ window.__feed='''+feed_json()+''';
 </script>
 <script>
 window.__zero='''+zero_json()+''';
-'''+'window.__port='+port_json()+';\n'+rd('trilha_treinos.js')+rd('trilha_rl.js')+rd('trilha_ct.js')+rd('trilha.js')+'''
+'''+'window.__port='+port_json()+';\n'+rd('trilha_treinos.js')+rd('trilha_rl.js')+rd('trilha_ct.js')+rd('trilha_et.js')+rd('trilha.js')+'''
 </script>
 <script>
 '''+raiox_json()+'''
