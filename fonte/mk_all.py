@@ -59,9 +59,13 @@ def zero_json():
 def port_json():
     import json,sys;sys.path.insert(0,'.');sys.dont_write_bytecode=True
     from port import port
-    o=port(rd('trilha_port.txt'));l=port(rd('trilha_rl.txt'),6,'l');assert not set(o)&set(l) and len(l)==13
-    for c in l.values():c['rl']=1
-    return json.dumps({**o,**l},ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
+    o=port(rd('trilha_port.txt'))
+    # (arquivo, tópicos, mínimo por degrau, professor dos PDFs)
+    for f,q,mi,pr in [('trilha_rl.txt',13,6,'Pedro Campos'),('trilha_ct.txt',11,6,'Claudio Zorzo')]:
+        l=port(rd(f),mi,'l');assert not set(o)&set(l) and len(l)==q,(f,len(l))
+        for c in l.values():c['rl']=1;c['pr']=pr
+        o.update(l)
+    return json.dumps(o,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
 def cards_json():
     import json
     o={}
@@ -350,7 +354,7 @@ window.__feed='''+feed_json()+''';
 </script>
 <script>
 window.__zero='''+zero_json()+''';
-'''+'window.__port='+port_json()+';\n'+rd('trilha_treinos.js')+rd('trilha_rl.js')+rd('trilha.js')+'''
+'''+'window.__port='+port_json()+';\n'+rd('trilha_treinos.js')+rd('trilha_rl.js')+rd('trilha_ct.js')+rd('trilha.js')+'''
 </script>
 <script>
 '''+raiox_json()+'''
