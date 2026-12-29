@@ -536,6 +536,7 @@ Irmão do prefeito, já vereador, em busca de reeleição => Pode :: É a exceç
 Q: A frase está certa ou errada?
 Preso provisório, sem condenação definitiva, pode votar. => Certo :: Seus direitos políticos continuam.
 A impugnação do mandato tem prazo de 15 dias depois da diplomação. => Certo :: E corre em segredo.
+O divórcio durante o mandato acaba com a inelegibilidade do ex-cônjuge. => Errado :: Súmula Vinculante 18.
 #3
 L: folha de revisão “Direitos políticos e partidos”; PDF 09, páginas 20 a 36
 A: No topo: partidos, militar candidato e a regra de um ano.
@@ -725,6 +726,7 @@ Tema reservado a lei complementar => Não pode :: Proibido.
 Programa urgente de governo, em matéria de lei ordinária => Pode :: Se houver relevância e urgência.
 Q: A frase está certa ou errada?
 A CPI pode condenar o investigado. => Errado :: Ela investiga e manda ao Ministério Público.
+O silêncio do Presidente por 15 dias úteis vale como sanção. => Certo :: Quem cala, sanciona.
 O Presidente pode vetar só uma palavra do artigo. => Errado :: Só texto inteiro de artigo, parágrafo, inciso ou alínea.
 #3
 L: folha de revisão “Poderes Legislativo, Executivo e Judiciário”
@@ -883,3 +885,4 @@ Polícias militares são força auxiliar e reserva do Exército. => Certo :: Art
 Segurança pública é dever do Estado e responsabilidade de todos. => Certo :: Art. 144, caput.
 A guarda municipal integra o sistema de segurança pública, para o STF. => Certo :: ADPF 995.
 Os policiais recebem por subsídio. => Certo :: Art. 144, § 9º.
+A Polícia Penal investiga os crimes comuns da cidade. => Errado :: Ela cuida da segurança dos presídios.
