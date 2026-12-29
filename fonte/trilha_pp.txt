@@ -1,0 +1,725 @@
+# Trilha de Processo Penal: segue a sequência dos PDFs que a usuária tem (professores Douglas Vargas e Thiago Pacheco); textos, casos e exercícios são próprios; lei conferida nas folhas de revisão (corte 02/10/2026).
+@w1-6
+#1
+L: PDF 11 “Princípios e Aspectos Constitucionais”, páginas 5 a 16
+A: Processo penal é o caminho entre o crime e a pena. Os princípios são as grades desse caminho: impedem o Estado de cortar atalhos.
+P: Alguém foi tratado como culpado antes da hora? Presunção de inocência. | Não o avisaram nem o deixaram responder? Contraditório. | Ficou sem advogado ou sem poder se explicar? Ampla defesa. | Foi obrigado a falar contra si? Direito de não se incriminar.
+X: O réu ficou calado. O juiz escreveu: “quem cala é culpado”. Pode? :: Calar é direito. O silêncio não é confissão e não pode ser usado contra ele.
+G: Contraditório: saber e responder. | Ampla defesa: advogado e voz própria. | Na dúvida, absolve.
+Q: Que princípio aparece no caso?
+O juiz avisa a defesa sobre uma prova nova e a deixa responder => Contraditório :: Saber e poder reagir.
+O réu sem dinheiro recebe um defensor público => Ampla defesa :: Ninguém é julgado sem defensor.
+O preso avisa que não vai responder às perguntas => Não autoincriminação :: Ninguém é obrigado a se acusar.
+Sem prova suficiente, o réu é absolvido => Presunção de inocência :: Na dúvida, a favor do réu.
+Criaram um tribunal só para julgar um caso que já aconteceu, e ele foi anulado => Juiz natural :: É proibido tribunal de exceção.
+Quem acusa é que tem de provar => Presunção de inocência :: O réu não precisa provar que é inocente.
+Não se pode obrigar o suspeito a soprar o bafômetro => Não autoincriminação :: Seria produzir prova contra si.
+As partes têm acesso às mesmas informações e podem contestá-las => Contraditório :: Informação e reação.
+Q: Pode ou não pode?
+Prender antes do fim do processo, com motivo concreto e ordem do juiz => Pode :: Prisão cautelar combina com a presunção de inocência.
+Mentir o próprio nome na delegacia usando o direito ao silêncio => Não pode :: Súmula 522 do STJ.
+Levar o investigado à força só para ser interrogado => Não pode :: STF, ADPFs 395 e 444.
+Julgar o foragido sem nenhum defensor => Não pode :: Todos têm defesa técnica.
+#2
+L: PDF 11, páginas 16 a 30
+A: Agora os princípios que limitam a prova, o tempo e quem acusa.
+P: A prova foi obtida violando a lei? É ilícita e sai do processo. | A segunda prova só nasceu da primeira, ilícita? Cai junto. | Havia outro caminho independente para ela? Fica. | Quem acusa é um, quem julga é outro.
+X: Sob tortura, o preso diz onde está a arma. A polícia a encontra. A arma serve como prova? :: Ela só foi achada por causa da tortura. É fruto da árvore envenenada. Não serve, salvo se já houvesse outro caminho independente.
+G: Árvore envenenada dá fruto envenenado. | Duas saídas: sem ligação com a ilícita ou fonte independente. | Sem prejuízo, em regra, não se anula.
+Q: A prova fica ou sai?
+Gravação de conversa telefônica feita pela polícia sem ordem do juiz => Sai :: É ilícita.
+Prova que só apareceu por causa dessa gravação => Sai :: É derivada.
+Prova que outra investigação, separada, já ia encontrar => Fica :: Fonte independente.
+Prova sem ligação com a parte ilícita => Fica :: Falta o nexo.
+Q: A frase está certa ou errada?
+O júri julga todos os homicídios, até os culposos. => Errado :: Só os crimes dolosos contra a vida.
+Os processos são públicos, mas pode haver sigilo para proteger a intimidade. => Certo :: É a exceção da Constituição.
+O juiz pode decidir sem explicar os motivos. => Errado :: Toda decisão precisa de fundamento.
+A pessoa pode ser julgada duas vezes pelo mesmo fato no Brasil. => Errado :: É proibida a dupla punição.
+Falta de defesa anula o processo. => Certo :: Súmula 523 do STF. Defesa fraca exige provar prejuízo.
+Inquérito em andamento pode aumentar a pena-base. => Errado :: Súmula 444 do STJ.
+#3
+L: folha de revisão “Princípios e disposições constitucionais”; PDF 11, páginas 5 a 32
+A: O topo tem o juiz das garantias, o júri e o que mudou em 2026.
+P: Juiz das garantias cuida da investigação e para na denúncia. | Não vale para júri, violência doméstica, menor potencial ofensivo e tribunais. | Júri: defesa plena, votação secreta, decisão soberana, crimes dolosos contra a vida. | Custódia: 24 horas, por vídeo, desde 2026.
+X: A lei diz que o juiz das garantias vai até o RECEBIMENTO da denúncia. A questão pergunta segundo o STF. :: O STF mudou essa parte: vai até o OFERECIMENTO. Leia sempre se a pergunta é “segundo a lei” ou “segundo o STF”.
+G: Garantias: até oferecer a denúncia. | Condenou no júri: a pena pode começar já (STF, Tema 1068). | Sistema acusatório: juiz não investiga.
+Q: O juiz das garantias atua?
+Investigação de roubo comum => Atua :: É a regra.
+Caso de júri => Não atua :: Decisão do STF.
+Violência doméstica => Não atua :: Decisão do STF.
+Crime do Juizado Especial Criminal => Não atua :: Menor potencial ofensivo.
+Q: A frase está certa ou errada?
+Quem é condenado pelo júri pode começar a cumprir a pena logo, qualquer que seja o tamanho dela. => Certo :: STF, Tema 1068.
+O juiz pode abrir investigação por conta própria no sistema acusatório. => Errado :: Quem investiga e acusa são outros.
+Se o Ministério Público perde o prazo, a vítima pode oferecer a ação no lugar dele. => Certo :: Ação privada subsidiária.
+Julgar um corréu no tribunal por ligação com quem tem foro viola o juiz natural. => Errado :: Súmula 704 do STF.
+O advogado pode ver as provas já registradas no inquérito. => Certo :: Súmula Vinculante 14.
+A audiência de custódia por vídeo é proibida. => Errado :: Desde a Lei 15.358/2026, é a regra.
+Plenitude de defesa é a garantia própria do júri. => Certo :: É ainda mais ampla.
+@w2-3
+#1
+L: PDF 01 “Aplicação da Lei Processual”, páginas 6 a 20
+A: Mudou a regra do processo no meio do jogo. O que fazer? A regra nova vale dali para a frente. O que já foi feito continua valendo.
+P: A regra trata do caminho (prazo, recurso, forma)? É processual. | Aplique já, mesmo que o crime seja antigo. | Não refaça o que estava pronto. | Trata de pena ou de poder punir? Aí segue a regra penal: só volta se for boa.
+X: Muda hoje a forma de ouvir testemunhas. O crime é de dois anos atrás. A testemunha será ouvida amanhã. Que regra vale? :: É regra do caminho. Vale a de amanhã, a nova. As que já foram ouvidas não precisam repetir.
+G: Processo: vale já. | Atos feitos continuam válidos. | Penal: só volta para ajudar o réu.
+Q: A lei nova vale já para um processo antigo?
+Muda a forma de fazer a citação => Vale já :: É só processo.
+Muda o prazo para as próximas alegações => Vale já :: É só processo, para o ato que ainda vai acontecer.
+Aumenta a pena do crime => Não alcança o fato antigo :: É penal e pior.
+Cria um novo jeito de ouvir o perito => Vale já :: É só processo.
+Cria crime novo => Não alcança o fato antigo :: É penal.
+Muda a ordem da audiência que ainda vai ocorrer => Vale já :: É só processo.
+Q: A frase está certa ou errada?
+Com a lei processual nova, tudo o que foi feito antes é anulado. => Errado :: Os atos antigos continuam válidos.
+A lei processual pior para o réu também se aplica já. => Certo :: Desde que seja só processual.
+Aqui dentro do país se aplica o Código de Processo Penal brasileiro. => Certo :: É a territorialidade.
+A lei processual só vale para crimes cometidos depois dela. => Errado :: O que conta é o dia do ato, não o do crime.
+Cada ato segue a lei que vale no dia em que é praticado. => Certo :: É o isolamento dos atos.
+O juiz brasileiro costuma aplicar o processo de outro país. => Errado :: Aplica o do Brasil.
+#2
+L: PDF 01, páginas 8 a 28
+A: Existe regra com duas caras: metade processo, metade punição. É a norma mista. E existem casos em que o Código dá a vez para outra lei.
+P: A regra mexe com o direito de punir (representação, prazo para a vítima pedir, extinção)? É mista. | Mista boa: volta. Mista ruim: não volta. | Não corte a regra ao meio. | Tribunal militar e leis especiais têm regras próprias.
+X: Lei nova passa a exigir que a vítima peça o processo num crime que antes não exigia. Vale para o caso antigo? :: Mexe com o poder de punir e ajuda o réu. É mista e boa: volta.
+G: Exigir representação ajuda o réu. Dispensar piora. | Mista segue a regra penal, inteira. | Interpretação extensiva e analogia: o processo aceita.
+Q: Que tipo de norma é?
+Aumenta a pena de um crime => Penal :: Só fala de punição.
+Muda o modo de intimar o advogado => Processual :: Só fala do caminho.
+Passa a exigir representação da vítima => Mista :: Mexe no processo e no poder de punir.
+Cria um acordo que evita o processo e extingue a punição => Mista :: É o caso do ANPP.
+Diz em que sala o réu será ouvido => Processual :: Só fala do caminho.
+Diminui o prazo que a vítima tem para representar => Mista :: Mexe com a decadência.
+Q: A frase está certa ou errada?
+O processo da Justiça Militar segue o Código de Processo Penal comum. => Errado :: Tem código próprio.
+A lei processual penal aceita analogia. => Certo :: Art. 3º do CPP.
+Da norma mista, aplica-se já a parte processual e volta só a parte penal. => Errado :: Não se divide.
+Quando a lei especial não diz nada, o CPP completa. => Certo :: Uso subsidiário.
+Tratados internacionais podem afastar o CPP em alguns casos. => Certo :: É uma das ressalvas do art. 1º.
+#3
+L: folha de revisão “Aplicação da lei processual penal”; PDF 01, páginas 16 a 43
+A: No topo a banca dá nomes de sistemas e testa o acordo de não persecução em processo antigo.
+P: Unidade: uma lei para o processo inteiro. Não é o nosso. | Fases: uma lei por etapa. Não é o nosso. | Isolamento: uma lei por ato. É o nosso. | ANPP em processo antigo: pode, se pedido antes do fim definitivo.
+X: O processo começou antes de existir o ANPP. O réu ainda não tinha condenação definitiva. Cabe pedir? :: O STF disse que sim: a norma ajuda o réu, e o pedido veio antes do trânsito em julgado.
+G: Brasil: isolamento dos atos. | Extensiva: a lei falou menos do que queria. Analogia: não há lei para o caso. | Analogia contra o réu é proibida no Penal, não no Processo.
+Q: Que sistema é?
+Cada ato segue a lei do dia => Isolamento dos atos :: É o do Brasil.
+O processo começa e termina com a mesma lei => Unidade processual :: Não adotado.
+A lei muda só quando muda a etapa => Fases processuais :: Não adotado.
+Q: Que forma de interpretar é?
+Não existe regra, e usa-se a de um caso parecido => Analogia :: Falta lei.
+Existe regra, mas ela disse menos do que queria => Interpretação extensiva :: A lei existe.
+A lei dá exemplos e fecha com “e casos parecidos” => Interpretação analógica :: A própria lei abre a porta.
+Q: A frase está certa ou errada?
+O ANPP pode ser pedido em processo antigo, até antes da condenação definitiva. => Certo :: STF, HC 185.913.
+Prazo de processo penal conta o dia do começo. => Errado :: Não conta. Quem conta o primeiro dia é o prazo penal.
+O diplomata estrangeiro está sempre sujeito ao processo penal comum do Brasil. => Errado :: Ele tem imunidade.
+Recurso extinto por lei nova, contra decisão publicada antes dela, segue a lei do dia da decisão. => Certo :: É o entendimento mais aceito: o direito ao recurso nasce com a decisão.
+@w2-4
+#1
+L: PDF 02 “Inquérito Policial”, páginas 6 a 24
+A: Inquérito é a investigação da polícia. Ele não julga ninguém. Junta pistas para o Ministério Público decidir se acusa.
+P: Quem preside? O delegado. | Para quem serve? Para quem vai acusar. | É obrigatório? Não, se já houver prova. | O delegado pode arquivar? Nunca.
+X: O promotor já tem documentos que provam o crime. Precisa esperar um inquérito? :: O inquérito é dispensável. Com provas suficientes, ele já pode denunciar.
+G: Escrito, sigiloso, dispensável, inquisitivo, indisponível. | Indisponível: o delegado não arquiva. | É administrativo, não é processo.
+Q: Que característica aparece?
+O delegado não pode mandar arquivar => Indisponível :: Depois de aberto, ele não pode jogar fora.
+A denúncia pode ser feita sem ele => Dispensável :: Basta ter outras provas.
+As peças são registradas em documento => Escrito :: Art. 9º do CPP.
+Não há debate entre acusação e defesa como no processo => Inquisitivo :: Ainda não há acusação formal.
+O público não tem acesso livre => Sigiloso :: Protege a investigação e as pessoas.
+O delegado escolhe a ordem das diligências => Discricionário :: Ele conduz como achar melhor, dentro da lei.
+Q: A frase está certa ou errada?
+O inquérito é presidido pelo delegado. => Certo :: É a autoridade policial.
+O inquérito termina com a condenação do suspeito. => Errado :: Quem condena é o juiz, no processo.
+Só a polícia pode investigar no Brasil. => Errado :: Outras autoridades também, como comissões parlamentares e o Ministério Público.
+O advogado pode ver as provas já juntadas. => Certo :: Súmula Vinculante 14.
+O advogado pode ver a escuta que ainda está acontecendo. => Errado :: A diligência em andamento fica protegida.
+Um defeito no inquérito anula sempre o processo. => Errado :: Ele é só peça informativa.
+#2
+L: PDF 02, páginas 28 a 38
+A: Agora: como ele começa e quanto tempo dura.
+P: Ação pública incondicionada: o delegado abre sozinho. | Condicionada: só com representação da vítima. | Privada: só com requerimento da vítima. | Prazo comum: 10 dias preso, 30 solto.
+X: Chega uma carta anônima falando de um crime. O delegado abre o inquérito na hora? :: Primeiro ele verifica se a história tem base. Confirmada, abre. A carta sozinha não basta.
+G: Preso 10, solto 30. Drogas: 30 e 90. Federal: 15 e 30. | A vítima tem 6 meses para representar. Em violência doméstica contra a mulher, 12. | Pedido negado de abertura: recurso ao chefe de Polícia.
+Q: O delegado pode abrir o inquérito sozinho?
+Homicídio => Pode :: Ação pública incondicionada.
+Ameaça entre vizinhos => Não: precisa de representação :: Ação condicionada.
+Injúria simples entre vizinhos => Não: precisa de requerimento da vítima :: Ação privada.
+Roubo => Pode :: Ação pública incondicionada.
+Calúnia contra particular => Não: precisa de requerimento da vítima :: Ação privada.
+Q: Qual é o prazo do inquérito?
+Regra do CPP, preso => 10 dias || 30 dias || 15 dias :: Art. 10.
+Regra do CPP, solto => 30 dias || 10 dias || 90 dias :: Art. 10.
+Tráfico, preso => 30 dias || 10 dias || 90 dias :: Pode dobrar.
+Tráfico, solto => 90 dias || 30 dias || 60 dias :: Pode dobrar.
+Polícia Federal, preso => 15 dias || 10 dias || 30 dias :: Pode prorrogar por mais 15.
+Q: Que forma a representação da vítima precisa ter?
+Forma solene, com advogado => Não é exigida :: Basta mostrar que quer ver o caso apurado.
+Vontade clara de que o autor seja investigado => É o que basta :: Pode ser oral, registrada na delegacia.
+#3
+L: folha de revisão “Inquérito policial I”; PDF 02, páginas 9 a 38
+A: No topo: o que o delegado pode pedir direto, a prorrogação do preso e as novidades de 2026.
+P: Dados de cadastro da vítima ou suspeito, em crimes como sequestro: pede direto, resposta em 24 horas. | Localização do celular: precisa do juiz. Se ele não decidir em 12 horas, pede direto e avisa. | Preso: o juiz das garantias pode prorrogar por até 15 dias. | Crimes de facção, na lei de 2026: 90 preso e 270 solto.
+X: O prazo com o preso passou de 10 dias por pouco. O juiz deve soltá-lo automaticamente? :: O STF afastou a soltura automática. Avalia-se o caso concreto.
+G: Na cena do crime: ir ao local, preservar, esperar o perito, depois apreender. | Reconstituição: ninguém é obrigado a participar. | Policial investigado por uso de força letal: 48 horas para indicar defensor.
+Q: Precisa de ordem do juiz?
+Nome e endereço de cadastro, em caso de extorsão mediante sequestro => Não precisa :: Art. 13-A.
+Localização em tempo real do celular => Precisa :: Art. 13-B. Se o juiz demora 12 horas, há exceção.
+Escuta telefônica => Precisa :: Sempre.
+Pedir perícia no local do crime => Não precisa :: O delegado requisita.
+Ouvir a vítima => Não precisa :: É diligência comum.
+Q: A frase está certa ou errada?
+A autoridade pode negar o exame de corpo de delito pedido pelo investigado. => Errado :: Esse não se nega quando há vestígio.
+O delegado pode negar outra diligência que julgue inútil. => Certo :: Art. 14.
+O prazo de representação é sempre de 6 meses. => Errado :: 12 meses em violência doméstica contra a mulher, desde 2026.
+O inquérito serve de base única para a condenação. => Errado :: O juiz não pode usar só ele.
+O sigilo do inquérito impede o advogado de ver depoimentos já juntados. => Errado :: Súmula Vinculante 14.
+A incomunicabilidade do preso, prevista no Código, combina com a Constituição. => Errado :: A visão dominante é que ela não vale mais.
+@w3-6
+#1
+L: PDF 10 “Lei n. 12.830/2013”, páginas 6 a 16; PDF 02, páginas 30 a 37
+A: Terminada a investigação, cada um tem o seu papel. Grave quem faz o quê e metade das questões cai.
+P: Indiciar: delegado. | Denunciar: Ministério Público. | Decidir pelo arquivamento: Ministério Público, com o controle que o STF exige. | Julgar: juiz.
+X: O juiz lê o inquérito e manda o delegado indiciar Pedro. Está certo? :: Indiciar é ato só do delegado, com motivo escrito. O juiz não manda.
+G: Delegado indicia, promotor denuncia, juiz julga. | Delegado nunca arquiva. | Delegado precisa ser formado em Direito.
+Q: De quem é a tarefa?
+Indiciar o suspeito => Delegado :: Ato privativo.
+Oferecer a denúncia => Ministério Público :: É quem acusa.
+Presidir o inquérito => Delegado :: É quem conduz.
+Dar a sentença => Juiz :: É quem julga.
+Requisitar perícia durante o inquérito => Delegado :: Lei 12.830.
+Decidir a prisão preventiva => Juiz :: Só ele decreta.
+Propor o acordo de não persecução => Ministério Público :: É quem negocia.
+Q: A frase está certa ou errada?
+O indiciamento precisa explicar os motivos. => Certo :: Ato fundamentado.
+O promotor pode obrigar o delegado a indiciar. => Errado :: É privativo do delegado.
+O Ministério Público pode investigar por conta própria. => Certo :: STF, Tema 184.
+O Ministério Público preside o inquérito policial. => Errado :: Quem preside é o delegado.
+O delegado que acha o fato sem importância arquiva o inquérito. => Errado :: Ele envia. Não arquiva.
+Para ser delegado basta curso superior em qualquer área. => Errado :: Só bacharel em Direito.
+#2
+L: PDF 02, páginas 31 a 37; PDF 10, páginas 11 a 15; folha de revisão “Inquérito II e Lei 12.830/2013”
+A: Agora: tirar o caso do delegado, arquivar e reabrir.
+P: Tirar o inquérito do delegado (avocar): só superior, por escrito e com motivo. | Arquivou por falta de prova? Pode voltar com prova nova. | Arquivou porque o fato não é crime? Não volta. | A vítima pode pedir revisão em 30 dias.
+X: Arquivaram por falta de provas. Um ano depois surge um vídeo do crime. Pode reabrir? :: Falta de prova não fecha a porta para sempre. O vídeo é prova nova. Pode.
+G: Sem prova: porta encostada. Não é crime: porta trancada. | Avocar exige interesse público ou descumprimento de regra. | Remover delegado também exige motivo.
+Q: O caso arquivado pode voltar?
+Faltavam provas e surgiu testemunha nova => Pode voltar :: Prova nova.
+O fato não era crime => Não volta :: Coisa julgada material.
+Não se sabia quem era o autor e agora se sabe => Pode voltar :: Prova nova sobre autoria.
+A punição já estava extinta, por documento verdadeiro => Não volta :: Também fecha de vez, para o STJ.
+A punição foi extinta por certidão de óbito falsa => Pode voltar :: A morte não existiu.
+Q: A frase está certa ou errada?
+O chefe pode tirar o inquérito do delegado sem explicar. => Errado :: Precisa de despacho com motivo.
+A vítima tem 30 dias para pedir a revisão do arquivamento. => Certo :: Art. 28, § 1º.
+O delegado pode ser removido por vontade livre do chefe, sem motivo. => Errado :: Exige ato fundamentado.
+Depois de arquivado, a polícia pode pesquisar se souber de outras provas. => Certo :: Art. 18 do CPP.
+Segundo o STF, o arquivamento passa pelo controle do juiz. => Certo :: ADI 6.298.
+#3
+L: folha de revisão “Inquérito II e Lei 12.830/2013”
+A: O topo é o ANPP, o acordo de não persecução penal: o investigado confessa, cumpre condições e não é processado.
+P: Não é caso de arquivar? | Confessou por completo? | Sem violência nem grave ameaça? | Pena mínima MENOR que 4 anos? Só com tudo isso.
+X: O crime tem pena mínima de exatos 4 anos. Cabe ANPP? :: A lei exige inferior a 4. Quatro não é menor que quatro. Não cabe.
+G: ANPP: mínima menor que 4. Transação: máxima até 2. Suspensão do processo: mínima até 1. | Cumpriu tudo: acaba a punibilidade. | Violência doméstica: nunca.
+Q: Cabe ANPP?
+Furto simples, réu primário, confissão, pena mínima de 1 ano => Cabe :: Cumpre os requisitos.
+Roubo => Não cabe :: Há violência ou grave ameaça.
+Pena mínima de 4 anos => Não cabe :: Tem de ser menor.
+Investigado que não quer confessar => Não cabe :: A lei exige confissão.
+Lesão contra a esposa => Não cabe :: Violência doméstica.
+Já fez outro ANPP há 3 anos => Não cabe :: É preciso passar 5 anos.
+Q: A frase está certa ou errada?
+O juiz homologa o acordo em audiência. => Certo :: Ele verifica se foi voluntário e legal.
+O juiz participa da negociação. => Errado :: Só Ministério Público, investigado e defensor.
+Uma das condições pode ser prisão por alguns dias. => Errado :: Prisão nunca é condição.
+Se o investigado descumpre, o Ministério Público pode denunciar. => Certo :: Depois de rescindido o acordo.
+O acordo cumprido conta como reincidência. => Errado :: Só impede novo acordo por 5 anos.
+Se o Ministério Público não quer propor, o investigado pode pedir a revisão ao órgão superior. => Certo :: Art. 28-A, § 14.
+Causas que aumentam ou diminuem a pena entram na conta dos 4 anos. => Certo :: Art. 28-A, § 1º.
+@w4-4
+#1
+L: PDF 03 “Prova”, páginas 6 a 29
+A: Prova é o que convence o juiz de que algo aconteceu. O crime deixou marcas? Então é preciso exame. A confissão não substitui.
+P: Deixou vestígio? Exame de corpo de delito. | O vestígio sumiu? Testemunha pode suprir. | A prova é ilícita? Sai. | Quem alega, prova.
+X: O réu confessa que quebrou a porta para furtar. A porta está lá. Dá para dispensar a perícia? :: Há vestígio. O exame é obrigatório, e a confissão não supre.
+G: Confissão não supre exame. Testemunha pode suprir, se o vestígio sumiu. | Um perito oficial basta. Sem ele, duas pessoas com curso superior. | Laudo em 10 dias.
+Q: Precisa de exame de corpo de delito?
+Lesão no braço da vítima => Precisa :: Deixou marca.
+Porta arrombada => Precisa :: Deixou marca.
+Injúria falada na rua => Não precisa :: Não deixa vestígio.
+Documento falsificado => Precisa :: O papel é o vestígio.
+Ameaça feita de viva voz => Não precisa :: Não deixa vestígio.
+Q: A frase está certa ou errada?
+Se o réu confessa, o exame é dispensado. => Errado :: A confissão não supre.
+Se as marcas sumiram, a testemunha pode ajudar a provar. => Certo :: Art. 167.
+O exame pode ser feito no domingo à noite. => Certo :: Em qualquer dia e hora.
+Basta um perito oficial. => Certo :: Art. 159.
+O juiz é obrigado a seguir o laudo. => Errado :: Pode aceitar ou rejeitar, com motivo.
+Na falta de perito oficial, serve uma pessoa qualquer. => Errado :: Duas pessoas idôneas com curso superior.
+Violência doméstica contra a mulher tem prioridade no exame. => Certo :: E também criança, idoso e pessoa com deficiência.
+#2
+L: PDF 03, páginas 11 a 28
+A: Agora a cadeia de custódia: o diário de vida do vestígio, do local do crime até o descarte.
+P: Achei e isolei. | Descrevi, com foto ou desenho (fixação). | Coletei, embalei e transportei. | Receberam, analisaram (processamento), guardaram e, no fim, descartaram.
+X: O perito fotografa a faca no chão, antes de tocar. Que etapa é? :: Ele descreve o vestígio como foi achado. É a fixação. Pegar a faca já é coleta.
+G: Fixar é registrar. Coletar é pegar. Acondicionar é embalar. Processar é examinar. | São 10 etapas. | Quem mexe no local isolado antes da hora pode cometer fraude processual.
+Q: Que etapa é?
+Percebe que uma mancha pode ser importante => Reconhecimento :: É o primeiro passo.
+Passa a fita para ninguém entrar => Isolamento :: Protege o lugar.
+Tira foto e faz o desenho do local => Fixação :: Registra como está.
+Recolhe a cápsula com pinça => Coleta :: Pega o vestígio.
+Põe em embalagem individual, com data e nome de quem coletou => Acondicionamento :: Embala.
+Faz o exame no laboratório => Processamento :: É a perícia em si.
+Guarda para um possível novo exame => Armazenamento :: Fica na central.
+Libera o material, quando a lei permite => Descarte :: É o fim. Pode precisar de ordem do juiz.
+Q: A frase está certa ou errada?
+A coleta deve ser feita, de preferência, por perito oficial. => Certo :: Art. 158-C.
+A cadeia de custódia começa só no laboratório. => Errado :: Começa na preservação do local ou quando se acha o vestígio.
+Ônus da prova é de quem acusa, quanto ao crime e à autoria. => Certo :: Quem alega, prova.
+#3
+L: folha de revisão “Prova I”; PDF 03, páginas 9 a 28
+A: No topo: que provas da investigação o juiz pode usar e os números de cada perícia.
+P: Só com o inquérito? Não condena. | É cautelar, não repetível ou antecipada? Pode usar. | Autópsia: depois de 6 horas, em regra. | Lesão grave por mais de 30 dias: exame complementar.
+X: A necropsia foi feita na investigação e o corpo já foi enterrado. O juiz pode usar o laudo? :: Não dá para repetir. É prova não repetível: pode usar. A defesa contesta depois.
+G: “Exclusivamente” é a palavra-chave do art. 155. | Assistente técnico entra depois da aceitação do juiz e do laudo pronto. | Quebra na cadeia de custódia não anula sozinha: avalia-se o caso.
+Q: O juiz pode condenar só com isto?
+Depoimento dado só na delegacia => Não pode :: É só elemento do inquérito.
+Laudo de vestígio que desapareceu, feito na investigação => Pode :: É prova não repetível.
+Escuta autorizada, contestada depois pela defesa => Pode :: É prova cautelar.
+Confissão na delegacia, sem mais nada => Não pode :: Falta prova produzida em juízo.
+Q: A frase está certa ou errada?
+A autópsia será feita pelo menos 6 horas depois da morte, salvo se os sinais já forem claros. => Certo :: Art. 162.
+Sem exame complementar, a lesão grave nunca pode ser provada. => Errado :: Testemunha pode suprir.
+Se dois peritos discordam, a autoridade pode nomear um terceiro. => Certo :: Art. 180.
+O juiz pode mandar produzir prova urgente antes mesmo da ação penal. => Certo :: Art. 156, I.
+Toda prova derivada da ilícita sai, sem nenhuma exceção. => Errado :: Há falta de nexo e fonte independente.
+O laudo tem prazo de 10 dias, que pode ser aumentado. => Certo :: A pedido dos peritos, em casos excepcionais.
+Lacre rompido pode ser jogado fora. => Errado :: Vai dentro do novo recipiente.
+Achar por acaso prova de outro crime numa escuta legal pode ser válido. => Certo :: É o encontro fortuito de provas.
+@w5-5
+#1
+L: PDF 03 “Prova”, páginas 34 a 53
+A: Os meios de prova são as formas de contar a história: réu, vítima, testemunha, documento, busca. Cada um tem a sua regra.
+P: Réu: pode calar e não jura dizer a verdade. | Vítima: fala, mas não presta compromisso. | Testemunha: tem o dever de dizer a verdade. | Parente próximo pode recusar. Quem guarda segredo da profissão é proibido.
+X: O padre soube do crime na confissão. Pode ser obrigado a contar? :: Guarda segredo por causa da função. Está proibido de depor, salvo se a pessoa liberar e ele quiser.
+G: Parente: PODE recusar. Segredo profissional: NÃO PODE depor. | Confissão se divide e se retira. | Testemunha conta fato, não opinião.
+Q: Pode recusar, é proibido ou deve depor?
+Mãe do acusado => Pode recusar :: É ascendente.
+Vizinho que viu o fato => Deve depor :: Testemunha comum.
+Advogado, sobre o que o cliente lhe contou => É proibido :: Segredo profissional.
+Irmão do acusado => Pode recusar :: Está na lista do art. 206.
+Amigo do acusado => Deve depor :: Amizade não dispensa.
+Psicólogo, sobre o que ouviu na sessão => É proibido :: Segredo profissional.
+Esposa do acusado => Pode recusar :: Cônjuge.
+Q: Presta compromisso de dizer a verdade?
+Testemunha adulta sem parentesco => Presta :: É a regra.
+Criança de 12 anos => Não presta :: Menor de 14.
+Vítima => Não presta :: Ofendido não é testemunha.
+Pai do acusado que resolve falar => Não presta :: É parente do art. 206.
+Policial que fez a prisão, ouvido como testemunha => Presta :: É testemunha comum.
+#2
+L: PDF 03, páginas 41 a 60
+A: Agora a busca. Casa é protegida; corpo e bolsa também, mas com regra diferente.
+P: Casa: mandado e de dia. | Sem mandado: flagrante, desastre, socorro ou permissão do morador. | Pessoa: precisa de fundada suspeita, explicada em fatos. | Aparência ou cor da pele nunca bastam.
+X: O policial revista um rapaz “porque parecia nervoso e era daquele bairro”. Vale? :: Não há fato concreto. Impressão pessoal e lugar não são fundada suspeita.
+G: Mandado: de dia. Flagrante: a qualquer hora. | A busca na bolsa e no carro, em regra, é tratada como busca pessoal. | Mulher é revistada por mulher, se isso não atrasar.
+Q: Pode entrar na casa?
+Com mandado, às 10h => Pode :: É de dia.
+Com mandado, à meia-noite, contra a vontade do morador => Não pode :: Só de dia.
+Alguém grita por socorro lá dentro, de madrugada => Pode :: Prestar socorro.
+Crime acontecendo naquele momento, à noite => Pode :: Flagrante.
+Só com denúncia anônima, sem verificar nada => Não pode :: Falta fundada razão.
+Com permissão livre do morador, à noite => Pode :: Consentimento.
+Q: A frase está certa ou errada?
+Os acusados do mesmo crime são interrogados juntos. => Errado :: Separados.
+No reconhecimento, a pessoa primeiro descreve quem viu. => Certo :: Só depois olha os suspeitos.
+Acareação é colocar frente a frente pessoas que se contradizem. => Certo :: Sobre fato importante.
+A testemunha pode ler o depoimento que trouxe escrito. => Errado :: Só pode consultar anotações.
+O réu que confessou pode voltar atrás. => Certo :: É retratável.
+A confissão só pode ser aceita inteira ou recusada inteira. => Errado :: É divisível.
+#3
+L: folha de revisão “Prova II”; PDF 03, páginas 43 a 70
+A: No topo: reconhecimento, escuta telefônica e as perguntas aos envolvidos.
+P: Reconhecimento fora da regra não segura condenação (STJ, Tema 1258). | Escuta: só com ordem do juiz, crime punido com reclusão e sem outro meio de prova. | Vídeo no interrogatório: exceção, com 10 dias de aviso. | Partes perguntam direto; o juiz completa.
+X: Mostraram à vítima só uma foto do suspeito, no celular. Ela disse: “é ele”. Basta para condenar? :: O caminho da lei não foi seguido. Sozinho, não vale para condenar. Outras provas independentes podem sustentar.
+G: Art. 226 é obrigatório, não é conselho. | Escuta: 15 dias, com renovação justificada. | Busca com mandado entre 21h e 5h pode ser abuso de autoridade.
+Q: Cabe interceptação telefônica?
+Crime punido só com detenção => Não cabe :: A lei exige reclusão.
+Há outro meio fácil de provar => Não cabe :: É o último recurso.
+Crime com reclusão, indícios de autoria e sem outro meio => Cabe :: Requisitos completos, com ordem do juiz.
+Ordem dada só pelo delegado => Não cabe :: Precisa do juiz.
+Q: A frase está certa ou errada?
+O reconhecimento irregular, sozinho, permite a prisão preventiva. => Errado :: STJ, Tema 1258.
+Quem já conhecia bem o autor não precisa do rito completo do reconhecimento. => Certo :: É a ressalva do STJ.
+O advogado conversa em particular com o réu antes do interrogatório. => Certo :: Entrevista reservada.
+O juiz pode interrogar de novo a qualquer tempo. => Certo :: Art. 196.
+A testemunha é retirada da sala porque o réu tem medo dela. => Errado :: É o contrário: se o réu causa medo, usa-se vídeo ou se retira o réu.
+A polícia de Pernambuco que persegue alguém pode seguir para a Paraíba. => Certo :: Apresenta-se à autoridade de lá.
+Indício é fato provado que leva a concluir outro. => Certo :: Art. 239.
+Pode-se apreender qualquer documento em poder do defensor. => Errado :: Só se ele for elemento do corpo de delito.
+@w5-6
+#1
+L: PDF 04 “Medidas Cautelares de Natureza Pessoal”, páginas 5 a 12
+A: Entre deixar solto e prender há um meio-termo: as medidas cautelares. São coleiras mais leves que a cadeia.
+P: É necessário controlar a pessoa? | Que medida resolve com menos peso? | Só ela não basta? Some outra. | Prisão preventiva é a última saída.
+X: O investigado ameaça uma testemunha. Proibir contato e aproximação resolve? O juiz deve prender mesmo assim? :: Se a medida mais leve basta, usa-se ela. Prisão só quando nenhuma outra serve.
+G: Necessidade e adequação. | Quem decreta é o juiz. | Não cabe cautelar se o crime não tem pena de prisão.
+Q: É medida cautelar diferente da prisão?
+Tornozeleira eletrônica => É :: Art. 319, IX.
+Ir ao fórum todo mês => É :: Comparecimento periódico.
+Proibição de falar com a vítima => É :: Art. 319, III.
+Prisão temporária => Não é :: É prisão.
+Ficar em casa à noite => É :: Recolhimento noturno.
+Suspender a pessoa do cargo público => É :: Art. 319, VI.
+Fiança => É :: Art. 319, VIII.
+Prisão preventiva => Não é :: É prisão.
+Q: A frase está certa ou errada?
+As medidas podem ser somadas. => Certo :: Isoladas ou juntas.
+O delegado pode mandar colocar tornozeleira com base no art. 319. => Errado :: Quem decreta é o juiz.
+Preventiva é a primeira opção. => Errado :: É a última.
+Quem responde por infração punida só com multa pode receber cautelar. => Errado :: Não cabe.
+#2
+L: PDF 04, páginas 7 a 16
+A: Agora as regras do jogo: quem pede, quem é ouvido e o que acontece se a pessoa descumpre.
+P: Na investigação: delegado representa ou Ministério Público pede. | No processo: as partes pedem. | A outra parte fala em 5 dias, salvo urgência. | Descumpriu? Troca, soma ou, por último, preventiva.
+X: O réu esqueceu de comparecer uma vez. O juiz deve decretar a preventiva na hora? :: Não é automático. Primeiro se avalia trocar ou somar medidas. Preventiva é o último caso, e alguém precisa pedir.
+G: Juiz não decreta de ofício. Mas pode revogar de ofício. | Recolhimento noturno: precisa ter casa e trabalho fixos. | Passaporte: entregar em 24 horas.
+Q: O juiz pode fazer isto sem ninguém pedir?
+Decretar uma cautelar pela primeira vez => Não pode :: Precisa de pedido.
+Revogar a medida que perdeu o motivo => Pode :: Art. 282, § 5º.
+Trocar cautelar descumprida por preventiva => Não pode :: Precisa de requerimento.
+Q: Que exigência a lei faz?
+Recolhimento noturno => Residência e trabalho fixos || Crime hediondo || Confissão :: Art. 319, V.
+Suspensão do cargo => Risco de usar o cargo para novos crimes || Condenação anterior || Pedido do servidor :: Art. 319, VI.
+Internação provisória => Violência ou grave ameaça, laudo e risco de repetir || Só o pedido da família || Reincidência :: Art. 319, VII.
+Proibir de ir a certos lugares => O lugar ter ligação com o fato || Ser à noite || Haver fiança :: Evita novas infrações.
+Q: A frase está certa ou errada?
+O pedido urgente pode ser decidido sem ouvir antes a outra parte. => Certo :: Com motivo no caso concreto.
+Fiança não pode ser somada com outra medida. => Errado :: Pode.
+O tempo de recolhimento noturno pode ser descontado da pena. => Certo :: STJ, Tema 1155.
+#3
+L: folha de revisão “Medidas cautelares pessoais”; PDF 04, páginas 14 a 19
+A: No topo está a novidade de dezembro de 2025: medidas protetivas também para crimes sexuais, dentro do próprio CPP.
+P: Crime sexual: cabem afastamento, proibição de contato e tornozeleira (art. 350-A). | A vítima recebe aparelho de alerta. | Risco com crianças ou vulneráveis: proibir a atividade (art. 350-B). | Quem pede a do 350-B: polícia, Ministério Público ou vítima.
+X: Um instrutor é investigado por crime contra aluno. Pode ser proibido de trabalhar com crianças antes da sentença? :: Se há prova do crime, indício de autoria e perigo, sim: art. 350-B.
+G: Sair da comarca: art. 319. Sair do país: art. 320. | Descumprir decisão de medida protetiva é crime: 2 a 5 anos. | Preso só em flagrante ou por ordem escrita do juiz.
+Q: Comarca ou país?
+Proibição por conveniência da investigação, ligada à cidade do processo => Comarca :: Art. 319, IV.
+Entrega do passaporte => País :: Art. 320.
+Comunicação às autoridades de fronteira => País :: Art. 320.
+Q: A frase está certa ou errada?
+As protetivas do art. 350-A só valem para mulher casada com o agressor. => Errado :: Valem para crimes contra a dignidade sexual, sem exigir casamento.
+As protetivas do art. 350-A podem vir com tornozeleira. => Certo :: E aparelho de alerta para a vítima.
+A vítima pode pedir a proibição de atividade com vulneráveis. => Certo :: Art. 350-B.
+Para negar uma cautelar mais leve, o juiz precisa explicar com o caso concreto. => Certo :: Art. 282, § 6º.
+Qualquer pessoa pode ser presa por ordem falada do delegado. => Errado :: Flagrante ou ordem escrita do juiz.
+Revogada a medida, ela nunca mais pode voltar. => Errado :: Pode, se surgirem novas razões.
+O juiz pode inventar cautelar pior que as da lei contra o réu. => Errado :: A visão dominante rejeita esse poder no processo penal.
+@w8-5
+#1
+L: PDF 05 “Prisão em Flagrante”, páginas 5 a 17
+A: Flagrante é a prisão “com o crime ainda quente”. Há quatro situações na lei.
+P: Está cometendo? Flagrante. | Acabou de cometer? Flagrante. | Foi perseguido logo após, sem parar? Flagrante. | Foi achado logo depois, com objetos que o apontam? Flagrante.
+X: A polícia segue o ladrão sem parar por 30 horas e o prende. Ainda é flagrante? :: A perseguição começou logo após e não parou. É. Não existe limite de 24 horas.
+G: Povo PODE prender. Polícia DEVE. | Não há prazo de 24 horas para o flagrante. | Crime permanente: flagrante enquanto durar.
+Q: Que tipo de flagrante é?
+Preso no momento em que quebrava a vitrine => Próprio :: Estava cometendo.
+Preso na calçada, tendo acabado de furtar => Próprio :: Acabou de cometer.
+Perseguido desde a loja e preso três bairros depois => Impróprio :: Houve perseguição.
+Achado uma hora depois com a moto e a arma do crime => Presumido :: Os objetos o apontam.
+Perseguido por horas, sem interrupção => Impróprio :: Perseguição contínua.
+Encontrado logo depois com a roupa suja de sangue e a faca => Presumido :: Os sinais o apontam.
+Q: Pode ou deve prender?
+Vendedor que vê um furto => Pode :: É faculdade do cidadão.
+Agente de polícia que vê um roubo => Deve :: É dever.
+Delegado em serviço => Deve :: É dever.
+Passageiro que vê uma agressão => Pode :: É faculdade.
+Q: Ainda há flagrante?
+A vítima continua presa no cativeiro => Há :: Sequestro é permanente.
+O furto foi há dez dias, e o suspeito é achado em casa, sem perseguição => Não há :: Passou o momento.
+A arma ilegal está guardada na casa agora => Há :: Posse é permanente.
+#2
+L: PDF 05, páginas 11 a 22
+A: Agora: a armadilha ilegal, a espera legal e o papel que precisa ser feito em 24 horas.
+P: A polícia provocou e impediu o crime? Preparado: não há crime. | Só esperou o que ia acontecer? Esperado: vale. | Plantou a prova? Forjado: ilegal. | Depois: avisar juiz, Ministério Público e família; em 24 horas, papéis e nota de culpa.
+X: Um policial sabe que haverá um assalto e espera escondido. Prende na hora. É ilegal? :: Ele não provocou nada. Só esperou. É flagrante esperado e vale.
+G: Preparado: não. Esperado: sim. Forjado: nunca. | Nota de culpa: 24 horas, com motivo, condutor e testemunhas. | Sem advogado: cópia à Defensoria.
+Q: O flagrante é válido?
+A polícia só aguardou o crime anunciado => Válido :: Esperado.
+A polícia induziu a pessoa e tornou impossível consumar => Inválido :: Preparado: Súmula 145 do STF.
+Colocaram droga na mochila de um inocente => Inválido :: Forjado.
+A polícia adiou a ação com aviso ao juiz, para pegar o chefe do grupo => Válido :: Ação controlada.
+Q: O que vem primeiro no auto de prisão?
+Quem é ouvido primeiro => O condutor || O preso || A vítima do bairro :: Quem levou o preso.
+Quem é ouvido por último => O preso || O condutor || As testemunhas :: É interrogado no fim.
+O que o preso recebe em até 24 horas => Nota de culpa || Sentença || Denúncia :: Diz o motivo e quem o prendeu.
+Se ninguém viu o crime, assinam com o condutor => Duas pessoas que viram a apresentação do preso || Dois jurados || Dois peritos :: Art. 304, § 2º.
+Q: A frase está certa ou errada?
+Sem testemunha do crime, não pode haver auto de prisão. => Errado :: Usam-se duas pessoas que viram a apresentação.
+O auto informa se o preso tem filhos. => Certo :: E a idade deles.
+Em crime que depende de representação, o auto só é feito se a vítima quiser. => Certo :: A captura pode ocorrer, mas o auto depende dela.
+#3
+L: folha de revisão “Prisão em flagrante e custódia”; PDF 05, páginas 20 a 27
+A: No topo, o que o juiz faz ao receber o preso e as mudanças de 2025 e 2026.
+P: Prisão ilegal? Relaxa. | Legal e perigosa? Converte em preventiva, se pedirem. | Legal e sem necessidade? Liberdade provisória, com ou sem fiança. | Audiência em 24 horas, por vídeo.
+X: O flagrante foi forjado. O juiz concede liberdade provisória? :: Prisão ilegal se RELAXA. Liberdade provisória é para prisão legal que não precisa continuar.
+G: Ilegal: relaxar. Legal sem necessidade: liberdade provisória. Legal e necessária: preventiva. | Custódia: 24 horas. Mais 24 sem motivo: prisão ilegal. | Lei de 2025: 6 sinais que recomendam a preventiva.
+Q: O que o juiz faz?
+Prisão feita sem nenhuma situação de flagrante => Relaxa :: É ilegal.
+Prisão legal, réu sem risco nenhum => Dá liberdade provisória :: Não há necessidade.
+Prisão legal, com prova de ameaça a testemunhas e pedido do Ministério Público => Converte em preventiva :: Há necessidade e pedido.
+Prisão legal, mas tudo indica legítima defesa => Dá liberdade provisória :: Art. 310, § 1º.
+Q: A frase está certa ou errada?
+A regra atual é a audiência de custódia por vídeo. => Certo :: Lei 15.358/2026.
+Passadas 24 horas, ninguém mais pode ser preso em flagrante. => Errado :: O que importa é a situação, não o relógio.
+Achado “logo depois” com a arma do crime é flagrante presumido. => Certo :: Art. 302, IV.
+Para reincidente, a lei manda o juiz negar a liberdade provisória. => Certo :: É o texto do art. 310, § 2º.
+O juiz pode converter o flagrante em preventiva sem pedido de ninguém. => Errado :: STF e STJ não aceitam de ofício.
+A família e o juiz são avisados da prisão só no fim do inquérito. => Errado :: Imediatamente.
+Se a polícia perde o ladrão de vista e o encontra uma semana depois, sem nada, ainda há flagrante. => Errado :: A perseguição foi interrompida.
+Coleta de DNA pode ser pedida em certos crimes na custódia. => Certo :: Art. 310-A, de 2025.
+@w9-5
+#1
+L: PDF 06 “Prisão Preventiva”, páginas 5 a 13
+A: Preventiva não é castigo. É prisão para proteger: a sociedade, a investigação ou a aplicação da lei.
+P: Há prova de que o crime existiu? | Há indício de quem foi? | Solto, ele causa um perigo de verdade? | Alguém pediu? Só então o juiz decide.
+X: O crime foi grave. O juiz prende “porque é um crime horrível”. Basta? :: É preciso mostrar o perigo daquela pessoa, com fatos do caso. Gravidade em geral não basta.
+G: Prova do crime + indício de autoria + perigo. | Só o juiz decreta, e só se pedirem. | Vale na investigação e no processo.
+Q: O fato serve de motivo para a preventiva?
+Está ameaçando as testemunhas => Serve :: Atrapalha a instrução.
+Comprou passagem só de ida e vendeu a casa => Serve :: Risco para a aplicação da lei.
+A notícia saiu em todos os jornais => Não serve :: Clamor público, sozinho, não basta.
+Volta a cometer o mesmo crime toda semana => Serve :: Risco à ordem pública.
+O crime é grave, em abstrato => Não serve :: Vedado pelo art. 312, § 4º.
+Está destruindo documentos => Serve :: Atrapalha a prova.
+O réu não quis confessar => Não serve :: Calar é direito.
+Q: Quem pode pedir a preventiva?
+Ministério Público => Pode :: Requer.
+Delegado, na investigação => Pode :: Representa.
+Vizinho da vítima => Não pode :: Não é parte.
+Assistente de acusação => Pode :: Está no art. 311.
+Querelante, na ação privada => Pode :: Está no art. 311.
+#2
+L: PDF 06, páginas 7 a 22
+A: Não é qualquer crime que permite. Depois do perigo, confira a lista do art. 313.
+P: Crime doloso com pena máxima MAIOR que 4 anos? | Já condenado por outro crime doloso? | Violência doméstica, para garantir a medida protetiva? | Dúvida sobre quem é a pessoa? Um desses basta.
+X: Ameaça contra a ex, com medida protetiva descumprida. A pena é pequena. Pode haver preventiva? :: O caso entra pela violência doméstica, para garantir a medida. Não depende da pena maior que 4 anos.
+G: “Maior que 4”: quatro exatos não entra pela pena. | Rever a cada 90 dias. | Culposo, em regra, não.
+Q: A lei permite a preventiva, se houver perigo?
+Crime doloso com pena máxima de 8 anos => Permite :: Maior que 4.
+Crime culposo, réu primário e identificado => Não permite :: Falta hipótese.
+Crime doloso com pena máxima de 2 anos, réu reincidente em doloso => Permite :: Pela reincidência.
+Contravenção penal => Não permite :: A lei fala em crime.
+Descumprimento de protetiva em violência doméstica => Permite :: Art. 313, III.
+As provas mostram legítima defesa => Não permite :: Art. 314.
+Pessoa que não se identifica => Permite :: Até ser identificada.
+Q: A frase está certa ou errada?
+A cada 90 dias, a necessidade da preventiva deve ser revista. => Certo :: Art. 316, parágrafo único.
+Passados os 90 dias sem revisão, a soltura é automática. => Errado :: O STF diz que não é automática.
+A preventiva tem prazo fixo de 81 dias. => Errado :: Não há prazo fixo na lei.
+Pode ser usada para adiantar a pena. => Errado :: Art. 313, § 2º.
+#3
+L: folha de revisão “Prisão preventiva e domiciliar”; PDF 06, páginas 13 a 23
+A: No topo: os quatro critérios de perigo da lei de 2025, as hipóteses novas e a prisão em casa.
+P: Quatro sinais de perigo: modo de agir, organização criminosa, quantidade de drogas ou armas, medo real de repetição. | Novas hipóteses de 2026: facção e crimes sexuais contra criança. | Em casa: mais de 80 anos, doença grave, gestante, mãe de criança até 12 incompletos. | Pai: só se for o único responsável.
+X: Mulher presa, mãe de criança de 5 anos, acusada de furto. Pode ir para casa? :: A lei permite trocar pela domiciliar. Não vale se o crime foi com violência ou grave ameaça, ou contra o próprio filho.
+G: 80 na preventiva. 70 é da lei de execução, outra coisa. | Mãe: 12 anos incompletos. Pessoa com deficiência: qualquer idade. | Decisão precisa de fato novo ou atual.
+Q: Pode ter prisão domiciliar no lugar da preventiva?
+Homem de 82 anos => Pode :: Mais de 80.
+Homem de 71 anos, saudável => Não por esse motivo :: A idade é mais de 80.
+Gestante acusada de furto => Pode :: Art. 318, IV.
+Mãe acusada de crime violento contra o próprio filho => Não por esse motivo :: Art. 318-A.
+Pai, único responsável por filho de 8 anos => Pode :: Art. 318, VI.
+Q: A frase está certa ou errada?
+Fato antigo, sem relação com o presente, justifica a preventiva. => Errado :: Exige fato novo ou contemporâneo.
+Participar de organização criminosa é sinal de perigo na lei. => Certo :: Art. 312, § 3º.
+Crimes sexuais contra crianças entraram na lista do art. 313 em 2026. => Certo :: Lei 15.487/2026.
+Copiar o texto da lei basta como motivo. => Errado :: Decisão sem o caso concreto não tem fundamento.
+Descumprir cautelar pode levar à preventiva. => Certo :: Art. 312, § 1º.
+O juiz pode revogar a preventiva sem pedido, se o motivo acabou. => Certo :: Art. 316.
+Ser estrangeiro, por si só, autoriza a preventiva. => Errado :: É preciso risco concreto de fuga.
+@w10-4
+#1
+L: PDF 07 “Prisão Temporária”, páginas 5 a 9
+A: Temporária é prisão curta, só para ajudar a INVESTIGAÇÃO. Acabou o inquérito, ela não cabe mais.
+P: Está na fase de investigação? | O crime está na lista da lei? | Há fundadas razões de que foi ele? | A prisão é indispensável, ou ele não tem casa nem identidade certa?
+X: O processo já começou e o promotor pede prisão temporária. Cabe? :: A temporária é só da investigação. No processo, o caminho é a preventiva.
+G: Temporária: investigação, prazo certo, lista de crimes. | 5 dias, mais 5. Hediondo: 30, mais 30. | Juiz nunca decreta sozinho.
+Q: O crime está na lista da temporária?
+Homicídio doloso => Está :: Consta da lei.
+Furto simples => Não está :: Fora da lista.
+Roubo => Está :: Consta da lei.
+Sequestro => Está :: Consta da lei.
+Receptação => Não está :: Fora da lista.
+Tráfico de drogas => Está :: Consta da lei.
+Lesão corporal leve => Não está :: Fora da lista.
+Extorsão => Está :: Consta da lei.
+Estupro => Está :: Consta da lei.
+Homicídio culposo => Não está :: A lista exige o doloso.
+Q: Temporária ou preventiva?
+Só na investigação => Temporária :: É a marca dela.
+Também durante o processo => Preventiva :: Cabe nas duas fases.
+Tem prazo certo em dias => Temporária :: 5+5 ou 30+30.
+Revista a cada 90 dias => Preventiva :: Art. 316 do CPP.
+#2
+L: PDF 07, páginas 8 a 12
+A: Agora os prazos e o papel que manda prender.
+P: Pedido do delegado: o juiz ouve o Ministério Público. | O juiz decide em 24 horas. | O mandado diz quanto dura e o dia de soltar. | Venceu? Solta sem nova ordem.
+X: O prazo da temporária acabou às 23h59. O diretor diz que só solta com alvará. Está certo? :: Não. A própria autoridade deve soltar, salvo se já avisaram de prorrogação ou preventiva.
+G: O dia da prisão entra na conta. | Uma via do mandado é a nota de culpa. | Temporário fica separado dos outros presos.
+Q: Qual é o prazo?
+Roubo simples => 5 dias, mais 5 || 30 dias, mais 30 || 10 dias, mais 10 :: Prazo comum.
+Homicídio qualificado => 30 dias, mais 30 || 5 dias, mais 5 || 90 dias :: É hediondo.
+Tráfico de drogas => 30 dias, mais 30 || 5 dias, mais 5 || 15 dias, mais 15 :: É equiparado a hediondo.
+Para o juiz decidir o pedido => 24 horas || 48 horas || 5 dias :: Contadas do recebimento.
+Q: A frase está certa ou errada?
+O delegado pode decretar a temporária em caso urgente. => Errado :: Só o juiz.
+O juiz pode decretar sem pedido. => Errado :: Precisa de representação ou requerimento.
+A prorrogação é automática. => Errado :: Exige necessidade extrema e comprovada.
+O mandado traz o dia em que o preso deve ser solto. => Certo :: Art. 2º, § 4º-A.
+O preso temporário fica junto com os condenados. => Errado :: Separado, por obrigação da lei.
+O preso é informado dos seus direitos. => Certo :: Inclusive o de calar.
+#3
+L: folha de revisão “Prisão temporária”; PDF 07, páginas 6 a 15
+A: No topo, a combinação dos requisitos. Em 2022, o STF apertou a régua.
+P: Crime da lista com fundadas razões: sempre preciso. | Necessidade para a investigação: sempre precisa. | Fato novo ou atual. | Medida mais leve não resolve.
+X: O suspeito não tem casa fixa, mas a prisão não ajuda em nada na investigação. Basta? :: Para o STF, não ter casa, sozinho, não basta. A prisão tem de ser indispensável para investigar.
+G: Lista + necessidade + atualidade + nenhuma medida menor serve. | Prisão para averiguar: proibida. | Tortura e terrorismo também têm 30 + 30.
+Q: Só com isto dá para decretar?
+Suspeito confessou, e mais nada => Não dá :: Confissão não mostra necessidade.
+Crime da lista, indícios fortes e risco real de sumir com a prova => Dá :: Há necessidade.
+Suspeito mora na rua, sem outro motivo => Não dá :: O STF proibiu usar só isso.
+Vontade de “ver se ele fala algo” => Não dá :: É prisão para averiguação.
+Q: A frase está certa ou errada?
+Depois da temporária, pode vir a preventiva, se houver motivo. => Certo :: São prisões diferentes.
+Manter preso além do prazo, sem motivo, pode ser crime de abuso. => Certo :: Lei 13.869/2019.
+A temporária pode durar no máximo 5 dias em qualquer crime. => Errado :: Hediondos e equiparados: 30, mais 30.
+O juiz pode pedir que o preso lhe seja apresentado. => Certo :: E mandar fazer exame de corpo de delito.
+Furto qualificado comum admite temporária. => Errado :: Não está na lista.
+Latrocínio admite 30 dias, mais 30. => Certo :: É hediondo.
+O dia do cumprimento do mandado não conta. => Errado :: Conta, desde 2019.
+@w10-5
+#1
+L: PDF 08 “Liberdade Provisória e Fiança”, páginas 5 a 13
+A: Liberdade provisória é responder solto, depois de uma prisão legal. Fiança é um dinheiro de garantia, para a pessoa voltar quando for chamada.
+P: A prisão foi ilegal? Relaxa, não é fiança. | Foi legal, mas não precisa continuar? Liberdade provisória. | Pena máxima até 4 anos? O delegado pode dar fiança. | Passa de 4? Só o juiz.
+X: Preso por furto simples, com pena de 1 a 6 anos. O delegado pode dar fiança? :: A máxima é 6, maior que 4. Só o juiz. Antes de 2026 a máxima era 4 e o delegado podia.
+G: Até 4 anos: delegado. Mais: juiz, em 48 horas. | Some as penas quando há vários crimes. | Fiança é garantia, não é multa.
+Q: Quem pode dar a fiança?
+Crime com pena máxima de 2 anos => Delegado ou juiz :: Até 4 anos, o delegado já pode.
+Crime com pena máxima de 6 anos => Só o juiz :: Passa de 4.
+Crime com pena máxima de 4 anos => Delegado ou juiz :: Quatro ainda entra.
+Descumprir medida protetiva => Só o juiz :: Regra especial.
+Dois crimes que somam 7 anos de pena máxima => Só o juiz :: Somam-se as penas.
+Q: Cabe fiança?
+Racismo => Não cabe :: Constituição.
+Tortura => Não cabe :: Constituição.
+Crime de trânsito comum, com pena de até 3 anos => Cabe :: Não está na lista proibida.
+Tráfico de drogas => Não cabe :: Constituição.
+Hediondo => Não cabe :: Constituição.
+Dano simples => Cabe :: Não está na lista proibida.
+Ação de grupo armado contra o Estado Democrático => Não cabe :: Constituição.
+#2
+L: PDF 08, páginas 6 a 20
+A: “Não cabe fiança” não quer dizer “não pode sair”. A pessoa pode ter liberdade provisória sem fiança. É a pegadinha preferida.
+P: É crime inafiançável? Não paga fiança. | Mas não há motivo para preventiva? Pode sair sem fiança, com outras medidas. | Quebrou as regras? Perde metade do valor. | Foi condenado e fugiu da pena? Perde tudo.
+X: Preso por tráfico, sem nenhum risco. O juiz é obrigado a mantê-lo preso, porque não cabe fiança? :: O STF não aceita proibição automática. Pode haver liberdade provisória sem fiança.
+G: Inafiançável não é “insoltável”. | Quebrar: perde metade. Perder: perde tudo. | Pobre pode ser dispensado de pagar.
+Q: O que acontece com o valor?
+Foi absolvido em definitivo => Recebe de volta || Perde metade || Perde tudo :: Era só garantia.
+Faltou a ato do processo sem motivo => Perde metade || Recebe de volta || Perde tudo :: É a quebra.
+Condenado, não se apresentou para cumprir a pena => Perde tudo || Perde metade || Recebe de volta :: É a perda.
+Cometeu novo crime doloso durante a fiança => Perde metade || Recebe de volta || Perde tudo :: É a quebra.
+Q: A frase está certa ou errada?
+A lei pode proibir liberdade provisória no tráfico de forma automática. => Errado :: O STF não aceita.
+O juiz pode dispensar a fiança de quem não tem dinheiro. => Certo :: Art. 350.
+O delegado precisa ouvir o Ministério Público antes de dar a fiança. => Errado :: Não depende de ouvir antes.
+Se o delegado demora, o preso pode pedir ao juiz. => Certo :: Decide em 48 horas.
+A fiança pode ser paga até a condenação definitiva. => Certo :: Art. 334.
+Quem recebe fiança pode mudar de casa sem avisar. => Errado :: Precisa de permissão.
+#3
+L: folha de revisão “Liberdade provisória e fiança”; PDF 08, páginas 6 a 27
+A: No topo, os valores e as decisões do juiz na custódia.
+P: Pena máxima até 4 anos: de 1 a 100 salários mínimos. | Acima de 4: de 10 a 200. | Pode dispensar, reduzir até 2/3 ou multiplicar por até mil. | Reincidente, facção armada ou arma restrita: a lei manda negar a liberdade.
+X: A pena máxima é de 5 anos. O juiz fixa a fiança em 5 salários. É o piso da tabela? :: Acima de 4 anos, a tabela começa em 10. Para baixar, é preciso reduzir por causa da situação econômica, até 2/3.
+G: 1 a 100, 10 a 200. | Reduz até 2/3. Aumenta até mil vezes. | Quebrou fiança no mesmo processo: não cabe outra.
+Q: Qual é a faixa da fiança?
+Pena máxima de 3 anos => 1 a 100 salários mínimos || 10 a 200 salários mínimos || 1 a 10 salários mínimos :: Até 4 anos.
+Pena máxima de 8 anos => 10 a 200 salários mínimos || 1 a 100 salários mínimos || 100 a 1.000 salários mínimos :: Acima de 4 anos.
+Pena máxima de 4 anos => 1 a 100 salários mínimos || 10 a 200 salários mínimos || 4 a 40 salários mínimos :: “Não superior a 4” inclui o 4.
+Q: Cabe fiança neste caso?
+Prisão civil por dívida de alimentos => Não cabe :: Art. 324.
+Estão presentes os motivos da preventiva => Não cabe :: Art. 324.
+Já quebrou a fiança no mesmo processo, sem motivo justo => Não cabe :: Art. 324.
+Primeira prisão, crime comum, sem risco => Cabe :: Sem impedimento.
+Q: A frase está certa ou errada?
+A fiança pode ser dada em dinheiro, joias ou imóvel em hipoteca. => Certo :: Art. 330.
+A confissão do preso obriga o juiz a mantê-lo preso. => Errado :: É preciso motivo de preventiva.
+Racismo não aceita fiança, mas pode haver liberdade provisória sem fiança. => Certo :: Inafiançável não é prisão obrigatória.
+A fiança serve também para pagar custas e o dano da vítima, se houver condenação. => Certo :: Art. 336.
+Prisão ilegal se resolve com fiança. => Errado :: Relaxa-se.
+@w11-5
+#1
+L: PDF 09 “Juizados Especiais Criminais”, páginas 11 a 24
+A: O Juizado cuida das infrações pequenas. É rápido, simples e prefere acordo a prisão.
+P: É contravenção? Juizado. | É crime com pena MÁXIMA de até 2 anos? Juizado. | Na delegacia: termo circunstanciado, no lugar do inquérito. | Aceitou ir ao Juizado? Não fica preso em flagrante.
+X: Dano simples: detenção de até 6 meses. A polícia faz inquérito? :: A máxima não passa de 2 anos. Faz termo circunstanciado e manda ao Juizado.
+G: Juizado: máxima até 2. | Termo circunstanciado, o TCO, é um resumo do fato. | Violência doméstica contra a mulher: nada de Juizado.
+Q: Vai para o Juizado Especial Criminal?
+Contravenção penal => Vai :: Toda contravenção entra.
+Crime com pena máxima de 2 anos => Vai :: “Até 2” inclui o 2.
+Crime com pena máxima de 4 anos => Não vai :: Passa de 2.
+Ameaça entre vizinhos => Vai :: Máxima de 6 meses.
+Ameaça contra a esposa => Não vai :: A Lei Maria da Penha proíbe.
+Roubo => Não vai :: Pena muito maior.
+Crime com pena máxima de 1 ano e rito próprio => Vai :: Rito especial não afasta mais.
+Q: A frase está certa ou errada?
+O Juizado busca ser oral, simples e rápido. => Certo :: São os critérios da lei.
+Quem assina o compromisso de ir ao Juizado não é preso em flagrante nem paga fiança. => Certo :: Art. 69.
+No Juizado, o objetivo principal é a pena de prisão. => Errado :: É reparar o dano e evitar prisão.
+O termo circunstanciado exige todas as peças de um inquérito. => Errado :: É simples.
+O lugar do Juizado é onde a infração foi praticada. => Certo :: Art. 63.
+#2
+L: PDF 09, páginas 18 a 32
+A: São três acordos que a banca mistura. Separe pelo número e por quem oferece.
+P: Composição civil: autor e vítima acertam o dano. | Transação: o Ministério Público oferece pena sem prisão, antes do processo. | Suspensão do processo: pena MÍNIMA até 1 ano, o processo para de 2 a 4 anos. | Cumpriu? Acaba.
+X: Crime com pena de 1 a 4 anos. Cabe suspensão do processo? :: A mínima é 1. Cabe. Transação não, porque a máxima passa de 2.
+G: Transação olha a MÁXIMA (2). Suspensão olha a MÍNIMA (1). ANPP: mínima menor que 4. | Transação só uma vez a cada 5 anos. | Acordo civil homologado: a vítima abre mão de representar.
+Q: Que instituto é?
+Autor paga o conserto do carro, e a vítima desiste => Composição civil :: Acerto do dano.
+Ministério Público propõe cestas básicas antes da denúncia => Transação penal :: Pena sem prisão, sem processo.
+Processo fica parado por 2 anos, com condições => Suspensão do processo :: Art. 89.
+Homologado, vira título para cobrar no juízo cível => Composição civil :: Vale como documento de cobrança.
+Só pode ser usado de novo depois de 5 anos => Transação penal :: Art. 76.
+Olha a pena mínima, até 1 ano => Suspensão do processo :: Art. 89.
+Q: A frase está certa ou errada?
+Quem aceita a transação vira reincidente. => Errado :: Não gera reincidência.
+Descumprida a transação, o Ministério Público pode oferecer a denúncia. => Certo :: Súmula Vinculante 35.
+A suspensão do processo vale só para crimes do Juizado. => Errado :: Vale para outros, se a mínima for até 1 ano.
+Durante a suspensão, a prescrição também para. => Certo :: Art. 89, § 6º.
+A transação aparece como condenação na certidão de antecedentes. => Errado :: Não aparece.
+#3
+L: folha de revisão “Juizados Especiais Criminais”; PDF 09, páginas 15 a 32
+A: No topo ficam os recursos, as somas de pena e as situações que tiram o caso do Juizado.
+P: Autor não encontrado para citar? Vai ao juízo comum. | Caso complicado? Vai ao juízo comum. | Vários crimes? Some as penas. | Recurso: 10 dias, para turma de três juízes.
+X: Dois crimes, cada um com pena máxima de 2 anos. Ficam no Juizado? :: Somados, passam de 2. Para o STJ, saem do Juizado.
+G: Apelação no Juizado: 10 dias. | Não existe citação por edital no Juizado. | Com crime mais grave por conexão, os acordos ainda podem valer.
+Q: O caso continua no Juizado?
+O autor sumiu e não pode ser citado pessoalmente => Sai :: Vai ao juízo comum.
+O caso é complexo e exige muita prova => Sai :: Vai ao juízo comum.
+A vítima não quis acordo => Continua :: Segue o rito.
+A soma das penas máximas passa de 2 anos => Sai :: Entendimento do STJ.
+O autor recusou a transação => Continua :: Vem a denúncia oral.
+Q: Qual é o número?
+Prazo da apelação no Juizado => 10 dias || 5 dias || 15 dias :: Art. 82.
+Tempo de suspensão do processo => 2 a 4 anos || 1 a 2 anos || 5 anos :: Art. 89.
+Espera entre duas transações => 5 anos || 2 anos || 10 anos :: Art. 76.
+Embargos de declaração no Juizado => 5 dias || 2 dias || 10 dias :: Art. 83.
+Q: A frase está certa ou errada?
+A denúncia no Juizado pode ser oral. => Certo :: Art. 77.
+A sentença do Juizado precisa de relatório completo. => Errado :: O relatório é dispensado.
+Um boletim médico pode substituir o exame de corpo de delito para a denúncia. => Certo :: Art. 77, § 1º.
+Lesão corporal leve e culposa dependem de representação. => Certo :: Art. 88 da Lei 9.099.
+Quem já foi condenado em definitivo à prisão por crime pode receber a transação. => Errado :: É um dos impedimentos.
