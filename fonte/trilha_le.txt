@@ -1,0 +1,347 @@
+# Trilha de Legislação Estadual: segue a sequência dos PDFs que a usuária tem (professor Diogo Surdi); textos, casos e exercícios são próprios; lei conferida nas folhas de revisão (corte 02/10/2026).
+@w1-7
+#1
+L: PDF 01 “Lei n. 6.123/1968 – Estatuto dos Servidores Públicos”, páginas 6 a 21
+A: A vida do servidor é uma escada. Primeiro o nomeiam, depois ele toma posse, depois começa a trabalhar e, por fim, é testado.
+P: Nomeação: chamaram seu nome. | Posse: você aceitou e assinou. | Exercício: você começou a trabalhar. | Estágio: 3 anos de teste.
+X: João foi nomeado, mas ainda não assinou nada. Já tomou posse? :: Posse é aceitar e assinar. Ainda não.
+G: NO-PO-EX-ES: nomeação, posse, exercício, estágio. | 30 dias para a posse. Mais 30 para o exercício. | 3 anos de estágio.
+Q: Que degrau da escada é?
+O nome sai no diário oficial para o cargo => Nomeação :: Foi chamado.
+Assina o termo e aceita o cargo => Posse :: Aceitou.
+Começa a trabalhar de fato => Exercício :: Trabalho real.
+Três anos sendo avaliado => Estágio probatório :: É o teste.
+Entrega a declaração de bens junto com o termo => Posse :: Faz parte do termo.
+O chefe do serviço o recebe no primeiro dia de trabalho => Exercício :: Quem dá é o chefe do serviço.
+Q: Que forma de provimento é?
+Foi demitido por erro e volta => Reintegração :: Demissão ilegal.
+Estava aposentado e volta a trabalhar => Reversão :: Reverteu a aposentadoria.
+Estava em disponibilidade e é chamado => Aproveitamento :: Volta a ser usado.
+Sobe para a classe seguinte => Promoção :: Sobe na carreira.
+Entra pela primeira vez, por concurso => Nomeação :: Primeira entrada.
+Q: A frase está certa ou errada?
+Pode-se trabalhar de graça em cargo do Estado. => Errado :: O serviço gratuito é proibido.
+O cargo público é criado por lei. => Certo :: Com nome e número certo.
+O cargo em comissão é de livre escolha do Governador. => Certo :: Respeitados os requisitos da lei.
+#2
+L: PDF 01, páginas 9 a 22; PDF 02, páginas 5 a 9
+A: Agora os prazos e o que acontece quando alguém perde o prazo.
+P: Posse: 30 dias, e com justa causa chega a 180. | Exercício: 30, mais 30. | Não tomou posse: perde a nomeação. | Não entrou em exercício: perde o cargo.
+X: Ana tomou posse e nunca apareceu para trabalhar, sem motivo forte. O que perde? :: Ela já tinha o cargo, porque tomou posse. Perde o cargo.
+G: Sem posse: perde a nomeação. Sem exercício: perde o cargo. | Não há posse em promoção nem em reintegração. | Estável não refaz estágio em outro cargo.
+Q: Qual é o prazo?
+Tomar posse => 30 dias || 15 dias || 60 dias :: Conta da publicação.
+Limite da posse com prorrogação por justa causa => 180 dias || 60 dias || 90 dias :: Art. 22.
+Entrar em exercício => 30 dias || 15 dias || 45 dias :: Conta da posse.
+Defesa de quem vai mal no estágio => 10 dias || 5 dias || 30 dias :: Com ampla defesa.
+Tempo de estágio => 3 anos || 2 anos || 5 anos :: Art. 43.
+Q: Há posse?
+Nomeação por concurso => Há :: Entrada no cargo.
+Promoção => Não há :: Já era servidor.
+Reintegração => Não há :: Volta ao que era seu.
+Nomeação para cargo em comissão => Há :: Entrada no cargo.
+Q: Abre vaga (vacância)?
+Aposentadoria => Abre :: Art. 81.
+Morte do servidor => Abre :: Art. 81.
+Férias => Não abre :: Ele volta.
+Demissão => Abre :: Art. 81.
+Licença para tratar da saúde => Não abre :: Ele volta.
+Posse em outro cargo => Abre :: Art. 81.
+#3
+L: folha de revisão “Estatuto dos Servidores de PE: provimento, posse, estágio”; PDF 01, páginas 9 a 22
+A: No topo, o texto velho da lei contra a regra que vale hoje.
+P: Estabilidade: 3 anos, pela Constituição de Pernambuco. | A lei velha ainda diz 2. Não vale. | Reversão: motivo acabou ou interesse do Estado, com opção do servidor. | Readaptação: não está na lista. Faz-se por transferência.
+X: Reintegraram Carlos no cargo que hoje é de Bia, estável em outro cargo antes. Bia recebe indenização? :: Quem ocupava a vaga sai sem indenização.
+G: Estável no SERVIÇO, não no cargo. | Interino: proibido. | Reintegrado recebe o que perdeu. O ocupante, nada.
+Q: Está na lista de provimento do art. 10?
+Transferência => Está :: É a sexta forma.
+Readaptação => Não está :: Faz-se por transferência.
+Reversão => Está :: Art. 10.
+Remoção => Não está :: É só mudar de lugar.
+Aproveitamento => Está :: Art. 10.
+Recondução => Não está :: Fica fora da lista.
+Q: A frase está certa ou errada?
+Permite-se nomear alguém em caráter interino. => Errado :: É proibido.
+A posse pode ser feita por procuração em casos previstos. => Certo :: Está na lei.
+Abre-se concurso mesmo havendo disponível de igual categoria. => Errado :: Primeiro se aproveita quem está disponível.
+A promoção interrompe a contagem do exercício. => Errado :: Não interrompe.
+Quem em disponibilidade não toma posse pode ter a disponibilidade cassada. => Certo :: Depois de inquérito.
+Descoberta depois uma falta grave, a exoneração pode virar demissão. => Certo :: Art. 82.
+A remoção só ocorre se o servidor pedir. => Errado :: Também de ofício.
+@w3-7
+#1
+L: PDF 01 “Lei n. 6.123/1968 – Estatuto dos Servidores Públicos”, páginas 24 a 40
+A: Aqui estão os descansos e os castigos. Separe em duas caixas: licença é direito, pena é castigo.
+P: É descanso ou cuidado? Licença ou férias. | É castigo? Pena. | Do castigo leve ao pesado: repreensão, multa, suspensão, destituição, demissão, cassação.
+X: Um servidor aposentado cometeu falta grave quando trabalhava. Que castigo cabe? :: Não dá para demitir quem já saiu. Cassa-se a aposentadoria.
+G: Férias: 30 dias por ano, depois do primeiro ano. | Suspensão: até 30 dias. | Mãe: 180 dias. Pai: 15 dias.
+Q: É pena da lista do Estatuto?
+Repreensão => É :: Por escrito.
+Suspensão => É :: Até 30 dias.
+Prisão => Não é :: É assunto penal.
+Demissão => É :: Tira o cargo.
+Multa => É :: Está na lista.
+Advertência verbal => Não é :: Existe, mas fora da lista.
+Cassação de aposentadoria => É :: Para quem já saiu.
+Q: Que licença ou descanso é?
+180 dias para a mãe => Maternidade :: Também para quem adota.
+15 dias para o pai => Paternidade :: Nascimento ou adoção.
+6 meses a cada 10 anos de serviço => Licença-prêmio :: Prêmio pelo tempo.
+Até 4 anos para assunto próprio => Interesse particular :: O Estado decide se dá.
+30 dias por ano => Férias :: Todo ano, depois do primeiro.
+Q: É dever ou é proibido ao servidor?
+Tratar bem as pessoas => É dever :: Urbanidade.
+Guardar segredo do serviço => É dever :: Sigilo.
+Dirigir uma empresa => É proibido :: Pode só ser sócio que não manda.
+Chegar todo dia ao trabalho => É dever :: Assiduidade.
+#2
+L: PDF 01, páginas 25 a 45; PDF 02, páginas 11 a 16
+A: Agora os números do castigo e quem pode aplicar.
+P: Mais de 30 dias seguidos fora: abandono. | 60 dias em 12 meses: também demite. | Demitir: só o Governador. | O tempo para punir: 1, 2 e 5 anos.
+X: O servidor faltou exatamente 30 dias seguidos. É abandono? :: Abandono é MAIS de 30. Com 30 cravados, ainda não.
+G: Abandono: 31 dias. | Prescreve: 1 repreensão, 2 suspensão, 5 demissão. | Conta da data do FATO.
+Q: Qual é o número?
+Prazo para punir com repreensão => 1 ano || 2 anos || 5 anos :: Prescrição.
+Prazo para punir com suspensão => 2 anos || 1 ano || 5 anos :: Prescrição.
+Prazo para punir com demissão => 5 anos || 2 anos || 3 anos :: Prescrição.
+Máximo da suspensão => 30 dias || 90 dias || 60 dias :: Art. 202.
+Servidores na comissão do inquérito => 3 || 2 || 5 :: Inquérito é maior.
+Servidores na sindicância => 2 || 3 || 1 :: Sindicância é menor.
+Q: Cabe demissão?
+31 dias seguidos fora sem justa causa => Cabe :: Abandono.
+Agredir colega em serviço, sem se defender => Cabe :: Ofensa física.
+Chegar 10 minutos atrasado uma vez => Não cabe :: Falta leve.
+Faltar 60 dias soltos em 12 meses, sem justa causa => Cabe :: Está na lista.
+Corrupção passiva => Cabe :: Está na lista.
+Q: A frase está certa ou errada?
+O Secretário pode demitir o servidor. => Errado :: Só o Governador.
+A suspensão pode virar multa de metade do dia, com trabalho. => Certo :: 50% por dia.
+Servidor em estágio pode ter licença para interesse particular. => Errado :: É vedado.
+#3
+L: folha de revisão “Estatuto dos Servidores de PE: licenças, regime disciplinar”; PDF 01, páginas 25 a 46
+A: No topo: contas de licença, prazos do inquérito e a troca entre as duas suspensões.
+P: Suspensão castigo: até 30. Suspensão preventiva: até 90. | Família doente: 3 meses inteiro, até 1 ano metade, depois nada. | Defesa: 10 dias úteis. Dois ou mais: 20. | Revisão: a qualquer tempo, com fato novo que mostre inocência.
+X: Pedro cuida da mãe doente há 8 meses, de licença. Quanto recebe hoje? :: Passou de 3 meses e não chegou a 1 ano. Metade.
+G: 3 meses cheio, até 12 metade, 13 a 24 zero. | Sindicância: 20 dias úteis. Inquérito: 60. | Revisão não é “achei injusto”.
+Q: Quanto recebe na licença por doença na família?
+No 2º mês => Vencimento inteiro || Metade || Nada :: Até 3 meses.
+No 10º mês => Metade || Vencimento inteiro || Nada :: Até 1 ano.
+No 15º mês => Nada || Metade || Vencimento inteiro :: Do 13º ao 24º mês.
+Q: A sindicância pode terminar assim?
+Arquivamento => Pode :: Art. 218.
+Suspensão de até 15 dias => Pode :: Art. 218.
+Demissão => Não pode :: Precisa de inquérito.
+Abertura de inquérito => Pode :: Art. 218.
+Repreensão => Pode :: Art. 218.
+Q: A frase está certa ou errada?
+A prescrição começa quando o chefe descobre a falta. => Errado :: Começa no dia do fato.
+Se a falta também é crime, vale o prazo da lei penal. => Certo :: Art. 209.
+Quem acumulou cargos de boa-fé escolhe um. => Certo :: Com má-fé, perde todos.
+Quem trabalha por dinheiro durante a licença médica perde o vencimento dela. => Certo :: A licença é interrompida.
+A licença-prêmio é de 3 meses a cada 5 anos. => Errado :: 6 meses a cada 10 anos.
+Mais de 30 faltas sem justificativa em 10 anos fazem perder a licença-prêmio. => Certo :: Art. 113.
+Só a alegação de injustiça permite a revisão. => Errado :: Precisa de fato que mostre a inocência.
+O revel fica sem defensor. => Errado :: Recebe um servidor como defensor.
+@w5-7
+#1
+L: PDF 03 “Estatuto do Policial Civil”, páginas 5 a 18
+A: Esta é a lei da sua futura profissão. A base são duas palavras: hierarquia e disciplina.
+P: Primeiro procure na Lei 6.425. | Não achou? Use a Lei 6.123. | Fez coisa errada? É transgressão. | Cada transgressão tem um castigo.
+X: O Estatuto do Policial não fala de um tipo de licença. O que se faz? :: Usa-se o estatuto geral dos servidores, a Lei 6.123.
+G: Base: hierarquia e disciplina. | Lei 6.425: polícia. Lei 6.123: todos. | O policial tem uma pena a mais: detenção disciplinar.
+Q: É exigido para a posse do policial?
+Ser brasileiro => É exigido :: Art. 10.
+Ter 18 anos => É exigido :: Art. 10.
+Ter filhos => Não é exigido :: Fora da lista.
+Curso de formação da Academia => É exigido :: Para cargo efetivo.
+Exame psicotécnico => É exigido :: Para cargo efetivo.
+Ser formado em Direito para qualquer cargo => Não é exigido :: Só o Delegado precisa disso.
+Quitação militar e eleitoral => É exigido :: Art. 10.
+Q: É dever ou transgressão?
+Respeitar o superior => É dever :: Hierarquia.
+Maltratar preso => É transgressão :: Falta grave.
+Fazer os cursos em que foi matriculado => É dever :: Está na lista.
+Contar segredo da investigação => É transgressão :: Quebra de sigilo.
+Ter conduta correta também fora do trabalho => É dever :: Conduta irrepreensível.
+Facilitar o uso de drogas => É transgressão :: Demissão.
+Q: Vale para o policial civil de Pernambuco?
+Pena de detenção disciplinar => Vale :: Só no Estatuto dele.
+Fazer greve => Não vale :: É transgressão e o STF proíbe.
+Pena de repreensão => Vale :: Falta leve.
+#2
+L: PDF 03, páginas 16 a 24; PDF 04, páginas 7 a 12
+A: Agora quem pune e até quanto. É uma escadinha de dias.
+P: Delegado: até 10. | Diretor e Corregedor: até 15. | Chefe de Gabinete: até 20. | Secretário: até 30. Governador: demite.
+X: Um delegado quer suspender o agente por 15 dias. Pode? :: O teto do delegado é 10. Quem vai até 15 é diretor ou corregedor.
+G: 10, 15, 20, 30. | Demitir e cassar: só o Governador. | Mais de 15 dias de suspensão: precisa de processo disciplinar.
+Q: Até quantos dias pode suspender?
+Delegado => 10 dias || 15 dias || 20 dias :: Art. 52.
+Corregedor => 15 dias || 10 dias || 30 dias :: Art. 52.
+Chefe de Gabinete => 20 dias || 15 dias || 10 dias :: Art. 52.
+Secretário => 30 dias || 20 dias || 90 dias :: É o teto da pena.
+Q: Leva a demissão ou a suspensão?
+Aceitar vantagem em proveito próprio por causa do cargo => Demissão :: Transgressão grave.
+Ir embriagado ao serviço, uma vez => Suspensão :: É falta grave, sem demissão direta.
+Participar de greve => Demissão :: Está entre as que demitem.
+Dirigir uma empresa => Demissão :: Está entre as que demitem.
+Voltar a cometer falta leve => Suspensão :: Reincidência.
+Maltratar preso sob sua guarda => Demissão :: Está entre as que demitem.
+Q: Precisa de processo disciplinar antes?
+Suspensão de 20 dias => Precisa :: Passou de 15.
+Demissão => Precisa :: Sempre.
+Repreensão por falta leve => Não precisa :: Pena pequena.
+#3
+L: folha de revisão “Estatuto do Policial Civil (Lei 6.425/1972)”; PDF 03, páginas 11 a 30
+A: No topo: a detenção, a remoção e o afastamento.
+P: Detenção: até 30 dias, por ordem escrita do Secretário ou do Governador. | Não tira o salário. | Até 48 horas: em casa. Mais: sala especial. | Fugiu dela? Demissão.
+X: O policial ficou em detenção disciplinar por 5 dias. Perde o salário desses dias? :: A detenção não tira o vencimento. Mas o tempo não conta para nada.
+G: Detenção: recebe, mas não conta o tempo. | Dois cargos policiais: nunca. | Afastamento preventivo pela Corregedoria: 120 dias, mais uma vez.
+Q: Na detenção disciplinar, isso acontece?
+Perder o vencimento => Não acontece :: O salário continua.
+O tempo deixa de ser contado => Acontece :: Não conta para nada.
+Cumprir em casa, se for até 48 horas => Acontece :: Acima, sala especial.
+Ordem dada só por palavra => Não acontece :: Tem de ser escrita.
+Ordem do delegado da equipe => Não acontece :: Só Secretário ou Governador.
+Q: A frase está certa ou errada?
+Policial pode ter dois cargos policiais se os horários combinam. => Errado :: É vedado.
+Policial pode ser removido para outra secretaria. => Errado :: É vedado sair do órgão.
+A remoção por disciplina precisa de justificativa expressa. => Certo :: E perde as vantagens.
+Inválido em serviço é promovido e aposentado. => Certo :: Ou pode optar por função administrativa.
+São sete as penas do policial. => Certo :: Uma a mais que as do Estatuto geral.
+A falta feita com outro funcionário é mais grave. => Certo :: É agravante.
+O afastamento preventivo tira a remuneração. => Errado :: Mantém a remuneração.
+O policial trabalha no mínimo 200 horas por mês. => Certo :: Dedicação integral.
+Faltar 60 dias soltos em 12 meses pode demitir. => Certo :: Art. 49.
+@w9-6
+#1
+L: PDF 05 “Plano de Cargos, Carreiras e Vencimentos da PC-PE”, páginas 5 a 17
+A: Pense num prédio. Classe é o andar. Faixa é o degrau. Matriz é a escada, conforme o estudo da pessoa.
+P: Sobe de andar? Classe, vertical. | Anda um degrau? Faixa, horizontal. | Estudou mais? Matriz. | Todas as matrizes do cargo juntas? Grade.
+X: O agente passou da faixa “b” para a “c”, na mesma classe. Que progressão? :: Continua no mesmo andar. Horizontal.
+G: 4 matrizes, 4 classes, 7 faixas. | Classe: andar. Faixa: degrau. | Todos entram no começo.
+Q: Classe, faixa, matriz ou grade?
+Letras de “a” a “g” => Faixa :: São 7.
+Números de I a IV => Classe :: São 4.
+Depende da formação ou do título => Matriz :: É o estudo.
+Conjunto de todas as matrizes do cargo => Grade :: A caixa maior.
+Q: Progressão horizontal ou vertical?
+Da faixa “a” para a “b”, na mesma classe => Horizontal :: Mesmo andar.
+Da última faixa para a classe seguinte => Vertical :: Subiu de andar.
+Da faixa “d” para a “e”, na classe II => Horizontal :: Mesmo andar.
+Q: É QPC, QTP ou QAP?
+Agente de Polícia => QPC :: É o seu cargo.
+Delegado => QAP :: Quadro de autoridade.
+Perito Criminal => QTP :: Quadro técnico.
+Escrivão => QPC :: Igual ao Agente.
+Médico Legista => QTP :: Quadro técnico.
+Perito Papiloscopista => QPC :: Cuidado: não é QTP.
+Operador de Telecomunicação => QPC :: Junto dos demais.
+#2
+L: PDF 05, páginas 10 a 20; PDF 06, páginas 7 a 12
+A: Agora a entrada e o que trava a subida.
+P: Concurso em duas etapas: provas e curso de formação. | As duas eliminam e classificam. | Exige curso superior. | Em estágio probatório, não progride.
+X: Um doutor passou para Agente. Começa numa classe mais alta? :: Todos começam na classe e na faixa iniciais. O estudo ajuda depois do estágio.
+G: Entrou: começo de tudo. | Dez anos parado no mesmo lugar: sobe sozinho. | Cada pós serve uma vez só.
+Q: Pode progredir?
+Servidor em estágio probatório => Não pode :: Art. 15.
+Servidor em licença para interesse particular => Não pode :: Art. 15.
+Servidor em atividade não policial => Não pode :: Art. 15.
+Servidor estável, na atividade policial, bem avaliado => Pode :: Nada o trava.
+Punido com suspensão que já cumpriu a pena => Pode :: Volta a concorrer.
+Q: A frase está certa ou errada?
+O curso de formação só classifica. => Errado :: Também elimina.
+O concurso tem duas etapas. => Certo :: Provas e curso.
+Basta o ensino médio para ser Agente. => Errado :: Exige nível superior.
+A mesma pós-graduação pode ser usada duas vezes. => Errado :: Vale uma progressão.
+Comissário é um cargo separado do Agente. => Errado :: É classe do cargo de Agente.
+O curso feito fora do país precisa ser validado no Brasil. => Certo :: Art. 17.
+A carreira policial civil é exclusiva de Estado. => Certo :: Art. 2º.
+#3
+L: folha de revisão “PCCV da Polícia Civil (LC 137/2008)”; PDF 05, páginas 6 a 24
+A: No topo: nomes antigos, prazos de recurso e a cessão.
+P: Reconsideração: 30 dias, ao Secretário. | Recurso: 60 dias, ao CSPP. | Ceder policial: proibido, com duas exceções e teto de 5%. | Datiloscopista virou Papiloscopista.
+X: Uma prefeitura pede um agente emprestado para função comum. Pode? :: A regra é proibir. Só vale cargo em comissão compatível ou assistência policial, com o sim do Secretário.
+G: 30 pede de novo, 60 recorre. | Subsídio desde 2022 para os QPC. | Interdependência funcional, não independência.
+Q: Qual é o número?
+Dias para pedir reconsideração => 30 || 60 || 15 :: Ao Secretário.
+Dias para recorrer ao CSPP => 60 || 30 || 90 :: Conselho superior.
+Limite de cessão => 5% || 10% || 20% :: Dos cargos ocupados.
+Máximo de membros da Comissão => 8 || 5 || 10 :: Titulares e suplentes.
+Mandato na Comissão => 2 anos || 1 ano || 4 anos :: Com uma recondução.
+Q: O nome do cargo é antigo ou atual?
+Datiloscopista Policial => Antigo :: Hoje é Papiloscopista.
+Perito Papiloscopista => Atual :: Desde 2010.
+Auxiliar de Perito => Antigo :: Mudou em 2022.
+Agente de Perícia Criminal => Atual :: Desde 2022.
+Agente de Medicina Legal => Atual :: Era Auxiliar de Legista.
+Q: A frase está certa ou errada?
+A progressão automática vem com 10 anos de serviço público, somando tudo. => Errado :: Mais de 10 anos seguidos na mesma classe, faixa e matriz.
+A lei fala em autonomia e interdependência funcional. => Certo :: Art. 2º.
+Os membros da Comissão recebem salário extra por isso. => Errado :: Não há remuneração.
+O cargo policial é incompatível com outra atividade, salvo exceção da lei. => Certo :: Pública ou privada.
+@w11-6
+#1
+L: PDF 07 “Sistema de Segurança Pública”, páginas 12 a 23
+A: A Constituição de Pernambuco tem sua própria lista de quem cuida da segurança. Ela não é igual à do Brasil.
+P: Investiga? Polícia Civil. | Patrulha? Polícia Militar. | Apaga fogo e socorre? Bombeiros. | Cuida do presídio? Polícia Penal. Cuida de bem da cidade? Guarda. Cuida do trânsito? Órgão de trânsito.
+X: Quem cuida da segurança dentro do presídio em Pernambuco? :: É a Polícia Penal.
+G: Pernambuco: 6 órgãos. | Os dois últimos entraram em 2026: guardas e trânsito. | O chefe da política de defesa é o Governador.
+Q: De quem é a tarefa?
+Investigar um furto => Polícia Civil :: Apura infrações.
+Patrulha de rua => Polícia Militar :: Polícia ostensiva.
+Defesa civil => Corpo de Bombeiros :: Art. 105.
+Segurança do presídio => Polícia Penal :: Art. 104.
+Proteger a praça e os prédios da cidade => Guarda Municipal :: Bens do Município.
+Educação e fiscalização no trânsito => Órgão de trânsito :: Segurança viária.
+Repressão da criminalidade, pela Constituição do Estado => Polícia Civil :: Está no art. 103.
+Q: Está na lista do art. 101 da Constituição de Pernambuco?
+Polícia Civil => Está :: É o primeiro inciso.
+Polícia Federal => Não está :: É da União.
+Polícia Penal => Está :: Entrou em 2020.
+Guarda Municipal => Está :: Entrou em 2026.
+Exército => Não está :: É da União.
+Órgão executivo de trânsito => Está :: Entrou em 2026.
+#2
+L: PDF 07, páginas 17 a 23; PDF 08, páginas 7 a 12
+A: Agora quem dirige cada órgão e a quem ele se liga.
+P: Perícia: médico-legista ou perito criminal do último nível. | Identificação: livre escolha do Governador, entre policiais civis de nível superior. | PM e Bombeiros: oficial da ativa do último posto. | Penal: ligada ao sistema penal.
+X: O Governador quer um delegado na direção da perícia. Pode? :: A perícia só pode ser dirigida por médico-legista ou perito criminal do último nível. Não pode.
+G: Perícia: independente. | Identificação: escolha livre, mas dentro da casa. | Guardas: os Municípios PODERÃO criar.
+Q: Quem pode dirigir?
+Órgão de perícia => Médico-legista ou perito criminal do último nível || Delegado || Agente de Polícia :: Art. 103.
+Órgão de identificação => Policial civil de nível superior, à escolha do Governador || Só perito papiloscopista || Oficial da PM :: Escolha livre.
+Comando da Polícia Militar => Oficial da ativa do último posto || Delegado || Qualquer militar :: Art. 105.
+Q: Fica na secretaria da defesa social?
+Polícia Civil => Fica :: Art. 102.
+Polícia Militar => Fica :: Art. 102.
+Corpo de Bombeiros => Fica :: Art. 102.
+Polícia Penal => Não fica :: É ligada ao sistema penal.
+Q: A frase está certa ou errada?
+Todo Município é obrigado a ter guarda. => Errado :: O texto diz poderão.
+A perícia tem independência técnica e científica. => Certo :: Art. 103.
+Delegado precisa ser bacharel em Direito. => Certo :: Art. 103, § 5º.
+A Polícia Civil investiga crimes militares. => Errado :: É a exceção.
+O Governador define a política de defesa social. => Certo :: Com ajuda de um Conselho.
+#3
+L: folha de revisão “Segurança pública na Constituição de PE e LC 317/2015”; PDF 07, páginas 12 a 23
+A: No topo, as mudanças de 2026 e a lei dos delegados.
+P: A questão fala da Constituição do BRASIL ou de PERNAMBUCO? | Brasil: guarda fora dos incisos. | Pernambuco: guarda dentro, desde 2026. | Delegado: 3 anos de atividade, provados na posse.
+X: “A guarda municipal está nos incisos da lista de segurança.” Certo? :: Depende. Na Constituição Federal, não. Na de Pernambuco, sim, desde maio de 2026.
+G: Olhe o nome da Constituição antes de responder. | 6 e 6, mas órgãos diferentes. | 3 anos: na posse, não na inscrição.
+Q: Está nos incisos: só no Brasil, só em Pernambuco ou nas duas?
+Guarda Municipal => Só em Pernambuco :: Desde 2026.
+Polícia Rodoviária Federal => Só no Brasil :: Órgão da União.
+Polícia Civil => Nas duas :: Está em ambas.
+Órgãos de trânsito => Só em Pernambuco :: Desde 2026.
+Polícia Penal => Nas duas :: Está em ambas.
+Polícia Federal => Só no Brasil :: Órgão da União.
+Q: A frase está certa ou errada?
+Os 3 anos do delegado são provados na inscrição. => Errado :: Na posse.
+Vale atividade jurídica ou policial para os 3 anos. => Certo :: LC 317.
+A OAB participa do concurso de delegado. => Certo :: LC 317.
+O delegado pode ser removido sem explicação. => Errado :: O ato precisa de fundamento.
+A função de delegado tem natureza jurídica e policial. => Certo :: LC 317.
+O dirigente da perícia participa do Conselho de Defesa Social. => Certo :: Participação obrigatória.
+A Polícia Penal também se formou pela transformação do cargo de Agente de Segurança Penitenciária. => Certo :: E por concurso.
+A lista de Pernambuco ainda tem quatro órgãos. => Errado :: São seis.
+Agentes de trânsito são organizados em carreira. => Certo :: Art. 105-B.
