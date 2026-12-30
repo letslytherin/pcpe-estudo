@@ -403,3 +403,28 @@ cf88|t|nem todo princípio da administração tem o nome escrito na lei. LIMPE e
 #! w10-1
 cf88|q|lei estadual pode deixar uma gratificação de salário fora do teto? ;; pode, o estado tem autonomia ;; *não pode ;; =fora do teto, só verba indenizatória prevista em lei nacional do congresso. art. 37, § 11
 banca|t|só cargo em comissão = INSS. cargo efetivo = regime próprio. lei estadual não troca a fila, nem se a pessoa contribuir. art. 40, § 13, da CF
+#! w11-0
+delegado|th|polícia civil investiga tudo, com DOIS "menos" // menos o que é da UNIÃO // menos os crimes MILITARES // frase com "em geral" ou "todas" que esquece um deles está errada
+banca|q|lei estadual cria a polícia científica fora da polícia civil. isso: ;; é proibido pela CF ;; *pode, segundo o STF ;; só com emenda à CF ;; =a constituição não obriga a perícia a ficar dentro da polícia civil
+cf88|q|a PF é polícia judiciária, com exclusividade: ;; da união, dos estados e do DF ;; *só da união ;; de todos os crimes graves ;; =nos estados e no DF, quem faz é a polícia civil. art. 144, § 1º, IV
+futura|t|três imagens para guardar a PF: mar, aeroporto e fronteira. a banca adora trocar aeroporto por floresta. e a repercussão é interESTADUAL, não intermunicipal
+banca|q|ordem pública e segurança do presídio são, nessa ordem, da: ;; polícia civil e polícia penal ;; *polícia militar e polícia penal ;; polícia penal nas duas ;; =militar evita na rua, penal guarda o presídio, civil investiga
+delegado|t|a PM é reserva do exército, mas quem manda nela é o GOVERNADOR. e a PRF patrulha a rodovia federal: investigar crime não é tarefa dela
+banca|q|quem é força auxiliar e reserva do exército? ;; PM, bombeiros e guarda municipal ;; *polícias militares e bombeiros militares ;; polícias civis e militares ;; =tem "militar" no nome, é reserva. art. 144, § 6º
+cf88|t|três "nãos" do militar da ativa: sindicato, greve e partido político. art. 142, § 3º, da CF
+cf88|t|aviso: a EC 142, de 3/12/2026, mudou o art. 144. ela saiu depois do edital, então para a sua prova vale o texto de antes. viu "polícia municipal" num material novo? é dela
+#! w9-0
+cf88|q|lei sobre direitos e deveres da polícia civil é competência: ;; privativa dos estados ;; *concorrente da união, dos estados e do DF ;; concorrente, com os municípios também ;; =art. 24, XVI. a união faz a regra geral e o estado completa
+#! w5-4
+delegado|q|mentiu que era a namorada e o manobrista entregou a chave do carro: ;; furto com fraude ;; *estelionato ;; apropriação indébita ;; =a mão da vítima ENTREGOU, enganada. no furto com fraude, a mentira só distrai e o ladrão pega
+banca|t|a encomenda chegou por engano e a pessoa ficou com ela: não é receptação, porque a coisa não veio de crime. é apropriação de coisa havida por erro, art. 169 do CP
+delegado|q|vende no quintal, sem licença, um celular que devia saber ser roubado: ;; receptação simples ;; receptação culposa ;; *receptação qualificada ;; =comércio clandestino, até em casa, conta como comércio. art. 180, §§ 1º e 2º
+banca|t|documento falso usado só para um golpe, sem servir para mais nada: o estelionato engole o falso. súmula 17 do STJ. ainda servia para outros golpes? aí conta separado
+delegado|t|não repassar a previdência dos empregados: ninguém precisa provar que a pessoa queria o dinheiro para si. basta não repassar, sabendo e querendo. art. 168-A do CP
+#! w4-3
+delegado|q|preso, disse um nome falso à polícia, sem mostrar documento: ;; falsidade ideológica ;; *falsa identidade ;; não é crime, é autodefesa ;; =nome falso na fala é art. 307. a desculpa da autodefesa não vale: súmula 522 do STJ
+banca|q|assalto a vários passageiros do ônibus, com uma ameaça só: ;; concurso material ;; *concurso formal ;; crime único ;; =uma ação, vários crimes. e o ônibus não está na lista do que aumenta a pena do roubo
+#! w1-8
+leitura|t|expressão famosa puxa lembrança de fora. antes de marcar, pergunte a qual palavra DESTA frase ela está ligada. assunto que o texto não citou, risque
+#! w1-9
+leitura|q|repetir a mesma palavra no começo de dois parágrafos serve para: ;; dizer que ela é a mais importante do mundo ;; *ligar as partes e manter o assunto ;; mudar de assunto ;; =é coesão por repetição. sozinha, ela não cria comparação

@@ -2,6 +2,207 @@
 # === código|disciplina|capítulo|título  S: história  P: o que pede  C: pista  A: alternativa traduzida (* = certa) >> por quê
 # E: explicação como para uma criança (opcional)
 # I: item de julgar (* = certo) >> por quê  N: na próxima  K: cartão pergunta|resposta  V: palavras do vocab.txt
+# --- erros do Gran 29/12 ---
+=== 2703406|DC|14.|A exceção que sumiu da Polícia Civil
+P: Dizer se a frase descreve certo o trabalho da Polícia Civil.
+C: A frase lembra de uma exceção, a da União. A Constituição tem DUAS. Qual ficou de fora?
+I: A Polícia Civil ajuda a Justiça e investiga os crimes em geral, e só fica de fora o que é da União. >> Faltou a segunda exceção: os crimes MILITARES. O art. 144, § 4º, da CF diz "exceto as militares". Quem escreve "em geral" põe tudo dentro, e está errado.
+E: A mãe diz: "você cuida de todos os brinquedos, menos os do seu irmão e menos os da sua prima". Depois alguém repete: "você cuida de todos, menos os do seu irmão". Parece igual, mas sumiu a prima. A Polícia Civil também tem dois "menos": menos os crimes da União e menos os crimes militares.
+N: Conte nos dedos as exceções da Polícia Civil: dedo 1, UNIÃO; dedo 2, MILITARES. Se a frase só tem um dedo e fala em "todas" ou "em geral", desconfie. A maioria das pessoas errou esta.
+K: Quais são as DUAS exceções na função da Polícia Civil?|A competência da UNIÃO e as infrações MILITARES (art. 144, § 4º, da CF). Se a frase fala em "todas" ou "em geral" e esquece uma delas, está errada.
+V: polícia judiciária; ressalvado; infrações militares
+=== 3180285|DC|14.|Três frases sobre as polícias (PC-PE Delegado 2024)
+P: Dizer quais das três frases estão certas. A resposta da prova foi: só a II e a III.
+C: Na frase I, conte as exceções da Polícia Civil. Nas outras duas, pergunte: a Constituição PROÍBE isso?
+I: A Polícia Civil investiga todos os crimes, menos os militares. >> Faltou a outra exceção, a competência da União. É a mesma armadilha da questão "A exceção que sumiu", só que ao contrário: lá faltaram os militares.
+I: *Uma lei do estado pode criar um órgão de perícia separado da Polícia Civil. >> Pode. O STF aceita que a polícia científica fique fora da Polícia Civil. A Constituição não obriga a perícia a morar dentro dela.
+I: *A polícia que investiga também faz trabalho de escritório, que não é descobrir crime. >> Certo. A delegacia também cuida de papéis, de pessoal e de registros. Isso é atividade administrativa.
+E: O time de futebol tem uma cozinheira. Ela pode trabalhar dentro do clube ou numa casa ao lado, e as duas formas valem, porque nenhuma regra obriga uma delas. Com a perícia é igual: pode ficar dentro ou fora da Polícia Civil. E o jogador, além de jogar, também arruma a chuteira: nem tudo o que ele faz é gol.
+N: Em questão de itens, comece pelo que tem "todas". Aqui, derrubar o item I já elimina três alternativas. Frase com "não necessariamente" é fraca, e frase fraca costuma ser verdadeira.
+K: Lei estadual pode criar polícia científica fora da Polícia Civil?|Pode, segundo o STF. A Constituição não obriga a perícia a fazer parte da Polícia Civil. Cuidado com "todas as infrações, salvo as militares": falta a ressalva da União.
+V: polícia científica; elucidar; ressalvado
+=== 3958590|DC|14.|A Polícia Federal cuida só da União
+P: Dizer se a Polícia Federal é a única polícia judiciária da União, dos estados e do Distrito Federal.
+C: A palavra "exclusividade" existe mesmo na Constituição. Mas exclusividade sobre O QUÊ?
+I: Só a Polícia Federal faz polícia judiciária para a União, para os estados e para o Distrito Federal. >> A exclusividade dela é só na UNIÃO (art. 144, § 1º, IV, da CF). Nos estados e no Distrito Federal, quem faz é a Polícia Civil (§ 4º).
+E: O porteiro do prédio azul é o único porteiro do prédio azul. Isso não faz dele o porteiro da rua inteira. O prédio azul é a União. Os prédios vizinhos são os estados, e cada um tem o seu porteiro: a Polícia Civil.
+N: Quando a frase traz uma lista, risque um nome de cada vez e teste. "PF, com exclusividade, da União": certo. "Dos estados": errado. Se a PF fizesse tudo, a Polícia Civil não teria trabalho.
+K: A Polícia Federal é a única polícia judiciária de quem?|Só da UNIÃO (art. 144, § 1º, IV, da CF). Nos estados e no DF, a polícia judiciária é a Polícia Civil.
+V: polícia judiciária; com exclusividade
+=== 2866673|DC|14.|O que é da Polícia Federal
+P: Achar a única opção que descreve certo uma tarefa da Polícia Federal.
+C: Três opções copiam a Constituição e trocam ou apagam um pedacinho. Leia devagar os adjetivos e o final de cada frase.
+A: Investigar crimes contra a União e outros que atinjam vários MUNICÍPIOS ou países. >> Trocaram uma palavra: a repercussão tem de ser interESTADUAL ou internacional, entre estados, não entre municípios.
+A: Ser polícia do mar, das FLORESTAS e das fronteiras. >> O trio da Constituição é marítima, AEROPORTUÁRIA e de fronteiras. Floresta entrou no lugar de aeroporto.
+A: *Prevenir e combater o tráfico de drogas, o contrabando e o descaminho, sem atrapalhar o trabalho do fisco e de outros órgãos. >> É o art. 144, § 1º, II, da CF.
+A: Ser a única polícia judiciária. >> Faltou o final: "da UNIÃO". Sem esse final, a frase apaga a Polícia Civil.
+E: É o jogo dos sete erros. Os desenhos parecem iguais, mas num deles o avião virou árvore. Na opção B, tiraram o aeroporto e puseram a floresta. Você só acha se comparar pedaço por pedaço com o desenho certo.
+N: Guarde três imagens da PF: MAR, AEROPORTO e FRONTEIRA. E a régua do crime grande: passou de um ESTADO para outro ou de um país para outro. De uma cidade para outra é pouco.
+K: Repercussão intermunicipal basta para ser caso da Polícia Federal?|Não. A Constituição fala em repercussão INTERESTADUAL ou INTERNACIONAL que exija repressão uniforme (art. 144, § 1º, I). E a PF é polícia marítima, aeroportuária e de fronteiras, não florestal.
+V: descaminho; contrabando; repressão uniforme; em detrimento de
+=== 4558958|DC|14.|Uma polícia na rua, outra no presídio
+P: Dizer quem cuida da ordem na rua e quem cuida da segurança do presídio, NESSA ordem.
+C: São duas tarefas, e a palavra "respectivamente" está nas opções. Resolva uma de cada vez.
+A: As duas tarefas são só da Polícia Militar. >> Ela cuida da ordem pública, mas não do presídio.
+A: As duas tarefas são só da Polícia Penal. >> Ela cuida do presídio, mas não da ordem na rua. Foi a opção errada mais marcada no Gran: muita gente parou no presídio.
+A: Ordem pública é da Polícia Militar e presídio é da Polícia Civil. >> A primeira parte está certa. A segunda, não: a Polícia Civil investiga, não guarda presídio.
+A: Ordem pública é da Polícia Civil e presídio é da Polícia Penal. >> A segunda parte está certa. A primeira, não: Polícia Civil investiga depois do crime.
+A: *Ordem pública é da Polícia Militar e presídio é da Polícia Penal. >> É o art. 144, §§ 5º e 5º-A, da CF.
+E: Na escola, uma pessoa cuida do recreio para ninguém brigar. Outra cuida da sala do castigo. Se perguntam "quem cuida do recreio e da sala do castigo?", você precisa de DUAS respostas, na ordem da pergunta. O recreio é a rua: Polícia Militar. A sala do castigo é o presídio: Polícia Penal.
+N: Troque cada polícia por um verbo: MILITAR = evita, na rua. CIVIL = investiga. PENAL = guarda o presídio. Se a pergunta traz duas tarefas, não marque sem ter conferido as duas.
+K: Preservar a ordem pública e dar segurança ao presídio: de quem é cada tarefa?|Ordem pública: Polícia MILITAR (art. 144, § 5º). Presídio: Polícia PENAL (art. 144, § 5º-A). A Polícia Civil investiga.
+V: respectivamente; estabelecimento penal; preservar
+=== 4869648|DC|14.|Cinco frases sobre quem faz o quê
+P: Achar a única frase certa sobre as polícias, segundo a Constituição.
+C: Em cada frase, separe duas coisas: QUEM é e O QUE faz. O erro está quase sempre no "o que faz".
+A: A guarda municipal pode investigar crimes contra os bens da cidade. >> A guarda PROTEGE bens, serviços e instalações do município (art. 144, § 8º). Investigar é da Polícia Civil.
+A: A Polícia Civil divide com a Polícia Federal os crimes que passam de um estado para outro. >> Os crimes interestaduais que exigem repressão uniforme são tarefa da PF (§ 1º, I). A Polícia Civil fica com o resto, menos os militares.
+A: A Polícia Militar e os bombeiros obedecem ao comando do Exército. >> Eles são força auxiliar e reserva do Exército, mas o chefe deles é o GOVERNADOR (§ 6º).
+A: *A Polícia Federal é a polícia do mar, dos aeroportos e das fronteiras, e só ela é polícia judiciária da União. >> É o art. 144, § 1º, III e IV, da CF.
+A: A Polícia Rodoviária Federal patrulha as rodovias federais e investiga os crimes que acontecem nelas. >> Ela patrulha (§ 2º). A segunda parte foi inventada.
+E: Seu primo é reserva do time do vizinho: se o time precisar muito, ele joga. Mas quem manda no seu primo todo dia é a mãe dele, não o técnico do vizinho. A Polícia Militar é a reserva do Exército. Quem manda nela é o Governador.
+N: Monte a frase curta: PF investiga para a União. PRF PATRULHA. PC investiga no estado. PM evita na rua. Guarda PROTEGE os bens da cidade. "Reserva do Exército" não quer dizer "obedece ao Exército".
+K: A Polícia Militar é subordinada ao Exército?|Não. É força auxiliar e reserva do Exército, mas se subordina ao GOVERNADOR (art. 144, § 6º, da CF). E a PRF patrulha rodovias federais, não investiga crimes.
+V: polícia judiciária; força auxiliar; subordinar-se; patrulhamento ostensivo
+=== 2866514|DC|14.|Quem é a reserva do Exército
+P: Dizer quais órgãos são força auxiliar e reserva do Exército.
+C: O nome já dá a dica. O Exército é militar. Quais dos órgãos da lista também são?
+A: *As polícias militares e os bombeiros militares. >> É o que diz o art. 144, § 6º, da CF. Os dois têm "militar" no nome.
+A: As polícias civis e as polícias militares. >> A Polícia Civil não é militar. O nome dela já avisa.
+A: As polícias militares, os bombeiros militares e a guarda municipal. >> A lista começou certa e ganhou um intruso. A guarda municipal é civil e é da cidade.
+A: As polícias civis, militares e penais. >> Só a militar serve. E faltaram os bombeiros.
+E: O time principal usa camisa verde. Para a reserva, só entra quem já treina com o mesmo uniforme. Polícia Militar e Bombeiro Militar treinam assim. Polícia Civil, Polícia Penal e guarda municipal são de outros times.
+N: Regra de bolso: tem MILITAR no nome, é reserva do Exército. Não tem, não é. E cuidado com lista que começa certa e termina com um intruso.
+K: Quem são as forças auxiliares e reserva do Exército?|As polícias MILITARES e os corpos de bombeiros MILITARES (art. 144, § 6º, da CF). Guarda municipal, Polícia Civil e Polícia Penal não entram.
+V: força auxiliar
+=== 3077944|DC|14.|O que o militar não pode fazer
+P: Achar a única frase certa sobre as polícias e os militares.
+C: Três frases dão a tarefa ou o direito para a pessoa errada. Outra diz "inclusive" onde a Constituição diz "menos".
+A: A Polícia Civil cuida do mar, dos aeroportos e das fronteiras. >> Isso é da Polícia FEDERAL (art. 144, § 1º, III, da CF).
+A: As guardas civis investigam os crimes, menos os militares. >> Quem investiga é a POLÍCIA Civil. Trocaram "polícia" por "guarda".
+A: *O militar não pode ter sindicato nem fazer greve. >> É o art. 142, § 3º, IV, da CF.
+A: O militar pode entrar em partido político, mesmo na ativa. >> Enquanto está em serviço ativo, não pode (art. 142, § 3º, V).
+A: O militar da ativa que assume cargo civil permanente vai para a reserva, até quando acumula cargos de saúde. >> O caso da saúde é justamente a EXCEÇÃO (art. 142, § 3º, II). A banca trocou "ressalvada" por "inclusive".
+E: A regra da casa é: "ninguém come na sala, MENOS a vovó". Alguém repete: "ninguém come na sala, INCLUSIVE a vovó". Mudou uma palavra e a vovó ficou sem almoço. "Menos" deixa a pessoa de fora da proibição. "Inclusive" põe a pessoa dentro.
+N: Leu "inclusive"? Troque por "menos" e pergunte qual dos dois está na lei. Para o militar na ativa, guarde três "nãos": sindicato, greve e partido.
+K: Quais são os três "nãos" do militar da ativa?|Não pode ter SINDICATO, fazer GREVE nem estar filiado a PARTIDO político (art. 142, § 3º, IV e V, da CF).
+V: sindicalização; vedado; cumulação; incumbir
+=== 3323379|DC|11.|Quem faz a lei da Polícia Civil (PC-PE Escrivão 2024)
+P: Dizer quem pode fazer leis sobre a organização, os direitos e os deveres das polícias civis.
+C: "Concorrente" quer dizer que mais de um pode legislar. Quem está nesse grupo? E o município, está?
+A: Só a União. >> A União tem um papel, mas não está sozinha.
+A: *A União, os estados e o Distrito Federal. >> É competência concorrente, do art. 24, XVI, da CF. A União faz as regras gerais e o estado completa.
+A: Só os estados e o Distrito Federal. >> É a armadilha. A Polícia Civil é do estado, mas a União também faz as normas gerais.
+A: Os estados, o Distrito Federal e os municípios. >> Tirou a União e pôs o município, que não está no art. 24.
+A: A União, os estados, o Distrito Federal e os municípios. >> Quase. O município é o intruso.
+E: A diretora da escola escreve as regras gerais para todas as turmas. Cada professora completa com as regras da sua sala. As duas fazem regras sobre a mesma coisa. A diretora é a União e a professora é o estado. O irmão mais novo, que é o município, não entra nessa lista.
+N: Viu "concorrente"? Diga em voz alta: UNIÃO, ESTADOS e DF. O caput do art. 24 não fala em município. E não confunda quem MANDA na Polícia Civil, que é o Governador, com quem faz LEI sobre ela.
+K: Quem legisla sobre organização, garantias, direitos e deveres das polícias civis?|União, estados e DF, em competência CONCORRENTE (art. 24, XVI, da CF). A União faz normas gerais e o estado completa. O município não está no art. 24.
+V: competência concorrente; competência privativa; normas gerais
+=== 948427|DP|8.|A falsa namorada e o manobrista (PC-MA 2018)
+S: Antônio deixava o carro com o manobrista do shopping. Lara observou a rotina, fingiu ser namorada dele e disse que veio buscar o carro. O manobrista entregou as chaves, e ela foi embora com o carro.
+P: Dizer qual foi o crime de Lara.
+C: Teve mentira, com certeza. Agora veja a mão: Lara PEGOU a chave ou o manobrista ENTREGOU a chave?
+A: *Estelionato. >> A mentira fez o manobrista entregar o carro por vontade própria, só que enganado (art. 171 do CP).
+A: Furto com fraude. >> É a armadilha. No furto com fraude, a mentira serve para DISTRAIR a pessoa, e o ladrão pega a coisa sem ela entregar.
+A: Furto com abuso de confiança. >> Lara era uma estranha. Não existia confiança antiga entre os dois.
+A: Ficar com uma coisa recebida por erro. >> Nesse crime, a vítima se engana SOZINHA. Aqui, foi Lara quem criou o engano.
+A: Apropriação indébita. >> Nela, a pessoa recebe a coisa de forma honesta e só depois resolve ficar com ela. Lara mentiu desde o começo.
+E: Um menino diz à professora: "sou irmão da Bia, vim buscar a mochila dela". A professora acredita e ENTREGA a mochila. Isso é como o estelionato. Outro menino grita "olha o passarinho!", a professora vira o rosto e ele PEGA a mochila. Isso é como o furto com fraude.
+N: Olhe para a mão da vítima. A mão ENTREGOU, enganada = estelionato. A mão nem percebeu e a coisa sumiu = furto com fraude. Manobrista que dá a chave entregou.
+K: Mentiu e o manobrista entregou a chave do carro: furto com fraude ou estelionato?|Estelionato (art. 171 do CP): a vítima ENTREGA a coisa, enganada. No furto com fraude, a mentira só distrai, e o ladrão PEGA a coisa.
+V: estelionato; abuso de confiança; apropriação indébita
+=== 1189080|DP|8.|A encomenda que chegou na pessoa errada
+S: A transportadora se enganou e entregou a um servidor um aparelho que era de outra pessoa. Ele sabia que não era dele e ficou com o aparelho. A compra do aparelho tinha sido legal.
+P: Dizer se esse servidor cometeu receptação.
+C: Para existir receptação, a coisa precisa vir de um CRIME. O texto diz de onde veio o aparelho?
+I: Ele responde por receptação. >> O aparelho veio de uma compra honesta, não de um crime. Sem crime antes, não há receptação. Ficar com coisa que chegou por erro é outro crime, o do art. 169 do CP.
+E: O carteiro erra a casa e deixa na sua porta o presente do vizinho. Ninguém roubou o presente, foi só um engano. Se você fica com ele, está errado, mas não é o mesmo que comprar um presente roubado. O nome do erro muda, porque a história da coisa é outra.
+N: Pergunte sempre: DE ONDE a coisa veio? Veio de crime = pode ser receptação. Veio por engano de quem entregou = apropriação de coisa havida por erro. O texto avisou que a compra era legítima: isso era a pista.
+K: Recebeu uma encomenda por engano da transportadora e ficou com ela: que crime é?|Apropriação de coisa havida por ERRO (art. 169 do CP). Não é receptação, porque a coisa não veio de crime.
+V: receptação; coisa havida por erro; proveniente
+=== 905313|DP|8.|Vendia celular roubado no quintal
+S: Um homem consertava e vendia celulares no quintal de casa, sem loja legalizada. Pôs à venda um celular roubado de R$ 3.000. Disse que comprou de um desconhecido, sem recibo. Ninguém descobriu quem fez o roubo, mas é certo que o celular foi roubado.
+P: Dizer que tipo de receptação ele cometeu.
+C: Duas perguntas. Vender no quintal conta como comércio? E precisa descobrir quem foi o ladrão?
+A: Receptação em que ele queria uma coisa e saiu um resultado pior sem querer. >> Não houve resultado pior nenhum. É só um nome difícil para assustar.
+A: *Receptação qualificada, mesmo sem descobrir quem roubou. >> Expor à venda, no comércio, coisa que devia saber que é de crime é o art. 180, § 1º. Quintal também conta (§ 2º). E não é preciso conhecer o ladrão (§ 4º).
+A: Receptação culposa, porque ele foi descuidado ao comprar sem recibo. >> É a armadilha. Para quem é COMERCIANTE, a regra é a do § 1º, mais pesada, e ela já usa as palavras "deve saber".
+A: Receptação simples, porque o comércio dele não era legalizado. >> A lei iguala o comércio clandestino, até dentro de casa, ao comércio comum (§ 2º).
+A: Receptação com pena menor, porque ele não tinha antecedentes. >> Ser primário não basta: a coisa teria de ser de pequeno valor, e R$ 3.000 não é. O § 5º, que tratava disso, foi revogado em 2026.
+E: Na feira, a regra é: "quem vende brinquedo tem de cuidar para não vender brinquedo roubado". Um menino diz: "mas a minha banca é escondida, no quintal, então a regra não vale para mim". Vale, sim. Esconder a banca não pode dar prêmio. Quem vende tem de saber de onde veio.
+N: Viu alguém que VENDE, mesmo em casa e sem licença? Pense em receptação QUALIFICADA. Viu "não se sabe quem roubou"? Isso não salva quem recebeu.
+K: Vende em casa, sem licença, um celular que devia saber ser roubado: que receptação é?|QUALIFICADA (art. 180, § 1º, do CP). O comércio clandestino, até em residência, conta como atividade comercial (§ 2º). Não é preciso descobrir o autor do roubo (§ 4º).
+V: receptação; clandestino; crime acessório; preterdoloso
+=== 905312|DP|8.|O cheque falso e a identidade falsa
+S: Um homem comprou R$ 2.300 no supermercado com cheque em nome de outra pessoa e mostrou uma identidade falsa com a foto dele. Depois, arrependido, rasgou o talão e a identidade falsa.
+P: Dizer o que o juiz deve fazer com ele.
+C: Para que serviu a identidade falsa? E, depois de rasgada, ela ainda podia enganar mais alguém?
+A: Condenar pelo documento falso e pelo estelionato, somando as penas. >> É a armadilha. O falso só serviu para aquele golpe e acabou ali. O estelionato engole o falso (Súmula 17 do STJ).
+A: Condenar pelos dois, como crimes repetidos em sequência. >> Não houve vários golpes parecidos. Foi um só, com um documento usado como ferramenta.
+A: *Condenar só pelo estelionato, porque o falso ficou dentro dele. >> É a consunção. A Súmula 17 do STJ diz isso para o falso que se esgota no estelionato e não serve para mais nada.
+A: Absolver, porque o valor é pequeno demais. >> R$ 2.300 não é um valor sem importância.
+A: Absolver, porque ele se arrependeu. >> O arrependimento posterior só DIMINUI a pena, e só para quem devolve ou paga o prejuízo (art. 16 do CP). Rasgar os papéis não pagou o supermercado.
+E: Para fazer um bolo, você quebra um ovo. Ninguém conta duas coisas, "quebrou ovo" e "fez bolo": o ovo entrou no bolo. A identidade falsa foi o ovo e o golpe foi o bolo. Mas, se ele guardasse a identidade para enganar outras lojas, seria um ovo inteiro, ainda pronto para usar, e contaria separado.
+N: Pergunte: o documento falso ainda servia para outro golpe? NÃO servia = só estelionato. AINDA servia = os crimes contam separados. Ele ter rasgado os papéis é a pista da questão, não é perdão.
+K: Usou documento falso só para um estelionato. Responde pelos dois crimes?|Não, se o falso se esgotou no golpe e não pode mais enganar: fica só o estelionato (Súmula 17 do STJ). Se o documento ainda serve para outros golpes, os crimes contam separados.
+V: consunção; estelionato; arrependimento posterior; atípico
+=== 769438|DP|8.|Precisa querer ficar com o dinheiro do INSS?
+P: Dizer se, para o crime de não repassar a previdência dos empregados, basta a pessoa não repassar por vontade própria.
+C: Tire as palavras difíceis. A pergunta é: a lei exige que ele queira ficar com o dinheiro PARA SI?
+I: *Não precisa provar que ele queria ficar com o dinheiro. Basta não repassar, sabendo e querendo. >> O art. 168-A do CP pune DEIXAR de repassar. Para os tribunais superiores, não é preciso uma intenção especial.
+E: A mãe deu a você o dinheiro do lanche do seu irmão e disse: "entregue na cantina". Você sabia e resolveu não entregar. Tanto faz se gastou, se guardou na gaveta ou se deu a outro. A regra era entregar, e você escolheu não entregar.
+N: "Dolo específico" quer dizer uma intenção A MAIS, além de fazer o ato. Pergunte: a lei escreveu "com o fim de"? Se não escreveu, desconfie de quem exige. Mas esquecer sem querer não conta: ainda precisa de vontade.
+K: A apropriação indébita previdenciária exige a intenção de ficar com o dinheiro para si?|Não. Basta a vontade livre e consciente de NÃO REPASSAR a contribuição (art. 168-A do CP). Os tribunais superiores dispensam o dolo específico.
+V: dolo específico; dolo; recolher contribuição
+=== 905317|DP|7.|Arma de brinquedo e nome falso
+S: Antônio e um comparsa ameaçaram dois rapazes com um revólver de brinquedo. Levaram R$ 20 de um e um isqueiro de R$ 8 do outro. A polícia prendeu os dois logo depois. Na delegacia, Antônio deu um nome falso para esconder o passado e não mostrou documento.
+P: Dizer todos os crimes de Antônio e como eles se juntam.
+C: Conte três coisas: quantas vítimas, que tipo de arma e se o nome falso foi FALADO ou estava num DOCUMENTO.
+A: Roubos numa ação só, mais falsidade ideológica. >> A primeira parte está boa. Mas falsidade ideológica é pôr mentira num DOCUMENTO. Ele só falou o nome falso.
+A: Roubo impróprio. >> No impróprio, a violência vem DEPOIS de pegar. Aqui, a ameaça veio antes.
+A: *Roubos numa ação só, mais falsa identidade, que é outra ação e soma. >> Uma ameaça e duas vítimas: concurso formal (art. 70 do CP). Depois, em outro momento, o nome falso: art. 307, em concurso material.
+A: Roubo com aumento pelo uso de arma. >> Arma de brinquedo assusta e por isso é roubo, mas não aumenta a pena, porque não pode ferir como arma. E faltou o nome falso.
+A: Roubo continuado. >> Continuado é repetir em vezes separadas. Aqui foi tudo de uma vez.
+E: Você dá UM grito e assusta dois colegas: foi um grito só, com dois assustados. Isso é uma ação com dois resultados. Mais tarde, a diretora pergunta seu nome e você diz o nome de outro. Isso já é uma SEGUNDA coisa errada, feita depois. A primeira conta junta, a segunda soma.
+N: Nome falso só na FALA = falsa identidade. Mentira escrita em DOCUMENTO = falsidade ideológica. Dar nome falso à polícia para esconder o passado é crime, mesmo dizendo que era para se defender (Súmula 522 do STJ).
+K: Preso, disse um nome falso à polícia, sem mostrar documento: que crime é?|Falsa identidade (art. 307 do CP), e a desculpa da autodefesa não vale (Súmula 522 do STJ). Falsidade ideológica exige mentira em DOCUMENTO.
+V: concurso formal; concurso material; falsa identidade; falsidade ideológica; res furtiva
+=== 1924900|DP|7.|Assalto aos passageiros do ônibus (PC-MT 2017)
+S: José entrou num ônibus, ameaçou os passageiros com arma de fogo e tirou dinheiro de vários deles.
+P: Dizer qual frase combina com o que os tribunais superiores decidem.
+C: Cada opção é uma regra diferente. Pergunte em cada uma: é assim mesmo ou a banca inverteu?
+A: Roubar várias vítimas numa ação só é concurso material. >> É concurso FORMAL: uma ação, vários crimes (art. 70 do CP). No material, são várias ações.
+A: O roubo só fica completo com a posse calma e sem ninguém vigiando. >> Basta a coisa trocar de mão (Súmula 582 do STJ).
+A: Roubar dentro de ônibus é causa de aumento de pena. >> A lista do art. 157 do CP não tem ônibus. Parece justo aumentar, mas a lei não escreveu isso.
+A: Arma de brinquedo também aumenta a pena. >> Ela serve para ameaçar, então é roubo. Mas não traz o perigo de uma arma de verdade, então não aumenta.
+A: *O porte da arma fica dentro do roubo, porque a arma foi usada só para roubar, na mesma cena. >> É a consunção: o crime maior engole o que serviu de caminho para ele.
+E: Para pular o muro e pegar manga, você usou uma escada. Ninguém dá dois castigos, um pela escada e outro pela manga: a escada foi só o caminho. A arma foi a escada do roubo. Mas, se José já andava armado havia dias, sem ligação com o assalto, seriam dois erros separados.
+N: Guarde os pares. Uma ação = FORMAL. Várias ações = MATERIAL. Arma usada SÓ para o roubo = absorvida. E, para dizer que algo aumenta a pena, procure na lista do art. 157. Não está na lista, não aumenta.
+K: Usou a arma de fogo só para roubar. Responde também pelo porte?|Não, se tudo foi na mesma cena e a arma só serviu ao roubo: o porte é absorvido (consunção). Se o porte era separado do roubo, os crimes contam os dois.
+V: absorvido; concurso formal; majorante; fundado temor
+=== 4384776|PT|1.|"Reparação" de quê? Olhe o que o texto falou
+S: O texto conta como terminou uma conferência sobre a crise do clima. Numa das frases, ele diz que o dinheiro para o clima avançou pouco. Entre travessões, explica que esse dinheiro é importante para uma "reparação histórica" e para ajudar os países em desenvolvimento.
+P: Dizer a que a expressão "reparação histórica" se refere NAQUELA frase.
+C: Pergunte: reparar qual estrago? O texto só fala de um estrago. Qual é?
+A: É os países ricos acabarem com o petróleo e o desmatamento. >> Isso aparece na mesma frase, mas como outro assunto. A reparação está ligada ao DINHEIRO para o clima.
+A: É a dívida pela escravidão. >> Existe na História, mas não está nessa frase. É conhecimento de fora.
+A: É devolver às antigas colônias a riqueza tirada delas. >> Também é assunto de História. O texto não fala em colônias.
+A: *É a compensação esperada dos países ricos por terem ajudado a causar a crise do clima. >> O estrago é a crise do clima, e o dinheiro para o clima serve para compensar esse estrago.
+A: É os países ricos estarem prontos para ajudar com dinheiro. >> O texto diz o contrário: o dinheiro avançou pouco. Ninguém estava pronto.
+E: A mãe diz: "você quebrou o vaso, agora quero uma reparação". Reparar o quê? O vaso, porque é dele que ela está falando. Não é a janela do ano passado, mesmo que a janela também tenha quebrado. O texto estava falando do vaso do clima.
+N: Expressão famosa puxa lembrança de fora. Tampe a lembrança e pergunte: "nesta frase, isso está ligado a qual palavra?". Aqui, estava ligado ao dinheiro para o CLIMA. Se a opção traz assunto que o texto não citou, risque.
+K: Uma expressão do texto lembra um assunto famoso que o texto não cita. O que fazer?|Ficar com o sentido que ela tem NAQUELA frase, ligada às palavras vizinhas. Opção com assunto que o texto não citou é conhecimento de fora: risque.
+V: reparação; ressarcimento; coesão
+=== 4655500|PT|2.|Repetiu "O Brasil". E daí?
+S: O texto começa dois parágrafos com "O Brasil". No primeiro, diz que o país tem muitas urgências, e que a inovação está entre elas. No segundo, diz que o país acordou tarde para isso.
+P: Dizer se essa repetição serve para mostrar que o Brasil é o país do mundo que MAIS precisa de inovação.
+C: Separe as duas partes. Repetir para ligar os parágrafos: pode ser. Comparar com todos os países: o texto fez isso?
+I: Repetir "O Brasil" mostra que, no mundo, ele é o país com mais urgência de inovação. >> A repetição liga os parágrafos e mantém o assunto. Mas o texto só diz que o Brasil TEM essa urgência. Nunca diz que ela é a maior do mundo.
+E: Você conta: "meu cachorro está com fome. Meu cachorro latiu a noite toda". Você repetiu "meu cachorro" para continuar falando dele. Alguém diz: "então ele é o cachorro mais faminto do mundo!". Você não disse isso. Só disse que ele estava com fome.
+N: Cuidado com frase que começa com um nome de gramática certo e termina com uma ideia inventada. Viu "o mais", "o maior", "aquele em que há maior"? Volte ao texto e procure a comparação. Não achou, está errado.
+K: Repetir a mesma palavra no começo de dois parágrafos serve para quê?|Para ligar as partes e manter o assunto: é coesão por repetição. Isso, sozinho, não cria comparação nem quer dizer "o maior" ou "o mais".
+V: reiteração; coesão; enfatizar
 # --- erros do Gran 24/12 ---
 === 1007002|DP|8.|Guardou o dinheiro do INSS dos empregados
 S: Pedro cuidava dos pagamentos de uma empresa. A empresa deu a ele o dinheiro da previdência dos empregados. Ele, de propósito, não repassou esse dinheiro. Pedro nunca foi condenado e tem bom passado.

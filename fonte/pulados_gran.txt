@@ -84,3 +84,5 @@
 4911124|Arquivologia, fora do edital
 4911125|Arquivologia, fora do edital
 2604641|Charlatanismo (saúde pública), fora do edital
+4384784|interpretação que depende do texto da prova
+4896109|gabarito suspeito (sentido de "não ter mãos a medir")

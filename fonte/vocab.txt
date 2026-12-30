@@ -434,3 +434,38 @@ verba indenizatória|dinheiro que devolve um gasto feito por causa do trabalho|A
 teto constitucional|o valor máximo que um servidor pode receber por mês|O salário do delegado não pode passar do teto constitucional.
 regime próprio de previdência|a aposentadoria só dos servidores de cargo efetivo, separada do INSS|O agente concursado contribui para o regime próprio de previdência.
 competência suplementar|poder do estado de completar a lei nacional, sem contrariar|O estado usou a competência suplementar para detalhar a regra nacional.
+# --- palavras do Raio-X dos erros do Gran 29/12 ---
+infrações militares|crimes próprios da vida no quartel, julgados pela Justiça Militar|A Polícia Civil não apura infrações militares.
+polícia científica|a que faz perícia e exame de provas|A polícia científica analisou a digital deixada no copo.
+elucidar|esclarecer, explicar o que estava escuro|A câmera da rua ajudou a elucidar o crime.
+com exclusividade|só ele faz, mais ninguém|O delegado indicia com exclusividade.
+repressão uniforme|combate feito do mesmo jeito em todo o país|A quadrilha agia em cinco estados e exigia repressão uniforme.
+em detrimento de|causando prejuízo a alguém|O desvio foi feito em detrimento da União.
+estabelecimento penal|lugar onde a pessoa presa fica, como o presídio|O agente entrou no estabelecimento penal com autorização.
+força auxiliar|grupo que ajuda outro quando é chamado|A Polícia Militar é força auxiliar do Exército.
+subordinar-se|obedecer a um chefe|A Polícia Civil subordina-se ao Governador.
+patrulhamento ostensivo|vigiar andando à vista de todos, com farda e viatura|A equipe fazia patrulhamento ostensivo na rodovia.
+sindicalização|entrar em sindicato ou criar um|A Constituição proíbe a sindicalização do militar.
+cumulação|ter duas coisas ao mesmo tempo, como dois cargos|A cumulação de dois cargos de médico é permitida.
+competência concorrente|União, estados e DF podem fazer lei sobre o mesmo tema|A lei sobre polícia civil é de competência concorrente.
+competência privativa|só um ente faz a lei, em regra a União|Direito penal é de competência privativa da União.
+normas gerais|as regras básicas, que valem para o país todo|A União fez as normas gerais e o estado completou.
+abuso de confiança|usar a confiança que a vítima já tinha em você|A empregada antiga furtou as joias com abuso de confiança.
+apropriação indébita|receber a coisa de forma honesta e depois ficar com ela|Alugou o carro e nunca devolveu: apropriação indébita.
+coisa havida por erro|o que chegou à pessoa por engano|O depósito caiu na conta errada: era coisa havida por erro.
+proveniente|que veio de algum lugar|O celular era proveniente de um roubo.
+clandestino|feito escondido, sem licença|A polícia fechou o comércio clandestino de peças.
+crime acessório|o que só existe porque houve outro crime antes|A receptação é crime acessório: depende de um crime anterior.
+consunção|o crime maior engole o menor, que serviu de caminho|Pela consunção, o falso ficou dentro do estelionato.
+dolo específico|uma intenção a mais, além de querer fazer o ato|A lei exigia dolo específico: o fim de obter vantagem.
+recolher contribuição|pagar ao governo o valor devido|A empresa descontou do salário e não quis recolher a contribuição.
+concurso formal|vários crimes com uma ação só|Com uma ameaça, roubou duas pessoas: concurso formal.
+falsa identidade|dizer que é outra pessoa|Deu o nome do irmão ao policial: falsa identidade.
+falsidade ideológica|pôr uma mentira dentro de um documento verdadeiro|Declarou endereço mentiroso no contrato: falsidade ideológica.
+res furtiva|a coisa que foi furtada ou roubada|A equipe achou a res furtiva na mochila dele.
+majorante|o que faz a pena subir em uma fração, como 1/3|A arma de fogo é majorante do roubo.
+fundado temor|medo que tem motivo para existir|A arma de brinquedo causou fundado temor na vítima.
+reparação|conserto ou compensação de um estrago|O juiz mandou pagar a reparação do dano.
+ressarcimento|devolução do valor que alguém perdeu|O Estado pediu ressarcimento ao agente culpado.
+reiteração|repetição|A reiteração das ameaças apareceu no inquérito.
+enfatizar|dar mais força a uma ideia|O delegado quis enfatizar o prazo do laudo.

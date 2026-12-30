@@ -288,6 +288,26 @@ const GRAN15=[['1007002',DP,'8.','Guardou o dinheiro do INSS dos empregados'],
 ['4591788',DC,'13.','Cargo em comissão e a previdência errada']
 ].map(g=>({id:'g'+g[0],q:g[0],disc:g[1],ch:g[2],a:g[3],o:'Questões erradas no Gran (24/12)',url:''}));
 G.push(...GRAN15);
+const GRAN16=[['2703406',DC,'14.','A exceção que sumiu da Polícia Civil'],
+['3180285',DC,'14.','Três frases sobre as polícias (PC-PE Delegado 2024)'],
+['3958590',DC,'14.','A Polícia Federal cuida só da União'],
+['2866673',DC,'14.','O que é da Polícia Federal'],
+['4558958',DC,'14.','Uma polícia na rua, outra no presídio'],
+['4869648',DC,'14.','Cinco frases sobre quem faz o quê'],
+['2866514',DC,'14.','Quem é a reserva do Exército'],
+['3077944',DC,'14.','O que o militar não pode fazer'],
+['3323379',DC,'11.','Quem faz a lei da Polícia Civil (PC-PE Escrivão 2024)'],
+['948427',DP,'8.','A falsa namorada e o manobrista (PC-MA 2018)'],
+['1189080',DP,'8.','A encomenda que chegou na pessoa errada'],
+['905313',DP,'8.','Vendia celular roubado no quintal'],
+['905312',DP,'8.','O cheque falso e a identidade falsa'],
+['769438',DP,'8.','Precisa querer ficar com o dinheiro do INSS?'],
+['905317',DP,'7.','Arma de brinquedo e nome falso'],
+['1924900',DP,'7.','Assalto aos passageiros do ônibus (PC-MT 2017)'],
+['4384776',PT,'1.','"Reparação" de quê? Olhe o que o texto falou'],
+['4655500',PT,'2.','Repetiu "O Brasil". E daí?']
+].map(g=>({id:'g'+g[0],q:g[0],disc:g[1],ch:g[2],a:g[3],o:'Questões erradas no Gran (29/12)',url:''}));
+G.push(...GRAN16);
 const DISCS=[DC,DA,DP,PP,LE,PT,IN,RL,CT,ES];
 const MOT=['','Não sabia o conteúdo','Confundi conceitos','Interpretei errado','Desatenção','Chutei'];
 let own={},stt={},filtro='prontas',fdisc='';

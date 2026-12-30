@@ -2,7 +2,7 @@
 # === DISC|onde a pessoa mais escorrega, em 1 ou 2 frases
 # R: capítulo|título curto|explicação simples (1 a 4 frases)
 # T: termo => o que é ;; termo => o que é     (opcional, logo depois do R; 2 a 5 pares que se confundem)
-=== DC|O texto da Constituição vem quase igual, com UMA palavra trocada. Seu trabalho é achar a palavra trocada.
+=== DC|O texto da Constituição vem quase igual, com UMA palavra trocada ou FALTANDO. Compare pedaço por pedaço e conte as exceções.
 R: 1.|Três listas que se misturam|A pergunta é sempre: de qual lista é isso? Fundamento é o que o Brasil É. Objetivo é o que o Brasil quer FAZER, por isso começa com verbo.
 T: Fundamentos (art. 1º) => SO-CI-DI-VA-PLU: soberania, cidadania, dignidade, valores sociais do trabalho e da livre iniciativa, pluralismo POLÍTICO ;; Objetivos (art. 3º) => construir, garantir, erradicar, promover ;; Relações internacionais (art. 4º) => como o Brasil trata os outros países, com prevalência dos direitos humanos
 R: 2.|Direito fundamental vale na hora|A regra é a aplicação IMEDIATA (art. 5º, § 1º). Não precisa esperar outra lei para começar a valer.
@@ -19,12 +19,19 @@ R: 8.|Quem é brasileiro nato|A lista de cargos só de nato é fechada. Governad
 R: 9.|Perder ou só suspender os direitos políticos|Cassar é sempre proibido: viu "cassação", risque.
 T: Perda => naturalização cancelada por sentença definitiva ;; Suspensão => incapacidade civil absoluta, condenação criminal definitiva (enquanto durar) e improbidade
 R: 9.|Idades para se eleger|18 vereador. 21 deputado, prefeito e juiz de paz. 30 governador. 35 presidente e senador.
+R: 11.|Quem faz a lei da Polícia Civil|A Polícia Civil é do estado, mas a lei sobre a organização, os direitos e os deveres dela é CONCORRENTE (art. 24, XVI). A União faz a regra geral e o estado completa. Município não está no art. 24.
+T: Quem faz a LEI sobre ela => União, estados e DF ;; Quem MANDA nela no dia a dia => o Governador
 R: 13.|O que conta no teto do salário|Tudo o que é salário entra no teto. Só fica fora a verba INDENIZATÓRIA, que devolve um gasto, e só se estiver em lei nacional do Congresso. Lei estadual não cria exceção.
 T: Verba remuneratória => paga o trabalho: ENTRA no teto ;; Verba indenizatória => devolve um gasto: fica FORA, se a lei nacional previr
 R: 13.|Qual previdência é a de cada um|A Constituição já escolheu a fila. Lei estadual não pode trocar, nem se a pessoa contribuir (art. 40, § 13).
 T: Cargo EFETIVO => regime próprio dos servidores ;; SÓ cargo em comissão, temporário ou emprego público => Regime Geral, o do INSS
 R: 14.|Defesa, sítio e segurança pública|Os Conselhos só dão opinião: quem decreta é o Presidente. Policial civil não pode fazer greve.
 T: Estado de sítio => precisa de autorização ANTES, do Congresso ;; Estado de defesa => decreta primeiro, o Congresso analisa depois
+R: 14.|Os dois "menos" da Polícia Civil|Ela investiga os crimes, MENOS os da União e MENOS os militares (art. 144, § 4º). Se a frase diz "todas" ou "em geral" e esquece um dos dois, está errada. A perícia pode ficar fora da Polícia Civil, por lei do estado.
+R: 14.|Qual polícia faz o quê|Troque cada polícia por um verbo. Vale o texto do edital: a EC 142, de 3/12/2026, mudou o art. 144 depois dele e não entra na sua prova.
+T: Polícia Federal => investiga para a UNIÃO; cuida de mar, aeroporto e fronteira; crime INTERESTADUAL ou internacional ;; Polícia Rodoviária Federal => PATRULHA a rodovia federal, não investiga ;; Polícia Civil => investiga no estado ;; Polícia Militar => cuida da ordem na RUA ;; Polícia Penal => cuida da segurança do PRESÍDIO
+R: 14.|Militar: reserva, chefe e três nãos|Polícia Militar e Bombeiro Militar são reserva do Exército, mas obedecem ao GOVERNADOR. Guarda municipal não é reserva: ela protege os bens da cidade.
+T: Militar da ativa NÃO pode => sindicato, greve e partido político ;; Militar que assume cargo civil permanente => vai para a reserva, MENOS nos cargos de saúde que a Constituição deixa acumular
 === DA|Os nomes vêm em pares e a banca inverte o par. Antes de marcar, diga o que cada nome do par significa.
 R: 1.|Quem faz ou o que se faz|Pense numa escola. "Quem" são os professores. "O quê" é a aula.
 T: Formal, subjetivo ou orgânico => QUEM: órgãos, entidades e agentes ;; Material, objetivo ou funcional => O QUÊ: a atividade
@@ -83,12 +90,19 @@ R: 7.|Usar e devolver não é largar|No furto de uso, a pessoa só queria usar e
 R: 7.|O perdão da família tem três furos|Filho que furta o pai ou a mãe, em regra, fica sem pena. Mas a regra cai se a vítima tem 60 ANOS ou mais, se houve violência ou ameaça à pessoa, e para o amigo de fora que ajudou.
 R: 7.|O que aumenta a pena do roubo|Arma BRANCA voltou à lei com o Pacote Anticrime, em 2019. Ônibus vazio não serve para aumentar a pena-base, segundo o STJ.
 T: Arma branca => de 1/3 até metade ;; Arma de fogo => 2/3 ;; Arma de fogo de uso restrito ou proibido => pena em DOBRO
+R: 7.|Uma ação ou várias no roubo|Uma ameaça contra dois rapazes é UMA ação com dois roubos. O ônibus não está na lista do que aumenta a pena. A arma usada só para roubar fica dentro do roubo. Arma de brinquedo faz ser roubo, mas não aumenta a pena.
+T: Concurso FORMAL => uma ação, vários crimes ;; Concurso MATERIAL => várias ações, as penas somam ;; Nome falso na FALA => falsa identidade ;; Mentira no DOCUMENTO => falsidade ideológica
 R: 8.|Gato de luz: escondido ou enganando|Pense no que a pessoa fez com a companhia: pegou escondido ou contou uma mentira?
 T: Desviar a energia escondido => furto ;; Mexer no medidor para enganar => estelionato
 R: 8.|Esquecido, perdido ou recebido|Coisa esquecida ainda tem dona, que sabe onde deixou. E só há receptação simples se a pessoa SABIA que a coisa veio de crime. Se a questão não diz que sabia, não invente.
-T: Levar coisa ESQUECIDA => furto ;; Ficar com coisa PERDIDA => apropriação de coisa achada ;; Receber SABENDO que veio de crime => receptação
+T: Levar coisa ESQUECIDA => furto ;; Ficar com coisa PERDIDA => apropriação de coisa achada ;; Receber SABENDO que veio de crime => receptação ;; Ficar com o que chegou por ENGANO => apropriação de coisa havida por erro (art. 169)
+R: 8.|A mão entregou ou a mão nem viu|Nos dois casos existe mentira. Olhe para a mão da vítima. O manobrista que dá a chave para a falsa namorada ENTREGOU.
+T: Mentiu e a vítima ENTREGOU => estelionato ;; Mentiu para DISTRAIR e pegou => furto mediante fraude ;; Recebeu de forma honesta e depois não devolveu => apropriação indébita
+R: 8.|O falso que some dentro do golpe|Se o documento falso só serviu para aquele estelionato e não engana mais ninguém, fica só o estelionato (Súmula 17 do STJ). Se ainda serve para outros golpes, conta separado. Arrepender-se depois só diminui a pena, e só se devolver ou pagar.
+R: 8.|Quem vende coisa roubada|No comércio, a receptação é QUALIFICADA. Vale também para quem vende escondido, no quintal de casa (art. 180, §§ 1º e 2º). Basta que a pessoa DEVESSE saber que veio de crime.
+T: Receptação simples => pessoa comum que SABE que veio de crime ;; Receptação qualificada => quem VENDE, mesmo sem licença, e devia saber
 R: 8.|O perdão do ladrão não passa para quem recebeu|A receptação é punida mesmo se o autor do primeiro crime ficou sem pena ou se ninguém sabe quem ele é (art. 180, § 4º). Cada um responde pelo que fez.
-R: 8.|Não repassou a previdência: quando pagou|É a apropriação indébita previdenciária (art. 168-A). Veja em que momento a pessoa pagou. Quanto mais cedo, melhor para ela.
+R: 8.|Não repassou a previdência: quando pagou|É a apropriação indébita previdenciária (art. 168-A). Basta não repassar, sabendo e querendo: ninguém precisa provar que ela queria o dinheiro para si. Depois, veja em que momento a pessoa pagou. Quanto mais cedo, melhor para ela.
 T: Confessou e pagou ANTES da fiscalização => acaba a punição ;; Pagou DEPOIS da fiscalização e antes da denúncia => o juiz PODE perdoar ou dar só multa, se é primária e de bons antecedentes
 R: 8.|Policial não é sempre peculato|Veja se o dinheiro chegou por causa do CARGO. O policial de férias que inventou uma fiança enganou a vítima: é estelionato.
 T: Peculato => fica com o bem que tem por causa do cargo ;; Peculato por erro de outrem => a pessoa erra sozinha e ele recebe no exercício do cargo ;; Estelionato => ele cria a mentira
@@ -121,9 +135,10 @@ T: Diária => comida e hospedagem em viagem ;; Ajuda de custo => despesa de muda
 R: 2.|Suspensão pode virar multa|Se for bom para o serviço: 50% por dia de vencimento, e ele continua trabalhando.
 R: 4.|Poderá não é deverá|A Constituição de Pernambuco diz PODERÁ. Trocar por "deverá" deixa a frase errada.
 === PT|Você acerta mais quando troca a palavra por outra e lê de novo. Quase todo erro daqui se resolve com um teste de troca.
-R: 1.|Interpretar é não inventar|Desconfie de sempre, nunca, todos e único: o texto tem que dizer exatamente isso. A banca usa as palavras do texto e troca quem faz o quê.
+R: 1.|Interpretar é não inventar|Desconfie de sempre, nunca, todos e único: o texto tem que dizer exatamente isso. A banca usa as palavras do texto e troca quem faz o quê. Expressão famosa vale pelo que está NAQUELA frase, não pelo que você já sabia de fora.
 R: 2.|Palavras que ligam ideias|Pergunte: a segunda parte briga com a primeira, admite um obstáculo ou conclui?
 T: Oposição => mas, porém, todavia, no entanto, contudo ;; Concessão => apesar de, embora, a despeito de, não obstante ;; Conclusão => portanto, logo, por conseguinte ;; Explicação => porque, porquanto, já que
+R: 2.|Repetir palavra é cola, não é coroa|Repetir "o país" em dois parágrafos cola um no outro e mantém o assunto. Isso não diz que ele é "o maior" ou "o mais". Para comparar, o texto tem de comparar de verdade.
 R: 3.|Palavra difícil: troque e leia|Coloque a opção no lugar da palavra. Se a frase continua dizendo o mesmo, serve.
 T: Inadvertidamente => sem perceber ;; Deliberadamente => de propósito ;; Benesse => vantagem, favor ;; Desiderato => aquilo que se deseja
 R: 6.|Que classe é essa palavra|Olhe para quem ela acompanha.
